@@ -2212,29 +2212,25 @@ function renderStudyCompanion() {
   }).join('');
 }
 
-function makeDriftBottle(message, duration = 15) {
-  const node = document.createElement("span");
-  node.className = "drift-bottle-message";
-  node.style.animationDuration = `${duration}s`;
-  node.textContent = `✦ ${message}`;
-  return node;
-}
-
 function setDriftBottleMessages(track, messages) {
   if (!track) return;
-  const items = Array.from(new Set((messages || []).map((message) => String(message || "").trim()).filter(Boolean)));
-  if (track.__driftBottleTimer) window.clearInterval(track.__driftBottleTimer);
-  if (!items.length) {
-    track.replaceChildren(makeDriftBottle("审核通过的同路人留言会在这里漂来。", 18));
-    return;
-  }
-  let index = Math.floor(Date.now() / 86400000) % items.length;
-  const cycle = () => {
-    track.replaceChildren(makeDriftBottle(items[index], 15));
-    index = (index + 1) % items.length;
-  };
-  cycle();
-  track.__driftBottleTimer = window.setInterval(cycle, 15000);
+  const items = Array.from(new Set((messages || []).map(value => String(value || '').trim()).filter(Boolean)));
+  if (track.__driftBottleTimer) clearInterval(track.__driftBottleTimer);
+  track.replaceChildren();
+  const quote=document.createElement('blockquote');quote.className='drift-reader-quote';
+  const controls=document.createElement('div');controls.className='drift-reader-controls';
+  const previous=document.createElement('button');previous.type='button';previous.textContent='←';previous.setAttribute('aria-label','上一条留言');
+  const next=document.createElement('button');next.type='button';next.textContent='→';next.setAttribute('aria-label','下一条留言');
+  const count=document.createElement('span');count.className='drift-reader-count';
+  const pause=document.createElement('button');pause.type='button';pause.className='drift-reader-pause';
+  controls.append(count,pause,previous,next);track.append(quote,controls);
+  let index=0,hover=false,paused=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const render=()=>{quote.textContent=items[index] || '这里等着你的第一封留言。';count.textContent=items.length ? (index+1)+' / '+items.length+' 封来信' : '等待来信';previous.disabled=next.disabled=items.length<2;pause.hidden=items.length<2;pause.textContent=paused?'继续轮播':'暂停轮播';pause.setAttribute('aria-pressed',String(paused));};
+  const move=step=>{index=(index+step+items.length)%items.length;render();};
+  const schedule=()=>{clearInterval(track.__driftBottleTimer);if(items.length>1)track.__driftBottleTimer=setInterval(()=>{if(!paused&&!hover&&!track.contains(document.activeElement)&&!document.hidden)move(1)},6000);};
+  previous.addEventListener('click',()=>{move(-1);schedule()});next.addEventListener('click',()=>{move(1);schedule()});
+  pause.addEventListener('click',()=>{paused=!paused;render();schedule()});
+  track.onmouseenter=()=>{hover=true};track.onmouseleave=()=>{hover=false};render();schedule();
 }
 
 async function loadApprovedDriftBottles(track) {
@@ -2358,7 +2354,7 @@ function bindShoreLetter() {
   document.querySelector("#shoreLetterAccept")?.addEventListener("click", close);
   modal.addEventListener("click", (event) => { if (event.target === modal) close(); });
   document.addEventListener("study-resource:shore-letter", (event) => { latestNotice = event.detail || SHORE_LETTER_DEFAULT; });
-  const letterEntry = document.createElement("button"); letterEntry.type = "button"; letterEntry.className = "exam-letter-entry"; letterEntry.textContent = "上岸信笺"; letterEntry.addEventListener("click", () => show(true)); (document.querySelector(".daily-learning-sign") || document.querySelector("#studyCompanion") || document.body).append(letterEntry);
+  const letterEntry = document.createElement("button"); letterEntry.type = "button"; letterEntry.className = "exam-letter-entry"; letterEntry.textContent = "读一封上岸信笺 →"; letterEntry.addEventListener("click", () => show(true)); (document.querySelector(".daily-learning-sign") || document.querySelector("#studyCompanion") || document.body).append(letterEntry);
 }
 
 function getBeijingSquirrelGreeting() {
@@ -2574,7 +2570,7 @@ function bindResourceSquirrel() {
     }
   };
   toggle.addEventListener("pointerdown", (event) => {
-    if (stage.dataset.studyState) return;
+    if (stage.dataset.studyState || stage.classList.contains("squirrel-study-nook")) return;
     if (event.pointerType === "mouse" && event.button !== 0) return;
     window.clearTimeout(squirrelWalkStopTimer);
     wakeSquirrel();

@@ -764,9 +764,10 @@ html body.has-static-wallpaper .site-static-background-transition {
 <link rel="stylesheet" href="hero-refinement.css?v=20261129" />
 <link rel="stylesheet" href="squirrel-menu.css?v=20261129" />
 <link rel="stylesheet" href="search-literary.css?v=20261129" />
+<link rel="stylesheet" href="literary-site.css?v=20261129" />
 </head>
   <body class="theme-light has-static-wallpaper home-clarity">
-    <div class="site-static-background" aria-hidden="true"></div><script defer src="time-background.js?v=20261008-cycle"></script>
+    <div class="site-static-background" aria-hidden="true"></div>
     <div id="appShell" class="app-shell">
       <aside class="sidebar" aria-label="资料板块">
         <a class="brand" href="#top" aria-label="学习资源库首页">
@@ -835,7 +836,7 @@ html body.has-static-wallpaper .site-static-background-transition {
           </div>
         <section id="studyCompanion" class="study-companion" aria-label="备考同行">          <section class="countdown-wall" aria-labelledby="countdownTitle">
             <div class="companion-heading">
-              <div><span class="companion-kicker">EXAM COUNTDOWN</span><h2 id="countdownTitle">上岸倒计时</h2></div>
+              <div><span class="companion-kicker">把日子过成进步</span><h2 id="countdownTitle">上岸倒计时</h2></div>
               <p>今天也算在路上</p>
             </div>
             <div class="countdown-list">
@@ -844,20 +845,8 @@ html body.has-static-wallpaper .site-static-background-transition {
               <article data-countdown="teacher"><span>2027 春季教招（预计）</span><strong>--</strong><small>天</small></article>
             </div>
           </section>
-          <section class="daily-learning-sign" aria-labelledby="learningSignTitle">
-            <span class="companion-kicker">TODAY'S STUDY NOTE</span>
-            <h2 id="learningSignTitle">今日学习签</h2>
-            <p id="dailyLearningSign">先做一题，再谈远方。</p>
-            <small id="dailyLearningSignMeta">把今天写进上岸的答案里</small>
-          </section>
-          <section class="drift-bottle-board" aria-labelledby="driftBottleTitle">
-            <div class="companion-heading">
-              <div><span class="companion-kicker">FELLOW TRAVELERS</span><h2 id="driftBottleTitle">上岸漂流瓶</h2></div>
-              <button id="leaveDriftBottle" class="drift-bottle-button" type="button">留一句</button>
-            </div>
-            <div id="driftBottleTrack" class="drift-bottle-track" aria-live="polite"></div>
-            <p class="drift-bottle-hint">匿名写下今天完成的事、想找的资料，或送给后来人的一句话。</p>
-          </section>
+          
+          
         </section>
           </div>
           <div class="hero-side-column">
@@ -882,10 +871,26 @@ html body.has-static-wallpaper .site-static-background-transition {
  <div class="focus-status-row"><p id="focusStatus">准备好，我们一起学一会儿</p><span id="focusPresence" aria-live="polite">正在连接…</span></div><div id="focusProgress" role="progressbar" aria-label="专注进度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div><small id="focusHint">刷新可继续计时；休息结束后由你开启下一轮。</small><span id="focusAnnouncement" class="focus-sr-only" aria-live="polite" aria-atomic="true"></span>
  <div id="focusTodayDetails" class="focus-today-details" aria-label="今日各项学习时长"></div><div class="focus-export-row"><span>记录保存在当前浏览器</span><button id="focusExport" type="button">导出今日学习卡片</button></div>
 </section>
-            <section class="resource-squirrel-stage" aria-label="资料松鼠助手">
-              <button id="resourceSquirrelToggle" class="resource-squirrel-toggle" type="button" aria-expanded="false" aria-controls="resourceSquirrelPanel">
+            
+          </div>
+        </section>
+
+        <section class="reading-corner" aria-label="书房一角"><section class="daily-learning-sign" aria-labelledby="learningSignTitle">
+            <span class="companion-kicker">一日一签</span>
+            <h2 id="learningSignTitle">今日学习签</h2>
+            <p id="dailyLearningSign">先做一题，再谈远方。</p>
+            <small id="dailyLearningSignMeta">把今天写进上岸的答案里</small>
+          </section><section class="drift-bottle-board" aria-labelledby="driftBottleTitle">
+            <div class="companion-heading">
+              <div><span class="companion-kicker">与同路人，交换一句话</span><h2 id="driftBottleTitle">上岸漂流瓶</h2></div>
+              <button id="leaveDriftBottle" class="drift-bottle-button" type="button">留一句</button>
+            </div>
+            <div id="driftBottleTrack" class="drift-bottle-track" aria-live="off"></div>
+            <p class="drift-bottle-hint">写下今天的小进步，也给后来人一点光。</p>
+          </section><section class="resource-squirrel-stage squirrel-study-nook" aria-label="资料松鼠助手"><header class="nook-heading"><span class="companion-kicker">留一盏灯，陪你读书</span><h2>松鼠的小书桌</h2></header>
+              <button id="resourceSquirrelToggle" class="resource-squirrel-toggle" type="button" aria-expanded="false" aria-controls="resourceSquirrelPanel" aria-label="打开松鼠书桌助手">
                 <span class="resource-squirrel-callout"><strong id="resourceSquirrelGreeting" aria-live="polite">你好，我是资料松鼠</strong><small id="resourceSquirrelGreetingNote">我帮你翻资料柜</small></span>
-                <span class="resource-squirrel-sprite" role="img" aria-label="抱着资料夹的资料松鼠"></span>
+                <img class="squirrel-nook-image" src="assets/squirrel-study-nook-v1.webp" width="960" height="640" loading="lazy" decoding="async" alt="小松鼠坐在温暖的书桌前，在台灯下读书做笔记" /><span class="resource-squirrel-sprite" role="img" aria-label="抱着资料夹的资料松鼠"></span>
                 <span class="resource-squirrel-laugh" role="img" aria-label="躺在地上大笑的资料松鼠"></span>
               </button>
               <aside id="resourceSquirrelPanel" class="resource-squirrel-panel" aria-label="资料松鼠助手菜单" hidden>
@@ -910,11 +915,7 @@ html body.has-static-wallpaper .site-static-background-transition {
                   <small>树洞书签</small>
                   <strong>松鼠回来前，书签替你看着</strong>
                 </span>
-              </aside>
-            </section>
-          </div>
-        </section>
-
+              </aside><p class="nook-caption">点点书桌，找资料或专注一会儿 <span aria-hidden="true">↗</span></p></section></section>
         <section id="studyCheckinBar" aria-labelledby="studyCheckinTitle"><div class="checkin-bar-heading"><span class="checkin-bar-icon" aria-hidden="true">✓</span><div><h2 id="studyCheckinTitle">群友共学打卡</h2><p id="studyCheckinCount">正在读取今日打卡…</p></div></div><div class="checkin-bar-message"><p id="studyCheckinLatest">一起学一点，离上岸近一点。</p><small id="studyCheckinMeta">完成专注后，留一句今天学了什么。</small></div><div class="checkin-bar-actions"><button id="studyCheckinView" type="button">看看大家</button><button id="studyCheckinOpen" type="button">我要打卡</button></div></section>
 
         <section id="panSearchResults" class="pan-search-results" aria-live="polite" hidden></section>
@@ -1014,7 +1015,7 @@ html body.has-static-wallpaper .site-static-background-transition {
           .catch(function () {});
       })();
     </script>    <script defer src="pan-search-data.js?v=20261129-guokao-answers"></script>
-    <script defer src="resource-actions.js?v=20261009-2"></script><script defer src="presence-client.js?v=20261129-online-restored"></script><script defer src="app.js?v=20261129-squirrel-menu"></script><script defer src="resource-requests.js?v=20261009-progress-2"></script><script defer src="focus-study-card.js?v=20261101-speed"></script><script defer src="focus-companion.js?v=20261009-presence-reconnect"></script><script defer src="study-checkins.js?v=20261129-total"></script>
+    <script defer src="resource-actions.js?v=20261009-2"></script><script defer src="presence-client.js?v=20261129-online-restored"></script><script defer src="app.js?v=20261129-literary-overhaul"></script><script defer src="resource-requests.js?v=20261009-progress-2"></script><script defer src="focus-study-card.js?v=20261101-speed"></script><script defer src="focus-companion.js?v=20261009-presence-reconnect"></script><script defer src="study-checkins.js?v=20261129-total"></script>
     <script defer src="update-history.js?v=20261027-1"></script>
   </body>
 </html>
