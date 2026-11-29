@@ -136,3 +136,16 @@
  #focusCompanion .focus-export-row{margin-top:auto!important}
  }
 }
+/* Compact companion notes: keep actions close to the text. */
+@layer literary-room {
+ .reading-corner>.daily-learning-sign,.reading-corner>.drift-bottle-board{height:150px!important;min-height:0!important;padding:14px 22px!important}
+ .reading-corner h2{font-size:17px!important}
+ #dailyLearningSign{font-size:20px!important;line-height:1.5!important;margin:10px 0 6px!important;flex:1!important;min-height:0!important;overflow:auto!important}
+ .daily-learning-sign .exam-letter-entry{min-height:24px!important;padding:0!important;font-size:12px!important}
+ #driftBottleTrack{margin:8px 0 0!important}
+ .drift-reader-quote{font-size:17px!important;line-height:1.5!important}
+ .drift-reader-controls{padding:5px 0 0!important;margin-top:5px!important}
+ .drift-reader-controls button{min-height:26px!important;min-width:28px!important}
+ #leaveDriftBottle{min-height:28px!important}
+ @media(max-width:700px){.reading-corner>.daily-learning-sign,.reading-corner>.drift-bottle-board{height:170px!important;padding:16px!important}}
+}
