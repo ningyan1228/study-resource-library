@@ -1344,6 +1344,7 @@ function ensureSearchSuggestBox() {
 }
 
 function hideSearchSuggestBox() {
+  document.querySelector("#searchDiscovery")?.classList.add("is-dismissed");
   const box = document.querySelector("#searchSuggestBox");
   if (!box) return;
   box.hidden = true;
@@ -1400,7 +1401,7 @@ function refreshSearchDiscovery() {
 
 function showSearchSuggestBox(input) {
   if (!input) return;
-  if (input.id === 'searchInput') { refreshSearchDiscovery(); hideSearchSuggestBox(); return; }
+  if (input.id === 'searchInput') { hideSearchSuggestBox(); refreshSearchDiscovery(); document.querySelector('#searchDiscovery')?.classList.remove('is-dismissed'); return; }
   const box = ensureSearchSuggestBox();
   const rect = input.getBoundingClientRect();
   box.style.left = Math.max(12, rect.left) + 'px';
@@ -1428,7 +1429,7 @@ function bindSearchSuggestBox() {
     input.addEventListener("focus", () => showSearchSuggestBox(input));
     input.addEventListener("blur", () => {
       window.clearTimeout(searchSuggestHideTimer);
-      searchSuggestHideTimer = window.setTimeout(() => { if (!document.activeElement?.closest('#searchSuggestBox')) hideSearchSuggestBox(); }, 160);
+      searchSuggestHideTimer = window.setTimeout(() => { if (!document.activeElement?.closest('#searchSuggestBox, #searchDiscovery')) hideSearchSuggestBox(); }, 160);
     });
   });
 
@@ -1455,7 +1456,7 @@ function bindSearchSuggestBox() {
     }
     const button = event.target.closest("[data-suggest]");
     if (!button) {
-      if (!event.target.closest("#searchSuggestBox") && !event.target.closest("#searchInput") && !event.target.closest("#welcomeSearchInput")) {
+      if (!event.target.closest("#searchSuggestBox, #searchDiscovery") && !event.target.closest("#searchInput") && !event.target.closest("#welcomeSearchInput")) {
         hideSearchSuggestBox();
       }
       return;

@@ -25,3 +25,8 @@
 })();
 
 
+(() => {
+ const button=document.querySelector('#focusPrimary');if(!button)return;
+ const sync=()=>button.dataset.inkSymbol=button.textContent.includes('暂停')?'Ⅱ':'▶';
+ sync();new MutationObserver(sync).observe(button,{childList:true,characterData:true,subtree:true});
+})();

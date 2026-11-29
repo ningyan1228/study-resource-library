@@ -136,3 +136,16 @@
  body.ink-master:not(.theme-light) .reading-corner>.daily-learning-sign,body.ink-master:not(.theme-light) .reading-corner>.drift-bottle-board{background:#30382b80!important}
  @media(max-width:700px){.ink-master .search-idle-terms,.ink-master .search-idle-terms :is(span,button){font-size:12px!important;gap:8px!important}}
 }
+/* Suggestions participate in layout; submitted searches dismiss them. */
+@layer literary-room {
+ body.ink-master #searchDiscovery.is-searching.is-dismissed{display:none!important}
+ body.ink-master #searchDiscovery:has(.search-discovery-summary){position:relative!important;top:auto!important;left:auto!important;z-index:auto!important;box-sizing:border-box!important;margin:12px 0!important;max-height:320px!important;overflow:auto!important;background:var(--paper-raised)!important}
+ @media(min-width:701px){body.ink-master .ink-stage:has(#searchDiscovery.is-searching:not(.is-dismissed)){grid-template-rows:minmax(390px,auto) auto 112px!important}body.ink-master .ink-stage:has(#searchDiscovery.is-searching:not(.is-dismissed))>.hero-copy{padding-bottom:18px!important}}
+}
+@layer literary-room {
+ body.ink-master #heroSearchButton,body.ink-master #focusPrimary{clip-path:none!important;border:0!important;border-radius:0!important;background:transparent url('assets/ink-button-brush.webp') center / 100% 185% no-repeat!important;box-shadow:none!important;color:#fffdf4!important}
+ body.ink-master #focusPrimary{display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:10px!important;min-width:168px!important;min-height:46px!important;padding:10px 20px!important}
+ body.ink-master #focusPrimary::before{content:attr(data-ink-symbol)!important;font-size:14px!important;color:inherit!important}
+ body.ink-master .hero-live-panel>p>span:first-child{border:0!important;border-radius:0!important;position:relative!important;padding:0 6px 0 14px!important;font-weight:700!important}
+ body.ink-master .hero-live-panel>p>span:first-child::before{content:''!important;position:absolute!important;left:0!important;top:50%!important;width:4px!important;height:17px!important;background:#a53c30!important;border-radius:55% 45% 30% 60%!important;transform:translateY(-50%) rotate(-3deg)!important}
+}
