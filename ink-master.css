@@ -227,3 +227,15 @@
  html body.ink-master #siteNoticeDialog .notice-reader-body{font-size:16px!important;line-height:1.95!important;border-top:1px solid #b8ae9840!important;padding-top:18px!important}
  @media(max-width:600px){html body.ink-master #siteNoticeDialog{padding:20px 22px 118px!important;background-size:125px auto,145px auto!important}html body.ink-master #siteNoticeDialog header{padding:90px 0 0!important;min-height:0!important;position:relative!important}html body.ink-master #siteNoticeDialog header form{position:absolute!important;right:0!important;top:0!important}html body.ink-master #siteNoticeDialog h2{font-size:20px!important}html body.ink-master #siteNoticeDialog .notice-reader-body{font-size:15px!important}}
 }
+@layer literary-room {
+ html body.ink-master #siteNoticeDialog{background-position:24px 22px,right 12px bottom 8px!important}
+ html body.ink-master #siteNoticeDialog::before{content:"";position:absolute;inset:10px;border:2px solid #514d43;outline:1px solid #787267;outline-offset:-7px;pointer-events:none;background:url('assets/ink-notice-cloud-corner.svg') left top / 26px 26px no-repeat;z-index:0}
+ html body.ink-master #siteNoticeDialog .notice-frame-corner{position:absolute;width:26px;height:26px;background:url('assets/ink-notice-cloud-corner.svg') center / contain no-repeat;pointer-events:none}
+ #siteNoticeDialog .notice-frame-tr{right:12px;top:12px;transform:rotate(90deg)}
+ #siteNoticeDialog .notice-frame-br{right:12px;bottom:12px;transform:rotate(180deg)}
+ #siteNoticeDialog .notice-frame-bl{left:12px;bottom:12px;transform:rotate(270deg)}
+ html body.ink-master #siteNoticeDialog header{position:relative!important;padding-left:0!important;display:block!important}
+ html body.ink-master #siteNoticeDialog header h2{width:calc(100% - 210px)!important;margin:0 auto!important;text-align:center!important}
+ html body.ink-master #siteNoticeDialog header form{position:absolute!important;right:0!important;top:0!important}
+ @media(max-width:600px){html body.ink-master #siteNoticeDialog header h2{width:100%!important}}
+}

@@ -2133,7 +2133,7 @@ document.addEventListener("click", (event) => {
   const notice = window.__studyResourceSiteNotice || {};
   const title = panSearchEscapeHtml(notice.title || "网站公告");
   const body = panSearchEscapeHtml(notice.message || "").replace(/\*\*([^*\n]+)\*\*/g, "<b>$1</b>");
-  dialog.innerHTML = `<header><h2 id="siteNoticeDialogTitle">${title}</h2><form method="dialog"><button aria-label="关闭公告" autofocus>关闭 ✕</button></form></header><div class="notice-reader-body">${body}</div>`;
+  dialog.innerHTML = `<span aria-hidden="true" class="notice-frame-corner notice-frame-tr"></span><span aria-hidden="true" class="notice-frame-corner notice-frame-br"></span><span aria-hidden="true" class="notice-frame-corner notice-frame-bl"></span><header><h2 id="siteNoticeDialogTitle">${title}</h2><form method="dialog"><button aria-label="关闭公告" autofocus>关闭 ✕</button></form></header><div class="notice-reader-body">${body}</div>`;
   dialog.showModal();
 });
 
