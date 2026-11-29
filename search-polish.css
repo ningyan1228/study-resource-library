@@ -1,7 +1,7 @@
 :root,body.theme-light { --paper:#F6F3EA;--paper-raised:#FDFCF7;--ink:#1C2420;--ink-2:#5A665E;--ink-3:#98A29A;--line:#E2DCCB;--line-strong:#CFC7AE;--pine:#1E5C3F;--pine-deep:#14402C;--pine-tint:#EAF1E9;--gold:#B98A2F;--warn:#A15C1B;--danger:#A33327;--font-serif:"Noto Serif SC","Songti SC","STSong","SimSun",serif;--font-sans:"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;--r-s:6px;--r-m:10px;--r-l:14px; }
 body:not(.theme-light) { --paper:#131A16;--paper-raised:#1B241E;--ink:#E9EDE4;--ink-2:#A9B4A8;--ink-3:#77837A;--line:#2C3830;--line-strong:#435146;--pine:#5FA37F;--pine-deep:#7CB894;--pine-tint:#223128;--gold:#D2A94E;--warn:#D19A4A;--danger:#D97B6C; }
 html body.home-clarity { background:var(--paper)!important; color:var(--ink)!important; }
-html body.home-clarity::before,html body.home-clarity::after,html body .site-static-background,html body .site-static-background-transition { display:none!important; }
+html body.home-clarity::before,html body.home-clarity::after { display:none!important; }
 html body.home-clarity #appShell .sidebar { height:64px!important; min-height:64px!important; border-radius:0!important; background:var(--paper)!important; border:0!important; border-bottom:1px solid var(--line)!important; box-shadow:none!important; backdrop-filter:none!important; padding:0 max(24px,calc((100vw - 1160px)/2))!important; gap:24px!important; }
 html body.home-clarity #appShell .sidebar .brand { min-width:180px!important; }
 html body.home-clarity #appShell .sidebar .brand-mark { background:var(--pine)!important; color:var(--paper-raised)!important; width:30px!important;height:30px!important;border-radius:6px!important;font:20px var(--font-serif)!important; }
@@ -82,3 +82,17 @@ html body.home-clarity.has-static-wallpaper #appShell aside.sidebar { box-shadow
 }
 html body #top #panSearchResults .result-meta .search-verified { color:var(--gold)!important;border:1px solid var(--gold)!important;font:11px var(--font-serif)!important;padding:1px 4px!important; }
 html body #top #panSearchResults .result-meta .is-pending { color:var(--warn)!important;border:0!important; }
+
+/* Revised brief: fixed forest under a paper veil, solid reading surfaces. */
+html body.home-clarity { --forest-veil:rgba(246,243,234,.53); }
+html body.home-clarity:not(.theme-light) { --forest-veil:rgba(19,26,22,.66); }
+html body.home-clarity.has-static-wallpaper :is(.site-static-background,.site-static-background-transition) { display:block!important;position:fixed!important;inset:0!important;pointer-events:none!important; }
+html body.home-clarity.has-static-wallpaper :is(.site-static-background,.site-static-background-transition)::after { content:'';position:absolute;inset:0;background:var(--forest-veil); }
+html body.home-clarity.has-static-wallpaper #top #panSearchResults { box-sizing:border-box;background:var(--paper-raised)!important;padding:24px 32px!important;border:1px solid var(--line)!important;border-radius:14px!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important; }
+html body.home-clarity.has-static-wallpaper #top #panSearchResults .search-control-bar { background:var(--paper-raised)!important; }
+html body.home-clarity.has-static-wallpaper #top :is(.hero-copy,.hero-live-panel,#focusCompanion,.countdown-wall,.daily-learning-sign,.drift-bottle-board,.featured-panel,.quick-panel,.section-block,.overview-block,.notice,.study-checkins-bar,.footer,.site-footer) {
+ background:var(--paper-raised)!important;color:var(--ink)!important;border-color:var(--line)!important;border-radius:14px!important;box-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;
+}
+html body.home-clarity.has-static-wallpaper #top :is(.hero-copy,.hero-live-panel,#focusCompanion,.countdown-wall,.daily-learning-sign,.drift-bottle-board,.featured-panel,.quick-panel,.section-block,.overview-block,.notice) :is(h1,h2,h3,p,span,strong,small,label) { color:var(--ink)!important;text-shadow:none!important; }
+html body.home-clarity.has-static-wallpaper #top #panSearchResults .result-row:hover { background:var(--paper)!important; }
+@media(max-width:600px) { html body.home-clarity.has-static-wallpaper #top #panSearchResults { width:calc(100% - 32px)!important;padding:20px 16px!important; } }
