@@ -17,3 +17,33 @@ html body .classroom-side > *,html body .classroom-side .noise-card { position:s
 
 html body .orientation-prompt { display:none!important; }
 @media(max-width:800px){html body .room-scene{height:220px!important;min-height:220px!important}html body .window-note,html body .scene-shelf{display:none!important}html body .scene-copy{top:24px!important;left:20px!important;right:20px!important}html body .scene-copy h2{font-size:24px!important}html body .online-badge{bottom:16px!important}html body .classroom-board{padding:16px!important}html body .classroom-board h2{font-size:20px!important}}
+/* Restore flow layout instead of mixing screenshot coordinates and real cards. */
+@layer room-repair {
+ body{background:#e8e3da!important;margin:0!important;overflow:auto!important;min-height:100vh!important}
+ .room-shell{position:relative!important;inset:auto!important;width:min(1180px,calc(100% - 32px))!important;height:auto!important;min-height:0!important;max-width:1180px!important;margin:0 auto!important;padding:24px 0!important;transform:none!important;aspect-ratio:auto!important}
+ .room-topbar{display:grid!important;position:static!important;visibility:visible!important;opacity:1!important;margin-bottom:20px!important}
+ .room-scene{display:block!important;position:relative!important;inset:auto!important;height:180px!important;min-height:180px!important;margin-bottom:24px!important;background:#dfe5e7!important;color:#303b48!important;border-radius:16px!important;box-shadow:none!important}
+ .scene-window,.scene-lamp,.scene-shelf{display:none!important}.scene-copy{position:static!important;padding:24px!important;max-width:none!important}.scene-copy h2{color:#303b48!important;font-size:26px!important;white-space:normal!important;margin:6px 0!important}.scene-copy span{color:#4b6079!important}.online-badge{left:24px!important;bottom:16px!important;background:#faf7f0!important;color:#303b48!important}.online-badge strong,.online-badge span{color:#303b48!important}
+ [class^="reference-"],[class*=" reference-"],.orientation-prompt,.room-modal-veil{display:none!important}
+ .classroom-board,.classroom-legend,.seat-selection-note{display:block!important;visibility:visible!important;opacity:1!important;position:static!important;transform:none!important;height:auto!important;background:none!important;color:#303b48!important;box-shadow:none!important}
+ .classroom-board{padding:0!important;text-align:left!important}.classroom-board h2{font-size:22px!important;color:#303b48!important}.classroom-board p,.classroom-board span{color:#566474!important}.classroom-legend{margin:16px 0!important}
+ #classroomSeats .seat-number,#classroomSeats .seat-task{display:block!important;visibility:visible!important;opacity:1!important;color:#303b48!important;font-size:13px!important;position:static!important;transform:none!important;clip-path:none!important}
+ #classroomSeats .is-mine{background:#4b6079!important}#classroomSeats .is-mine span{color:#fff!important}
+ .classroom-side .room-card{display:block!important;position:static!important;inset:auto!important;width:auto!important;height:auto!important;max-height:none!important;opacity:1!important;visibility:visible!important;padding:22px!important;background:#faf7f0!important;border:1px solid #d9d1c4!important;box-shadow:none!important;border-radius:16px!important;transform:none!important}
+ .noise-card{margin:0!important}.timer-face{border:0!important;border-radius:12px!important;background:#e2e8eb!important;min-height:130px!important;box-shadow:none!important}.timer-face time{color:#35485e!important}.primary,.timer-presets button.is-active{background:#4b6079!important;color:#fff!important}
+ @media(max-width:800px){.room-topbar{grid-template-columns:1fr auto!important}.room-scene{height:210px!important}.scene-copy h2{font-size:22px!important}.classroom-layout{padding:0!important}}
+}
+@layer room-repair {
+ .room-topbar{height:auto!important;min-height:48px!important;overflow:visible!important;pointer-events:auto!important;padding:0!important}
+ .room-scene{visibility:visible!important;opacity:1!important;pointer-events:auto!important;padding:0!important}
+ .room-scene::before,.room-scene::after{display:none!important}
+ .classroom-board{border:0!important;border-bottom:1px solid #d2d3c6!important;padding-bottom:14px!important;border-radius:0!important}
+ .classroom-legend{display:flex!important;gap:16px!important;flex-wrap:wrap!important}
+}
+@layer room-repair {
+ .scene-copy,.online-badge{transform:none!important;translate:none!important;inset:auto!important;margin:0!important;width:auto!important}
+ .scene-copy{padding:22px 26px!important}.online-badge{position:absolute!important;left:26px!important;bottom:16px!important}
+ .room-brand span{background:#92584b!important;color:#fffdf5!important;border-radius:5px!important}
+ .room-scene,.timer-face{background:#dfe2d7!important}.primary,.timer-presets button.is-active{background:#424b45!important}.timer-face time{color:#30382f!important}
+}
+@layer room-repair{body{color:#292c2a!important;background:#e7e4dc url('assets/ink-landscape.svg') center / cover fixed!important}.room-topbar,.room-brand,.return-link,.room-title h1,.card-heading h2,.scene-copy h2,.classroom-board h2{color:#292c2a!important}.room-scene{background:#dfe2d7d9!important}.room-topbar{background:#f5f2e9!important;border-bottom:1px solid #cacdbf!important;box-shadow:none!important}.room-title small,.card-heading small{color:#92584b!important}}

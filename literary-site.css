@@ -89,3 +89,50 @@
  @media(max-width:1100px){#top{padding:24px!important}.hero{grid-template-columns:minmax(0,1fr)!important}.hero-main-column,.hero-side-column{grid-column:1!important;grid-row:auto!important}.hero-side-column{display:grid!important;grid-template-columns:1fr 1fr!important;align-items:start!important}.hero-side-column>.hero-live-panel,.hero-side-column>#focusCompanion{grid-row:auto!important;grid-column:auto!important}.reading-corner{grid-template-columns:1fr 1fr!important}.reading-corner>.squirrel-study-nook{grid-column:1 / -1!important;min-height:280px!important;max-width:none!important}.reading-corner>.squirrel-study-nook #resourceSquirrelToggle{min-height:220px!important}.squirrel-nook-image{object-position:center 58%!important}}
  @media(max-width:700px){#top{padding:20px 16px!important}.hero,.hero-main-column,.hero-side-column{gap:16px!important}.hero-side-column{display:flex!important}.hero-copy{padding:26px 22px!important}.hero-live-panel,#focusCompanion,.countdown-wall{padding:22px!important}.reading-corner{grid-template-columns:minmax(0,1fr)!important;gap:16px!important;margin:16px 0!important}.reading-corner>.daily-learning-sign,.reading-corner>.drift-bottle-board{min-height:270px!important;padding:24px!important}.reading-corner>.squirrel-study-nook{min-height:320px!important}#dailyLearningSign{font-size:25px!important}.reading-corner>.squirrel-study-nook #resourceSquirrelToggle{min-height:200px!important}.countdown-list{grid-template-columns:repeat(2,minmax(0,1fr))!important}.countdown-list article{padding:12px 10px!important;border-left:1px solid var(--line)!important;border-top:1px solid var(--line)!important}.countdown-list article:nth-child(odd){border-left:0!important;padding-left:0!important}.countdown-list article:nth-child(even){border-left:1px solid var(--line)!important;padding-left:10px!important}.countdown-list article:nth-child(-n+2){border-top:0!important}.companion-heading>p{display:none!important}#focusCompanion .focus-body{flex-wrap:wrap!important}#studyCheckinBar{padding:20px!important;margin:16px 0!important}.classroom-layout{padding:0!important}.room-shell{padding:20px 16px!important}.room-scene{padding:24px!important}.room-card{padding:24px!important}.quick-panel,.section-block,.notice{margin-top:20px!important}}
 }
+@layer literary-room {
+ body.theme-light{--paper:#e8e3da!important;--paper-raised:#faf7f0!important}
+ .reading-corner{grid-template-columns:1fr 1fr!important;gap:20px!important;margin:18px 0!important}
+ .reading-corner>.squirrel-study-nook{display:none!important}
+ .reading-corner>.daily-learning-sign,.reading-corner>.drift-bottle-board{height:220px!important;min-height:0!important;padding:22px 26px!important;border-radius:14px!important}
+ .reading-corner .companion-kicker,.drift-bottle-hint,#dailyLearningSignMeta{display:none!important}
+ .reading-corner h2{font-size:18px!important;margin:0!important}
+ #dailyLearningSign{font-size:23px!important;line-height:1.6!important;margin:18px 0 8px!important;text-wrap:pretty}
+ #driftBottleTrack{margin:14px 0 0!important;min-height:0!important}
+ .drift-reader-quote{font-size:18px!important;line-height:1.7!important;min-height:0!important;overflow:auto!important}
+ .drift-reader-controls{padding:8px 0 0!important;margin-top:8px!important}
+ #focusCompanion{background:linear-gradient(90deg,rgba(250,247,240,.97),rgba(250,247,240,.82) 55%,rgba(250,247,240,.52)),url('assets/squirrel-study-nook-v1.webp') center / cover!important}
+ body.home-clarity:not(.theme-light) #focusCompanion{background:linear-gradient(90deg,#292d34f5,#292d34d9 55%,#292d3499),url('assets/squirrel-study-nook-v1.webp') center / cover!important}
+ .resource-card a.open-link,.section-block a.section-link{background:var(--action-bg)!important;color:var(--action-text)!important;border:1px solid transparent!important;text-shadow:none!important}
+ .resource-card a.open-link:hover,.section-block a.section-link:hover{filter:brightness(.9)!important}
+ .overview-block{background:transparent!important;border:0!important;box-shadow:none!important}
+ body.theme-light .overview-card:nth-child(3n+1){background:#e2e8eb!important;border-color:#cbd5d9!important}
+ body.theme-light .overview-card:nth-child(3n+2){background:#ece3d3!important;border-color:#d9cdb9!important}
+ body.theme-light .overview-card:nth-child(3n){background:#e9dfe0!important;border-color:#d8c9cb!important}
+ body.theme-light .resource-card{background:#f5f0e6!important}
+ @media(max-width:700px){.reading-corner{grid-template-columns:1fr!important}.reading-corner>.daily-learning-sign,.reading-corner>.drift-bottle-board{height:210px!important;padding:20px!important}#dailyLearningSign{font-size:22px!important}}
+}
+/* Ink and paper: restrained washes, charcoal controls, cinnabar accents. */
+@layer literary-room {
+ body.theme-light{--paper:#e7e4dc!important;--paper-raised:#f5f2e9!important;--ink:#292c2a!important;--ink-2:#656961!important;--line:#d7d5ca!important;--line-strong:#b9bcb0!important;--pine:#424b45!important;--pine-deep:#262f29!important;--pine-tint:#e0e3d9!important;--action-bg:#424b45!important;--action-text:#fffdf5!important;background-image:radial-gradient(ellipse at 0% 30%,#59675d16,transparent 42%),radial-gradient(ellipse at 100% 80%,#67756a1c,transparent 45%)!important}
+ body.theme-light .overview-card:nth-child(n){background:linear-gradient(135deg,#f3f0e6,#dfe3d9)!important;border-color:#c9cec1!important}
+ body.theme-light .overview-card:nth-child(3n+2){background:linear-gradient(135deg,#eeeade,#e5e0d3)!important}
+ body.theme-light .overview-card:nth-child(3n){background:linear-gradient(135deg,#edeedc,#dce2db)!important}
+ body.theme-light .resource-card{background:#eeece2!important}
+ .overview-card,.resource-card,.hero-copy,.hero-live-panel,.countdown-wall,.reading-corner>.daily-learning-sign,.reading-corner>.drift-bottle-board{border-radius:10px!important;box-shadow:none!important}
+ .brand-mark{background:#92584b!important;border-radius:5px!important}
+ .reading-corner h2,.overview-heading h2{letter-spacing:.08em!important}
+ .reading-corner>.daily-learning-sign{background:linear-gradient(120deg,var(--paper-raised) 55%,var(--pine-tint))!important}
+ body.theme-light #focusCompanion{background:linear-gradient(90deg,#f5f2e9fa,#f5f2e9dc 55%,#f5f2e994),url('assets/squirrel-study-nook-v1.webp') center / cover!important}
+}
+@layer literary-room{body.theme-light{background-image:url('assets/ink-landscape.svg')!important;background-size:cover!important;background-attachment:fixed!important}}
+@layer literary-room{#dailyLearningSign{max-width:none!important;width:auto!important}}
+/* Fill the column and align the two stacks without an empty gutter. */
+@layer literary-room {
+ .hero #studyCompanion,.hero #studyCompanion>.countdown-wall{width:100%!important;max-width:none!important;box-sizing:border-box!important;align-self:stretch!important}
+ @media(min-width:1101px){
+ .hero{align-items:stretch!important}
+ .hero-side-column{height:100%!important}
+ .hero-side-column>#focusCompanion{flex:1!important;display:flex!important;flex-direction:column!important}
+ #focusCompanion .focus-export-row{margin-top:auto!important}
+ }
+}
