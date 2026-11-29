@@ -196,3 +196,8 @@
  body.ink-master.theme-dark .ink-koi-paper{mix-blend-mode:luminosity;opacity:.55}
  body.ink-master .ink-more-services .quick-panel h2{font-size:17px!important;font-weight:400!important}
 }
+@layer literary-room {
+ body.ink-master #heroSearchButton{background:#e9ddc3 url('assets/ink-koi-paper.webp') left center / auto 100% no-repeat!important;color:#242923!important;width:136px!important;min-height:46px!important;padding:0 8px 0 76px!important;border-radius:3px!important;font-size:18px!important;text-shadow:0 1px 2px #fff8e7!important}
+ body.ink-master #heroSearchButton:hover{background:#e9ddc3 url('assets/ink-koi-paper.webp') left center / auto 100% no-repeat!important;filter:brightness(.96)}
+ @media(max-width:700px){body.ink-master #heroSearchButton{width:108px!important;padding-left:55px!important;padding-right:5px!important;font-size:16px!important;min-height:42px!important;background-size:auto 100%!important}}
+}

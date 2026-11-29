@@ -6,7 +6,6 @@
  const hero=$('.hero-copy'), notice=$('.hero-live-panel'), directory=$('#resourceSections'), focus=$('#focusCompanion'), reading=$('.reading-corner');
  stage.append(hero,notice,directory,focus,reading);
  const h=hero.querySelector('h1');h.textContent='';const image=document.createElement('img');image.src='assets/ink-brush-heading.webp';image.alt='备考资料，一搜即达。';image.width=960;image.height=480;h.append(image);
- const koi=document.createElement('img');koi.className='ink-koi-paper';koi.src='assets/ink-koi-paper.webp';koi.alt='';koi.setAttribute('aria-hidden','true');hero.querySelector('.hero-search').prepend(koi);
  const subtitle=hero.querySelector('h1+p');if(subtitle)subtitle.textContent='少一点翻找，多一点专注。';
  const tools=document.createElement('details');tools.className='ink-extra-tools';const summary=document.createElement('summary');summary.textContent='资料工具 · 收藏 / 需求 / 更新';tools.append(summary);for(const e of hero.querySelectorAll('.hero-actions,.hero-support-toolbar'))tools.append(e);hero.append(tools);
  const settings=document.createElement('details');settings.className='ink-focus-settings';settings.innerHTML='<summary>学习内容与时长⌄</summary><div class="ink-focus-settings-body"></div>';const body=settings.lastElementChild;
