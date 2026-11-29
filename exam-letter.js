@@ -1,21 +1,23 @@
 (() => {
-  const key = 'study-guokao-letter-2027-seen';
+  const key = 'study-guokao-2027-after-exam-seen-v1';
   const dialog = document.createElement('dialog');
   dialog.id = 'examLetter';
   dialog.setAttribute('aria-labelledby', 'examLetterTitle');
-  dialog.innerHTML = `<form method="dialog"><button class="exam-letter-close" aria-label="关闭考前来信" autofocus>×</button><small class="exam-letter-kicker">一封考前来信 · 致努力的你</small><h2 id="examLetterTitle">写给即将走进<br>国考考场的你</h2><div class="exam-letter-copy"><p>这一路，你翻过的书、做过的题，<br>还有那些累了也没有放弃的晚上，<br>都算数。</p><p>最后的这段时间，按自己的节奏查漏补缺，<br>也记得好好吃饭、好好睡觉。<br>不必因为还有不会的题，就否定一路走来的自己。</p><p>走进考场时，把注意力放在眼前这一题。<br>会的稳稳拿下，难的从容取舍。</p><p class="exam-letter-wish">愿你落笔有底气，收笔无遗憾。<br>愿你的努力，在这个冬天收到回响。</p></div><div class="exam-letter-sign">小松鼠和学习资源库，<br>陪你走到考前最后一程。<span class="exam-letter-squirrel" aria-hidden="true"></span></div><button class="exam-letter-accept">收下祝福，稳稳向前</button><p class="exam-letter-poem">春风得意马蹄疾，一日看尽长安花</p></form>`;
+  dialog.innerHTML = `<form method="dialog"><button class="exam-letter-close" aria-label="关闭考后祝福" autofocus>×</button><small class="exam-letter-kicker">国考辛苦了 · 给努力到最后的你</small><h2 id="examLetterTitle">走出考场，<br>先给自己一个拥抱。</h2><div class="exam-letter-copy"><p>从清晨的背诵到深夜的刷题，你认真走过的每一步，都算数。今天，终于可以放下笔，好好吃顿饭，睡个安稳觉。</p><p>无论此刻是轻松，还是有一点遗憾，都别急着用几道题否定自己。想核对答案时再来看，先让自己歇一歇。</p><p class="exam-letter-wish">愿你的坚持迎来好消息，<br>愿接下来的路，走得从容，也走得坚定。</p></div><a class="exam-answer-link" href="https://pan.quark.cn/s/e732e35dee44" target="_blank" rel="noopener noreferrer"><strong>2027 国考真题及答案</strong><span>打开夸克网盘 ↗</span></a><p class="exam-answer-note">分享资料供复盘参考，请以官方发布为准。</p><div class="exam-letter-sign">小松鼠和学习资源库，<br>继续陪你走下一程。<span class="exam-letter-squirrel" aria-hidden="true"></span></div><button class="exam-letter-accept">收下祝福，先好好休息</button><p class="exam-letter-poem">春风得意马蹄疾，一日看尽长安花</p></form>`;
   document.body.append(dialog);
   let returnFocus;
+  const remember = () => { try { localStorage.setItem(key, '1'); } catch (_) {} };
   const open = () => { if (dialog.open) return; returnFocus = document.activeElement; dialog.showModal(); };
-  dialog.addEventListener('close', () => { try { localStorage.setItem(key, '1'); } catch (_) {} returnFocus?.focus?.(); });
+  dialog.addEventListener('close', () => { remember(); returnFocus?.focus?.(); });
   dialog.addEventListener('click', e => { if (e.target === dialog) dialog.close(); });
+  dialog.querySelector('.exam-answer-link').addEventListener('click', remember);
   const entry = document.createElement('button');
-  entry.type = 'button'; entry.className = 'exam-letter-entry'; entry.textContent = '✉ 考前来信'; entry.addEventListener('click', open);
+  entry.type = 'button'; entry.className = 'exam-letter-entry'; entry.textContent = '国考真题及答案'; entry.addEventListener('click', open);
   (document.querySelector('.hero-copy .hero-actions') || document.querySelector('.hero-copy')).append(entry);
   const attempt = () => {
     try { if (localStorage.getItem(key)) return; } catch (_) {}
     if (document.hidden || document.querySelector('dialog[open], .shore-letter-modal:not(.is-hidden)')) { setTimeout(attempt, 1500); return; }
     open();
   };
-  // Open only from the existing entry.
+  setTimeout(attempt, 2000);
 })();
