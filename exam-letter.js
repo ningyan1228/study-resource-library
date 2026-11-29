@@ -17,5 +17,5 @@
     if (document.hidden || document.querySelector('dialog[open], .shore-letter-modal:not(.is-hidden)')) { setTimeout(attempt, 1500); return; }
     open();
   };
-  setTimeout(attempt, 2000);
+  // Open only from the existing entry.
 })();

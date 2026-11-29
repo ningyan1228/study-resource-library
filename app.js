@@ -1028,7 +1028,7 @@ function renderPanSearchResults() {
   container.innerHTML = `
     <header class="pan-search-header">
       <div>
-        <span class="panel-label">网盘搜索</span>
+        <span class="panel-label">网盘检索</span>
         <h2>“${panSearchEscapeHtml(state.query)}” 的网盘资源</h2>
         <p>共匹配 ${matched.length} 条，夸克 ${quark.length} 条，百度 ${baidu.length} 条。索引库约 ${totals.total || panSearchData.items.length} 条链接。</p>
       </div>
@@ -1050,7 +1050,7 @@ function renderPanSearchResults() {
 
   container.querySelectorAll("[data-copy-url]").forEach((button) => {
     button.addEventListener("click", async () => {
-      const copied = await copyPanSearchText(button.dataset.copyUrl);
+      const copied = await copyPanSearchText(button.dataset.copyText || button.dataset.copyUrl);
       sendServerEvent("copy_link", { url: button.dataset.copyUrl, query: state.query.trim() });
       button.textContent = copied ? "已复制" : "手动复制";
       window.setTimeout(() => {
@@ -1267,7 +1267,7 @@ function applyTheme(theme) {
   const toggle = document.querySelector("#themeToggle");
   const text = document.querySelector(".theme-toggle-text");
   if (toggle) toggle.setAttribute("aria-pressed", String(isLight));
-  if (text) text.textContent = isLight ? "浅色" : "深色";
+  if (text) text.textContent = isLight ? "☾ 深色" : "☀ 浅色";
 }
 
 function bindThemeToggle() {
@@ -1371,7 +1371,7 @@ function renderSearchAvailability(item) {
   const status = getSearchAvailability(item);
   if (status === 2) {
     const checked = searchHealthByUrl.get(canonicalResourceUrl(item.url))?.lastHealthyAt;
-    return '<span class="search-verified" title="' + panSearchEscapeHtml('公开分享页检测可访问' + (checked ? ' · ' + formatSiteNoticeTime(checked) : '')) + '">已验证 · 分享页可访问</span>';
+    return '<span class="search-verified" title="' + panSearchEscapeHtml('公开分享页检测可访问' + (checked ? ' · ' + formatSiteNoticeTime(checked) : '')) + '">✓ 已验证</span>';
   }
   if (status === -1 && getLinkCareStatus(item) !== 'pending') return '<span class="link-care-status is-pending">待复核</span>';
   return '';
@@ -1964,7 +1964,7 @@ function renderPanSearchResults() {
   const container = document.querySelector("#panSearchResults");
   if (!container) return;
   const queryTokens = panSearchTokens(state.query);
-  if (!queryTokens.length) { container.hidden = true; container.innerHTML = ""; return; }
+  if (!queryTokens.length) { container.hidden = true; container.innerHTML = ""; document.body.classList.remove("editorial-search-active"); return; }
 
   const allMatched = panSearchData.items.filter((item) => panSearchItemMatches(item, queryTokens));
   const controls = renderSearchControls(allMatched);
@@ -1976,14 +1976,14 @@ function renderPanSearchResults() {
   container.hidden = false;
   container.innerHTML = `
     <header class="pan-search-header">
-      <div><span class="panel-label">网盘搜索</span><h2>“${panSearchEscapeHtml(state.query)}” 的资料结果</h2><p>匹配 ${allMatched.length} 条 · 筛选后 ${courseMatched.length} 条 · 已展示 ${visible.length} 条。已验证表示公开分享页检测可访问。</p></div>
+      <div><span class="panel-label">网盘搜索</span><h2>“${panSearchEscapeHtml(state.query)}” 的资料结果</h2><p>共 ${courseMatched.length} 条 · ${resourceSearchExperience.sort === "available" ? "已验证的排在前面" : "按当前排序展示"}</p></div>
       <button class="pan-clear-button" type="button">清空搜索</button>
     </header>
     ${controls}
-    <details class="search-maintenance"><summary>全站链接维护情况</summary>${renderLinkCareSummary()}</details>
+
 
     <div class="pan-result-grid is-unified">
-      <section class="pan-result-column is-wide"><div class="pan-column-heading"><h3>${resourceSearchExperience.sort === "available" ? "最新可用 / 已验证优先" : "筛选结果"}</h3><span>${courseMatched.length}</span></div><div class="pan-result-list">${visible.length ? visible.map((item) => renderPanSearchItem(item, queryTokens)).join("") : renderSmartSearchEmpty(queryTokens)}</div></section>
+      <section class="pan-result-column is-wide"><div class="pan-column-heading"><h3>${resourceSearchExperience.sort === "available" ? "最新可用 / 已验证优先" : "筛选结果"}</h3><span>${courseMatched.length}</span></div><div class="pan-result-list">${visible.length ? visible.map((item, index) => renderPanSearchItem(item, queryTokens, index)).join("") : renderSmartSearchEmpty(queryTokens)}</div></section>
     </div>
   `;
 
@@ -1996,25 +1996,31 @@ function renderPanSearchResults() {
     const share = card.querySelector('[data-resource-share]');
     const more = card.querySelector('.search-more-actions');
     if (share && more) more.append(share);
+    const favorite = card.querySelector('[data-resource-favorite]');
+    if (favorite && more) more.before(favorite);
   });
+  container.insertAdjacentHTML('beforeend', '<button type="button" class="editorial-request" data-resource-request>没找到？登记想找的资料 →</button>');
+  document.body.classList.add('editorial-search-active');
   bindSearchExperienceControls(container);
   container.querySelectorAll("[data-copy-url]").forEach((button) => button.addEventListener("click", async () => { const copied = await copyPanSearchText(button.dataset.copyUrl); sendServerEvent("copy_link", { url: button.dataset.copyUrl, query: state.query.trim() }); button.textContent = copied ? "已复制" : "手动复制"; window.setTimeout(() => { button.textContent = "复制链接"; }, 1300); }));
   container.querySelectorAll("[data-report-broken]").forEach((button) => button.addEventListener("click", () => { if (!window.confirm("请仅在已打开网盘并确认链接失效后提交。确认后将进入待补链队列。")) return; const payload = { title: button.dataset.reportTitle || "", url: button.dataset.reportBroken || "", platform: button.dataset.reportPlatform || "", query: state.query.trim() }; sendServerEvent("broken_link", payload); trackBaiduEvent("resource_feedback", "broken_link", payload.title || payload.url); resourceSearchExperience.linkCareByUrl.set(canonicalResourceUrl(payload.url), "pending"); resourceSearchExperience.brokenSummary.pending += 1; showSiteToast("已加入待补链队列，维护完成后会显示已恢复"); renderPanSearchResults(); }));
 }
 
-function renderPanSearchItem(item, queryTokens) {
-  const platformName = item.platform === "quark" ? "夸克" : "百度";
+function displayTitle(value) {
+  return String(value || '').replace(/[\p{Extended_Pictographic}\uFE0F\u200D]/gu, '').replace(/^\s*\d{1,2}[、.．]\s*/, '').replace(/[【】\[\]]/g, ' ').replace(/\s+/g, ' ').trim();
+}
+function renderPanSearchItem(item, queryTokens, index = 0) {
+  const platformName = item.platform === 'quark' ? '夸克' : '百度';
+  const category = String(item.section || '').split(/[·/＞>]/)[0].trim();
+  const update = getSearchUpdateTime(item);
   const clicks = getItemClickCount(item);
-  return `
-    <article class="pan-result-item">
-      <div class="pan-result-topline"><span class="pan-badge ${item.platform}">${platformName}</span>${renderLinkCareStatus(item)}${renderSearchAvailability(item)}${clicks ? `<span class="result-heat">热度 ${clicks}</span>` : ""}</div>
-      <h4>${panSearchHighlight(item.title, queryTokens)}</h4>
-      <p class="search-result-meta">${panSearchEscapeHtml(item.section || '未分类')} · ${getSearchUpdateTime(item) ? formatSiteNoticeTime(getSearchUpdateTime(item)) + ' 更新' : '暂无更新记录'}</p>
-      ${item.code ? `<p class="pan-code">提取码：${panSearchEscapeHtml(item.code)}</p>` : ""}
-      <div class="pan-result-actions"><a href="${panSearchEscapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">打开资料 ↗</a><button type="button" data-copy-url="${panSearchEscapeHtml(item.url)}">复制链接</button><details class="search-more-actions"><summary aria-label="更多资料操作">更多 ···</summary><button class="pan-report-button" type="button" data-report-broken="${panSearchEscapeHtml(item.url)}" data-report-title="${panSearchEscapeHtml(item.title)}" data-report-platform="${panSearchEscapeHtml(item.platform)}" title="确认打开后看到官方失效提示，再提交反馈">反馈失效</button></details></div>
-      ${window.renderPersonalResourceActions?.(item) || ''}
-    </article>
-  `;
+  const copyText = item.url + (item.code ? '\n提取码：' + item.code : '');
+  return `<article class="pan-result-item result-row">
+    <span class="result-no">${String(index+1).padStart(2,'0')}</span>
+    <div class="result-main"><h4>${panSearchHighlight(displayTitle(item.title),queryTokens)}</h4>
+    <div class="result-meta"><span class="src src-${item.platform}">${platformName}</span>${category && !/后台|未分类/.test(category) ? ' · '+panSearchEscapeHtml(category) : ''}${update ? ' · '+formatSiteNoticeTime(update)+' 更新' : ''} ${renderSearchAvailability(item)}${renderLinkCareStatus(item)}${item.code ? ' · 提取码 '+panSearchEscapeHtml(item.code) : ''}${clicks ? ' · 热度 '+clicks : ''}</div></div>
+    <div class="pan-result-actions"><a href="${panSearchEscapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">打开资料 ↗</a><button type="button" data-copy-url="${panSearchEscapeHtml(item.url)}" data-copy-text="${panSearchEscapeHtml(copyText)}">复制链接</button><details class="search-more-actions"><summary aria-label="更多资料操作">···</summary><button type="button" data-report-broken="${panSearchEscapeHtml(item.url)}" data-report-title="${panSearchEscapeHtml(item.title)}" data-report-platform="${panSearchEscapeHtml(item.platform)}">反馈失效</button></details></div>
+    ${window.renderPersonalResourceActions?.(item) || ''}</article>`;
 }
 
 function addMobileSearchDock() {
@@ -2310,14 +2316,14 @@ function bindShoreLetter() {
     modal.classList.add("is-hidden");
     try { window.localStorage.setItem(`study-resource-shore-letter:${shoreLetterVersion(latestNotice)}`, "1"); } catch (_) {}
   };
-  const show = () => {
+  const show = (force = false) => {
     if (latestNotice?.active === false) return;
     const active = Boolean(latestNotice?.active && (latestNotice?.title || latestNotice?.message));
     const content = active ? { title: latestNotice.title || SHORE_LETTER_DEFAULT.title, message: latestNotice.message || SHORE_LETTER_DEFAULT.message } : SHORE_LETTER_DEFAULT;
     if (title) title.textContent = content.title;
     if (message) message.textContent = content.message;
     try {
-      if (window.localStorage.getItem(`study-resource-shore-letter:${shoreLetterVersion(latestNotice)}`) === "1") return;
+      if (!force && window.localStorage.getItem(`study-resource-shore-letter:${shoreLetterVersion(latestNotice)}`) === "1") return;
     } catch (_) {}
     modal.classList.remove("is-hidden");
   };
@@ -2325,8 +2331,8 @@ function bindShoreLetter() {
   document.querySelector("#shoreLetterClose")?.addEventListener("click", close);
   document.querySelector("#shoreLetterAccept")?.addEventListener("click", close);
   modal.addEventListener("click", (event) => { if (event.target === modal) close(); });
-  document.addEventListener("study-resource:shore-letter", (event) => { latestNotice = event.detail || SHORE_LETTER_DEFAULT; schedule(); });
-  schedule();
+  document.addEventListener("study-resource:shore-letter", (event) => { latestNotice = event.detail || SHORE_LETTER_DEFAULT; });
+  const letterEntry = document.createElement("button"); letterEntry.type = "button"; letterEntry.className = "exam-letter-entry"; letterEntry.textContent = "上岸信笺"; letterEntry.addEventListener("click", () => show(true)); (document.querySelector(".hero-actions") || document.body).append(letterEntry);
 }
 
 function getBeijingSquirrelGreeting() {
