@@ -2396,6 +2396,7 @@ function bindResourceSquirrel() {
   const trailTitle = document.querySelector("#resourceSquirrelTrailTitle");
   const trailToday = document.querySelector("#resourceSquirrelTrailToday");
   if (!stage || !toggle || !panel) return;
+  document.body.append(panel);
 
   let motionTimer = 0;
   let squirrelOffsetX = 0;
@@ -2524,16 +2525,16 @@ function bindResourceSquirrel() {
     if (panel.hidden) return;
     const squirrel = toggle.getBoundingClientRect();
     const bubble = panel.getBoundingClientRect();
-    const gap = 12;
-    const edge = 12;
-    const roomOnRight = window.innerWidth - squirrel.right - gap;
-    const roomOnLeft = squirrel.left - gap;
-    const side = roomOnRight >= bubble.width || roomOnRight >= roomOnLeft ? "right" : "left";
-    const proposedLeft = side === "right" ? squirrel.right + gap : squirrel.left - bubble.width - gap;
-    const left = Math.max(edge, Math.min(proposedLeft, window.innerWidth - bubble.width - edge));
-    const proposedTop = squirrel.top + Math.min(46, Math.max(18, squirrel.height * .14));
-    const top = Math.max(edge, Math.min(proposedTop, window.innerHeight - bubble.height - edge));
-    panel.dataset.squirrelPanelSide = side;
+    const gap = 16, edge = 16;
+    const roomOnRight = window.innerWidth - squirrel.right - gap - edge;
+    const roomOnLeft = squirrel.left - gap - edge;
+    let side, proposedLeft, proposedTop;
+    if(roomOnRight >= bubble.width){side='right';proposedLeft=squirrel.right+gap;proposedTop=squirrel.top+24;}
+    else if(roomOnLeft >= bubble.width){side='left';proposedLeft=squirrel.left-bubble.width-gap;proposedTop=squirrel.top+24;}
+    else {side='above';proposedLeft=squirrel.left+(squirrel.width-bubble.width)/2;proposedTop=squirrel.top-bubble.height-gap;}
+    const left=Math.max(edge,Math.min(proposedLeft,window.innerWidth-bubble.width-edge));
+    const top=Math.max(edge,Math.min(proposedTop,window.innerHeight-bubble.height-edge));
+    panel.dataset.squirrelPanelSide=side;
     panel.style.left = `${Math.round(left)}px`;
     panel.style.top = `${Math.round(top)}px`;
   };
