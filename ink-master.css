@@ -219,3 +219,11 @@
 @layer literary-room {
  body.ink-master .ink-focus-close{display:block!important;margin:0 0 10px auto!important;padding:5px 10px!important;min-height:32px!important;background:transparent!important;border:1px solid var(--line)!important;border-radius:4px!important;color:inherit!important;font:inherit!important;font-size:13px!important;cursor:pointer}
 }
+@layer literary-room {
+ html body.ink-master #siteNoticeDialog{width:min(760px,calc(100vw - 28px))!important;max-height:88dvh!important;padding:28px 32px 140px!important;border:1px solid #b8ae9866!important;border-radius:8px!important;background-color:#faf6ee!important;background-image:url('assets/ink-notice-dove.webp'),url('assets/ink-notice-pavilion.webp')!important;background-position:12px 10px,right 12px bottom 8px!important;background-size:165px auto,180px auto!important;background-repeat:no-repeat!important;color:#292d27!important;box-shadow:0 24px 80px #24251f40!important;overflow:auto!important}
+ html body.ink-master #siteNoticeDialog header{min-height:105px!important;padding-left:150px!important;gap:16px!important;margin-bottom:18px!important;align-items:flex-start!important}
+ html body.ink-master #siteNoticeDialog h2{font-size:23px!important;line-height:1.6!important;padding-top:12px!important}
+ html body.ink-master #siteNoticeDialog button{min-height:40px!important;border-radius:3px!important;white-space:nowrap!important}
+ html body.ink-master #siteNoticeDialog .notice-reader-body{font-size:16px!important;line-height:1.95!important;border-top:1px solid #b8ae9840!important;padding-top:18px!important}
+ @media(max-width:600px){html body.ink-master #siteNoticeDialog{padding:20px 22px 118px!important;background-size:125px auto,145px auto!important}html body.ink-master #siteNoticeDialog header{padding:90px 0 0!important;min-height:0!important;position:relative!important}html body.ink-master #siteNoticeDialog header form{position:absolute!important;right:0!important;top:0!important}html body.ink-master #siteNoticeDialog h2{font-size:20px!important}html body.ink-master #siteNoticeDialog .notice-reader-body{font-size:15px!important}}
+}
