@@ -1,0 +1,16 @@
+/* Typography only. Important layer overrides legacy font declarations without
+   changing their sizes, spacing, colors or layout. */
+@font-face{font-family:"Noto Serif SC";font-style:normal;font-weight:600;font-display:swap;src:url("assets/fonts/noto-serif-sc-heading-600.woff2") format("woff2")}
+@font-face{font-family:"Noto Serif SC";font-style:normal;font-weight:900;font-display:swap;src:url("assets/fonts/noto-serif-sc-heading-900.woff2") format("woff2")}
+@layer site-typography {
+  :root,body{--font-serif:"Noto Serif SC","Songti SC","SimSun",serif!important;--font-sans:-apple-system,"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif!important}
+  body,body *{font-family:var(--font-sans)!important;font-variant-numeric:tabular-nums!important}
+  h1,h1 *,h2,h2 *,h3,h3 *,.brand strong,.brand-mark,.room-brand strong{font-family:var(--font-serif)!important;font-weight:600!important}
+  .hero-copy h1,.hero-copy h1 *{font-weight:900!important}
+  .resource-card :is(h2,h3,h4),.resource-card :is(h2,h3,h4) *,
+  .result-row h4,.result-row h4 *, .result-no,
+  .countdown-wall article strong,.countdown-wall article small,
+  #focusTimer,#roomTimer,.room-timer,.focus-timer,.timer-display,
+  .search-idle-meta,.result-meta,.result-meta *{font-family:var(--font-sans)!important}
+  button,button *,input,select,textarea{font-family:var(--font-sans)!important}
+}
