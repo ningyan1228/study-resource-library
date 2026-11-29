@@ -10,6 +10,11 @@
  const tools=document.createElement('details');tools.className='ink-extra-tools';const summary=document.createElement('summary');summary.textContent='资料工具 · 收藏 / 需求 / 更新';tools.append(summary);for(const e of hero.querySelectorAll('.hero-actions,.hero-support-toolbar'))tools.append(e);hero.append(tools);
  const settings=document.createElement('details');settings.className='ink-focus-settings';settings.innerHTML='<summary>学习内容与时长⌄</summary><div class="ink-focus-settings-body"></div>';const body=settings.lastElementChild;
  for(const selector of ['.focus-subject-row','#focusSubjectHint','.focus-presets','#focusEnd','.focus-export-row','#focusTodayDetails']){const el=focus.querySelector(selector);if(el)body.append(el)}
+ const closeSettings=document.createElement('button');closeSettings.type='button';closeSettings.className='ink-focus-close';closeSettings.textContent='收起 ×';closeSettings.setAttribute('aria-label','关闭学习设置');body.prepend(closeSettings);
+ const dismissSettings=()=>{settings.open=false;};
+ closeSettings.addEventListener('click',()=>{dismissSettings();settings.querySelector('summary').focus();});
+ document.addEventListener('click',event=>{if(settings.open&&!settings.contains(event.target)&&!event.target.closest('#focusPrimary'))dismissSettings();});
+ document.addEventListener('keydown',event=>{if(event.key==='Escape'&&settings.open){event.preventDefault();dismissSettings();settings.querySelector('summary').focus();}});
  focus.append(settings);focus.querySelector('#focusPrimary').addEventListener('click',()=>{if(!$('#focusSubject').value){settings.open=true;$('#focusSubject').focus()}},true);
  const more=document.createElement('details');more.className='ink-more-services';more.innerHTML='<summary>备考手札 <span>倒计时 · 常用入口 · 学习打卡</span> ＋</summary>';main.append(more);more.append(tools);
  for(const sel of ['#studyCompanion','#featuredResources','.quick-panel','#studyCheckinBar']){const el=$(sel);if(el)more.append(el)}

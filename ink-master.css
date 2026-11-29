@@ -216,3 +216,6 @@
  body.ink-master #focusPrimary{background:transparent url('assets/ink-focus-lantern.webp') left center / auto 100% no-repeat!important;color:#252a22!important;width:200px!important;min-height:58px!important;padding:0 8px 0 72px!important;text-shadow:0 1px 3px #faf6ee,0 0 5px #faf6ee!important;border-radius:0!important}
  body.ink-master #focusPrimary::before{font-size:12px!important}
 }
+@layer literary-room {
+ body.ink-master .ink-focus-close{display:block!important;margin:0 0 10px auto!important;padding:5px 10px!important;min-height:32px!important;background:transparent!important;border:1px solid var(--line)!important;border-radius:4px!important;color:inherit!important;font:inherit!important;font-size:13px!important;cursor:pointer}
+}
