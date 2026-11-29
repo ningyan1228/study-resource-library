@@ -1,5 +1,5 @@
 window.PAN_SEARCH_DATA = {
-  "generatedAt": "2026-11-26T07:02:36.661Z",
+  "generatedAt": "2026-11-29T09:47:08.801Z",
   "sourceDir": "F:/DeskTop/网盘链接.txt; C:/Users/zhiwu/.codex/attachments/5fe01c05-d295-45d7-93b9-e083ff9e2f7e/pasted-text.txt; F:/DeskTop/国省考电子资料/百度网盘链接.txt",
   "missingSources": [],
   "totals": {
@@ -9,9 +9,9 @@ window.PAN_SEARCH_DATA = {
       "total": 1240
     },
     "unique": {
-      "quark": 1150,
+      "quark": 1151,
       "baidu": 619,
-      "total": 1769
+      "total": 1770
     },
     "duplicate": {
       "quark": 0,
@@ -69,6 +69,24 @@ window.PAN_SEARCH_DATA = {
     }
   ],
   "items": [
+    {
+      "id": "guokao-2027-answers-e732e35dee44",
+      "title": "2027国考真题及答案",
+      "platform": "quark",
+      "url": "https://pan.quark.cn/s/e732e35dee44",
+      "code": "",
+      "section": "公考类 / 国考真题",
+      "context": "2027国考真题及答案，考后复盘参考。",
+      "searchText": "2027国考真题及答案 2027国考真题 2027国考答案 国考真题 国考答案 国考真题答案 国考真题及答案 2027国考 国家公务员考试 真题 答案 参考答案 考后复盘 夸克",
+      "createdAt": "2026-11-29T09:47:08.801Z",
+      "updatedAt": "2026-11-29T09:47:08.801Z",
+      "sources": [
+        {
+          "file": "user-shared",
+          "line": 1
+        }
+      ]
+    },
     {
       "id": "r1",
       "title": "A、2027国省考合集",
