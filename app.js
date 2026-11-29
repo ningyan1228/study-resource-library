@@ -1980,7 +1980,7 @@ function renderPanSearchResults() {
       <button class="pan-clear-button" type="button">清空搜索</button>
     </header>
     ${controls}
-    ${renderLinkCareSummary()}
+    <details class="search-maintenance"><summary>全站链接维护情况</summary>${renderLinkCareSummary()}</details>
 
     <div class="pan-result-grid is-unified">
       <section class="pan-result-column is-wide"><div class="pan-column-heading"><h3>${resourceSearchExperience.sort === "available" ? "最新可用 / 已验证优先" : "筛选结果"}</h3><span>${courseMatched.length}</span></div><div class="pan-result-list">${visible.length ? visible.map((item) => renderPanSearchItem(item, queryTokens)).join("") : renderSmartSearchEmpty(queryTokens)}</div></section>
@@ -1992,8 +1992,13 @@ function renderPanSearchResults() {
     container.querySelector('.search-load-more').addEventListener('click', () => { resourceSearchExperience.limit += 40; renderPanSearchResults(); });
   }
   container.querySelector(".pan-clear-button")?.addEventListener("click", () => { const input = document.querySelector("#searchInput"); state.query = ""; input.value = ""; resourceSearchExperience.course = "all"; resourceSearchExperience.platform = "all"; resourceSearchExperience.limit = 40; renderResources(); renderPanSearchResults(); refreshSearchDiscovery(); input.focus(); });
+  container.querySelectorAll('.pan-result-item').forEach(card => {
+    const share = card.querySelector('[data-resource-share]');
+    const more = card.querySelector('.search-more-actions');
+    if (share && more) more.append(share);
+  });
   bindSearchExperienceControls(container);
-  container.querySelectorAll("[data-copy-url]").forEach((button) => button.addEventListener("click", async () => { const copied = await copyPanSearchText(button.dataset.copyUrl); sendServerEvent("copy_link", { url: button.dataset.copyUrl, query: state.query.trim() }); button.textContent = copied ? "已复制" : "手动复制"; window.setTimeout(() => { button.textContent = "复制"; }, 1300); }));
+  container.querySelectorAll("[data-copy-url]").forEach((button) => button.addEventListener("click", async () => { const copied = await copyPanSearchText(button.dataset.copyUrl); sendServerEvent("copy_link", { url: button.dataset.copyUrl, query: state.query.trim() }); button.textContent = copied ? "已复制" : "手动复制"; window.setTimeout(() => { button.textContent = "复制链接"; }, 1300); }));
   container.querySelectorAll("[data-report-broken]").forEach((button) => button.addEventListener("click", () => { if (!window.confirm("请仅在已打开网盘并确认链接失效后提交。确认后将进入待补链队列。")) return; const payload = { title: button.dataset.reportTitle || "", url: button.dataset.reportBroken || "", platform: button.dataset.reportPlatform || "", query: state.query.trim() }; sendServerEvent("broken_link", payload); trackBaiduEvent("resource_feedback", "broken_link", payload.title || payload.url); resourceSearchExperience.linkCareByUrl.set(canonicalResourceUrl(payload.url), "pending"); resourceSearchExperience.brokenSummary.pending += 1; showSiteToast("已加入待补链队列，维护完成后会显示已恢复"); renderPanSearchResults(); }));
 }
 
@@ -2002,12 +2007,11 @@ function renderPanSearchItem(item, queryTokens) {
   const clicks = getItemClickCount(item);
   return `
     <article class="pan-result-item">
-      <div class="pan-result-topline"><span class="pan-badge ${item.platform}">${platformName}</span>${renderLinkCareStatus(item)}${renderSearchAvailability(item)}<span>${panSearchEscapeHtml(panSearchSourceName(item))}</span>${clicks ? `<span class="result-heat">热度 ${clicks}</span>` : ""}</div>
+      <div class="pan-result-topline"><span class="pan-badge ${item.platform}">${platformName}</span>${renderLinkCareStatus(item)}${renderSearchAvailability(item)}${clicks ? `<span class="result-heat">热度 ${clicks}</span>` : ""}</div>
       <h4>${panSearchHighlight(item.title, queryTokens)}</h4>
       <p class="search-result-meta">${panSearchEscapeHtml(item.section || '未分类')} · ${getSearchUpdateTime(item) ? formatSiteNoticeTime(getSearchUpdateTime(item)) + ' 更新' : '暂无更新记录'}</p>
-      <p>${panSearchHighlight(item.context, queryTokens)}</p>
       ${item.code ? `<p class="pan-code">提取码：${panSearchEscapeHtml(item.code)}</p>` : ""}
-      <div class="pan-result-actions"><a href="${panSearchEscapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">打开网盘</a><button type="button" data-copy-url="${panSearchEscapeHtml(item.url)}">复制</button><button class="pan-report-button" type="button" data-report-broken="${panSearchEscapeHtml(item.url)}" data-report-title="${panSearchEscapeHtml(item.title)}" data-report-platform="${panSearchEscapeHtml(item.platform)}" title="确认打开后看到官方失效提示，再提交反馈">确认失效</button></div>
+      <div class="pan-result-actions"><a href="${panSearchEscapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">打开资料 ↗</a><button type="button" data-copy-url="${panSearchEscapeHtml(item.url)}">复制链接</button><details class="search-more-actions"><summary aria-label="更多资料操作">更多 ···</summary><button class="pan-report-button" type="button" data-report-broken="${panSearchEscapeHtml(item.url)}" data-report-title="${panSearchEscapeHtml(item.title)}" data-report-platform="${panSearchEscapeHtml(item.platform)}" title="确认打开后看到官方失效提示，再提交反馈">反馈失效</button></details></div>
       ${window.renderPersonalResourceActions?.(item) || ''}
     </article>
   `;

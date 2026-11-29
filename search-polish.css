@@ -1,0 +1,29 @@
+/* Search results: restrained woodland palette and compact reading hierarchy. */
+html body #top #panSearchResults { --search-card:#fafcf9; --search-ink:#243b30; --search-muted:#637369; --search-line:#dce5dc; color:var(--search-ink)!important; }
+html body:not(.theme-light) #top #panSearchResults { --search-card:#24332c; --search-ink:#e9f2ec; --search-muted:#b2c4b8; --search-line:#405447; }
+html body #top #panSearchResults .pan-search-header { align-items:flex-start!important; padding:28px 28px 16px!important; gap:16px!important; }
+html body #top #panSearchResults .pan-search-header h2 { font-size:clamp(23px,2vw,30px)!important; line-height:1.4!important; margin:10px 0!important; color:var(--search-ink)!important; }
+html body #top #panSearchResults .pan-search-header p { font-size:13px!important; color:var(--search-muted)!important; }
+html body #top #panSearchResults .pan-clear-button { min-height:0!important; height:auto!important; align-self:flex-start!important; padding:8px 10px!important; background:transparent!important; color:var(--search-muted)!important; box-shadow:none!important; white-space:nowrap; }
+html body #top #panSearchResults .search-control-bar { gap:16px!important; padding:0 28px 20px!important; flex-wrap:wrap!important; }
+html body #top #panSearchResults :is(.search-filter-chip,.search-course-filter select) { background:var(--search-card)!important; color:var(--search-ink)!important; border:1px solid var(--search-line)!important; border-radius:9px!important; box-shadow:none!important; font-size:13px!important; padding:8px 12px!important; }
+html body #top #panSearchResults .search-filter-chip.is-active { background:#2d6a50!important; color:white!important; border-color:#2d6a50!important; }
+html body #top #panSearchResults .search-maintenance { margin:0 28px 14px; color:var(--search-muted); font-size:12px; }
+html body #top #panSearchResults .search-maintenance summary { cursor:pointer; }
+html body #top #panSearchResults .pan-result-column { padding:0!important; background:transparent!important; border:0!important; box-shadow:none!important; }
+html body #top #panSearchResults .pan-column-heading { display:none!important; }
+html body #top #panSearchResults .pan-result-grid { padding:0 28px 24px!important; }
+html body #top #panSearchResults .pan-result-list { gap:14px!important; }
+html body #top #panSearchResults .pan-result-item { display:flex!important; flex-direction:column; gap:10px; padding:20px!important; border:1px solid var(--search-line)!important; border-radius:14px!important; background:var(--search-card)!important; box-shadow:none!important; color:var(--search-ink)!important; min-width:0; }
+html body #top #panSearchResults .pan-result-item h4 { font-size:18px!important; line-height:1.5!important; margin:0!important; color:var(--search-ink)!important; overflow-wrap:anywhere; }
+html body #top #panSearchResults .pan-result-item p { margin:0!important; font-size:13px!important; color:var(--search-muted)!important; }
+html body #top #panSearchResults .pan-result-topline { gap:7px!important; font-size:11px!important; }
+html body #top #panSearchResults mark { background:#e3eed0!important; color:#305337!important; border-radius:3px; }
+html body #top #panSearchResults .pan-result-actions { display:flex!important; align-items:center; gap:8px!important; flex-wrap:wrap; margin-top:auto!important; padding-top:5px; }
+html body #top #panSearchResults :is(.pan-result-actions button,.personal-resource-actions button,.pan-result-actions a,.search-more-actions summary) { border:0!important; border-radius:8px!important; background:transparent!important; color:var(--search-muted)!important; padding:8px 10px!important; font-size:13px!important; box-shadow:none!important; cursor:pointer; }
+html body #top #panSearchResults .pan-result-actions > a { background:#2d6a50!important; color:white!important; padding:10px 15px!important; }
+html body #top #panSearchResults .personal-resource-actions { border:0!important; margin:0!important; padding:0!important; }
+html body #top #panSearchResults .search-more-actions { position:relative; margin-left:auto; }
+html body #top #panSearchResults .search-more-actions[open] { background:var(--search-card); border:1px solid var(--search-line); border-radius:8px; }
+html body #top #panSearchResults .search-more-actions button { display:block; width:100%; text-align:left; white-space:nowrap; }
+@media(max-width:700px) { html body #top #panSearchResults :is(.pan-search-header,.search-control-bar,.pan-result-grid) { padding-left:16px!important; padding-right:16px!important; } html body #top #panSearchResults .pan-result-list { grid-template-columns:1fr!important; } html body #top #panSearchResults .search-maintenance { margin-left:16px; } }
