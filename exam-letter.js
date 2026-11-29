@@ -11,9 +11,7 @@
   dialog.addEventListener('close', () => { remember(); returnFocus?.focus?.(); });
   dialog.addEventListener('click', e => { if (e.target === dialog) dialog.close(); });
   dialog.querySelector('.exam-answer-link').addEventListener('click', remember);
-  const entry = document.createElement('button');
-  entry.type = 'button'; entry.className = 'exam-letter-entry'; entry.textContent = '国考真题及答案'; entry.addEventListener('click', open);
-  (document.querySelector('.hero-copy .hero-actions') || document.querySelector('.hero-copy')).append(entry);
+  document.addEventListener('click', event => { if(event.target.closest('[data-exam-answer]')) open(); });
   const attempt = () => {
     try { if (localStorage.getItem(key)) return; } catch (_) {}
     if (document.hidden || document.querySelector('dialog[open], .shore-letter-modal:not(.is-hidden)')) { setTimeout(attempt, 1500); return; }

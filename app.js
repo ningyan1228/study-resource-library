@@ -1381,7 +1381,7 @@ function buildSearchDiscovery(query) {
   const tokens = panSearchTokens(query), escape = panSearchEscapeHtml;
   const matched = tokens.length ? panSearchData.items.filter(item => panSearchItemMatches(item, tokens)) : panSearchData.items;
   const verified = matched.filter(item => getSearchAvailability(item) === 2).length;
-  if (!tokens.length) return '<div class="search-idle"><div class="search-idle-terms"><span>试试</span>' + hotSearchTerms.slice(0,5).map(term=>'<button type="button" data-suggest="'+escape(term)+'">'+escape(term)+'</button>').join('') + '</div><div class="search-idle-meta"><span>'+matched.length.toLocaleString('zh-CN')+' 个网盘链接</span>'+'<span>链接持续巡检中</span>'+'</div></div>';
+  if (!tokens.length) return '<div class="search-idle"><div class="search-idle-terms"><span>热门</span><button type="button" data-exam-answer>国考答案</button>' + ['国考面试','申论','行测'].map(term=>'<button type="button" data-suggest="'+escape(term)+'">'+escape(term)+'</button>').join('') + '</div><div class="search-idle-meta"><span>'+matched.length.toLocaleString('zh-CN')+' 个网盘链接</span>'+'</div></div>';
   const categories = new Map();
   matched.forEach(item=>{const name=item.section||'';if(!name||/批量|后台|未分类|server|admin/i.test(name))return;categories.set(name,(categories.get(name)||0)+1);});
   const suggestions=getSearchSuggestionItems(query).slice(0,4);
@@ -2358,7 +2358,7 @@ function bindShoreLetter() {
   document.querySelector("#shoreLetterAccept")?.addEventListener("click", close);
   modal.addEventListener("click", (event) => { if (event.target === modal) close(); });
   document.addEventListener("study-resource:shore-letter", (event) => { latestNotice = event.detail || SHORE_LETTER_DEFAULT; });
-  const letterEntry = document.createElement("button"); letterEntry.type = "button"; letterEntry.className = "exam-letter-entry"; letterEntry.textContent = "上岸信笺"; letterEntry.addEventListener("click", () => show(true)); (document.querySelector(".hero-actions") || document.body).append(letterEntry);
+  const letterEntry = document.createElement("button"); letterEntry.type = "button"; letterEntry.className = "exam-letter-entry"; letterEntry.textContent = "上岸信笺"; letterEntry.addEventListener("click", () => show(true)); (document.querySelector(".daily-learning-sign") || document.querySelector("#studyCompanion") || document.body).append(letterEntry);
 }
 
 function getBeijingSquirrelGreeting() {
