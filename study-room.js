@@ -65,23 +65,20 @@
   noiseEl.scenes.forEach((button) => button.addEventListener("click", async () => { const nextScene = button.dataset.ambience; if (!ambienceLabels[nextScene] || nextScene === ambience.scene) return; const wasPlaying = ambience.playing; if (wasPlaying) stopAmbience(); ambience.scene = nextScene; storage.set(ambienceKey, nextScene); if (wasPlaying) { try { createAmbience(); if (ambience.context.state === "suspended") await ambience.context.resume(); ambience.playing = true; } catch (_) {} } renderAmbience(); }));
   renderAmbience();
   function updateText(id, value) { const node = $(id); if (node) node.textContent = String(value); }
-  const seatRows = 6, seatColumns = 6, seatTotal = seatRows * seatColumns;
-  const seatPortraits = ['assets/study-room-learner-clean-green-01-crop.png', 'assets/study-room-learner-clean-green-02-crop.png', 'assets/study-room-learner-clean-girl-03-crop.png', 'assets/study-room-learner-clean-boy-04-crop.png', 'assets/study-room-learner-clean-girl-05-crop.png'];
-  function seatLabel(index) { return `${String.fromCharCode(65 + Math.floor(index / seatColumns))}${(index % seatColumns) + 1}`; }
   function seatTaskLabel(task) { return task === "安静自习" ? "自习中" : `${task}中`; }  function renderSeatOptions(seats = []) {
     if (!el.seat) return;
     const occupied = new Map((Array.isArray(seats) ? seats : []).map((item) => [item.seatId, item]));
-    el.seat.innerHTML = `<option value="">暂不入座</option>` + Array.from({ length: seatTotal }, (_, index) => { const id = `seat-${index + 1}`, person = occupied.get(id), mine = profile.seatId === id; return `<option value="${id}" ${person && !mine ? "disabled" : ""}>${seatLabel(index)}${person && !mine ? "（已有人）" : ""}</option>`; }).join("");
+    el.seat.innerHTML = `<option value="">暂不入座</option>` + Array.from({ length: 36 }, (_, index) => { const id = `seat-${index + 1}`, person = occupied.get(id), mine = profile.seatId === id; return `<option value="${id}" ${person && !mine ? "disabled" : ""}>${String.fromCharCode(65 + Math.floor(index / 6))}${(index % 6) + 1}${person && !mine ? "（已有人）" : ""}</option>`; }).join("");
     el.seat.value = profile.seatId || "";
   }
   function renderClassroomSeats(seats = []) {
     if (!el.seats) return;
     const occupied = new Map((Array.isArray(seats) ? seats : []).map((item) => [item.seatId, item]));
     renderSeatOptions(seats);
-    el.seats.innerHTML = Array.from({ length: seatTotal }, (_, index) => {
-      const seatId = `seat-${index + 1}`, mine = profile.seatId === seatId, person = occupied.get(seatId) || (mine ? { visitorId: profile.id, task: profile.task } : null);
-      const status = person ? (mine ? seatTaskLabel(profile.task) : seatTaskLabel(person.task)) : "空座"; const label = seatLabel(index), portrait = seatPortraits[index % seatPortraits.length], portraitClass = `portrait-${(index % seatPortraits.length) + 1}`;
-      return `<button type="button" class="classroom-seat ${person ? "is-occupied" : ""} ${mine ? "is-mine" : ""}" data-seat="${seatId}" aria-label="${label} 座位，${status}" ${person && !mine ? "disabled" : ""}><span class="seat-number">${label}</span><span class="seat-person"><img class="seat-portrait ${portraitClass}" src="${portrait}" alt="" aria-hidden="true" /></span><span class="seat-task">${status}</span></button>`;
+    el.seats.innerHTML = Array.from({ length: 36 }, (_, index) => {
+      const seatId = `seat-${index + 1}`, person = occupied.get(seatId), mine = profile.seatId === seatId;
+      const status = person ? (mine ? seatTaskLabel(profile.task) : seatTaskLabel(person.task)) : "空座"; const seatLabel = `${String.fromCharCode(65 + Math.floor(index / 6))}${(index % 6) + 1}`;
+      return `<button type="button" class="classroom-seat ${person ? "is-occupied" : ""} ${mine ? "is-mine" : ""}" data-seat="${seatId}" aria-label="${seatLabel} 座位，${status}" ${person && !mine ? "disabled" : ""}><span class="seat-number">${seatLabel}</span><span class="seat-person"></span><span class="seat-task">${status}</span></button>`;
     }).join("");
     el.seats.querySelectorAll("[data-seat]").forEach((button) => button.addEventListener("click", async () => {
       const oldSeat = profile.seatId;
@@ -93,7 +90,7 @@
     if (el.seatNote && !el.seatNote.classList.contains("is-error")) el.seatNote.textContent = profile.seatId ? `你已入座 ${profile.seatId.replace("seat-", "") } 号位；离开页面 2 分钟后座位会自动释放。` : "请选择一个空座入座；离开页面 2 分钟后座位会自动释放。";
   }
   function renderPresence(data) {
-    updateText("#studyRoomOnline", data.onlineCount ?? "--"); updateText("#classroomOnline", data.onlineCount ?? "--"); updateText("#referenceOnline", data.onlineCount ?? "--"); updateText("#boardOnlineCount", data.onlineCount ?? "--"); updateText("#liveBrushCount", data.taskCounts?.["刷题"] ?? 0); updateText("#liveEssayCount", data.taskCounts?.["申论"] ?? 0); updateText("#boardBrushCount", data.taskCounts?.["刷题"] ?? 0); updateText("#boardEssayCount", data.taskCounts?.["申论"] ?? 0);
+    updateText("#studyRoomOnline", data.onlineCount ?? 0); updateText("#classroomOnline", data.onlineCount ?? 0); updateText("#referenceOnline", data.onlineCount ?? 0); updateText("#liveBrushCount", data.taskCounts?.["刷题"] ?? 0); updateText("#liveEssayCount", data.taskCounts?.["申论"] ?? 0); updateText("#boardBrushCount", data.taskCounts?.["刷题"] ?? 0); updateText("#boardEssayCount", data.taskCounts?.["申论"] ?? 0);
     updateText("#matchExam", data.match?.sameExam ?? 0); updateText("#matchStage", data.match?.sameStage ?? 0); updateText("#matchRegion", data.match?.sameRegion ?? 0);
     const hasRegion = data.match?.hasRegion; $("#matchNote").textContent = hasRegion ? "只显示人数，不展示任何同学的身份或联系方式。" : "如果愿意选择省份，还会显示同省份的匿名同学人数。";
     el.seatNote?.classList.remove("is-error"); renderClassroomSeats(data.seats); el.connection.textContent = "自习室已连接 · 仅统计活跃匿名座位";
@@ -110,23 +107,13 @@
       return false;
     }
   }
-  function renderWallClock() { const now = new Date(), hour = now.getHours() % 12, minute = now.getMinutes(), second = now.getSeconds(); const hourHand = $(".clock-hour"), minuteHand = $(".clock-minute"), secondHand = $(".clock-second"); if (hourHand) hourHand.style.transform = `translateX(-50%) rotate(${hour * 30 + minute * .5}deg)`; if (minuteHand) minuteHand.style.transform = `translateX(-50%) rotate(${minute * 6 + second * .1}deg)`; if (secondHand) secondHand.style.transform = `translateX(-50%) rotate(${second * 6}deg)`; }
+  function renderWallClock() { const now = new Date(), hour = now.getHours() % 12, minute = now.getMinutes(), second = now.getSeconds(); const hourHand = $(".clock-hour"), minuteHand = $(".clock-minute"); if (hourHand) hourHand.style.transform = `translateX(-50%) rotate(${hour * 30 + minute * .5}deg)`; if (minuteHand) minuteHand.style.transform = `translateX(-50%) rotate(${minute * 6 + second * .1}deg)`; }
   renderWallClock(); window.setInterval(renderWallClock, 1000);
   function openPanel(type) { document.body.classList.remove("focus-open", "match-open"); document.body.classList.add(type === "focus" ? "focus-open" : "match-open"); $("#roomModalVeil").hidden = false; }
-  function closePanel() { document.body.classList.remove("focus-open", "match-open", "tools-open"); const veil = $("#roomModalVeil"); if (veil) veil.hidden = true; }
+  function closePanel() { document.body.classList.remove("focus-open", "match-open"); const veil = $("#roomModalVeil"); if (veil) veil.hidden = true; }
   $("#focusToggle")?.addEventListener("click", () => openPanel("focus"));
-  $("#matchToggle")?.addEventListener("click", () => openPanel("match")); $("#toolsToggle")?.addEventListener("click", () => { document.body.classList.add("tools-open"); const veil = $("#roomModalVeil"); if (veil) veil.hidden = false; });
+  $("#matchToggle")?.addEventListener("click", () => openPanel("match"));
   $("#roomModalVeil")?.addEventListener("click", closePanel);
-  // Homepage entry cards lead to the real room controls.  Keep the requested tool
-  // visible on arrival instead of making visitors find it again in the room UI.
-  const requestedTool = new URLSearchParams(window.location.search).get("tool");
-  if (["timer", "focus", "partner"].includes(requestedTool || "")) {
-    const veil = $("#roomModalVeil");
-    document.body.classList.add("tools-open");
-    if (veil) veil.hidden = false;
-    const target = requestedTool === "partner" ? $(".partner-card") : $(".focus-card");
-    window.setTimeout(() => target?.scrollIntoView({ block: "start", behavior: "smooth" }), 80);
-  }
   $("#continuePortrait")?.addEventListener("click", () => document.body.classList.add("portrait-continue"));
   $("#inviteShare")?.addEventListener("click", async () => {
     const button = $("#inviteShare"), shareUrl = `${location.origin}${location.pathname}`;
@@ -137,3 +124,9 @@
   document.addEventListener("visibilitychange", () => { if (!document.hidden) reportPresence(); });
   window.setInterval(reportPresence, 45000); renderClassroomSeats(); renderFocusCount(); renderTimer(); reportPresence();
 })();
+
+
+
+
+
+

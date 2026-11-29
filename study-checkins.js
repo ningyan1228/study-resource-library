@@ -59,7 +59,7 @@
   function apply(data) {
     if (!/^\d{4}-\d{2}-\d{2}$/.test(data.day || '') || !Number.isSafeInteger(data.count) || data.count < 0 || !Array.isArray(data.items)) throw new Error('打卡记录暂不可用，请稍后再试');
     snapshot = { day: data.day, count: data.count, items: data.items.filter(validItem).slice(0, 50) };
-    count.textContent = `今日 ${snapshot.count} 位伙伴完成学习并打卡`;
+    count.textContent = Number.isSafeInteger(data.totalCount) ? `累计 ${data.totalCount} 人次学习打卡 · 今日 ${snapshot.count} 人` : `今日 ${snapshot.count} 位伙伴完成学习并打卡`;
     const item = snapshot.items[0];
     latest.textContent = item ? `${item.nickname || '学习伙伴'}：${item.message}` : '一起学一点，离上岸近一点。';
     meta.textContent = item ? `${item.subjects.join('、')} · ${Math.floor(item.focusSeconds / 60)} 分钟 · 完成 ${item.completedRounds} 轮 · ${time.format(new Date(item.updatedAt))}` : '完成专注后，留一句今天学了什么。';

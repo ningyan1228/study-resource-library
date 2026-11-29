@@ -71,7 +71,7 @@ window.PAN_SEARCH_DATA = {
   "items": [
     {
       "id": "r1",
-      "title": "A、✏️2027国省考合集🧨",
+      "title": "A、2027国省考合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/13dda35a8c2b",
       "code": "",
@@ -84,11 +84,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "A、✏️2027国省考合集🧨 公考类 A、✏️2027国省考合集🧨 链接：https://pan.quark.cn/s/13dda35a8c2b 夸克 网盘 网盘链接.txt"
+      "searchText": "A、✏️2027国省考合集🧨 公考类 A、✏️2027国省考合集🧨 链接：https://pan.quark.cn/s/13dda35a8c2b 夸克 网盘 网盘链接.txt A、2027国省考合集",
+      "sourceTitle": "A、✏️2027国省考合集🧨"
     },
     {
       "id": "r2",
-      "title": "A、🍉2026国省考合集🧨",
+      "title": "A、2026国省考合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/94581dbcbf24",
       "code": "",
@@ -101,11 +102,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "A、🍉2026国省考合集🧨 公考类 A、🍉2026国省考合集🧨 链接：https://pan.quark.cn/s/94581dbcbf24 夸克 网盘 网盘链接.txt"
+      "searchText": "A、🍉2026国省考合集🧨 公考类 A、🍉2026国省考合集🧨 链接：https://pan.quark.cn/s/94581dbcbf24 夸克 网盘 网盘链接.txt A、2026国省考合集",
+      "sourceTitle": "A、🍉2026国省考合集🧨"
     },
     {
       "id": "r3",
-      "title": "G、🤴公安、公专课程",
+      "title": "G、公安、公专课程",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/0877f17a2290",
       "code": "",
@@ -118,11 +120,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公安、公专"
         }
       ],
-      "searchText": "G、🤴公安、公专课程 公安、公专 G、🤴公安、公专课程 链接：https://pan.quark.cn/s/0877f17a2290 quark https://pan.quark.cn/s/0877f17a2290"
+      "searchText": "G、🤴公安、公专课程 公安、公专 G、🤴公安、公专课程 链接：https://pan.quark.cn/s/0877f17a2290 quark https://pan.quark.cn/s/0877f17a2290 G、公安、公专课程",
+      "sourceTitle": "G、🤴公安、公专课程"
     },
     {
       "id": "r4",
-      "title": "D、三支一扶🏝️",
+      "title": "D、三支一扶",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/5f0338b73a43",
       "code": "",
@@ -135,11 +138,12 @@ window.PAN_SEARCH_DATA = {
           "section": "三支一扶"
         }
       ],
-      "searchText": "D、三支一扶🏝️ 三支一扶 D、三支一扶🏝️ 链接：https://pan.quark.cn/s/5f0338b73a43 quark https://pan.quark.cn/s/5f0338b73a43"
+      "searchText": "D、三支一扶🏝️ 三支一扶 D、三支一扶🏝️ 链接：https://pan.quark.cn/s/5f0338b73a43 quark https://pan.quark.cn/s/5f0338b73a43 D、三支一扶",
+      "sourceTitle": "D、三支一扶🏝️"
     },
     {
       "id": "r5",
-      "title": "C、🍀事业单位合集🌽",
+      "title": "C、事业单位合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/09f70dc3bdb3",
       "code": "",
@@ -152,11 +156,12 @@ window.PAN_SEARCH_DATA = {
           "section": "事业单位"
         }
       ],
-      "searchText": "C、🍀事业单位合集🌽 事业单位 C、🍀事业单位合集🌽 链接：https://pan.quark.cn/s/09f70dc3bdb3 quark https://pan.quark.cn/s/09f70dc3bdb3"
+      "searchText": "C、🍀事业单位合集🌽 事业单位 C、🍀事业单位合集🌽 链接：https://pan.quark.cn/s/09f70dc3bdb3 quark https://pan.quark.cn/s/09f70dc3bdb3 C、事业单位合集",
+      "sourceTitle": "C、🍀事业单位合集🌽"
     },
     {
       "id": "r6",
-      "title": "E、🍎面试🌻",
+      "title": "E、面试",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/1ab062049388",
       "code": "",
@@ -169,7 +174,8 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "E、🍎面试🌻 面试 E、🍎面试🌻 链接：https://pan.quark.cn/s/1ab062049388 quark https://pan.quark.cn/s/1ab062049388"
+      "searchText": "E、🍎面试🌻 面试 E、🍎面试🌻 链接：https://pan.quark.cn/s/1ab062049388 quark https://pan.quark.cn/s/1ab062049388 E、面试",
+      "sourceTitle": "E、🍎面试🌻"
     },
     {
       "id": "r7",
@@ -241,7 +247,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r11",
-      "title": "2、考公资料包🐕",
+      "title": "考公资料包",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/ff50bdfe261a",
       "code": "",
@@ -254,11 +260,12 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "2、考公资料包🐕 其他类别考试 2、考公资料包🐕 链接：https://pan.quark.cn/s/ff50bdfe261a quark https://pan.quark.cn/s/ff50bdfe261a"
+      "searchText": "2、考公资料包🐕 其他类别考试 2、考公资料包🐕 链接：https://pan.quark.cn/s/ff50bdfe261a quark https://pan.quark.cn/s/ff50bdfe261a 考公资料包",
+      "sourceTitle": "2、考公资料包🐕"
     },
     {
       "id": "r12",
-      "title": "1、考公资料包🫐",
+      "title": "考公资料包",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/5c519dc7df2e",
       "code": "",
@@ -271,11 +278,12 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "1、考公资料包🫐 其他类别考试 1、考公资料包🫐 链接：https://pan.quark.cn/s/5c519dc7df2e quark https://pan.quark.cn/s/5c519dc7df2e"
+      "searchText": "1、考公资料包🫐 其他类别考试 1、考公资料包🫐 链接：https://pan.quark.cn/s/5c519dc7df2e quark https://pan.quark.cn/s/5c519dc7df2e 考公资料包",
+      "sourceTitle": "1、考公资料包🫐"
     },
     {
       "id": "r13",
-      "title": "3、杂志报刊",
+      "title": "杂志报刊",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/ebde6581b8c9",
       "code": "",
@@ -288,7 +296,8 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "3、杂志报刊 其他类别考试 3、杂志报刊 链接：https://pan.quark.cn/s/ebde6581b8c9 quark https://pan.quark.cn/s/ebde6581b8c9"
+      "searchText": "3、杂志报刊 其他类别考试 3、杂志报刊 链接：https://pan.quark.cn/s/ebde6581b8c9 quark https://pan.quark.cn/s/ebde6581b8c9 杂志报刊",
+      "sourceTitle": "3、杂志报刊"
     },
     {
       "id": "r14",
@@ -309,7 +318,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r15",
-      "title": "A、考公真题合集✏️",
+      "title": "A、考公真题合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/a9034e5c77c9",
       "code": "",
@@ -322,11 +331,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "A、考公真题合集✏️ 公考类 A、考公真题合集✏️ 链接：https://pan.quark.cn/s/a9034e5c77c9 夸克 网盘 网盘链接.txt"
+      "searchText": "A、考公真题合集✏️ 公考类 A、考公真题合集✏️ 链接：https://pan.quark.cn/s/a9034e5c77c9 夸克 网盘 网盘链接.txt A、考公真题合集",
+      "sourceTitle": "A、考公真题合集✏️"
     },
     {
       "id": "r16",
-      "title": "名师笔记合集🍒",
+      "title": "名师笔记合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/fd82f9af5752",
       "code": "",
@@ -339,11 +349,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "名师笔记合集🍒 公考类 名师笔记合集🍒 链接：https://pan.quark.cn/s/fd82f9af5752 夸克 网盘 网盘链接.txt"
+      "searchText": "名师笔记合集🍒 公考类 名师笔记合集🍒 链接：https://pan.quark.cn/s/fd82f9af5752 夸克 网盘 网盘链接.txt 名师笔记合集",
+      "sourceTitle": "名师笔记合集🍒"
     },
     {
       "id": "r17",
-      "title": "公考笔记合集🐕",
+      "title": "公考笔记合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/995d5bbfa15d",
       "code": "",
@@ -356,7 +367,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "公考笔记合集🐕 公考类 公考笔记合集🐕 链接：https://pan.quark.cn/s/995d5bbfa15d 夸克 网盘 网盘链接.txt"
+      "searchText": "公考笔记合集🐕 公考类 公考笔记合集🐕 链接：https://pan.quark.cn/s/995d5bbfa15d 夸克 网盘 网盘链接.txt 公考笔记合集",
+      "sourceTitle": "公考笔记合集🐕"
     },
     {
       "id": "r18",
@@ -428,7 +440,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r22",
-      "title": "2.言语理解",
+      "title": "言语理解",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/5a4bc158f415",
       "code": "",
@@ -441,11 +453,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "2.言语理解 公考类 2.言语理解 链接：https://pan.quark.cn/s/5a4bc158f415 夸克 网盘 网盘链接.txt"
+      "searchText": "2.言语理解 公考类 2.言语理解 链接：https://pan.quark.cn/s/5a4bc158f415 夸克 网盘 网盘链接.txt 言语理解",
+      "sourceTitle": "2.言语理解"
     },
     {
       "id": "r23",
-      "title": "5.资料分析",
+      "title": "资料分析",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/349e367f48cc",
       "code": "",
@@ -458,11 +471,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "5.资料分析 公考类 5.资料分析 链接：https://pan.quark.cn/s/349e367f48cc 夸克 网盘 网盘链接.txt"
+      "searchText": "5.资料分析 公考类 5.资料分析 链接：https://pan.quark.cn/s/349e367f48cc 夸克 网盘 网盘链接.txt 资料分析",
+      "sourceTitle": "5.资料分析"
     },
     {
       "id": "r24",
-      "title": "1.政治常识",
+      "title": "政治常识",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/15fd0ae6b1b8",
       "code": "",
@@ -475,11 +489,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "1.政治常识 公考类 1.政治常识 链接：https://pan.quark.cn/s/15fd0ae6b1b8 夸克 网盘 网盘链接.txt"
+      "searchText": "1.政治常识 公考类 1.政治常识 链接：https://pan.quark.cn/s/15fd0ae6b1b8 夸克 网盘 网盘链接.txt 政治常识",
+      "sourceTitle": "1.政治常识"
     },
     {
       "id": "r25",
-      "title": "4.判断推理",
+      "title": "判断推理",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/fc4d7ba4dabc",
       "code": "",
@@ -492,11 +507,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "4.判断推理 公考类 4.判断推理 链接：https://pan.quark.cn/s/fc4d7ba4dabc 夸克 网盘 网盘链接.txt"
+      "searchText": "4.判断推理 公考类 4.判断推理 链接：https://pan.quark.cn/s/fc4d7ba4dabc 夸克 网盘 网盘链接.txt 判断推理",
+      "sourceTitle": "4.判断推理"
     },
     {
       "id": "r26",
-      "title": "3.数量关系",
+      "title": "数量关系",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/0184d938a34d",
       "code": "",
@@ -509,11 +525,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "3.数量关系 公考类 3.数量关系 链接：https://pan.quark.cn/s/0184d938a34d 夸克 网盘 网盘链接.txt"
+      "searchText": "3.数量关系 公考类 3.数量关系 链接：https://pan.quark.cn/s/0184d938a34d 夸克 网盘 网盘链接.txt 数量关系",
+      "sourceTitle": "3.数量关系"
     },
     {
       "id": "r27",
-      "title": "6.申论笔记",
+      "title": "申论笔记",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/e7b4937d8833",
       "code": "",
@@ -526,7 +543,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "6.申论笔记 公考类 6.申论笔记 链接：https://pan.quark.cn/s/e7b4937d8833 夸克 网盘 网盘链接.txt"
+      "searchText": "6.申论笔记 公考类 6.申论笔记 链接：https://pan.quark.cn/s/e7b4937d8833 夸克 网盘 网盘链接.txt 申论笔记",
+      "sourceTitle": "6.申论笔记"
     },
     {
       "id": "r28",
@@ -547,7 +565,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r29",
-      "title": "事业单位真题🍒",
+      "title": "事业单位真题",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/34a08a6eab90",
       "code": "",
@@ -560,11 +578,12 @@ window.PAN_SEARCH_DATA = {
           "section": "事业单位"
         }
       ],
-      "searchText": "事业单位真题🍒 事业单位 事业单位真题🍒 链接：https://pan.quark.cn/s/34a08a6eab90 夸克 网盘 网盘链接.txt"
+      "searchText": "事业单位真题🍒 事业单位 事业单位真题🍒 链接：https://pan.quark.cn/s/34a08a6eab90 夸克 网盘 网盘链接.txt 事业单位真题",
+      "sourceTitle": "事业单位真题🍒"
     },
     {
       "id": "r30",
-      "title": "公务员真题🍒",
+      "title": "公务员真题",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/d1a67c27563a",
       "code": "",
@@ -577,11 +596,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "公务员真题🍒 公考类 公务员真题🍒 链接：https://pan.quark.cn/s/d1a67c27563a 夸克 网盘 网盘链接.txt"
+      "searchText": "公务员真题🍒 公考类 公务员真题🍒 链接：https://pan.quark.cn/s/d1a67c27563a 夸克 网盘 网盘链接.txt 公务员真题",
+      "sourceTitle": "公务员真题🍒"
     },
     {
       "id": "r31",
-      "title": "4、🌻2027资料分析、数量关系合集💯",
+      "title": "2027资料分析、数量关系合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/012b93ee4d3d",
       "code": "",
@@ -594,11 +614,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "4、🌻2027资料分析、数量关系合集💯 公考类 4、🌻2027资料分析、数量关系合集💯 链接：https://pan.quark.cn/s/012b93ee4d3d quark https://pan.quark.cn/s/012b93ee4d3d"
+      "searchText": "4、🌻2027资料分析、数量关系合集💯 公考类 4、🌻2027资料分析、数量关系合集💯 链接：https://pan.quark.cn/s/012b93ee4d3d quark https://pan.quark.cn/s/012b93ee4d3d 2027资料分析、数量关系合集",
+      "sourceTitle": "4、🌻2027资料分析、数量关系合集💯"
     },
     {
       "id": "r32",
-      "title": "2、🌻2027言语合集🎯",
+      "title": "2027言语合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/583548ee3152",
       "code": "",
@@ -611,11 +632,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "2、🌻2027言语合集🎯 公考类 2、🌻2027言语合集🎯 链接：https://pan.quark.cn/s/583548ee3152 quark https://pan.quark.cn/s/583548ee3152"
+      "searchText": "2、🌻2027言语合集🎯 公考类 2、🌻2027言语合集🎯 链接：https://pan.quark.cn/s/583548ee3152 quark https://pan.quark.cn/s/583548ee3152 2027言语合集",
+      "sourceTitle": "2、🌻2027言语合集🎯"
     },
     {
       "id": "r33",
-      "title": "1、🌻2027名师机构合集🍀（超格 上岸村 花生等）",
+      "title": "2027名师机构合集（超格 上岸村 花生等）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/79ae86d1a2cd",
       "code": "",
@@ -628,11 +650,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "1、🌻2027名师机构合集🍀（超格 上岸村 花生等） 公考类 1、🌻2027名师机构合集🍀（超格 上岸村 花生等） 链接：https://pan.quark.cn/s/79ae86d1a2cd quark https://pan.quark.cn/s/79ae86d1a2cd"
+      "searchText": "1、🌻2027名师机构合集🍀（超格 上岸村 花生等） 公考类 1、🌻2027名师机构合集🍀（超格 上岸村 花生等） 链接：https://pan.quark.cn/s/79ae86d1a2cd quark https://pan.quark.cn/s/79ae86d1a2cd 2027名师机构合集（超格 上岸村 花生等）",
+      "sourceTitle": "1、🌻2027名师机构合集🍀（超格 上岸村 花生等）"
     },
     {
       "id": "r34",
-      "title": "5、🌻2027申论合集✍️",
+      "title": "2027申论合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/0bc372f6b88f",
       "code": "",
@@ -645,11 +668,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "5、🌻2027申论合集✍️ 公考类 5、🌻2027申论合集✍️ 链接：https://pan.quark.cn/s/0bc372f6b88f quark https://pan.quark.cn/s/0bc372f6b88f"
+      "searchText": "5、🌻2027申论合集✍️ 公考类 5、🌻2027申论合集✍️ 链接：https://pan.quark.cn/s/0bc372f6b88f quark https://pan.quark.cn/s/0bc372f6b88f 2027申论合集",
+      "sourceTitle": "5、🌻2027申论合集✍️"
     },
     {
       "id": "r35",
-      "title": "6、🍀2027公基、时政、常识合集📒",
+      "title": "2027公基、时政、常识合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/40d0c0c05f7f",
       "code": "",
@@ -662,11 +686,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "6、🍀2027公基、时政、常识合集📒 公考类 6、🍀2027公基、时政、常识合集📒 链接：https://pan.quark.cn/s/40d0c0c05f7f quark https://pan.quark.cn/s/40d0c0c05f7f"
+      "searchText": "6、🍀2027公基、时政、常识合集📒 公考类 6、🍀2027公基、时政、常识合集📒 链接：https://pan.quark.cn/s/40d0c0c05f7f quark https://pan.quark.cn/s/40d0c0c05f7f 2027公基、时政、常识合集",
+      "sourceTitle": "6、🍀2027公基、时政、常识合集📒"
     },
     {
       "id": "r36",
-      "title": "7、🌻2027笔记、刷题本合集📕",
+      "title": "2027笔记、刷题本合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/5efb00f32010",
       "code": "",
@@ -679,11 +704,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "7、🌻2027笔记、刷题本合集📕 公考类 7、🌻2027笔记、刷题本合集📕 链接：https://pan.quark.cn/s/5efb00f32010 quark https://pan.quark.cn/s/5efb00f32010"
+      "searchText": "7、🌻2027笔记、刷题本合集📕 公考类 7、🌻2027笔记、刷题本合集📕 链接：https://pan.quark.cn/s/5efb00f32010 quark https://pan.quark.cn/s/5efb00f32010 2027笔记、刷题本合集",
+      "sourceTitle": "7、🌻2027笔记、刷题本合集📕"
     },
     {
       "id": "r37",
-      "title": "3、🍀2027判断推理合集✅",
+      "title": "2027判断推理合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/f5f846ea6c32",
       "code": "",
@@ -696,11 +722,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "3、🍀2027判断推理合集✅ 公考类 3、🍀2027判断推理合集✅ 链接：https://pan.quark.cn/s/f5f846ea6c32 quark https://pan.quark.cn/s/f5f846ea6c32"
+      "searchText": "3、🍀2027判断推理合集✅ 公考类 3、🍀2027判断推理合集✅ 链接：https://pan.quark.cn/s/f5f846ea6c32 quark https://pan.quark.cn/s/f5f846ea6c32 2027判断推理合集",
+      "sourceTitle": "3、🍀2027判断推理合集✅"
     },
     {
       "id": "r38",
-      "title": "数量】2027上岸村王炎数量关系·讲练大满贯",
+      "title": "数量 2027上岸村王炎数量关系·讲练大满贯",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/fc726363f9b8",
       "code": "",
@@ -713,7 +740,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "数量】2027上岸村王炎数量关系·讲练大满贯 公考类 数量】2027上岸村王炎数量关系·讲练大满贯 链接：https://pan.quark.cn/s/fc726363f9b8 quark https://pan.quark.cn/s/fc726363f9b8"
+      "searchText": "数量】2027上岸村王炎数量关系·讲练大满贯 公考类 数量】2027上岸村王炎数量关系·讲练大满贯 链接：https://pan.quark.cn/s/fc726363f9b8 quark https://pan.quark.cn/s/fc726363f9b8 数量 2027上岸村王炎数量关系·讲练大满贯",
+      "sourceTitle": "数量】2027上岸村王炎数量关系·讲练大满贯"
     },
     {
       "id": "r39",
@@ -785,7 +813,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r43",
-      "title": "言语】雨菲（上岸村）",
+      "title": "言语 雨菲（上岸村）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/48f0e133a67b",
       "code": "",
@@ -798,11 +826,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "言语】雨菲（上岸村） 公考类 言语】雨菲（上岸村） 链接：https://pan.quark.cn/s/48f0e133a67b quark https://pan.quark.cn/s/48f0e133a67b"
+      "searchText": "言语】雨菲（上岸村） 公考类 言语】雨菲（上岸村） 链接：https://pan.quark.cn/s/48f0e133a67b quark https://pan.quark.cn/s/48f0e133a67b 言语 雨菲（上岸村）",
+      "sourceTitle": "言语】雨菲（上岸村）"
     },
     {
       "id": "r44",
-      "title": "言语】大懒猫言语合集",
+      "title": "言语 大懒猫言语合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/6efbf4a7c7fc",
       "code": "",
@@ -815,11 +844,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "言语】大懒猫言语合集 公考类 言语】大懒猫言语合集 链接：https://pan.quark.cn/s/6efbf4a7c7fc quark https://pan.quark.cn/s/6efbf4a7c7fc"
+      "searchText": "言语】大懒猫言语合集 公考类 言语】大懒猫言语合集 链接：https://pan.quark.cn/s/6efbf4a7c7fc quark https://pan.quark.cn/s/6efbf4a7c7fc 言语 大懒猫言语合集",
+      "sourceTitle": "言语】大懒猫言语合集"
     },
     {
       "id": "r45",
-      "title": "言语】郭熙合集",
+      "title": "言语 郭熙合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/cc049f3e114c",
       "code": "",
@@ -832,7 +862,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "言语】郭熙合集 公考类 言语】郭熙合集 链接：https://pan.quark.cn/s/cc049f3e114c quark https://pan.quark.cn/s/cc049f3e114c"
+      "searchText": "言语】郭熙合集 公考类 言语】郭熙合集 链接：https://pan.quark.cn/s/cc049f3e114c quark https://pan.quark.cn/s/cc049f3e114c 言语 郭熙合集",
+      "sourceTitle": "言语】郭熙合集"
     },
     {
       "id": "r46",
@@ -853,7 +884,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r47",
-      "title": "02、🍀花生十三合集🥜",
+      "title": "花生十三合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/8bd281e77a2e",
       "code": "",
@@ -866,11 +897,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "02、🍀花生十三合集🥜 公考类 02、🍀花生十三合集🥜 链接：https://pan.quark.cn/s/8bd281e77a2e quark https://pan.quark.cn/s/8bd281e77a2e"
+      "searchText": "02、🍀花生十三合集🥜 公考类 02、🍀花生十三合集🥜 链接：https://pan.quark.cn/s/8bd281e77a2e quark https://pan.quark.cn/s/8bd281e77a2e 花生十三合集",
+      "sourceTitle": "02、🍀花生十三合集🥜"
     },
     {
       "id": "r48",
-      "title": "03、🍉上岸村合集🌻",
+      "title": "上岸村合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/2eda34bf17ed",
       "code": "",
@@ -883,11 +915,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "03、🍉上岸村合集🌻 公考类 03、🍉上岸村合集🌻 链接：https://pan.quark.cn/s/2eda34bf17ed quark https://pan.quark.cn/s/2eda34bf17ed"
+      "searchText": "03、🍉上岸村合集🌻 公考类 03、🍉上岸村合集🌻 链接：https://pan.quark.cn/s/2eda34bf17ed quark https://pan.quark.cn/s/2eda34bf17ed 上岸村合集",
+      "sourceTitle": "03、🍉上岸村合集🌻"
     },
     {
       "id": "r49",
-      "title": "01、🌻超格合集🧨",
+      "title": "超格合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/033c28814735",
       "code": "",
@@ -900,11 +933,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "01、🌻超格合集🧨 公考类 01、🌻超格合集🧨 链接：https://pan.quark.cn/s/033c28814735 quark https://pan.quark.cn/s/033c28814735"
+      "searchText": "01、🌻超格合集🧨 公考类 01、🌻超格合集🧨 链接：https://pan.quark.cn/s/033c28814735 quark https://pan.quark.cn/s/033c28814735 超格合集",
+      "sourceTitle": "01、🌻超格合集🧨"
     },
     {
       "id": "r50",
-      "title": "05、2027模考复盘实战名师合集🌻",
+      "title": "2027模考复盘实战名师合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/7ab66bf54dcd",
       "code": "",
@@ -917,11 +951,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "05、2027模考复盘实战名师合集🌻 公考类 05、2027模考复盘实战名师合集🌻 链接：https://pan.quark.cn/s/7ab66bf54dcd quark https://pan.quark.cn/s/7ab66bf54dcd"
+      "searchText": "05、2027模考复盘实战名师合集🌻 公考类 05、2027模考复盘实战名师合集🌻 链接：https://pan.quark.cn/s/7ab66bf54dcd quark https://pan.quark.cn/s/7ab66bf54dcd 2027模考复盘实战名师合集",
+      "sourceTitle": "05、2027模考复盘实战名师合集🌻"
     },
     {
       "id": "r51",
-      "title": "04、F✏️合集🌻",
+      "title": "F合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/edae435bc4fc",
       "code": "",
@@ -934,11 +969,12 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "04、F✏️合集🌻 其他类别考试 04、F✏️合集🌻 链接：https://pan.quark.cn/s/edae435bc4fc quark https://pan.quark.cn/s/edae435bc4fc"
+      "searchText": "04、F✏️合集🌻 其他类别考试 04、F✏️合集🌻 链接：https://pan.quark.cn/s/edae435bc4fc quark https://pan.quark.cn/s/edae435bc4fc F合集",
+      "sourceTitle": "04、F✏️合集🌻"
     },
     {
       "id": "r52",
-      "title": "申论+面试】天晓",
+      "title": "申论+面试 天晓",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/b9ce87f52657",
       "code": "",
@@ -951,11 +987,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "申论+面试】天晓 面试 申论+面试】天晓 链接：https://pan.quark.cn/s/b9ce87f52657 quark https://pan.quark.cn/s/b9ce87f52657"
+      "searchText": "申论+面试】天晓 面试 申论+面试】天晓 链接：https://pan.quark.cn/s/b9ce87f52657 quark https://pan.quark.cn/s/b9ce87f52657 申论+面试 天晓",
+      "sourceTitle": "申论+面试】天晓"
     },
     {
       "id": "r54",
-      "title": "申论】白鹭合集",
+      "title": "申论 白鹭合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/86fe40774b2d",
       "code": "",
@@ -968,11 +1005,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "申论】白鹭合集 公考类 申论】白鹭合集 链接：https://pan.quark.cn/s/86fe40774b2d quark https://pan.quark.cn/s/86fe40774b2d"
+      "searchText": "申论】白鹭合集 公考类 申论】白鹭合集 链接：https://pan.quark.cn/s/86fe40774b2d quark https://pan.quark.cn/s/86fe40774b2d 申论 白鹭合集",
+      "sourceTitle": "申论】白鹭合集"
     },
     {
       "id": "r55",
-      "title": "申论】2027年国省考相丽君申论解题思维趣学营",
+      "title": "申论 2027年国省考相丽君申论解题思维趣学营",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/54b2b2cae4b8",
       "code": "",
@@ -985,7 +1023,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "申论】2027年国省考相丽君申论解题思维趣学营 公考类 申论】2027年国省考相丽君申论解题思维趣学营 链接：https://pan.quark.cn/s/54b2b2cae4b8 quark https://pan.quark.cn/s/54b2b2cae4b8"
+      "searchText": "申论】2027年国省考相丽君申论解题思维趣学营 公考类 申论】2027年国省考相丽君申论解题思维趣学营 链接：https://pan.quark.cn/s/54b2b2cae4b8 quark https://pan.quark.cn/s/54b2b2cae4b8 申论 2027年国省考相丽君申论解题思维趣学营",
+      "sourceTitle": "申论】2027年国省考相丽君申论解题思维趣学营"
     },
     {
       "id": "r56",
@@ -1006,7 +1045,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r57",
-      "title": "政治+常识+公基+时政】小黑合集",
+      "title": "政治+常识+公基+时政 小黑合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/da98d7cb3a91",
       "code": "",
@@ -1019,7 +1058,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "政治+常识+公基+时政】小黑合集 公考类 政治+常识+公基+时政】小黑合集 链接：https://pan.quark.cn/s/da98d7cb3a91 quark https://pan.quark.cn/s/da98d7cb3a91"
+      "searchText": "政治+常识+公基+时政】小黑合集 公考类 政治+常识+公基+时政】小黑合集 链接：https://pan.quark.cn/s/da98d7cb3a91 quark https://pan.quark.cn/s/da98d7cb3a91 政治+常识+公基+时政 小黑合集",
+      "sourceTitle": "政治+常识+公基+时政】小黑合集"
     },
     {
       "id": "r58",
@@ -1091,7 +1131,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r62",
-      "title": "行测申论】花生十三合集(含飞扬申论)",
+      "title": "行测申论 花生十三合集(含飞扬申论)",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/17541d2a7802",
       "code": "",
@@ -1104,7 +1144,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "行测申论】花生十三合集(含飞扬申论) 公考类 行测申论】花生十三合集(含飞扬申论) 链接：https://pan.quark.cn/s/17541d2a7802 quark https://pan.quark.cn/s/17541d2a7802"
+      "searchText": "行测申论】花生十三合集(含飞扬申论) 公考类 行测申论】花生十三合集(含飞扬申论) 链接：https://pan.quark.cn/s/17541d2a7802 quark https://pan.quark.cn/s/17541d2a7802 行测申论 花生十三合集(含飞扬申论)",
+      "sourceTitle": "行测申论】花生十三合集(含飞扬申论)"
     },
     {
       "id": "r63",
@@ -1125,7 +1166,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r64",
-      "title": "2027】花生十三（飞扬）合集",
+      "title": "2027 花生十三（飞扬）合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/e94f1c172a9d",
       "code": "",
@@ -1138,11 +1179,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "2027】花生十三（飞扬）合集 公考类 2027】花生十三（飞扬）合集 链接：https://pan.quark.cn/s/e94f1c172a9d quark https://pan.quark.cn/s/e94f1c172a9d"
+      "searchText": "2027】花生十三（飞扬）合集 公考类 2027】花生十三（飞扬）合集 链接：https://pan.quark.cn/s/e94f1c172a9d quark https://pan.quark.cn/s/e94f1c172a9d 2027 花生十三（飞扬）合集",
+      "sourceTitle": "2027】花生十三（飞扬）合集"
     },
     {
       "id": "r65",
-      "title": "刷题】花生十三刷题合集",
+      "title": "刷题 花生十三刷题合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/8014b926a264",
       "code": "",
@@ -1155,11 +1197,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "刷题】花生十三刷题合集 公考类 刷题】花生十三刷题合集 链接：https://pan.quark.cn/s/8014b926a264 quark https://pan.quark.cn/s/8014b926a264"
+      "searchText": "刷题】花生十三刷题合集 公考类 刷题】花生十三刷题合集 链接：https://pan.quark.cn/s/8014b926a264 quark https://pan.quark.cn/s/8014b926a264 刷题 花生十三刷题合集",
+      "sourceTitle": "刷题】花生十三刷题合集"
     },
     {
       "id": "r66",
-      "title": "2026】花生飞扬合集",
+      "title": "2026 花生飞扬合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/3fa3c2b8a04d",
       "code": "",
@@ -1172,11 +1215,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "2026】花生飞扬合集 公考类 2026】花生飞扬合集 链接：https://pan.quark.cn/s/3fa3c2b8a04d 夸克 网盘 网盘链接.txt"
+      "searchText": "2026】花生飞扬合集 公考类 2026】花生飞扬合集 链接：https://pan.quark.cn/s/3fa3c2b8a04d 夸克 网盘 网盘链接.txt 2026 花生飞扬合集",
+      "sourceTitle": "2026】花生飞扬合集"
     },
     {
       "id": "r67",
-      "title": "成语】花生十三成语合集",
+      "title": "成语 花生十三成语合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/2cec77f6dee1",
       "code": "",
@@ -1189,11 +1233,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "成语】花生十三成语合集 公考类 成语】花生十三成语合集 链接：https://pan.quark.cn/s/2cec77f6dee1 quark https://pan.quark.cn/s/2cec77f6dee1"
+      "searchText": "成语】花生十三成语合集 公考类 成语】花生十三成语合集 链接：https://pan.quark.cn/s/2cec77f6dee1 quark https://pan.quark.cn/s/2cec77f6dee1 成语 花生十三成语合集",
+      "sourceTitle": "成语】花生十三成语合集"
     },
     {
       "id": "r68",
-      "title": "2021】花生十三（黑白画风精炼版）",
+      "title": "2021 花生十三（黑白画风精炼版）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/a4836b16c1a0",
       "code": "",
@@ -1206,11 +1251,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "2021】花生十三（黑白画风精炼版） 公考类 2021】花生十三（黑白画风精炼版） 链接：https://pan.quark.cn/s/a4836b16c1a0 quark https://pan.quark.cn/s/a4836b16c1a0"
+      "searchText": "2021】花生十三（黑白画风精炼版） 公考类 2021】花生十三（黑白画风精炼版） 链接：https://pan.quark.cn/s/a4836b16c1a0 quark https://pan.quark.cn/s/a4836b16c1a0 2021 花生十三（黑白画风精炼版）",
+      "sourceTitle": "2021】花生十三（黑白画风精炼版）"
     },
     {
       "id": "r69",
-      "title": "2024+2023】花生飞扬合集（含事业单位）",
+      "title": "2024+2023 花生飞扬合集（含事业单位）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/5ac91897d0cd",
       "code": "",
@@ -1223,11 +1269,12 @@ window.PAN_SEARCH_DATA = {
           "section": "事业单位"
         }
       ],
-      "searchText": "2024+2023】花生飞扬合集（含事业单位） 事业单位 2024+2023】花生飞扬合集（含事业单位） 链接：https://pan.quark.cn/s/5ac91897d0cd 夸克 网盘 网盘链接.txt"
+      "searchText": "2024+2023】花生飞扬合集（含事业单位） 事业单位 2024+2023】花生飞扬合集（含事业单位） 链接：https://pan.quark.cn/s/5ac91897d0cd 夸克 网盘 网盘链接.txt 2024+2023 花生飞扬合集（含事业单位）",
+      "sourceTitle": "2024+2023】花生飞扬合集（含事业单位）"
     },
     {
       "id": "r70",
-      "title": "2025】花生飞扬合集（含事业单位）",
+      "title": "2025 花生飞扬合集（含事业单位）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/8465cbbae7f9",
       "code": "",
@@ -1240,11 +1287,12 @@ window.PAN_SEARCH_DATA = {
           "section": "事业单位"
         }
       ],
-      "searchText": "2025】花生飞扬合集（含事业单位） 事业单位 2025】花生飞扬合集（含事业单位） 链接：https://pan.quark.cn/s/8465cbbae7f9 夸克 网盘 网盘链接.txt"
+      "searchText": "2025】花生飞扬合集（含事业单位） 事业单位 2025】花生飞扬合集（含事业单位） 链接：https://pan.quark.cn/s/8465cbbae7f9 夸克 网盘 网盘链接.txt 2025 花生飞扬合集（含事业单位）",
+      "sourceTitle": "2025】花生飞扬合集（含事业单位）"
     },
     {
       "id": "r71",
-      "title": "速算】花生十三速算资料",
+      "title": "速算 花生十三速算资料",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/eec28d670037",
       "code": "",
@@ -1257,11 +1305,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "速算】花生十三速算资料 公考类 速算】花生十三速算资料 链接：https://pan.quark.cn/s/eec28d670037 quark https://pan.quark.cn/s/eec28d670037"
+      "searchText": "速算】花生十三速算资料 公考类 速算】花生十三速算资料 链接：https://pan.quark.cn/s/eec28d670037 quark https://pan.quark.cn/s/eec28d670037 速算 花生十三速算资料",
+      "sourceTitle": "速算】花生十三速算资料"
     },
     {
       "id": "r72",
-      "title": "线下绝版】花生十三线下绝版课(必看)",
+      "title": "线下绝版 花生十三线下绝版课(必看)",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/385e13f22e8b",
       "code": "",
@@ -1274,7 +1323,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "线下绝版】花生十三线下绝版课(必看) 公考类 线下绝版】花生十三线下绝版课(必看) 链接：https://pan.quark.cn/s/385e13f22e8b quark https://pan.quark.cn/s/385e13f22e8b"
+      "searchText": "线下绝版】花生十三线下绝版课(必看) 公考类 线下绝版】花生十三线下绝版课(必看) 链接：https://pan.quark.cn/s/385e13f22e8b quark https://pan.quark.cn/s/385e13f22e8b 线下绝版 花生十三线下绝版课(必看)",
+      "sourceTitle": "线下绝版】花生十三线下绝版课(必看)"
     },
     {
       "id": "r73",
@@ -1465,7 +1515,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r84",
-      "title": "事业单位】2026上半年花生十三飞扬事业单位联考A类套题冲刺班",
+      "title": "事业单位 2026上半年花生十三飞扬事业单位联考A类套题冲刺班",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/4a91ebd2ebe7",
       "code": "",
@@ -1478,11 +1528,12 @@ window.PAN_SEARCH_DATA = {
           "section": "事业单位"
         }
       ],
-      "searchText": "事业单位】2026上半年花生十三飞扬事业单位联考A类套题冲刺班 事业单位 事业单位】2026上半年花生十三飞扬事业单位联考A类套题冲刺班 链接：https://pan.quark.cn/s/4a91ebd2ebe7 quark https://pan.quark.cn/s/4a91ebd2ebe7"
+      "searchText": "事业单位】2026上半年花生十三飞扬事业单位联考A类套题冲刺班 事业单位 事业单位】2026上半年花生十三飞扬事业单位联考A类套题冲刺班 链接：https://pan.quark.cn/s/4a91ebd2ebe7 quark https://pan.quark.cn/s/4a91ebd2ebe7 事业单位 2026上半年花生十三飞扬事业单位联考A类套题冲刺班",
+      "sourceTitle": "事业单位】2026上半年花生十三飞扬事业单位联考A类套题冲刺班"
     },
     {
       "id": "r85",
-      "title": "套题班】2026年省考花生十三飞扬套题班2期",
+      "title": "套题班 2026年省考花生十三飞扬套题班2期",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/f45a76bec3be",
       "code": "",
@@ -1495,11 +1546,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "套题班】2026年省考花生十三飞扬套题班2期 公考类 套题班】2026年省考花生十三飞扬套题班2期 链接：https://pan.quark.cn/s/f45a76bec3be quark https://pan.quark.cn/s/f45a76bec3be"
+      "searchText": "套题班】2026年省考花生十三飞扬套题班2期 公考类 套题班】2026年省考花生十三飞扬套题班2期 链接：https://pan.quark.cn/s/f45a76bec3be quark https://pan.quark.cn/s/f45a76bec3be 套题班 2026年省考花生十三飞扬套题班2期",
+      "sourceTitle": "套题班】2026年省考花生十三飞扬套题班2期"
     },
     {
       "id": "r86",
-      "title": "申论】2026省考飞扬申论热点梳理",
+      "title": "申论 2026省考飞扬申论热点梳理",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/90f19249a4ea",
       "code": "",
@@ -1512,11 +1564,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "申论】2026省考飞扬申论热点梳理 公考类 申论】2026省考飞扬申论热点梳理 链接：https://pan.quark.cn/s/90f19249a4ea quark https://pan.quark.cn/s/90f19249a4ea"
+      "searchText": "申论】2026省考飞扬申论热点梳理 公考类 申论】2026省考飞扬申论热点梳理 链接：https://pan.quark.cn/s/90f19249a4ea quark https://pan.quark.cn/s/90f19249a4ea 申论 2026省考飞扬申论热点梳理",
+      "sourceTitle": "申论】2026省考飞扬申论热点梳理"
     },
     {
       "id": "r87",
-      "title": "申论】2026年省考飞扬申论大作文题早课",
+      "title": "申论 2026年省考飞扬申论大作文题早课",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/6edc751957bb",
       "code": "",
@@ -1529,11 +1582,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "申论】2026年省考飞扬申论大作文题早课 公考类 申论】2026年省考飞扬申论大作文题早课 链接：https://pan.quark.cn/s/6edc751957bb quark https://pan.quark.cn/s/6edc751957bb"
+      "searchText": "申论】2026年省考飞扬申论大作文题早课 公考类 申论】2026年省考飞扬申论大作文题早课 链接：https://pan.quark.cn/s/6edc751957bb quark https://pan.quark.cn/s/6edc751957bb 申论 2026年省考飞扬申论大作文题早课",
+      "sourceTitle": "申论】2026年省考飞扬申论大作文题早课"
     },
     {
       "id": "r88",
-      "title": "套题班】2026年省考花生十三飞扬套题班1期",
+      "title": "套题班 2026年省考花生十三飞扬套题班1期",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/e484da4e3b8a",
       "code": "",
@@ -1546,11 +1600,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "套题班】2026年省考花生十三飞扬套题班1期 公考类 套题班】2026年省考花生十三飞扬套题班1期 链接：https://pan.quark.cn/s/e484da4e3b8a quark https://pan.quark.cn/s/e484da4e3b8a"
+      "searchText": "套题班】2026年省考花生十三飞扬套题班1期 公考类 套题班】2026年省考花生十三飞扬套题班1期 链接：https://pan.quark.cn/s/e484da4e3b8a quark https://pan.quark.cn/s/e484da4e3b8a 套题班 2026年省考花生十三飞扬套题班1期",
+      "sourceTitle": "套题班】2026年省考花生十三飞扬套题班1期"
     },
     {
       "id": "r89",
-      "title": "申论】2026年省考飞扬申论分析理解题早课",
+      "title": "申论 2026年省考飞扬申论分析理解题早课",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/da2f1eb0bae7",
       "code": "",
@@ -1563,11 +1618,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "申论】2026年省考飞扬申论分析理解题早课 公考类 申论】2026年省考飞扬申论分析理解题早课 链接：https://pan.quark.cn/s/da2f1eb0bae7 quark https://pan.quark.cn/s/da2f1eb0bae7"
+      "searchText": "申论】2026年省考飞扬申论分析理解题早课 公考类 申论】2026年省考飞扬申论分析理解题早课 链接：https://pan.quark.cn/s/da2f1eb0bae7 quark https://pan.quark.cn/s/da2f1eb0bae7 申论 2026年省考飞扬申论分析理解题早课",
+      "sourceTitle": "申论】2026年省考飞扬申论分析理解题早课"
     },
     {
       "id": "r90",
-      "title": "申论】2026年省考飞扬申论提出对策题早课",
+      "title": "申论 2026年省考飞扬申论提出对策题早课",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/5309e072c4ba",
       "code": "",
@@ -1580,11 +1636,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "申论】2026年省考飞扬申论提出对策题早课 公考类 申论】2026年省考飞扬申论提出对策题早课 链接：https://pan.quark.cn/s/5309e072c4ba quark https://pan.quark.cn/s/5309e072c4ba"
+      "searchText": "申论】2026年省考飞扬申论提出对策题早课 公考类 申论】2026年省考飞扬申论提出对策题早课 链接：https://pan.quark.cn/s/5309e072c4ba quark https://pan.quark.cn/s/5309e072c4ba 申论 2026年省考飞扬申论提出对策题早课",
+      "sourceTitle": "申论】2026年省考飞扬申论提出对策题早课"
     },
     {
       "id": "r91",
-      "title": "刷题班】2026年省考四海行测2000题海海刷",
+      "title": "刷题班 2026年省考四海行测2000题海海刷",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/1f1aa4652414",
       "code": "",
@@ -1597,11 +1654,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "刷题班】2026年省考四海行测2000题海海刷 公考类 刷题班】2026年省考四海行测2000题海海刷 链接：https://pan.quark.cn/s/1f1aa4652414 quark https://pan.quark.cn/s/1f1aa4652414"
+      "searchText": "刷题班】2026年省考四海行测2000题海海刷 公考类 刷题班】2026年省考四海行测2000题海海刷 链接：https://pan.quark.cn/s/1f1aa4652414 quark https://pan.quark.cn/s/1f1aa4652414 刷题班 2026年省考四海行测2000题海海刷",
+      "sourceTitle": "刷题班】2026年省考四海行测2000题海海刷"
     },
     {
       "id": "r92",
-      "title": "成语】花生十三成语合集",
+      "title": "成语 花生十三成语合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/2cec77f6dee1",
       "code": "",
@@ -1614,11 +1672,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "成语】花生十三成语合集 公考类 成语】花生十三成语合集 链接：https://pan.quark.cn/s/2cec77f6dee1 quark https://pan.quark.cn/s/2cec77f6dee1"
+      "searchText": "成语】花生十三成语合集 公考类 成语】花生十三成语合集 链接：https://pan.quark.cn/s/2cec77f6dee1 quark https://pan.quark.cn/s/2cec77f6dee1 成语 花生十三成语合集",
+      "sourceTitle": "成语】花生十三成语合集"
     },
     {
       "id": "r93",
-      "title": "申论】2026年省考飞扬申论归纳概括题早课",
+      "title": "申论 2026年省考飞扬申论归纳概括题早课",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/b49470ef3099",
       "code": "",
@@ -1631,11 +1690,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "申论】2026年省考飞扬申论归纳概括题早课 公考类 申论】2026年省考飞扬申论归纳概括题早课 链接：https://pan.quark.cn/s/b49470ef3099 quark https://pan.quark.cn/s/b49470ef3099"
+      "searchText": "申论】2026年省考飞扬申论归纳概括题早课 公考类 申论】2026年省考飞扬申论归纳概括题早课 链接：https://pan.quark.cn/s/b49470ef3099 quark https://pan.quark.cn/s/b49470ef3099 申论 2026年省考飞扬申论归纳概括题早课",
+      "sourceTitle": "申论】2026年省考飞扬申论归纳概括题早课"
     },
     {
       "id": "r94",
-      "title": "刷题】2026四海拾伊资料分析600题",
+      "title": "刷题 2026四海拾伊资料分析600题",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/cefcb8bc1dfe",
       "code": "",
@@ -1648,11 +1708,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "刷题】2026四海拾伊资料分析600题 公考类 刷题】2026四海拾伊资料分析600题 链接：https://pan.quark.cn/s/cefcb8bc1dfe quark https://pan.quark.cn/s/cefcb8bc1dfe"
+      "searchText": "刷题】2026四海拾伊资料分析600题 公考类 刷题】2026四海拾伊资料分析600题 链接：https://pan.quark.cn/s/cefcb8bc1dfe quark https://pan.quark.cn/s/cefcb8bc1dfe 刷题 2026四海拾伊资料分析600题",
+      "sourceTitle": "刷题】2026四海拾伊资料分析600题"
     },
     {
       "id": "r95",
-      "title": "套题班】2026年花生十三飞扬行测申论套题二期",
+      "title": "套题班 2026年花生十三飞扬行测申论套题二期",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/0cb33050a19b",
       "code": "",
@@ -1665,11 +1726,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "套题班】2026年花生十三飞扬行测申论套题二期 公考类 套题班】2026年花生十三飞扬行测申论套题二期 链接：https://pan.quark.cn/s/0cb33050a19b quark https://pan.quark.cn/s/0cb33050a19b"
+      "searchText": "套题班】2026年花生十三飞扬行测申论套题二期 公考类 套题班】2026年花生十三飞扬行测申论套题二期 链接：https://pan.quark.cn/s/0cb33050a19b quark https://pan.quark.cn/s/0cb33050a19b 套题班 2026年花生十三飞扬行测申论套题二期",
+      "sourceTitle": "套题班】2026年花生十三飞扬行测申论套题二期"
     },
     {
       "id": "r96",
-      "title": "申论】2026国考飞扬申论热点梳理",
+      "title": "申论 2026国考飞扬申论热点梳理",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/cd36b5ca6a43",
       "code": "",
@@ -1682,11 +1744,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "申论】2026国考飞扬申论热点梳理 公考类 申论】2026国考飞扬申论热点梳理 链接：https://pan.quark.cn/s/cd36b5ca6a43 quark https://pan.quark.cn/s/cd36b5ca6a43"
+      "searchText": "申论】2026国考飞扬申论热点梳理 公考类 申论】2026国考飞扬申论热点梳理 链接：https://pan.quark.cn/s/cd36b5ca6a43 quark https://pan.quark.cn/s/cd36b5ca6a43 申论 2026国考飞扬申论热点梳理",
+      "sourceTitle": "申论】2026国考飞扬申论热点梳理"
     },
     {
       "id": "r97",
-      "title": "时政】2026四海国考时政考前冲刺",
+      "title": "时政 2026四海国考时政考前冲刺",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/8d3cfbcc06a1",
       "code": "",
@@ -1699,11 +1762,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "时政】2026四海国考时政考前冲刺 公考类 时政】2026四海国考时政考前冲刺 链接：https://pan.quark.cn/s/8d3cfbcc06a1 quark https://pan.quark.cn/s/8d3cfbcc06a1"
+      "searchText": "时政】2026四海国考时政考前冲刺 公考类 时政】2026四海国考时政考前冲刺 链接：https://pan.quark.cn/s/8d3cfbcc06a1 quark https://pan.quark.cn/s/8d3cfbcc06a1 时政 2026四海国考时政考前冲刺",
+      "sourceTitle": "时政】2026四海国考时政考前冲刺"
     },
     {
       "id": "r98",
-      "title": "申论】2026年飞扬申论综合题早课",
+      "title": "申论 2026年飞扬申论综合题早课",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/1db9d30439c5",
       "code": "",
@@ -1716,11 +1780,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "申论】2026年飞扬申论综合题早课 公考类 申论】2026年飞扬申论综合题早课 链接：https://pan.quark.cn/s/1db9d30439c5 quark https://pan.quark.cn/s/1db9d30439c5"
+      "searchText": "申论】2026年飞扬申论综合题早课 公考类 申论】2026年飞扬申论综合题早课 链接：https://pan.quark.cn/s/1db9d30439c5 quark https://pan.quark.cn/s/1db9d30439c5 申论 2026年飞扬申论综合题早课",
+      "sourceTitle": "申论】2026年飞扬申论综合题早课"
     },
     {
       "id": "r99",
-      "title": "申论】2026年国考飞扬申论考前冲刺课",
+      "title": "申论 2026年国考飞扬申论考前冲刺课",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/cf1506389ede",
       "code": "",
@@ -1733,7 +1798,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "申论】2026年国考飞扬申论考前冲刺课 公考类 申论】2026年国考飞扬申论考前冲刺课 链接：https://pan.quark.cn/s/cf1506389ede quark https://pan.quark.cn/s/cf1506389ede"
+      "searchText": "申论】2026年国考飞扬申论考前冲刺课 公考类 申论】2026年国考飞扬申论考前冲刺课 链接：https://pan.quark.cn/s/cf1506389ede quark https://pan.quark.cn/s/cf1506389ede 申论 2026年国考飞扬申论考前冲刺课",
+      "sourceTitle": "申论】2026年国考飞扬申论考前冲刺课"
     },
     {
       "id": "r100",
@@ -1754,7 +1820,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r101",
-      "title": "计划表】2026花生十三百日计划表",
+      "title": "计划表 2026花生十三百日计划表",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/b363623dffff",
       "code": "",
@@ -1767,11 +1833,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "计划表】2026花生十三百日计划表 公考类 计划表】2026花生十三百日计划表 链接：https://pan.quark.cn/s/b363623dffff quark https://pan.quark.cn/s/b363623dffff"
+      "searchText": "计划表】2026花生十三百日计划表 公考类 计划表】2026花生十三百日计划表 链接：https://pan.quark.cn/s/b363623dffff quark https://pan.quark.cn/s/b363623dffff 计划表 2026花生十三百日计划表",
+      "sourceTitle": "计划表】2026花生十三百日计划表"
     },
     {
       "id": "r102",
-      "title": "判断】2026四海逻辑判断600题刷题精讲班",
+      "title": "判断 2026四海逻辑判断600题刷题精讲班",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/080fb96c618c",
       "code": "",
@@ -1784,11 +1851,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "判断】2026四海逻辑判断600题刷题精讲班 公考类 判断】2026四海逻辑判断600题刷题精讲班 链接：https://pan.quark.cn/s/080fb96c618c 夸克 网盘 网盘链接.txt"
+      "searchText": "判断】2026四海逻辑判断600题刷题精讲班 公考类 判断】2026四海逻辑判断600题刷题精讲班 链接：https://pan.quark.cn/s/080fb96c618c 夸克 网盘 网盘链接.txt 判断 2026四海逻辑判断600题刷题精讲班",
+      "sourceTitle": "判断】2026四海逻辑判断600题刷题精讲班"
     },
     {
       "id": "r103",
-      "title": "申论】2026年飞扬申论大作文早课",
+      "title": "申论 2026年飞扬申论大作文早课",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/458a2eafe258",
       "code": "",
@@ -1801,11 +1869,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "申论】2026年飞扬申论大作文早课 公考类 申论】2026年飞扬申论大作文早课 链接：https://pan.quark.cn/s/458a2eafe258 quark https://pan.quark.cn/s/458a2eafe258"
+      "searchText": "申论】2026年飞扬申论大作文早课 公考类 申论】2026年飞扬申论大作文早课 链接：https://pan.quark.cn/s/458a2eafe258 quark https://pan.quark.cn/s/458a2eafe258 申论 2026年飞扬申论大作文早课",
+      "sourceTitle": "申论】2026年飞扬申论大作文早课"
     },
     {
       "id": "r104",
-      "title": "申论】2026年飞扬申论分析理解题早课",
+      "title": "申论 2026年飞扬申论分析理解题早课",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/a12e7db7a6b4",
       "code": "",
@@ -1818,11 +1887,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "申论】2026年飞扬申论分析理解题早课 公考类 申论】2026年飞扬申论分析理解题早课 链接：https://pan.quark.cn/s/a12e7db7a6b4 quark https://pan.quark.cn/s/a12e7db7a6b4"
+      "searchText": "申论】2026年飞扬申论分析理解题早课 公考类 申论】2026年飞扬申论分析理解题早课 链接：https://pan.quark.cn/s/a12e7db7a6b4 quark https://pan.quark.cn/s/a12e7db7a6b4 申论 2026年飞扬申论分析理解题早课",
+      "sourceTitle": "申论】2026年飞扬申论分析理解题早课"
     },
     {
       "id": "r105",
-      "title": "申论】2026年飞扬申论归纳概括题早课",
+      "title": "申论 2026年飞扬申论归纳概括题早课",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/4e0e3f55e3eb",
       "code": "",
@@ -1835,11 +1905,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "申论】2026年飞扬申论归纳概括题早课 公考类 申论】2026年飞扬申论归纳概括题早课 链接：https://pan.quark.cn/s/4e0e3f55e3eb quark https://pan.quark.cn/s/4e0e3f55e3eb"
+      "searchText": "申论】2026年飞扬申论归纳概括题早课 公考类 申论】2026年飞扬申论归纳概括题早课 链接：https://pan.quark.cn/s/4e0e3f55e3eb quark https://pan.quark.cn/s/4e0e3f55e3eb 申论 2026年飞扬申论归纳概括题早课",
+      "sourceTitle": "申论】2026年飞扬申论归纳概括题早课"
     },
     {
       "id": "r106",
-      "title": "申论】2026年飞扬申论公文题早课",
+      "title": "申论 2026年飞扬申论公文题早课",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/5cb4c6f78be9",
       "code": "",
@@ -1852,11 +1923,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "申论】2026年飞扬申论公文题早课 公考类 申论】2026年飞扬申论公文题早课 链接：https://pan.quark.cn/s/5cb4c6f78be9 quark https://pan.quark.cn/s/5cb4c6f78be9"
+      "searchText": "申论】2026年飞扬申论公文题早课 公考类 申论】2026年飞扬申论公文题早课 链接：https://pan.quark.cn/s/5cb4c6f78be9 quark https://pan.quark.cn/s/5cb4c6f78be9 申论 2026年飞扬申论公文题早课",
+      "sourceTitle": "申论】2026年飞扬申论公文题早课"
     },
     {
       "id": "r107",
-      "title": "申论】2026年飞扬申论提出对策题早课",
+      "title": "申论 2026年飞扬申论提出对策题早课",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/81030dbec3e0",
       "code": "",
@@ -1869,11 +1941,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "申论】2026年飞扬申论提出对策题早课 公考类 申论】2026年飞扬申论提出对策题早课 链接：https://pan.quark.cn/s/81030dbec3e0 quark https://pan.quark.cn/s/81030dbec3e0"
+      "searchText": "申论】2026年飞扬申论提出对策题早课 公考类 申论】2026年飞扬申论提出对策题早课 链接：https://pan.quark.cn/s/81030dbec3e0 quark https://pan.quark.cn/s/81030dbec3e0 申论 2026年飞扬申论提出对策题早课",
+      "sourceTitle": "申论】2026年飞扬申论提出对策题早课"
     },
     {
       "id": "r108",
-      "title": "速算】2026年四海拾伊15天速算训练营【61&62&63期",
+      "title": "速算 2026年四海拾伊15天速算训练营 61&62&63期",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/0a4e6467aa53",
       "code": "",
@@ -1886,11 +1959,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "速算】2026年四海拾伊15天速算训练营【61&62&63期 公考类 速算】2026年四海拾伊15天速算训练营【61&62&63期 链接：https://pan.quark.cn/s/0a4e6467aa53 quark https://pan.quark.cn/s/0a4e6467aa53"
+      "searchText": "速算】2026年四海拾伊15天速算训练营【61&62&63期 公考类 速算】2026年四海拾伊15天速算训练营【61&62&63期 链接：https://pan.quark.cn/s/0a4e6467aa53 quark https://pan.quark.cn/s/0a4e6467aa53 速算 2026年四海拾伊15天速算训练营 61&62&63期",
+      "sourceTitle": "速算】2026年四海拾伊15天速算训练营【61&62&63期"
     },
     {
       "id": "r109",
-      "title": "套题班】2026年花生十三飞扬行测申论套题一期",
+      "title": "套题班 2026年花生十三飞扬行测申论套题一期",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/5b818801343d",
       "code": "",
@@ -1903,11 +1977,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "套题班】2026年花生十三飞扬行测申论套题一期 公考类 套题班】2026年花生十三飞扬行测申论套题一期 链接：https://pan.quark.cn/s/5b818801343d quark https://pan.quark.cn/s/5b818801343d"
+      "searchText": "套题班】2026年花生十三飞扬行测申论套题一期 公考类 套题班】2026年花生十三飞扬行测申论套题一期 链接：https://pan.quark.cn/s/5b818801343d quark https://pan.quark.cn/s/5b818801343d 套题班 2026年花生十三飞扬行测申论套题一期",
+      "sourceTitle": "套题班】2026年花生十三飞扬行测申论套题一期"
     },
     {
       "id": "r110",
-      "title": "行测】2026年花生十三全科争议题专项解析班",
+      "title": "行测 2026年花生十三全科争议题专项解析班",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/dae7d48497e5",
       "code": "",
@@ -1920,11 +1995,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "行测】2026年花生十三全科争议题专项解析班 公考类 行测】2026年花生十三全科争议题专项解析班 链接：https://pan.quark.cn/s/dae7d48497e5 quark https://pan.quark.cn/s/dae7d48497e5"
+      "searchText": "行测】2026年花生十三全科争议题专项解析班 公考类 行测】2026年花生十三全科争议题专项解析班 链接：https://pan.quark.cn/s/dae7d48497e5 quark https://pan.quark.cn/s/dae7d48497e5 行测 2026年花生十三全科争议题专项解析班",
+      "sourceTitle": "行测】2026年花生十三全科争议题专项解析班"
     },
     {
       "id": "r111",
-      "title": "系统班】2026花生十三飞扬笔试系统班",
+      "title": "系统班 2026花生十三飞扬笔试系统班",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/583f1480af28",
       "code": "",
@@ -1937,7 +2013,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "系统班】2026花生十三飞扬笔试系统班 公考类 系统班】2026花生十三飞扬笔试系统班 链接：https://pan.quark.cn/s/583f1480af28 quark https://pan.quark.cn/s/583f1480af28"
+      "searchText": "系统班】2026花生十三飞扬笔试系统班 公考类 系统班】2026花生十三飞扬笔试系统班 链接：https://pan.quark.cn/s/583f1480af28 quark https://pan.quark.cn/s/583f1480af28 系统班 2026花生十三飞扬笔试系统班",
+      "sourceTitle": "系统班】2026花生十三飞扬笔试系统班"
     },
     {
       "id": "r112",
@@ -1958,7 +2035,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r113",
-      "title": "旗舰班-国考】2025（24下半年）花生十三旗舰班（花生行测+飞扬申论）⭐⭐⭐",
+      "title": "旗舰班-国考 2025（24下半年）花生十三旗舰班（花生行测+飞扬申论）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/0af5b8a2a842",
       "code": "",
@@ -1971,11 +2048,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "旗舰班-国考】2025（24下半年）花生十三旗舰班（花生行测+飞扬申论）⭐⭐⭐ 公考类 旗舰班-国考】2025（24下半年）花生十三旗舰班（花生行测+飞扬申论）⭐⭐⭐ 链接：https://pan.quark.cn/s/0af5b8a2a842 quark https://pan.quark.cn/s/0af5b8a2a842"
+      "searchText": "旗舰班-国考】2025（24下半年）花生十三旗舰班（花生行测+飞扬申论）⭐⭐⭐ 公考类 旗舰班-国考】2025（24下半年）花生十三旗舰班（花生行测+飞扬申论）⭐⭐⭐ 链接：https://pan.quark.cn/s/0af5b8a2a842 quark https://pan.quark.cn/s/0af5b8a2a842 旗舰班-国考 2025（24下半年）花生十三旗舰班（花生行测+飞扬申论）",
+      "sourceTitle": "旗舰班-国考】2025（24下半年）花生十三旗舰班（花生行测+飞扬申论）⭐⭐⭐"
     },
     {
       "id": "r114",
-      "title": "旗舰班-省考】2025花生十三省考系统班（花生行测+飞扬申论）⭐⭐⭐",
+      "title": "旗舰班-省考 2025花生十三省考系统班（花生行测+飞扬申论）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/b8553ca4a255",
       "code": "",
@@ -1988,7 +2066,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "旗舰班-省考】2025花生十三省考系统班（花生行测+飞扬申论）⭐⭐⭐ 公考类 旗舰班-省考】2025花生十三省考系统班（花生行测+飞扬申论）⭐⭐⭐ 链接：https://pan.quark.cn/s/b8553ca4a255 quark https://pan.quark.cn/s/b8553ca4a255"
+      "searchText": "旗舰班-省考】2025花生十三省考系统班（花生行测+飞扬申论）⭐⭐⭐ 公考类 旗舰班-省考】2025花生十三省考系统班（花生行测+飞扬申论）⭐⭐⭐ 链接：https://pan.quark.cn/s/b8553ca4a255 quark https://pan.quark.cn/s/b8553ca4a255 旗舰班-省考 2025花生十三省考系统班（花生行测+飞扬申论）",
+      "sourceTitle": "旗舰班-省考】2025花生十三省考系统班（花生行测+飞扬申论）⭐⭐⭐"
     },
     {
       "id": "r115",
@@ -2009,7 +2088,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r116",
-      "title": "套题班-国考】2025花生行测+飞扬申论套题⭐⭐⭐",
+      "title": "套题班-国考 2025花生行测+飞扬申论套题",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/85e5e6f5c9e6",
       "code": "",
@@ -2022,11 +2101,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "套题班-国考】2025花生行测+飞扬申论套题⭐⭐⭐ 公考类 套题班-国考】2025花生行测+飞扬申论套题⭐⭐⭐ 链接：https://pan.quark.cn/s/85e5e6f5c9e6 quark https://pan.quark.cn/s/85e5e6f5c9e6"
+      "searchText": "套题班-国考】2025花生行测+飞扬申论套题⭐⭐⭐ 公考类 套题班-国考】2025花生行测+飞扬申论套题⭐⭐⭐ 链接：https://pan.quark.cn/s/85e5e6f5c9e6 quark https://pan.quark.cn/s/85e5e6f5c9e6 套题班-国考 2025花生行测+飞扬申论套题",
+      "sourceTitle": "套题班-国考】2025花生行测+飞扬申论套题⭐⭐⭐"
     },
     {
       "id": "r117",
-      "title": "套题班-省考】2025花生行测+飞扬申论套题⭐⭐⭐",
+      "title": "套题班-省考 2025花生行测+飞扬申论套题",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/299ae631bd11",
       "code": "",
@@ -2039,11 +2119,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "套题班-省考】2025花生行测+飞扬申论套题⭐⭐⭐ 公考类 套题班-省考】2025花生行测+飞扬申论套题⭐⭐⭐ 链接：https://pan.quark.cn/s/299ae631bd11 quark https://pan.quark.cn/s/299ae631bd11"
+      "searchText": "套题班-省考】2025花生行测+飞扬申论套题⭐⭐⭐ 公考类 套题班-省考】2025花生行测+飞扬申论套题⭐⭐⭐ 链接：https://pan.quark.cn/s/299ae631bd11 quark https://pan.quark.cn/s/299ae631bd11 套题班-省考 2025花生行测+飞扬申论套题",
+      "sourceTitle": "套题班-省考】2025花生行测+飞扬申论套题⭐⭐⭐"
     },
     {
       "id": "r118",
-      "title": "职测】2025上半年花生十三职测A类套题冲刺班",
+      "title": "职测 2025上半年花生十三职测A类套题冲刺班",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/6e79c7f19edd",
       "code": "",
@@ -2056,11 +2137,12 @@ window.PAN_SEARCH_DATA = {
           "section": "事业单位"
         }
       ],
-      "searchText": "职测】2025上半年花生十三职测A类套题冲刺班 事业单位 职测】2025上半年花生十三职测A类套题冲刺班 链接：https://pan.quark.cn/s/6e79c7f19edd quark https://pan.quark.cn/s/6e79c7f19edd"
+      "searchText": "职测】2025上半年花生十三职测A类套题冲刺班 事业单位 职测】2025上半年花生十三职测A类套题冲刺班 链接：https://pan.quark.cn/s/6e79c7f19edd quark https://pan.quark.cn/s/6e79c7f19edd 职测 2025上半年花生十三职测A类套题冲刺班",
+      "sourceTitle": "职测】2025上半年花生十三职测A类套题冲刺班"
     },
     {
       "id": "r119",
-      "title": "综应A】2025上半年飞扬综应A类套题冲刺班",
+      "title": "综应A 2025上半年飞扬综应A类套题冲刺班",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/21851ce2bf80",
       "code": "",
@@ -2073,11 +2155,12 @@ window.PAN_SEARCH_DATA = {
           "section": "事业单位"
         }
       ],
-      "searchText": "综应A】2025上半年飞扬综应A类套题冲刺班 事业单位 综应A】2025上半年飞扬综应A类套题冲刺班 链接：https://pan.quark.cn/s/21851ce2bf80 quark https://pan.quark.cn/s/21851ce2bf80"
+      "searchText": "综应A】2025上半年飞扬综应A类套题冲刺班 事业单位 综应A】2025上半年飞扬综应A类套题冲刺班 链接：https://pan.quark.cn/s/21851ce2bf80 quark https://pan.quark.cn/s/21851ce2bf80 综应A 2025上半年飞扬综应A类套题冲刺班",
+      "sourceTitle": "综应A】2025上半年飞扬综应A类套题冲刺班"
     },
     {
       "id": "r120",
-      "title": "政治理论】2025花生十三政治理论冲刺",
+      "title": "政治理论 2025花生十三政治理论冲刺",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/44a6eb6ab467",
       "code": "",
@@ -2090,11 +2173,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "政治理论】2025花生十三政治理论冲刺 公考类 政治理论】2025花生十三政治理论冲刺 链接：https://pan.quark.cn/s/44a6eb6ab467 quark https://pan.quark.cn/s/44a6eb6ab467"
+      "searchText": "政治理论】2025花生十三政治理论冲刺 公考类 政治理论】2025花生十三政治理论冲刺 链接：https://pan.quark.cn/s/44a6eb6ab467 quark https://pan.quark.cn/s/44a6eb6ab467 政治理论 2025花生十三政治理论冲刺",
+      "sourceTitle": "政治理论】2025花生十三政治理论冲刺"
     },
     {
       "id": "r121",
-      "title": "政治理论】2025年省考四海早间政治理论班",
+      "title": "政治理论 2025年省考四海早间政治理论班",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/2cb2bc7586ae",
       "code": "",
@@ -2107,11 +2191,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "政治理论】2025年省考四海早间政治理论班 公考类 政治理论】2025年省考四海早间政治理论班 链接：https://pan.quark.cn/s/2cb2bc7586ae quark https://pan.quark.cn/s/2cb2bc7586ae"
+      "searchText": "政治理论】2025年省考四海早间政治理论班 公考类 政治理论】2025年省考四海早间政治理论班 链接：https://pan.quark.cn/s/2cb2bc7586ae quark https://pan.quark.cn/s/2cb2bc7586ae 政治理论 2025年省考四海早间政治理论班",
+      "sourceTitle": "政治理论】2025年省考四海早间政治理论班"
     },
     {
       "id": "r122",
-      "title": "言语】2027雨菲言语图文带背800词",
+      "title": "言语 2027雨菲言语图文带背800词",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/263319c9f2ca",
       "code": "",
@@ -2124,11 +2209,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "言语】2027雨菲言语图文带背800词 公考类 言语】2027雨菲言语图文带背800词 链接：https://pan.quark.cn/s/263319c9f2ca quark https://pan.quark.cn/s/263319c9f2ca"
+      "searchText": "言语】2027雨菲言语图文带背800词 公考类 言语】2027雨菲言语图文带背800词 链接：https://pan.quark.cn/s/263319c9f2ca quark https://pan.quark.cn/s/263319c9f2ca 言语 2027雨菲言语图文带背800词",
+      "sourceTitle": "言语】2027雨菲言语图文带背800词"
     },
     {
       "id": "r123",
-      "title": "行测申论】上岸村合集（笔试+面试）",
+      "title": "行测申论 上岸村合集（笔试+面试）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/c1844f8e9ea7",
       "code": "",
@@ -2141,11 +2227,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "行测申论】上岸村合集（笔试+面试） 面试 行测申论】上岸村合集（笔试+面试） 链接：https://pan.quark.cn/s/c1844f8e9ea7 quark https://pan.quark.cn/s/c1844f8e9ea7"
+      "searchText": "行测申论】上岸村合集（笔试+面试） 面试 行测申论】上岸村合集（笔试+面试） 链接：https://pan.quark.cn/s/c1844f8e9ea7 quark https://pan.quark.cn/s/c1844f8e9ea7 行测申论 上岸村合集（笔试+面试）",
+      "sourceTitle": "行测申论】上岸村合集（笔试+面试）"
     },
     {
       "id": "r124",
-      "title": "2027】上岸村合集",
+      "title": "2027 上岸村合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/a289570bd02f",
       "code": "",
@@ -2158,11 +2245,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "2027】上岸村合集 公考类 2027】上岸村合集 链接：https://pan.quark.cn/s/a289570bd02f quark https://pan.quark.cn/s/a289570bd02f"
+      "searchText": "2027】上岸村合集 公考类 2027】上岸村合集 链接：https://pan.quark.cn/s/a289570bd02f quark https://pan.quark.cn/s/a289570bd02f 2027 上岸村合集",
+      "sourceTitle": "2027】上岸村合集"
     },
     {
       "id": "r125",
-      "title": "2025】上岸村合集",
+      "title": "2025 上岸村合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/3627f0f6dc6d",
       "code": "",
@@ -2175,11 +2263,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "2025】上岸村合集 公考类 2025】上岸村合集 链接：https://pan.quark.cn/s/3627f0f6dc6d quark https://pan.quark.cn/s/3627f0f6dc6d"
+      "searchText": "2025】上岸村合集 公考类 2025】上岸村合集 链接：https://pan.quark.cn/s/3627f0f6dc6d quark https://pan.quark.cn/s/3627f0f6dc6d 2025 上岸村合集",
+      "sourceTitle": "2025】上岸村合集"
     },
     {
       "id": "r126",
-      "title": "2026】上岸村合集",
+      "title": "2026 上岸村合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/f2d19cebd5cc",
       "code": "",
@@ -2192,11 +2281,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "2026】上岸村合集 公考类 2026】上岸村合集 链接：https://pan.quark.cn/s/f2d19cebd5cc quark https://pan.quark.cn/s/f2d19cebd5cc"
+      "searchText": "2026】上岸村合集 公考类 2026】上岸村合集 链接：https://pan.quark.cn/s/f2d19cebd5cc quark https://pan.quark.cn/s/f2d19cebd5cc 2026 上岸村合集",
+      "sourceTitle": "2026】上岸村合集"
     },
     {
       "id": "r127",
-      "title": "公安】上岸村合集",
+      "title": "公安 上岸村合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/8f5d5e6ae004",
       "code": "",
@@ -2209,11 +2299,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公安、公专"
         }
       ],
-      "searchText": "公安】上岸村合集 公安、公专 公安】上岸村合集 链接：https://pan.quark.cn/s/8f5d5e6ae004 quark https://pan.quark.cn/s/8f5d5e6ae004"
+      "searchText": "公安】上岸村合集 公安、公专 公安】上岸村合集 链接：https://pan.quark.cn/s/8f5d5e6ae004 quark https://pan.quark.cn/s/8f5d5e6ae004 公安 上岸村合集",
+      "sourceTitle": "公安】上岸村合集"
     },
     {
       "id": "r128",
-      "title": "面试】上岸村合集",
+      "title": "面试 上岸村合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/30eceb1cfa55",
       "code": "",
@@ -2226,7 +2317,8 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "面试】上岸村合集 面试 面试】上岸村合集 链接：https://pan.quark.cn/s/30eceb1cfa55 quark https://pan.quark.cn/s/30eceb1cfa55"
+      "searchText": "面试】上岸村合集 面试 面试】上岸村合集 链接：https://pan.quark.cn/s/30eceb1cfa55 quark https://pan.quark.cn/s/30eceb1cfa55 面试 上岸村合集",
+      "sourceTitle": "面试】上岸村合集"
     },
     {
       "id": "r129",
@@ -2383,7 +2475,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r138",
-      "title": "2026国考&小省考上岸村行测预测卷【3套",
+      "title": "2026国考&小省考上岸村行测预测卷 3套",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/4fa354d9d6ae",
       "code": "",
@@ -2396,7 +2488,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "2026国考&小省考上岸村行测预测卷【3套 公考类 2026国考&小省考上岸村行测预测卷【3套 链接：https://pan.quark.cn/s/4fa354d9d6ae quark https://pan.quark.cn/s/4fa354d9d6ae"
+      "searchText": "2026国考&小省考上岸村行测预测卷【3套 公考类 2026国考&小省考上岸村行测预测卷【3套 链接：https://pan.quark.cn/s/4fa354d9d6ae quark https://pan.quark.cn/s/4fa354d9d6ae 2026国考&小省考上岸村行测预测卷 3套",
+      "sourceTitle": "2026国考&小省考上岸村行测预测卷【3套"
     },
     {
       "id": "r139",
@@ -2502,7 +2595,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r145",
-      "title": "2027】超格合集⭐⭐⭐",
+      "title": "2027 超格合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/0bf34925b10a",
       "code": "",
@@ -2515,11 +2608,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "2027】超格合集⭐⭐⭐ 公考类 2027】超格合集⭐⭐⭐ 链接：https://pan.quark.cn/s/0bf34925b10a quark https://pan.quark.cn/s/0bf34925b10a"
+      "searchText": "2027】超格合集⭐⭐⭐ 公考类 2027】超格合集⭐⭐⭐ 链接：https://pan.quark.cn/s/0bf34925b10a quark https://pan.quark.cn/s/0bf34925b10a 2027 超格合集",
+      "sourceTitle": "2027】超格合集⭐⭐⭐"
     },
     {
       "id": "r146",
-      "title": "2025】超格合集⭐⭐⭐",
+      "title": "2025 超格合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/734228e576e9",
       "code": "",
@@ -2532,11 +2626,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "2025】超格合集⭐⭐⭐ 公考类 2025】超格合集⭐⭐⭐ 链接：https://pan.quark.cn/s/734228e576e9 quark https://pan.quark.cn/s/734228e576e9"
+      "searchText": "2025】超格合集⭐⭐⭐ 公考类 2025】超格合集⭐⭐⭐ 链接：https://pan.quark.cn/s/734228e576e9 quark https://pan.quark.cn/s/734228e576e9 2025 超格合集",
+      "sourceTitle": "2025】超格合集⭐⭐⭐"
     },
     {
       "id": "r147",
-      "title": "2026】超格合集⭐⭐⭐",
+      "title": "2026 超格合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/4b2c18b4af9b",
       "code": "",
@@ -2549,11 +2644,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "2026】超格合集⭐⭐⭐ 公考类 2026】超格合集⭐⭐⭐ 链接：https://pan.quark.cn/s/4b2c18b4af9b quark https://pan.quark.cn/s/4b2c18b4af9b"
+      "searchText": "2026】超格合集⭐⭐⭐ 公考类 2026】超格合集⭐⭐⭐ 链接：https://pan.quark.cn/s/4b2c18b4af9b quark https://pan.quark.cn/s/4b2c18b4af9b 2026 超格合集",
+      "sourceTitle": "2026】超格合集⭐⭐⭐"
     },
     {
       "id": "r148",
-      "title": "面试】超格面试合集",
+      "title": "面试 超格面试合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/aee45786d347",
       "code": "",
@@ -2566,11 +2662,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "面试】超格面试合集 面试 面试】超格面试合集 链接：https://pan.quark.cn/s/aee45786d347 quark https://pan.quark.cn/s/aee45786d347"
+      "searchText": "面试】超格面试合集 面试 面试】超格面试合集 链接：https://pan.quark.cn/s/aee45786d347 quark https://pan.quark.cn/s/aee45786d347 面试 超格面试合集",
+      "sourceTitle": "面试】超格面试合集"
     },
     {
       "id": "r149",
-      "title": "行政执法】2025公务员笔试行政执法专业课（适用山东、广东等行政执法类岗位）",
+      "title": "行政执法 2025公务员笔试行政执法专业课（适用山东、广东等行政执法类岗位）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/8a8ec15ae8e8",
       "code": "",
@@ -2583,11 +2680,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "行政执法】2025公务员笔试行政执法专业课（适用山东、广东等行政执法类岗位） 公考类 行政执法】2025公务员笔试行政执法专业课（适用山东、广东等行政执法类岗位） 链接：https://pan.quark.cn/s/8a8ec15ae8e8 quark https://pan.quark.cn/s/8a8ec15ae8e8"
+      "searchText": "行政执法】2025公务员笔试行政执法专业课（适用山东、广东等行政执法类岗位） 公考类 行政执法】2025公务员笔试行政执法专业课（适用山东、广东等行政执法类岗位） 链接：https://pan.quark.cn/s/8a8ec15ae8e8 quark https://pan.quark.cn/s/8a8ec15ae8e8 行政执法 2025公务员笔试行政执法专业课（适用山东、广东等行政执法类岗位）",
+      "sourceTitle": "行政执法】2025公务员笔试行政执法专业课（适用山东、广东等行政执法类岗位）"
     },
     {
       "id": "r150",
-      "title": "政治理论】2027超哥国省考政治理论刷题课",
+      "title": "政治理论 2027超哥国省考政治理论刷题课",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/5adfa0b9f56a",
       "code": "",
@@ -2600,11 +2698,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "政治理论】2027超哥国省考政治理论刷题课 公考类 夸克网盘批量导入：政治理论】2027超哥国省考政治理论刷题课 quark https://pan.quark.cn/s/5adfa0b9f56a"
+      "searchText": "政治理论】2027超哥国省考政治理论刷题课 公考类 夸克网盘批量导入：政治理论】2027超哥国省考政治理论刷题课 quark https://pan.quark.cn/s/5adfa0b9f56a 政治理论 2027超哥国省考政治理论刷题课",
+      "sourceTitle": "政治理论】2027超哥国省考政治理论刷题课"
     },
     {
       "id": "r151",
-      "title": "政治理论】2027超哥政治理论时政热点小锦囊",
+      "title": "政治理论 2027超哥政治理论时政热点小锦囊",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/f8ebda3b8762",
       "code": "",
@@ -2617,11 +2716,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "政治理论】2027超哥政治理论时政热点小锦囊 公考类 夸克网盘批量导入：政治理论】2027超哥政治理论时政热点小锦囊 quark https://pan.quark.cn/s/f8ebda3b8762"
+      "searchText": "政治理论】2027超哥政治理论时政热点小锦囊 公考类 夸克网盘批量导入：政治理论】2027超哥政治理论时政热点小锦囊 quark https://pan.quark.cn/s/f8ebda3b8762 政治理论 2027超哥政治理论时政热点小锦囊",
+      "sourceTitle": "政治理论】2027超哥政治理论时政热点小锦囊"
     },
     {
       "id": "r152",
-      "title": "行测申论】2027超格行测+申论（五合一）夸夸刷刷题营",
+      "title": "行测申论 2027超格行测+申论（五合一）夸夸刷刷题营",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/c0c7ff964bd8",
       "code": "",
@@ -2634,11 +2734,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "行测申论】2027超格行测+申论（五合一）夸夸刷刷题营 公考类 夸克网盘批量导入：行测申论】2027超格行测+申论（五合一）夸夸刷刷题营 quark https://pan.quark.cn/s/c0c7ff964bd8"
+      "searchText": "行测申论】2027超格行测+申论（五合一）夸夸刷刷题营 公考类 夸克网盘批量导入：行测申论】2027超格行测+申论（五合一）夸夸刷刷题营 quark https://pan.quark.cn/s/c0c7ff964bd8 行测申论 2027超格行测+申论（五合一）夸夸刷刷题营",
+      "sourceTitle": "行测申论】2027超格行测+申论（五合一）夸夸刷刷题营"
     },
     {
       "id": "r153",
-      "title": "行测申论】2027超格行测+申论全家桶课程（实战桶）",
+      "title": "行测申论 2027超格行测+申论全家桶课程（实战桶）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/ff3ee3cfdbff",
       "code": "",
@@ -2651,11 +2752,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "行测申论】2027超格行测+申论全家桶课程（实战桶） 公考类 夸克网盘批量导入：行测申论】2027超格行测+申论全家桶课程（实战桶） quark https://pan.quark.cn/s/ff3ee3cfdbff"
+      "searchText": "行测申论】2027超格行测+申论全家桶课程（实战桶） 公考类 夸克网盘批量导入：行测申论】2027超格行测+申论全家桶课程（实战桶） quark https://pan.quark.cn/s/ff3ee3cfdbff 行测申论 2027超格行测+申论全家桶课程（实战桶）",
+      "sourceTitle": "行测申论】2027超格行测+申论全家桶课程（实战桶）"
     },
     {
       "id": "r154",
-      "title": "综应A】2027超格事业单位综应A理论实战班（小乐）",
+      "title": "综应A 2027超格事业单位综应A理论实战班（小乐）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/d702cac91f3b",
       "code": "",
@@ -2668,11 +2770,12 @@ window.PAN_SEARCH_DATA = {
           "section": "事业单位"
         }
       ],
-      "searchText": "综应A】2027超格事业单位综应A理论实战班（小乐） 事业单位 夸克网盘批量导入：综应A】2027超格事业单位综应A理论实战班（小乐） quark https://pan.quark.cn/s/d702cac91f3b"
+      "searchText": "综应A】2027超格事业单位综应A理论实战班（小乐） 事业单位 夸克网盘批量导入：综应A】2027超格事业单位综应A理论实战班（小乐） quark https://pan.quark.cn/s/d702cac91f3b 综应A 2027超格事业单位综应A理论实战班（小乐）",
+      "sourceTitle": "综应A】2027超格事业单位综应A理论实战班（小乐）"
     },
     {
       "id": "r155",
-      "title": "行测申论】2027超格行测+申论全家桶课程（精讲桶）",
+      "title": "行测申论 2027超格行测+申论全家桶课程（精讲桶）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/dcbc39d00fe7",
       "code": "",
@@ -2685,11 +2788,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "行测申论】2027超格行测+申论全家桶课程（精讲桶） 公考类 夸克网盘批量导入：行测申论】2027超格行测+申论全家桶课程（精讲桶） quark https://pan.quark.cn/s/dcbc39d00fe7"
+      "searchText": "行测申论】2027超格行测+申论全家桶课程（精讲桶） 公考类 夸克网盘批量导入：行测申论】2027超格行测+申论全家桶课程（精讲桶） quark https://pan.quark.cn/s/dcbc39d00fe7 行测申论 2027超格行测+申论全家桶课程（精讲桶）",
+      "sourceTitle": "行测申论】2027超格行测+申论全家桶课程（精讲桶）"
     },
     {
       "id": "r156",
-      "title": "言语】2027超格言语理解逻辑填空400词",
+      "title": "言语 2027超格言语理解逻辑填空400词",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/22ac7fa204f6",
       "code": "",
@@ -2702,11 +2806,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "言语】2027超格言语理解逻辑填空400词 公考类 夸克网盘批量导入：言语】2027超格言语理解逻辑填空400词 quark https://pan.quark.cn/s/22ac7fa204f6"
+      "searchText": "言语】2027超格言语理解逻辑填空400词 公考类 夸克网盘批量导入：言语】2027超格言语理解逻辑填空400词 quark https://pan.quark.cn/s/22ac7fa204f6 言语 2027超格言语理解逻辑填空400词",
+      "sourceTitle": "言语】2027超格言语理解逻辑填空400词"
     },
     {
       "id": "r157",
-      "title": "时政】2027超哥事业编三支考前时政最后50题",
+      "title": "时政 2027超哥事业编三支考前时政最后50题",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/e070aa8beb50",
       "code": "",
@@ -2719,11 +2824,12 @@ window.PAN_SEARCH_DATA = {
           "section": "事业单位"
         }
       ],
-      "searchText": "时政】2027超哥事业编三支考前时政最后50题 事业单位 夸克网盘批量导入：时政】2027超哥事业编三支考前时政最后50题 quark https://pan.quark.cn/s/e070aa8beb50"
+      "searchText": "时政】2027超哥事业编三支考前时政最后50题 事业单位 夸克网盘批量导入：时政】2027超哥事业编三支考前时政最后50题 quark https://pan.quark.cn/s/e070aa8beb50 时政 2027超哥事业编三支考前时政最后50题",
+      "sourceTitle": "时政】2027超哥事业编三支考前时政最后50题"
     },
     {
       "id": "r158",
-      "title": "数资】2027牟立志数资夜生活",
+      "title": "数资 2027牟立志数资夜生活",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/94c54206aebe",
       "code": "",
@@ -2736,11 +2842,12 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "数资】2027牟立志数资夜生活 其他类别考试 夸克网盘批量导入：数资】2027牟立志数资夜生活 quark https://pan.quark.cn/s/94c54206aebe"
+      "searchText": "数资】2027牟立志数资夜生活 其他类别考试 夸克网盘批量导入：数资】2027牟立志数资夜生活 quark https://pan.quark.cn/s/94c54206aebe 数资 2027牟立志数资夜生活",
+      "sourceTitle": "数资】2027牟立志数资夜生活"
     },
     {
       "id": "r159",
-      "title": "图推】2027刘义恒图推以练代背",
+      "title": "图推 2027刘义恒图推以练代背",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/6580acc5e198",
       "code": "",
@@ -2753,11 +2860,12 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "图推】2027刘义恒图推以练代背 其他类别考试 夸克网盘批量导入：图推】2027刘义恒图推以练代背 quark https://pan.quark.cn/s/6580acc5e198"
+      "searchText": "图推】2027刘义恒图推以练代背 其他类别考试 夸克网盘批量导入：图推】2027刘义恒图推以练代背 quark https://pan.quark.cn/s/6580acc5e198 图推 2027刘义恒图推以练代背",
+      "sourceTitle": "图推】2027刘义恒图推以练代背"
     },
     {
       "id": "r160",
-      "title": "综应A】2027超格事业单位综应A理论实战班（王一一）",
+      "title": "综应A 2027超格事业单位综应A理论实战班（王一一）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/c023a26d4e15",
       "code": "",
@@ -2770,11 +2878,12 @@ window.PAN_SEARCH_DATA = {
           "section": "事业单位"
         }
       ],
-      "searchText": "综应A】2027超格事业单位综应A理论实战班（王一一） 事业单位 夸克网盘批量导入：综应A】2027超格事业单位综应A理论实战班（王一一） quark https://pan.quark.cn/s/c023a26d4e15"
+      "searchText": "综应A】2027超格事业单位综应A理论实战班（王一一） 事业单位 夸克网盘批量导入：综应A】2027超格事业单位综应A理论实战班（王一一） quark https://pan.quark.cn/s/c023a26d4e15 综应A 2027超格事业单位综应A理论实战班（王一一）",
+      "sourceTitle": "综应A】2027超格事业单位综应A理论实战班（王一一）"
     },
     {
       "id": "r161",
-      "title": "常识】2025超格常识判断全家桶（含政治理论）",
+      "title": "常识 2025超格常识判断全家桶（含政治理论）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/7ee4502afa4c",
       "code": "",
@@ -2787,11 +2896,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "常识】2025超格常识判断全家桶（含政治理论） 公考类 常识】2025超格常识判断全家桶（含政治理论） 链接：https://pan.quark.cn/s/7ee4502afa4c quark https://pan.quark.cn/s/7ee4502afa4c"
+      "searchText": "常识】2025超格常识判断全家桶（含政治理论） 公考类 常识】2025超格常识判断全家桶（含政治理论） 链接：https://pan.quark.cn/s/7ee4502afa4c quark https://pan.quark.cn/s/7ee4502afa4c 常识 2025超格常识判断全家桶（含政治理论）",
+      "sourceTitle": "常识】2025超格常识判断全家桶（含政治理论）"
     },
     {
       "id": "r162",
-      "title": "判断】2025超格判断推理全家桶狂刷1000题",
+      "title": "判断 2025超格判断推理全家桶狂刷1000题",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/0cdaf457bdca",
       "code": "",
@@ -2804,11 +2914,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "判断】2025超格判断推理全家桶狂刷1000题 公考类 判断】2025超格判断推理全家桶狂刷1000题 链接：https://pan.quark.cn/s/0cdaf457bdca quark https://pan.quark.cn/s/0cdaf457bdca"
+      "searchText": "判断】2025超格判断推理全家桶狂刷1000题 公考类 判断】2025超格判断推理全家桶狂刷1000题 链接：https://pan.quark.cn/s/0cdaf457bdca quark https://pan.quark.cn/s/0cdaf457bdca 判断 2025超格判断推理全家桶狂刷1000题",
+      "sourceTitle": "判断】2025超格判断推理全家桶狂刷1000题"
     },
     {
       "id": "r163",
-      "title": "申论】2025超格申论全家桶",
+      "title": "申论 2025超格申论全家桶",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/661002f7b12d",
       "code": "",
@@ -2821,11 +2932,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "申论】2025超格申论全家桶 公考类 申论】2025超格申论全家桶 链接：https://pan.quark.cn/s/661002f7b12d quark https://pan.quark.cn/s/661002f7b12d"
+      "searchText": "申论】2025超格申论全家桶 公考类 申论】2025超格申论全家桶 链接：https://pan.quark.cn/s/661002f7b12d quark https://pan.quark.cn/s/661002f7b12d 申论 2025超格申论全家桶",
+      "sourceTitle": "申论】2025超格申论全家桶"
     },
     {
       "id": "r164",
-      "title": "套卷】2025国考超格8套卷（含视频讲解）",
+      "title": "套卷 2025国考超格8套卷（含视频讲解）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/22a5e2bf123a",
       "code": "",
@@ -2838,11 +2950,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "套卷】2025国考超格8套卷（含视频讲解） 公考类 套卷】2025国考超格8套卷（含视频讲解） 链接：https://pan.quark.cn/s/22a5e2bf123a quark https://pan.quark.cn/s/22a5e2bf123a"
+      "searchText": "套卷】2025国考超格8套卷（含视频讲解） 公考类 套卷】2025国考超格8套卷（含视频讲解） 链接：https://pan.quark.cn/s/22a5e2bf123a quark https://pan.quark.cn/s/22a5e2bf123a 套卷 2025国考超格8套卷（含视频讲解）",
+      "sourceTitle": "套卷】2025国考超格8套卷（含视频讲解）"
     },
     {
       "id": "r165",
-      "title": "行测申论】2025省考超格超大杯刷题课（五合一）",
+      "title": "行测申论 2025省考超格超大杯刷题课（五合一）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/3fee4b5cb859",
       "code": "",
@@ -2855,11 +2968,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "行测申论】2025省考超格超大杯刷题课（五合一） 公考类 行测申论】2025省考超格超大杯刷题课（五合一） 链接：https://pan.quark.cn/s/3fee4b5cb859 quark https://pan.quark.cn/s/3fee4b5cb859"
+      "searchText": "行测申论】2025省考超格超大杯刷题课（五合一） 公考类 行测申论】2025省考超格超大杯刷题课（五合一） 链接：https://pan.quark.cn/s/3fee4b5cb859 quark https://pan.quark.cn/s/3fee4b5cb859 行测申论 2025省考超格超大杯刷题课（五合一）",
+      "sourceTitle": "行测申论】2025省考超格超大杯刷题课（五合一）"
     },
     {
       "id": "r166",
-      "title": "言语】2025超格言语理解全家桶",
+      "title": "言语 2025超格言语理解全家桶",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/17cef601d8e4",
       "code": "",
@@ -2872,11 +2986,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "言语】2025超格言语理解全家桶 公考类 言语】2025超格言语理解全家桶 链接：https://pan.quark.cn/s/17cef601d8e4 quark https://pan.quark.cn/s/17cef601d8e4"
+      "searchText": "言语】2025超格言语理解全家桶 公考类 言语】2025超格言语理解全家桶 链接：https://pan.quark.cn/s/17cef601d8e4 quark https://pan.quark.cn/s/17cef601d8e4 言语 2025超格言语理解全家桶",
+      "sourceTitle": "言语】2025超格言语理解全家桶"
     },
     {
       "id": "r167",
-      "title": "助力包】2025超格考前助力包（行测+申论）",
+      "title": "助力包 2025超格考前助力包（行测+申论）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/858ec85d40a7",
       "code": "",
@@ -2889,11 +3004,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "助力包】2025超格考前助力包（行测+申论） 公考类 助力包】2025超格考前助力包（行测+申论） 链接：https://pan.quark.cn/s/858ec85d40a7 quark https://pan.quark.cn/s/858ec85d40a7"
+      "searchText": "助力包】2025超格考前助力包（行测+申论） 公考类 助力包】2025超格考前助力包（行测+申论） 链接：https://pan.quark.cn/s/858ec85d40a7 quark https://pan.quark.cn/s/858ec85d40a7 助力包 2025超格考前助力包（行测+申论）",
+      "sourceTitle": "助力包】2025超格考前助力包（行测+申论）"
     },
     {
       "id": "r168",
-      "title": "政治理论+数资】超格早自习+志哥数资晨练讲义",
+      "title": "政治理论+数资 超格早自习+志哥数资晨练讲义",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/ba5000d80dc1",
       "code": "",
@@ -2906,11 +3022,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "政治理论+数资】超格早自习+志哥数资晨练讲义 公考类 政治理论+数资】超格早自习+志哥数资晨练讲义 链接：https://pan.quark.cn/s/ba5000d80dc1 quark https://pan.quark.cn/s/ba5000d80dc1"
+      "searchText": "政治理论+数资】超格早自习+志哥数资晨练讲义 公考类 政治理论+数资】超格早自习+志哥数资晨练讲义 链接：https://pan.quark.cn/s/ba5000d80dc1 quark https://pan.quark.cn/s/ba5000d80dc1 政治理论+数资 超格早自习+志哥数资晨练讲义",
+      "sourceTitle": "政治理论+数资】超格早自习+志哥数资晨练讲义"
     },
     {
       "id": "r169",
-      "title": "政治理论】2025超哥政治理论200题+100题【CG",
+      "title": "政治理论 2025超哥政治理论200题+100题 CG",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/3f20ec553b12",
       "code": "",
@@ -2923,11 +3040,12 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "政治理论】2025超哥政治理论200题+100题【CG 其他类别考试 政治理论】2025超哥政治理论200题+100题【CG 链接：https://pan.quark.cn/s/3f20ec553b12 quark https://pan.quark.cn/s/3f20ec553b12"
+      "searchText": "政治理论】2025超哥政治理论200题+100题【CG 其他类别考试 政治理论】2025超哥政治理论200题+100题【CG 链接：https://pan.quark.cn/s/3f20ec553b12 quark https://pan.quark.cn/s/3f20ec553b12 政治理论 2025超哥政治理论200题+100题 CG",
+      "sourceTitle": "政治理论】2025超哥政治理论200题+100题【CG"
     },
     {
       "id": "r170",
-      "title": "常识】2026超格伯洁常识判断冲刺课",
+      "title": "常识 2026超格伯洁常识判断冲刺课",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/27fff31fde6a",
       "code": "",
@@ -2940,11 +3058,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "常识】2026超格伯洁常识判断冲刺课 公考类 常识】2026超格伯洁常识判断冲刺课 链接：https://pan.quark.cn/s/27fff31fde6a quark https://pan.quark.cn/s/27fff31fde6a"
+      "searchText": "常识】2026超格伯洁常识判断冲刺课 公考类 常识】2026超格伯洁常识判断冲刺课 链接：https://pan.quark.cn/s/27fff31fde6a quark https://pan.quark.cn/s/27fff31fde6a 常识 2026超格伯洁常识判断冲刺课",
+      "sourceTitle": "常识】2026超格伯洁常识判断冲刺课"
     },
     {
       "id": "r171",
-      "title": "常识】2026超格伯洁常识判断冲刺早自习（3月省考版）",
+      "title": "常识 2026超格伯洁常识判断冲刺早自习（3月省考版）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/92c655f9c6de",
       "code": "",
@@ -2957,11 +3076,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "常识】2026超格伯洁常识判断冲刺早自习（3月省考版） 公考类 常识】2026超格伯洁常识判断冲刺早自习（3月省考版） 链接：https://pan.quark.cn/s/92c655f9c6de quark https://pan.quark.cn/s/92c655f9c6de"
+      "searchText": "常识】2026超格伯洁常识判断冲刺早自习（3月省考版） 公考类 常识】2026超格伯洁常识判断冲刺早自习（3月省考版） 链接：https://pan.quark.cn/s/92c655f9c6de quark https://pan.quark.cn/s/92c655f9c6de 常识 2026超格伯洁常识判断冲刺早自习（3月省考版）",
+      "sourceTitle": "常识】2026超格伯洁常识判断冲刺早自习（3月省考版）"
     },
     {
       "id": "r172",
-      "title": "常识】2026CG常识判断考题研学课程",
+      "title": "常识 2026CG常识判断考题研学课程",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/8cb9ac9c19b2",
       "code": "",
@@ -2974,11 +3094,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "常识】2026CG常识判断考题研学课程 公考类 常识】2026CG常识判断考题研学课程 链接：https://pan.quark.cn/s/8cb9ac9c19b2 quark https://pan.quark.cn/s/8cb9ac9c19b2"
+      "searchText": "常识】2026CG常识判断考题研学课程 公考类 常识】2026CG常识判断考题研学课程 链接：https://pan.quark.cn/s/8cb9ac9c19b2 quark https://pan.quark.cn/s/8cb9ac9c19b2 常识 2026CG常识判断考题研学课程",
+      "sourceTitle": "常识】2026CG常识判断考题研学课程"
     },
     {
       "id": "r173",
-      "title": "常识】2026年伯洁事业单位考前常识",
+      "title": "常识 2026年伯洁事业单位考前常识",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/61853c4f9ebe",
       "code": "",
@@ -2991,11 +3112,12 @@ window.PAN_SEARCH_DATA = {
           "section": "事业单位"
         }
       ],
-      "searchText": "常识】2026年伯洁事业单位考前常识 事业单位 常识】2026年伯洁事业单位考前常识 链接：https://pan.quark.cn/s/61853c4f9ebe quark https://pan.quark.cn/s/61853c4f9ebe"
+      "searchText": "常识】2026年伯洁事业单位考前常识 事业单位 常识】2026年伯洁事业单位考前常识 链接：https://pan.quark.cn/s/61853c4f9ebe quark https://pan.quark.cn/s/61853c4f9ebe 常识 2026年伯洁事业单位考前常识",
+      "sourceTitle": "常识】2026年伯洁事业单位考前常识"
     },
     {
       "id": "r174",
-      "title": "常识】2026年超格伯洁常识判断",
+      "title": "常识 2026年超格伯洁常识判断",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/78d53fb2c27c",
       "code": "",
@@ -3008,11 +3130,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "常识】2026年超格伯洁常识判断 公考类 常识】2026年超格伯洁常识判断 链接：https://pan.quark.cn/s/78d53fb2c27c quark https://pan.quark.cn/s/78d53fb2c27c"
+      "searchText": "常识】2026年超格伯洁常识判断 公考类 常识】2026年超格伯洁常识判断 链接：https://pan.quark.cn/s/78d53fb2c27c quark https://pan.quark.cn/s/78d53fb2c27c 常识 2026年超格伯洁常识判断",
+      "sourceTitle": "常识】2026年超格伯洁常识判断"
     },
     {
       "id": "r175",
-      "title": "公考-超大杯】2026超格行测+申论（五合一）超大杯刷题营",
+      "title": "公考-超大杯 2026超格行测+申论（五合一）超大杯刷题营",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/38933571720d",
       "code": "",
@@ -3025,11 +3148,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "公考-超大杯】2026超格行测+申论（五合一）超大杯刷题营 公考类 公考-超大杯】2026超格行测+申论（五合一）超大杯刷题营 链接：https://pan.quark.cn/s/38933571720d quark https://pan.quark.cn/s/38933571720d"
+      "searchText": "公考-超大杯】2026超格行测+申论（五合一）超大杯刷题营 公考类 公考-超大杯】2026超格行测+申论（五合一）超大杯刷题营 链接：https://pan.quark.cn/s/38933571720d quark https://pan.quark.cn/s/38933571720d 公考-超大杯 2026超格行测+申论（五合一）超大杯刷题营",
+      "sourceTitle": "公考-超大杯】2026超格行测+申论（五合一）超大杯刷题营"
     },
     {
       "id": "r176",
-      "title": "公考-超大杯】2026省考超格行测申论（六合一）超大杯刷题营",
+      "title": "公考-超大杯 2026省考超格行测申论（六合一）超大杯刷题营",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/e1ab16df4d4f",
       "code": "",
@@ -3042,11 +3166,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "公考-超大杯】2026省考超格行测申论（六合一）超大杯刷题营 公考类 公考-超大杯】2026省考超格行测申论（六合一）超大杯刷题营 链接：https://pan.quark.cn/s/e1ab16df4d4f quark https://pan.quark.cn/s/e1ab16df4d4f"
+      "searchText": "公考-超大杯】2026省考超格行测申论（六合一）超大杯刷题营 公考类 公考-超大杯】2026省考超格行测申论（六合一）超大杯刷题营 链接：https://pan.quark.cn/s/e1ab16df4d4f quark https://pan.quark.cn/s/e1ab16df4d4f 公考-超大杯 2026省考超格行测申论（六合一）超大杯刷题营",
+      "sourceTitle": "公考-超大杯】2026省考超格行测申论（六合一）超大杯刷题营"
     },
     {
       "id": "r177",
-      "title": "公考-夸夸刷】2026超格行测+申论（五合一）夸夸刷刷题营",
+      "title": "公考-夸夸刷 2026超格行测+申论（五合一）夸夸刷刷题营",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/59a8a90c3223",
       "code": "",
@@ -3059,11 +3184,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "公考-夸夸刷】2026超格行测+申论（五合一）夸夸刷刷题营 公考类 公考-夸夸刷】2026超格行测+申论（五合一）夸夸刷刷题营 链接：https://pan.quark.cn/s/59a8a90c3223 quark https://pan.quark.cn/s/59a8a90c3223"
+      "searchText": "公考-夸夸刷】2026超格行测+申论（五合一）夸夸刷刷题营 公考类 公考-夸夸刷】2026超格行测+申论（五合一）夸夸刷刷题营 链接：https://pan.quark.cn/s/59a8a90c3223 quark https://pan.quark.cn/s/59a8a90c3223 公考-夸夸刷 2026超格行测+申论（五合一）夸夸刷刷题营",
+      "sourceTitle": "公考-夸夸刷】2026超格行测+申论（五合一）夸夸刷刷题营"
     },
     {
       "id": "r178",
-      "title": "公考-理论班】2026超格行测申论（六合一）理论实战班",
+      "title": "公考-理论班 2026超格行测申论（六合一）理论实战班",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/0f4a96fbd835",
       "code": "",
@@ -3076,11 +3202,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "公考-理论班】2026超格行测申论（六合一）理论实战班 公考类 公考-理论班】2026超格行测申论（六合一）理论实战班 链接：https://pan.quark.cn/s/0f4a96fbd835 quark https://pan.quark.cn/s/0f4a96fbd835"
+      "searchText": "公考-理论班】2026超格行测申论（六合一）理论实战班 公考类 公考-理论班】2026超格行测申论（六合一）理论实战班 链接：https://pan.quark.cn/s/0f4a96fbd835 quark https://pan.quark.cn/s/0f4a96fbd835 公考-理论班 2026超格行测申论（六合一）理论实战班",
+      "sourceTitle": "公考-理论班】2026超格行测申论（六合一）理论实战班"
     },
     {
       "id": "r179",
-      "title": "判断】2026程意国考一拖五训练专题",
+      "title": "判断 2026程意国考一拖五训练专题",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/7eb073397068",
       "code": "",
@@ -3093,11 +3220,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "判断】2026程意国考一拖五训练专题 公考类 判断】2026程意国考一拖五训练专题 链接：https://pan.quark.cn/s/7eb073397068 quark https://pan.quark.cn/s/7eb073397068"
+      "searchText": "判断】2026程意国考一拖五训练专题 公考类 判断】2026程意国考一拖五训练专题 链接：https://pan.quark.cn/s/7eb073397068 quark https://pan.quark.cn/s/7eb073397068 判断 2026程意国考一拖五训练专题",
+      "sourceTitle": "判断】2026程意国考一拖五训练专题"
     },
     {
       "id": "r180",
-      "title": "省情时政】2026超哥3月14省考各省省情时政",
+      "title": "省情时政 2026超哥3月14省考各省省情时政",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/7d5902755e35",
       "code": "",
@@ -3110,11 +3238,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "省情时政】2026超哥3月14省考各省省情时政 公考类 省情时政】2026超哥3月14省考各省省情时政 链接：https://pan.quark.cn/s/7d5902755e35 quark https://pan.quark.cn/s/7d5902755e35"
+      "searchText": "省情时政】2026超哥3月14省考各省省情时政 公考类 省情时政】2026超哥3月14省考各省省情时政 链接：https://pan.quark.cn/s/7d5902755e35 quark https://pan.quark.cn/s/7d5902755e35 省情时政 2026超哥3月14省考各省省情时政",
+      "sourceTitle": "省情时政】2026超哥3月14省考各省省情时政"
     },
     {
       "id": "r181",
-      "title": "省情时政】2026超哥12月7省考各省省情时政",
+      "title": "省情时政 2026超哥12月7省考各省省情时政",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/cbc6744a88da",
       "code": "",
@@ -3127,11 +3256,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "省情时政】2026超哥12月7省考各省省情时政 公考类 省情时政】2026超哥12月7省考各省省情时政 链接：https://pan.quark.cn/s/cbc6744a88da quark https://pan.quark.cn/s/cbc6744a88da"
+      "searchText": "省情时政】2026超哥12月7省考各省省情时政 公考类 省情时政】2026超哥12月7省考各省省情时政 链接：https://pan.quark.cn/s/cbc6744a88da quark https://pan.quark.cn/s/cbc6744a88da 省情时政 2026超哥12月7省考各省省情时政",
+      "sourceTitle": "省情时政】2026超哥12月7省考各省省情时政"
     },
     {
       "id": "r182",
-      "title": "速算】2026牟立志 老牟深算之速算大练兵",
+      "title": "速算 2026牟立志 老牟深算之速算大练兵",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/26ec4519ae08",
       "code": "",
@@ -3144,11 +3274,12 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "速算】2026牟立志 老牟深算之速算大练兵 其他类别考试 速算】2026牟立志 老牟深算之速算大练兵 链接：https://pan.quark.cn/s/26ec4519ae08 夸克 网盘 网盘链接.txt"
+      "searchText": "速算】2026牟立志 老牟深算之速算大练兵 其他类别考试 速算】2026牟立志 老牟深算之速算大练兵 链接：https://pan.quark.cn/s/26ec4519ae08 夸克 网盘 网盘链接.txt 速算 2026牟立志 老牟深算之速算大练兵",
+      "sourceTitle": "速算】2026牟立志 老牟深算之速算大练兵"
     },
     {
       "id": "r183",
-      "title": "数推】2026年高照数字推理460题",
+      "title": "数推 2026年高照数字推理460题",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/881aa72b451a",
       "code": "",
@@ -3161,11 +3292,12 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "数推】2026年高照数字推理460题 其他类别考试 数推】2026年高照数字推理460题 链接：https://pan.quark.cn/s/881aa72b451a quark https://pan.quark.cn/s/881aa72b451a"
+      "searchText": "数推】2026年高照数字推理460题 其他类别考试 数推】2026年高照数字推理460题 链接：https://pan.quark.cn/s/881aa72b451a quark https://pan.quark.cn/s/881aa72b451a 数推 2026年高照数字推理460题",
+      "sourceTitle": "数推】2026年高照数字推理460题"
     },
     {
       "id": "r184",
-      "title": "事业单位-超大杯】2026超格职测+综应（五合一）超大杯",
+      "title": "事业单位-超大杯 2026超格职测+综应（五合一）超大杯",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/50cd553c08c6",
       "code": "",
@@ -3178,11 +3310,12 @@ window.PAN_SEARCH_DATA = {
           "section": "事业单位"
         }
       ],
-      "searchText": "事业单位-超大杯】2026超格职测+综应（五合一）超大杯 事业单位 事业单位-超大杯】2026超格职测+综应（五合一）超大杯 链接：https://pan.quark.cn/s/50cd553c08c6 quark https://pan.quark.cn/s/50cd553c08c6"
+      "searchText": "事业单位-超大杯】2026超格职测+综应（五合一）超大杯 事业单位 事业单位-超大杯】2026超格职测+综应（五合一）超大杯 链接：https://pan.quark.cn/s/50cd553c08c6 quark https://pan.quark.cn/s/50cd553c08c6 事业单位-超大杯 2026超格职测+综应（五合一）超大杯",
+      "sourceTitle": "事业单位-超大杯】2026超格职测+综应（五合一）超大杯"
     },
     {
       "id": "r185",
-      "title": "事业单位-夸夸刷】2026超格职测+综应（五合一）夸夸刷刷题营",
+      "title": "事业单位-夸夸刷 2026超格职测+综应（五合一）夸夸刷刷题营",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/068e50b26e10",
       "code": "",
@@ -3195,11 +3328,12 @@ window.PAN_SEARCH_DATA = {
           "section": "事业单位"
         }
       ],
-      "searchText": "事业单位-夸夸刷】2026超格职测+综应（五合一）夸夸刷刷题营 事业单位 事业单位-夸夸刷】2026超格职测+综应（五合一）夸夸刷刷题营 链接：https://pan.quark.cn/s/068e50b26e10 quark https://pan.quark.cn/s/068e50b26e10"
+      "searchText": "事业单位-夸夸刷】2026超格职测+综应（五合一）夸夸刷刷题营 事业单位 事业单位-夸夸刷】2026超格职测+综应（五合一）夸夸刷刷题营 链接：https://pan.quark.cn/s/068e50b26e10 quark https://pan.quark.cn/s/068e50b26e10 事业单位-夸夸刷 2026超格职测+综应（五合一）夸夸刷刷题营",
+      "sourceTitle": "事业单位-夸夸刷】2026超格职测+综应（五合一）夸夸刷刷题营"
     },
     {
       "id": "r186",
-      "title": "事业单位-理论班】2026超格职测+综应（六合一）理论实战班",
+      "title": "事业单位-理论班 2026超格职测+综应（六合一）理论实战班",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/7dc4c0364cd2",
       "code": "",
@@ -3212,11 +3346,12 @@ window.PAN_SEARCH_DATA = {
           "section": "事业单位"
         }
       ],
-      "searchText": "事业单位-理论班】2026超格职测+综应（六合一）理论实战班 事业单位 事业单位-理论班】2026超格职测+综应（六合一）理论实战班 链接：https://pan.quark.cn/s/7dc4c0364cd2 quark https://pan.quark.cn/s/7dc4c0364cd2"
+      "searchText": "事业单位-理论班】2026超格职测+综应（六合一）理论实战班 事业单位 事业单位-理论班】2026超格职测+综应（六合一）理论实战班 链接：https://pan.quark.cn/s/7dc4c0364cd2 quark https://pan.quark.cn/s/7dc4c0364cd2 事业单位-理论班 2026超格职测+综应（六合一）理论实战班",
+      "sourceTitle": "事业单位-理论班】2026超格职测+综应（六合一）理论实战班"
     },
     {
       "id": "r187",
-      "title": "时政】2026超哥事业编三支一扶时政刷题",
+      "title": "时政 2026超哥事业编三支一扶时政刷题",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/1682b446c99e",
       "code": "",
@@ -3229,11 +3364,12 @@ window.PAN_SEARCH_DATA = {
           "section": "三支一扶"
         }
       ],
-      "searchText": "时政】2026超哥事业编三支一扶时政刷题 三支一扶 时政】2026超哥事业编三支一扶时政刷题 链接：https://pan.quark.cn/s/1682b446c99e quark https://pan.quark.cn/s/1682b446c99e"
+      "searchText": "时政】2026超哥事业编三支一扶时政刷题 三支一扶 时政】2026超哥事业编三支一扶时政刷题 链接：https://pan.quark.cn/s/1682b446c99e quark https://pan.quark.cn/s/1682b446c99e 时政 2026超哥事业编三支一扶时政刷题",
+      "sourceTitle": "时政】2026超哥事业编三支一扶时政刷题"
     },
     {
       "id": "r188",
-      "title": "套题班】2026年超格套卷实战班（10套卷）+冲刺点睛课程",
+      "title": "套题班 2026年超格套卷实战班（10套卷）+冲刺点睛课程",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/87c6e0caadbb",
       "code": "",
@@ -3246,11 +3382,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "套题班】2026年超格套卷实战班（10套卷）+冲刺点睛课程 公考类 套题班】2026年超格套卷实战班（10套卷）+冲刺点睛课程 链接：https://pan.quark.cn/s/87c6e0caadbb quark https://pan.quark.cn/s/87c6e0caadbb"
+      "searchText": "套题班】2026年超格套卷实战班（10套卷）+冲刺点睛课程 公考类 套题班】2026年超格套卷实战班（10套卷）+冲刺点睛课程 链接：https://pan.quark.cn/s/87c6e0caadbb quark https://pan.quark.cn/s/87c6e0caadbb 套题班 2026年超格套卷实战班（10套卷）+冲刺点睛课程",
+      "sourceTitle": "套题班】2026年超格套卷实战班（10套卷）+冲刺点睛课程"
     },
     {
       "id": "r189",
-      "title": "套题班】2026年省考套卷实战班（10套卷）+冲刺点睛课程",
+      "title": "套题班 2026年省考套卷实战班（10套卷）+冲刺点睛课程",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/2121cb89b9a1",
       "code": "",
@@ -3263,11 +3400,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "套题班】2026年省考套卷实战班（10套卷）+冲刺点睛课程 公考类 套题班】2026年省考套卷实战班（10套卷）+冲刺点睛课程 链接：https://pan.quark.cn/s/2121cb89b9a1 quark https://pan.quark.cn/s/2121cb89b9a1"
+      "searchText": "套题班】2026年省考套卷实战班（10套卷）+冲刺点睛课程 公考类 套题班】2026年省考套卷实战班（10套卷）+冲刺点睛课程 链接：https://pan.quark.cn/s/2121cb89b9a1 quark https://pan.quark.cn/s/2121cb89b9a1 套题班 2026年省考套卷实战班（10套卷）+冲刺点睛课程",
+      "sourceTitle": "套题班】2026年省考套卷实战班（10套卷）+冲刺点睛课程"
     },
     {
       "id": "r190",
-      "title": "图推刷题】2026刘义恒图推大拖把题本+答案",
+      "title": "图推刷题 2026刘义恒图推大拖把题本+答案",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/0e7caadc21a0",
       "code": "",
@@ -3280,11 +3418,12 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "图推刷题】2026刘义恒图推大拖把题本+答案 其他类别考试 图推刷题】2026刘义恒图推大拖把题本+答案 链接：https://pan.quark.cn/s/0e7caadc21a0 quark https://pan.quark.cn/s/0e7caadc21a0"
+      "searchText": "图推刷题】2026刘义恒图推大拖把题本+答案 其他类别考试 图推刷题】2026刘义恒图推大拖把题本+答案 链接：https://pan.quark.cn/s/0e7caadc21a0 quark https://pan.quark.cn/s/0e7caadc21a0 图推刷题 2026刘义恒图推大拖把题本+答案",
+      "sourceTitle": "图推刷题】2026刘义恒图推大拖把题本+答案"
     },
     {
       "id": "r191",
-      "title": "图推】2026刘义恒图形推理700题",
+      "title": "图推 2026刘义恒图形推理700题",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/cb6d24929aa4",
       "code": "",
@@ -3297,11 +3436,12 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "图推】2026刘义恒图形推理700题 其他类别考试 图推】2026刘义恒图形推理700题 链接：https://pan.quark.cn/s/cb6d24929aa4 quark https://pan.quark.cn/s/cb6d24929aa4"
+      "searchText": "图推】2026刘义恒图形推理700题 其他类别考试 图推】2026刘义恒图形推理700题 链接：https://pan.quark.cn/s/cb6d24929aa4 quark https://pan.quark.cn/s/cb6d24929aa4 图推 2026刘义恒图形推理700题",
+      "sourceTitle": "图推】2026刘义恒图形推理700题"
     },
     {
       "id": "r192",
-      "title": "图推】2026事业单位刘义恒图推考前冲刺点睛",
+      "title": "图推 2026事业单位刘义恒图推考前冲刺点睛",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/d6c062772048",
       "code": "",
@@ -3314,11 +3454,12 @@ window.PAN_SEARCH_DATA = {
           "section": "事业单位"
         }
       ],
-      "searchText": "图推】2026事业单位刘义恒图推考前冲刺点睛 事业单位 图推】2026事业单位刘义恒图推考前冲刺点睛 链接：https://pan.quark.cn/s/d6c062772048 quark https://pan.quark.cn/s/d6c062772048"
+      "searchText": "图推】2026事业单位刘义恒图推考前冲刺点睛 事业单位 图推】2026事业单位刘义恒图推考前冲刺点睛 链接：https://pan.quark.cn/s/d6c062772048 quark https://pan.quark.cn/s/d6c062772048 图推 2026事业单位刘义恒图推考前冲刺点睛",
+      "sourceTitle": "图推】2026事业单位刘义恒图推考前冲刺点睛"
     },
     {
       "id": "r193",
-      "title": "图推】刘义恒25年7月小红书每天十题（完结）",
+      "title": "图推 刘义恒25年7月小红书每天十题（完结）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/ec923123b545",
       "code": "",
@@ -3331,11 +3472,12 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "图推】刘义恒25年7月小红书每天十题（完结） 其他类别考试 图推】刘义恒25年7月小红书每天十题（完结） 链接：https://pan.quark.cn/s/ec923123b545 quark https://pan.quark.cn/s/ec923123b545"
+      "searchText": "图推】刘义恒25年7月小红书每天十题（完结） 其他类别考试 图推】刘义恒25年7月小红书每天十题（完结） 链接：https://pan.quark.cn/s/ec923123b545 quark https://pan.quark.cn/s/ec923123b545 图推 刘义恒25年7月小红书每天十题（完结）",
+      "sourceTitle": "图推】刘义恒25年7月小红书每天十题（完结）"
     },
     {
       "id": "r194",
-      "title": "政治理论】2026CG公考政治理论研学课",
+      "title": "政治理论 2026CG公考政治理论研学课",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/f96694103974",
       "code": "",
@@ -3348,11 +3490,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "政治理论】2026CG公考政治理论研学课 公考类 政治理论】2026CG公考政治理论研学课 链接：https://pan.quark.cn/s/f96694103974 quark https://pan.quark.cn/s/f96694103974"
+      "searchText": "政治理论】2026CG公考政治理论研学课 公考类 政治理论】2026CG公考政治理论研学课 链接：https://pan.quark.cn/s/f96694103974 quark https://pan.quark.cn/s/f96694103974 政治理论 2026CG公考政治理论研学课",
+      "sourceTitle": "政治理论】2026CG公考政治理论研学课"
     },
     {
       "id": "r195",
-      "title": "政治理论】2026超哥国省考政治理论冲刺大盘点及最后五套卷",
+      "title": "政治理论 2026超哥国省考政治理论冲刺大盘点及最后五套卷",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/6c07ea989cad",
       "code": "",
@@ -3365,11 +3508,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "政治理论】2026超哥国省考政治理论冲刺大盘点及最后五套卷 公考类 政治理论】2026超哥国省考政治理论冲刺大盘点及最后五套卷 链接：https://pan.quark.cn/s/6c07ea989cad quark https://pan.quark.cn/s/6c07ea989cad"
+      "searchText": "政治理论】2026超哥国省考政治理论冲刺大盘点及最后五套卷 公考类 政治理论】2026超哥国省考政治理论冲刺大盘点及最后五套卷 链接：https://pan.quark.cn/s/6c07ea989cad quark https://pan.quark.cn/s/6c07ea989cad 政治理论 2026超哥国省考政治理论冲刺大盘点及最后五套卷",
+      "sourceTitle": "政治理论】2026超哥国省考政治理论冲刺大盘点及最后五套卷"
     },
     {
       "id": "r196",
-      "title": "政治理论】2026超哥联考政治理论专项刷题",
+      "title": "政治理论 2026超哥联考政治理论专项刷题",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/99c2fd2784b1",
       "code": "",
@@ -3382,11 +3526,12 @@ window.PAN_SEARCH_DATA = {
           "section": "事业单位"
         }
       ],
-      "searchText": "政治理论】2026超哥联考政治理论专项刷题 事业单位 政治理论】2026超哥联考政治理论专项刷题 链接：https://pan.quark.cn/s/99c2fd2784b1 quark https://pan.quark.cn/s/99c2fd2784b1"
+      "searchText": "政治理论】2026超哥联考政治理论专项刷题 事业单位 政治理论】2026超哥联考政治理论专项刷题 链接：https://pan.quark.cn/s/99c2fd2784b1 quark https://pan.quark.cn/s/99c2fd2784b1 政治理论 2026超哥联考政治理论专项刷题",
+      "sourceTitle": "政治理论】2026超哥联考政治理论专项刷题"
     },
     {
       "id": "r197",
-      "title": "政治理论】2026超哥全国事业单位联考最后50题",
+      "title": "政治理论 2026超哥全国事业单位联考最后50题",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/93960fe17e7f",
       "code": "",
@@ -3399,11 +3544,12 @@ window.PAN_SEARCH_DATA = {
           "section": "事业单位"
         }
       ],
-      "searchText": "政治理论】2026超哥全国事业单位联考最后50题 事业单位 政治理论】2026超哥全国事业单位联考最后50题 链接：https://pan.quark.cn/s/93960fe17e7f quark https://pan.quark.cn/s/93960fe17e7f"
+      "searchText": "政治理论】2026超哥全国事业单位联考最后50题 事业单位 政治理论】2026超哥全国事业单位联考最后50题 链接：https://pan.quark.cn/s/93960fe17e7f quark https://pan.quark.cn/s/93960fe17e7f 政治理论 2026超哥全国事业单位联考最后50题",
+      "sourceTitle": "政治理论】2026超哥全国事业单位联考最后50题"
     },
     {
       "id": "r198",
-      "title": "政治理论】2026超哥政治理论背诵手册",
+      "title": "政治理论 2026超哥政治理论背诵手册",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/d3d769a3e40a",
       "code": "",
@@ -3416,11 +3562,12 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "政治理论】2026超哥政治理论背诵手册 其他类别考试 政治理论】2026超哥政治理论背诵手册 链接：https://pan.quark.cn/s/d3d769a3e40a quark https://pan.quark.cn/s/d3d769a3e40a"
+      "searchText": "政治理论】2026超哥政治理论背诵手册 其他类别考试 政治理论】2026超哥政治理论背诵手册 链接：https://pan.quark.cn/s/d3d769a3e40a quark https://pan.quark.cn/s/d3d769a3e40a 政治理论 2026超哥政治理论背诵手册",
+      "sourceTitle": "政治理论】2026超哥政治理论背诵手册"
     },
     {
       "id": "r199",
-      "title": "政治理论】2026超哥政治理论冲刺早自习（3月省考版）",
+      "title": "政治理论 2026超哥政治理论冲刺早自习（3月省考版）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/57515fd6719a",
       "code": "",
@@ -3433,11 +3580,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "政治理论】2026超哥政治理论冲刺早自习（3月省考版） 公考类 政治理论】2026超哥政治理论冲刺早自习（3月省考版） 链接：https://pan.quark.cn/s/57515fd6719a quark https://pan.quark.cn/s/57515fd6719a"
+      "searchText": "政治理论】2026超哥政治理论冲刺早自习（3月省考版） 公考类 政治理论】2026超哥政治理论冲刺早自习（3月省考版） 链接：https://pan.quark.cn/s/57515fd6719a quark https://pan.quark.cn/s/57515fd6719a 政治理论 2026超哥政治理论冲刺早自习（3月省考版）",
+      "sourceTitle": "政治理论】2026超哥政治理论冲刺早自习（3月省考版）"
     },
     {
       "id": "r200",
-      "title": "政治理论】2026超哥政治理论考前200题",
+      "title": "政治理论 2026超哥政治理论考前200题",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/d6fe80eee927",
       "code": "",
@@ -3450,11 +3598,12 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "政治理论】2026超哥政治理论考前200题 其他类别考试 政治理论】2026超哥政治理论考前200题 链接：https://pan.quark.cn/s/d6fe80eee927 quark https://pan.quark.cn/s/d6fe80eee927"
+      "searchText": "政治理论】2026超哥政治理论考前200题 其他类别考试 政治理论】2026超哥政治理论考前200题 链接：https://pan.quark.cn/s/d6fe80eee927 quark https://pan.quark.cn/s/d6fe80eee927 政治理论 2026超哥政治理论考前200题",
+      "sourceTitle": "政治理论】2026超哥政治理论考前200题"
     },
     {
       "id": "r201",
-      "title": "政治理论】2026超哥政治理论考前最后50题（12月省考版）",
+      "title": "政治理论 2026超哥政治理论考前最后50题（12月省考版）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/44dda460475b",
       "code": "",
@@ -3467,11 +3616,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "政治理论】2026超哥政治理论考前最后50题（12月省考版） 公考类 政治理论】2026超哥政治理论考前最后50题（12月省考版） 链接：https://pan.quark.cn/s/44dda460475b quark https://pan.quark.cn/s/44dda460475b"
+      "searchText": "政治理论】2026超哥政治理论考前最后50题（12月省考版） 公考类 政治理论】2026超哥政治理论考前最后50题（12月省考版） 链接：https://pan.quark.cn/s/44dda460475b quark https://pan.quark.cn/s/44dda460475b 政治理论 2026超哥政治理论考前最后50题（12月省考版）",
+      "sourceTitle": "政治理论】2026超哥政治理论考前最后50题（12月省考版）"
     },
     {
       "id": "r202",
-      "title": "政治理论】2026超哥政治理论排坑速练",
+      "title": "政治理论 2026超哥政治理论排坑速练",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/817423a1edd8",
       "code": "",
@@ -3484,11 +3634,12 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "政治理论】2026超哥政治理论排坑速练 其他类别考试 政治理论】2026超哥政治理论排坑速练 链接：https://pan.quark.cn/s/817423a1edd8 quark https://pan.quark.cn/s/817423a1edd8"
+      "searchText": "政治理论】2026超哥政治理论排坑速练 其他类别考试 政治理论】2026超哥政治理论排坑速练 链接：https://pan.quark.cn/s/817423a1edd8 quark https://pan.quark.cn/s/817423a1edd8 政治理论 2026超哥政治理论排坑速练",
+      "sourceTitle": "政治理论】2026超哥政治理论排坑速练"
     },
     {
       "id": "r203",
-      "title": "面试】2025超格结构化面试5000题",
+      "title": "面试 2025超格结构化面试5000题",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/e0865e82a5a5",
       "code": "",
@@ -3501,11 +3652,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "面试】2025超格结构化面试5000题 面试 面试】2025超格结构化面试5000题 链接：https://pan.quark.cn/s/e0865e82a5a5 quark https://pan.quark.cn/s/e0865e82a5a5"
+      "searchText": "面试】2025超格结构化面试5000题 面试 面试】2025超格结构化面试5000题 链接：https://pan.quark.cn/s/e0865e82a5a5 quark https://pan.quark.cn/s/e0865e82a5a5 面试 2025超格结构化面试5000题",
+      "sourceTitle": "面试】2025超格结构化面试5000题"
     },
     {
       "id": "r204",
-      "title": "面试】2025年结构化面试学至考前班【CG",
+      "title": "面试 2025年结构化面试学至考前班 CG",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/942a289cdd25",
       "code": "",
@@ -3518,11 +3670,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "面试】2025年结构化面试学至考前班【CG 面试 面试】2025年结构化面试学至考前班【CG 链接：https://pan.quark.cn/s/942a289cdd25 quark https://pan.quark.cn/s/942a289cdd25"
+      "searchText": "面试】2025年结构化面试学至考前班【CG 面试 面试】2025年结构化面试学至考前班【CG 链接：https://pan.quark.cn/s/942a289cdd25 quark https://pan.quark.cn/s/942a289cdd25 面试 2025年结构化面试学至考前班 CG",
+      "sourceTitle": "面试】2025年结构化面试学至考前班【CG"
     },
     {
       "id": "r205",
-      "title": "面试】2026年超格结构化面试学至考前班课程",
+      "title": "面试 2026年超格结构化面试学至考前班课程",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/3414b71bfb25",
       "code": "",
@@ -3535,11 +3688,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "面试】2026年超格结构化面试学至考前班课程 面试 面试】2026年超格结构化面试学至考前班课程 链接：https://pan.quark.cn/s/3414b71bfb25 quark https://pan.quark.cn/s/3414b71bfb25"
+      "searchText": "面试】2026年超格结构化面试学至考前班课程 面试 面试】2026年超格结构化面试学至考前班课程 链接：https://pan.quark.cn/s/3414b71bfb25 quark https://pan.quark.cn/s/3414b71bfb25 面试 2026年超格结构化面试学至考前班课程",
+      "sourceTitle": "面试】2026年超格结构化面试学至考前班课程"
     },
     {
       "id": "r206",
-      "title": "行测】小p公考（P神）",
+      "title": "行测 小p公考（P神）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/474b5236ff7e",
       "code": "",
@@ -3552,11 +3706,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "行测】小p公考（P神） 公考类 行测】小p公考（P神） 链接：https://pan.quark.cn/s/474b5236ff7e quark https://pan.quark.cn/s/474b5236ff7e"
+      "searchText": "行测】小p公考（P神） 公考类 行测】小p公考（P神） 链接：https://pan.quark.cn/s/474b5236ff7e quark https://pan.quark.cn/s/474b5236ff7e 行测 小p公考（P神）",
+      "sourceTitle": "行测】小p公考（P神）"
     },
     {
       "id": "r207",
-      "title": "行测】行测王山东分王",
+      "title": "行测 行测王山东分王",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/6d55af20ecc7",
       "code": "",
@@ -3569,7 +3724,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "行测】行测王山东分王 公考类 行测】行测王山东分王 链接：https://pan.quark.cn/s/6d55af20ecc7 夸克 网盘 网盘链接.txt"
+      "searchText": "行测】行测王山东分王 公考类 行测】行测王山东分王 链接：https://pan.quark.cn/s/6d55af20ecc7 夸克 网盘 网盘链接.txt 行测 行测王山东分王",
+      "sourceTitle": "行测】行测王山东分王"
     },
     {
       "id": "r208",
@@ -3658,7 +3814,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r213",
-      "title": "01】2027国考1280笔试系统班",
+      "title": "01 2027国考1280笔试系统班",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/472e448b99b9",
       "code": "",
@@ -3671,11 +3827,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "01】2027国考1280笔试系统班 公考类 01】2027国考1280笔试系统班 链接：https://pan.quark.cn/s/472e448b99b9 夸克 网盘 网盘链接.txt"
+      "searchText": "01】2027国考1280笔试系统班 公考类 01】2027国考1280笔试系统班 链接：https://pan.quark.cn/s/472e448b99b9 夸克 网盘 网盘链接.txt 01 2027国考1280笔试系统班",
+      "sourceTitle": "01】2027国考1280笔试系统班"
     },
     {
       "id": "r214",
-      "title": "03、26行测、职测名师合集🍲",
+      "title": "03、26行测、职测名师合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/310153ea758a",
       "code": "",
@@ -3688,11 +3845,12 @@ window.PAN_SEARCH_DATA = {
           "section": "事业单位"
         }
       ],
-      "searchText": "03、26行测、职测名师合集🍲 事业单位 03、26行测、职测名师合集🍲 链接：https://pan.quark.cn/s/310153ea758a quark https://pan.quark.cn/s/310153ea758a"
+      "searchText": "03、26行测、职测名师合集🍲 事业单位 03、26行测、职测名师合集🍲 链接：https://pan.quark.cn/s/310153ea758a quark https://pan.quark.cn/s/310153ea758a 03、26行测、职测名师合集",
+      "sourceTitle": "03、26行测、职测名师合集🍲"
     },
     {
       "id": "r215",
-      "title": "D、26资料分析、数量关系合集🥭🍍",
+      "title": "D、26资料分析、数量关系合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/f0789610ed10",
       "code": "",
@@ -3705,11 +3863,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "D、26资料分析、数量关系合集🥭🍍 公考类 D、26资料分析、数量关系合集🥭🍍 链接：https://pan.quark.cn/s/f0789610ed10 quark https://pan.quark.cn/s/f0789610ed10"
+      "searchText": "D、26资料分析、数量关系合集🥭🍍 公考类 D、26资料分析、数量关系合集🥭🍍 链接：https://pan.quark.cn/s/f0789610ed10 quark https://pan.quark.cn/s/f0789610ed10 D、26资料分析、数量关系合集",
+      "sourceTitle": "D、26资料分析、数量关系合集🥭🍍"
     },
     {
       "id": "r216",
-      "title": "E、26申论合集🍉",
+      "title": "E、26申论合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/ed0ae700789f",
       "code": "",
@@ -3722,11 +3881,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "E、26申论合集🍉 公考类 E、26申论合集🍉 链接：https://pan.quark.cn/s/ed0ae700789f quark https://pan.quark.cn/s/ed0ae700789f"
+      "searchText": "E、26申论合集🍉 公考类 E、26申论合集🍉 链接：https://pan.quark.cn/s/ed0ae700789f quark https://pan.quark.cn/s/ed0ae700789f E、26申论合集",
+      "sourceTitle": "E、26申论合集🍉"
     },
     {
       "id": "r217",
-      "title": "B、26言语合集🍅",
+      "title": "B、26言语合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/38a80bd5c974",
       "code": "",
@@ -3739,11 +3899,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "B、26言语合集🍅 公考类 B、26言语合集🍅 链接：https://pan.quark.cn/s/38a80bd5c974 quark https://pan.quark.cn/s/38a80bd5c974"
+      "searchText": "B、26言语合集🍅 公考类 B、26言语合集🍅 链接：https://pan.quark.cn/s/38a80bd5c974 quark https://pan.quark.cn/s/38a80bd5c974 B、26言语合集",
+      "sourceTitle": "B、26言语合集🍅"
     },
     {
       "id": "r218",
-      "title": "A、2026公基、时政合集🚩",
+      "title": "A、2026公基、时政合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/caf251a790bb",
       "code": "",
@@ -3756,7 +3917,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "A、2026公基、时政合集🚩 公考类 A、2026公基、时政合集🚩 链接：https://pan.quark.cn/s/caf251a790bb quark https://pan.quark.cn/s/caf251a790bb"
+      "searchText": "A、2026公基、时政合集🚩 公考类 A、2026公基、时政合集🚩 链接：https://pan.quark.cn/s/caf251a790bb quark https://pan.quark.cn/s/caf251a790bb A、2026公基、时政合集",
+      "sourceTitle": "A、2026公基、时政合集🚩"
     },
     {
       "id": "r219",
@@ -3811,7 +3973,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r222",
-      "title": "05、26行测申论上岸村名师合集🍋‍🟩🏷️",
+      "title": "05、26行测申论上岸村名师合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/f6ca498f196b",
       "code": "",
@@ -3824,11 +3986,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "05、26行测申论上岸村名师合集🍋‍🟩🏷️ 公考类 05、26行测申论上岸村名师合集🍋‍🟩🏷️ 链接：https://pan.quark.cn/s/f6ca498f196b quark https://pan.quark.cn/s/f6ca498f196b"
+      "searchText": "05、26行测申论上岸村名师合集🍋‍🟩🏷️ 公考类 05、26行测申论上岸村名师合集🍋‍🟩🏷️ 链接：https://pan.quark.cn/s/f6ca498f196b quark https://pan.quark.cn/s/f6ca498f196b 05、26行测申论上岸村名师合集",
+      "sourceTitle": "05、26行测申论上岸村名师合集🍋‍🟩🏷️"
     },
     {
       "id": "r223",
-      "title": "C、26判断推理合集🍒",
+      "title": "C、26判断推理合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/7d65fd225378",
       "code": "",
@@ -3841,7 +4004,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "C、26判断推理合集🍒 公考类 C、26判断推理合集🍒 链接：https://pan.quark.cn/s/7d65fd225378 quark https://pan.quark.cn/s/7d65fd225378"
+      "searchText": "C、26判断推理合集🍒 公考类 C、26判断推理合集🍒 链接：https://pan.quark.cn/s/7d65fd225378 quark https://pan.quark.cn/s/7d65fd225378 C、26判断推理合集",
+      "sourceTitle": "C、26判断推理合集🍒"
     },
     {
       "id": "r224",
@@ -3862,7 +4026,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r225",
-      "title": "04、26模考复盘合集（红领巾✨、陈怀安等）🍑",
+      "title": "04、26模考复盘合集（红领巾、陈怀安等）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/96b6dd1779f0",
       "code": "",
@@ -3875,11 +4039,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "04、26模考复盘合集（红领巾✨、陈怀安等）🍑 公考类 04、26模考复盘合集（红领巾✨、陈怀安等）🍑 链接：https://pan.quark.cn/s/96b6dd1779f0 quark https://pan.quark.cn/s/96b6dd1779f0"
+      "searchText": "04、26模考复盘合集（红领巾✨、陈怀安等）🍑 公考类 04、26模考复盘合集（红领巾✨、陈怀安等）🍑 链接：https://pan.quark.cn/s/96b6dd1779f0 quark https://pan.quark.cn/s/96b6dd1779f0 04、26模考复盘合集（红领巾、陈怀安等）",
+      "sourceTitle": "04、26模考复盘合集（红领巾✨、陈怀安等）🍑"
     },
     {
       "id": "r226",
-      "title": "02、26花生十三合集🥜🚀🪐",
+      "title": "02、26花生十三合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/dd9566690f4d",
       "code": "",
@@ -3892,11 +4057,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "02、26花生十三合集🥜🚀🪐 公考类 02、26花生十三合集🥜🚀🪐 链接：https://pan.quark.cn/s/dd9566690f4d quark https://pan.quark.cn/s/dd9566690f4d"
+      "searchText": "02、26花生十三合集🥜🚀🪐 公考类 02、26花生十三合集🥜🚀🪐 链接：https://pan.quark.cn/s/dd9566690f4d quark https://pan.quark.cn/s/dd9566690f4d 02、26花生十三合集",
+      "sourceTitle": "02、26花生十三合集🥜🚀🪐"
     },
     {
       "id": "r227",
-      "title": "01、26超格合集(笔试+面试)🍑 ✨",
+      "title": "01、26超格合集(笔试+面试)",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/d92c53691a95",
       "code": "",
@@ -3909,11 +4075,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "01、26超格合集(笔试+面试)🍑 ✨ 面试 01、26超格合集(笔试+面试)🍑 ✨ 链接：https://pan.quark.cn/s/d92c53691a95 quark https://pan.quark.cn/s/d92c53691a95"
+      "searchText": "01、26超格合集(笔试+面试)🍑 ✨ 面试 01、26超格合集(笔试+面试)🍑 ✨ 链接：https://pan.quark.cn/s/d92c53691a95 quark https://pan.quark.cn/s/d92c53691a95 01、26超格合集(笔试+面试)",
+      "sourceTitle": "01、26超格合集(笔试+面试)🍑 ✨"
     },
     {
       "id": "r228",
-      "title": "F、超格事业单位合集✏️",
+      "title": "F、超格事业单位合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/f675da219a7b",
       "code": "",
@@ -3926,11 +4093,12 @@ window.PAN_SEARCH_DATA = {
           "section": "事业单位"
         }
       ],
-      "searchText": "F、超格事业单位合集✏️ 事业单位 F、超格事业单位合集✏️ 链接：https://pan.quark.cn/s/f675da219a7b quark https://pan.quark.cn/s/f675da219a7b"
+      "searchText": "F、超格事业单位合集✏️ 事业单位 F、超格事业单位合集✏️ 链接：https://pan.quark.cn/s/f675da219a7b quark https://pan.quark.cn/s/f675da219a7b F、超格事业单位合集",
+      "sourceTitle": "F、超格事业单位合集✏️"
     },
     {
       "id": "r229",
-      "title": "10、2026国省考资料",
+      "title": "2026国省考资料",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/903cec0edd9a",
       "code": "",
@@ -3943,7 +4111,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "10、2026国省考资料 公考类 10、2026国省考资料 链接：https://pan.quark.cn/s/903cec0edd9a quark https://pan.quark.cn/s/903cec0edd9a"
+      "searchText": "10、2026国省考资料 公考类 10、2026国省考资料 链接：https://pan.quark.cn/s/903cec0edd9a quark https://pan.quark.cn/s/903cec0edd9a 2026国省考资料",
+      "sourceTitle": "10、2026国省考资料"
     },
     {
       "id": "r230",
@@ -3964,7 +4133,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r231",
-      "title": "Z、刷题安排✏️",
+      "title": "Z、刷题安排",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/5c402e418b70",
       "code": "",
@@ -3977,11 +4146,12 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "Z、刷题安排✏️ 其他类别考试 Z、刷题安排✏️ 链接：https://pan.quark.cn/s/5c402e418b70 quark https://pan.quark.cn/s/5c402e418b70"
+      "searchText": "Z、刷题安排✏️ 其他类别考试 Z、刷题安排✏️ 链接：https://pan.quark.cn/s/5c402e418b70 quark https://pan.quark.cn/s/5c402e418b70 Z、刷题安排",
+      "sourceTitle": "Z、刷题安排✏️"
     },
     {
       "id": "r232",
-      "title": "行测申论】刘文超&威猛公考（阿里木江）",
+      "title": "行测申论 刘文超&威猛公考（阿里木江）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/2367ea920fe9",
       "code": "",
@@ -3994,11 +4164,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "行测申论】刘文超&威猛公考（阿里木江） 公考类 行测申论】刘文超&威猛公考（阿里木江） 链接：https://pan.quark.cn/s/2367ea920fe9 夸克 网盘 网盘链接.txt"
+      "searchText": "行测申论】刘文超&威猛公考（阿里木江） 公考类 行测申论】刘文超&威猛公考（阿里木江） 链接：https://pan.quark.cn/s/2367ea920fe9 夸克 网盘 网盘链接.txt 行测申论 刘文超&威猛公考（阿里木江）",
+      "sourceTitle": "行测申论】刘文超&威猛公考（阿里木江）"
     },
     {
       "id": "r233",
-      "title": "模考复盘】陈怀安",
+      "title": "模考复盘 陈怀安",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/d5d4611f6e3f",
       "code": "",
@@ -4011,11 +4182,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "模考复盘】陈怀安 公考类 模考复盘】陈怀安 链接：https://pan.quark.cn/s/d5d4611f6e3f 夸克 网盘 网盘链接.txt"
+      "searchText": "模考复盘】陈怀安 公考类 模考复盘】陈怀安 链接：https://pan.quark.cn/s/d5d4611f6e3f 夸克 网盘 网盘链接.txt 模考复盘 陈怀安",
+      "sourceTitle": "模考复盘】陈怀安"
     },
     {
       "id": "r234",
-      "title": "行测】小Y在日记",
+      "title": "行测 小Y在日记",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/c5bd18f38729",
       "code": "",
@@ -4028,11 +4200,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "行测】小Y在日记 公考类 行测】小Y在日记 链接：https://pan.quark.cn/s/c5bd18f38729 quark https://pan.quark.cn/s/c5bd18f38729"
+      "searchText": "行测】小Y在日记 公考类 行测】小Y在日记 链接：https://pan.quark.cn/s/c5bd18f38729 quark https://pan.quark.cn/s/c5bd18f38729 行测 小Y在日记",
+      "sourceTitle": "行测】小Y在日记"
     },
     {
       "id": "r235",
-      "title": "行测申论】2026年省考暖冬、严谨行测申论全程班",
+      "title": "行测申论 2026年省考暖冬、严谨行测申论全程班",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/a0a73f0e29e8",
       "code": "",
@@ -4045,11 +4218,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "行测申论】2026年省考暖冬、严谨行测申论全程班 公考类 行测申论】2026年省考暖冬、严谨行测申论全程班 链接：https://pan.quark.cn/s/a0a73f0e29e8 quark https://pan.quark.cn/s/a0a73f0e29e8"
+      "searchText": "行测申论】2026年省考暖冬、严谨行测申论全程班 公考类 行测申论】2026年省考暖冬、严谨行测申论全程班 链接：https://pan.quark.cn/s/a0a73f0e29e8 quark https://pan.quark.cn/s/a0a73f0e29e8 行测申论 2026年省考暖冬、严谨行测申论全程班",
+      "sourceTitle": "行测申论】2026年省考暖冬、严谨行测申论全程班"
     },
     {
       "id": "r236",
-      "title": "言语】2026省考柳岩逻辑填空1000高频词闭环突破",
+      "title": "言语 2026省考柳岩逻辑填空1000高频词闭环突破",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/dd13033e0cda",
       "code": "",
@@ -4062,7 +4236,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "言语】2026省考柳岩逻辑填空1000高频词闭环突破 公考类 言语】2026省考柳岩逻辑填空1000高频词闭环突破 链接：https://pan.quark.cn/s/dd13033e0cda quark https://pan.quark.cn/s/dd13033e0cda"
+      "searchText": "言语】2026省考柳岩逻辑填空1000高频词闭环突破 公考类 言语】2026省考柳岩逻辑填空1000高频词闭环突破 链接：https://pan.quark.cn/s/dd13033e0cda quark https://pan.quark.cn/s/dd13033e0cda 言语 2026省考柳岩逻辑填空1000高频词闭环突破",
+      "sourceTitle": "言语】2026省考柳岩逻辑填空1000高频词闭环突破"
     },
     {
       "id": "r237",
@@ -4083,7 +4258,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r238",
-      "title": "行测】羊圈圈（羊村）",
+      "title": "行测 羊圈圈（羊村）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/2262780b77b7",
       "code": "",
@@ -4096,11 +4271,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "行测】羊圈圈（羊村） 公考类 行测】羊圈圈（羊村） 链接：https://pan.quark.cn/s/2262780b77b7 夸克 网盘 网盘链接.txt"
+      "searchText": "行测】羊圈圈（羊村） 公考类 行测】羊圈圈（羊村） 链接：https://pan.quark.cn/s/2262780b77b7 夸克 网盘 网盘链接.txt 行测 羊圈圈（羊村）",
+      "sourceTitle": "行测】羊圈圈（羊村）"
     },
     {
       "id": "r239",
-      "title": "行测】小p公考（P神）",
+      "title": "行测 小p公考（P神）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/474b5236ff7e",
       "code": "",
@@ -4113,11 +4289,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "行测】小p公考（P神） 公考类 行测】小p公考（P神） 链接：https://pan.quark.cn/s/474b5236ff7e quark https://pan.quark.cn/s/474b5236ff7e"
+      "searchText": "行测】小p公考（P神） 公考类 行测】小p公考（P神） 链接：https://pan.quark.cn/s/474b5236ff7e quark https://pan.quark.cn/s/474b5236ff7e 行测 小p公考（P神）",
+      "sourceTitle": "行测】小p公考（P神）"
     },
     {
       "id": "r240",
-      "title": "行测申论】导氮教育（冀小锋、梦琪）",
+      "title": "行测申论 导氮教育（冀小锋、梦琪）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/724074018ef3",
       "code": "",
@@ -4130,7 +4307,8 @@ window.PAN_SEARCH_DATA = {
           "section": "教招教资"
         }
       ],
-      "searchText": "行测申论】导氮教育（冀小锋、梦琪） 教招教资 行测申论】导氮教育（冀小锋、梦琪） 链接：https://pan.quark.cn/s/724074018ef3 quark https://pan.quark.cn/s/724074018ef3"
+      "searchText": "行测申论】导氮教育（冀小锋、梦琪） 教招教资 行测申论】导氮教育（冀小锋、梦琪） 链接：https://pan.quark.cn/s/724074018ef3 quark https://pan.quark.cn/s/724074018ef3 行测申论 导氮教育（冀小锋、梦琪）",
+      "sourceTitle": "行测申论】导氮教育（冀小锋、梦琪）"
     },
     {
       "id": "r241",
@@ -4168,7 +4346,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r243",
-      "title": "行测】陈八十",
+      "title": "行测 陈八十",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/89604446f72f",
       "code": "",
@@ -4181,11 +4359,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "行测】陈八十 公考类 行测】陈八十 链接：https://pan.quark.cn/s/89604446f72f quark https://pan.quark.cn/s/89604446f72f"
+      "searchText": "行测】陈八十 公考类 行测】陈八十 链接：https://pan.quark.cn/s/89604446f72f quark https://pan.quark.cn/s/89604446f72f 行测 陈八十",
+      "sourceTitle": "行测】陈八十"
     },
     {
       "id": "r244",
-      "title": "行测】郭某某",
+      "title": "行测 郭某某",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/c898ee6dd519",
       "code": "",
@@ -4198,11 +4377,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "行测】郭某某 公考类 行测】郭某某 链接：https://pan.quark.cn/s/c898ee6dd519 quark https://pan.quark.cn/s/c898ee6dd519"
+      "searchText": "行测】郭某某 公考类 行测】郭某某 链接：https://pan.quark.cn/s/c898ee6dd519 quark https://pan.quark.cn/s/c898ee6dd519 行测 郭某某",
+      "sourceTitle": "行测】郭某某"
     },
     {
       "id": "r245",
-      "title": "行测】2026年国省事三考大姨夫三合一全家桶",
+      "title": "行测 2026年国省事三考大姨夫三合一全家桶",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/9cff5da516c8",
       "code": "",
@@ -4215,11 +4395,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "行测】2026年国省事三考大姨夫三合一全家桶 公考类 行测】2026年国省事三考大姨夫三合一全家桶 链接：https://pan.quark.cn/s/9cff5da516c8 quark https://pan.quark.cn/s/9cff5da516c8"
+      "searchText": "行测】2026年国省事三考大姨夫三合一全家桶 公考类 行测】2026年国省事三考大姨夫三合一全家桶 链接：https://pan.quark.cn/s/9cff5da516c8 quark https://pan.quark.cn/s/9cff5da516c8 行测 2026年国省事三考大姨夫三合一全家桶",
+      "sourceTitle": "行测】2026年国省事三考大姨夫三合一全家桶"
     },
     {
       "id": "r246",
-      "title": "行测申论】2026年国考过了暖冬笔试系统班",
+      "title": "行测申论 2026年国考过了暖冬笔试系统班",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/42791f7c8d53",
       "code": "",
@@ -4232,11 +4413,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "行测申论】2026年国考过了暖冬笔试系统班 公考类 行测申论】2026年国考过了暖冬笔试系统班 链接：https://pan.quark.cn/s/42791f7c8d53 quark https://pan.quark.cn/s/42791f7c8d53"
+      "searchText": "行测申论】2026年国考过了暖冬笔试系统班 公考类 行测申论】2026年国考过了暖冬笔试系统班 链接：https://pan.quark.cn/s/42791f7c8d53 quark https://pan.quark.cn/s/42791f7c8d53 行测申论 2026年国考过了暖冬笔试系统班",
+      "sourceTitle": "行测申论】2026年国考过了暖冬笔试系统班"
     },
     {
       "id": "r247",
-      "title": "行测】公考正道是沧桑",
+      "title": "行测 公考正道是沧桑",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/cff790745765",
       "code": "",
@@ -4249,11 +4431,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "行测】公考正道是沧桑 公考类 行测】公考正道是沧桑 链接：https://pan.quark.cn/s/cff790745765 quark https://pan.quark.cn/s/cff790745765"
+      "searchText": "行测】公考正道是沧桑 公考类 行测】公考正道是沧桑 链接：https://pan.quark.cn/s/cff790745765 quark https://pan.quark.cn/s/cff790745765 行测 公考正道是沧桑",
+      "sourceTitle": "行测】公考正道是沧桑"
     },
     {
       "id": "r248",
-      "title": "行测】2026国省考上岸村行测全科全家桶",
+      "title": "行测 2026国省考上岸村行测全科全家桶",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/7c86d5aab98f",
       "code": "",
@@ -4266,11 +4449,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "行测】2026国省考上岸村行测全科全家桶 公考类 行测】2026国省考上岸村行测全科全家桶 链接：https://pan.quark.cn/s/7c86d5aab98f quark https://pan.quark.cn/s/7c86d5aab98f"
+      "searchText": "行测】2026国省考上岸村行测全科全家桶 公考类 行测】2026国省考上岸村行测全科全家桶 链接：https://pan.quark.cn/s/7c86d5aab98f quark https://pan.quark.cn/s/7c86d5aab98f 行测 2026国省考上岸村行测全科全家桶",
+      "sourceTitle": "行测】2026国省考上岸村行测全科全家桶"
     },
     {
       "id": "r249",
-      "title": "数资】齐麟合集",
+      "title": "数资 齐麟合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/b9a74512233a",
       "code": "",
@@ -4283,7 +4467,8 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "数资】齐麟合集 其他类别考试 数资】齐麟合集 链接：https://pan.quark.cn/s/b9a74512233a quark https://pan.quark.cn/s/b9a74512233a"
+      "searchText": "数资】齐麟合集 其他类别考试 数资】齐麟合集 链接：https://pan.quark.cn/s/b9a74512233a quark https://pan.quark.cn/s/b9a74512233a 数资 齐麟合集",
+      "sourceTitle": "数资】齐麟合集"
     },
     {
       "id": "r250",
@@ -4304,7 +4489,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r251",
-      "title": "数资】高照合集",
+      "title": "数资 高照合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/4b9dfcb3d504",
       "code": "",
@@ -4317,11 +4502,12 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "数资】高照合集 其他类别考试 数资】高照合集 链接：https://pan.quark.cn/s/4b9dfcb3d504 quark https://pan.quark.cn/s/4b9dfcb3d504"
+      "searchText": "数资】高照合集 其他类别考试 数资】高照合集 链接：https://pan.quark.cn/s/4b9dfcb3d504 quark https://pan.quark.cn/s/4b9dfcb3d504 数资 高照合集",
+      "sourceTitle": "数资】高照合集"
     },
     {
       "id": "r252",
-      "title": "数资】叽叽喳喳的公考",
+      "title": "数资 叽叽喳喳的公考",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/696c3a6672f5",
       "code": "",
@@ -4334,11 +4520,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "数资】叽叽喳喳的公考 公考类 数资】叽叽喳喳的公考 链接：https://pan.quark.cn/s/696c3a6672f5 quark https://pan.quark.cn/s/696c3a6672f5"
+      "searchText": "数资】叽叽喳喳的公考 公考类 数资】叽叽喳喳的公考 链接：https://pan.quark.cn/s/696c3a6672f5 quark https://pan.quark.cn/s/696c3a6672f5 数资 叽叽喳喳的公考",
+      "sourceTitle": "数资】叽叽喳喳的公考"
     },
     {
       "id": "r253",
-      "title": "资料分析】理论实战班（3+2）【高照&牟立志",
+      "title": "资料分析 理论实战班（3+2） 高照&牟立志",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/542102bf55fc",
       "code": "",
@@ -4351,11 +4538,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "资料分析】理论实战班（3+2）【高照&牟立志 公考类 资料分析】理论实战班（3+2）【高照&牟立志 链接：https://pan.quark.cn/s/542102bf55fc quark https://pan.quark.cn/s/542102bf55fc"
+      "searchText": "资料分析】理论实战班（3+2）【高照&牟立志 公考类 资料分析】理论实战班（3+2）【高照&牟立志 链接：https://pan.quark.cn/s/542102bf55fc quark https://pan.quark.cn/s/542102bf55fc 资料分析 理论实战班（3+2） 高照&牟立志",
+      "sourceTitle": "资料分析】理论实战班（3+2）【高照&牟立志"
     },
     {
       "id": "r254",
-      "title": "数资】毛娃儿合集",
+      "title": "数资 毛娃儿合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/1bed7aad1a15",
       "code": "",
@@ -4368,11 +4556,12 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "数资】毛娃儿合集 其他类别考试 数资】毛娃儿合集 链接：https://pan.quark.cn/s/1bed7aad1a15 quark https://pan.quark.cn/s/1bed7aad1a15"
+      "searchText": "数资】毛娃儿合集 其他类别考试 数资】毛娃儿合集 链接：https://pan.quark.cn/s/1bed7aad1a15 quark https://pan.quark.cn/s/1bed7aad1a15 数资 毛娃儿合集",
+      "sourceTitle": "数资】毛娃儿合集"
     },
     {
       "id": "r255",
-      "title": "数资】厂长",
+      "title": "数资 厂长",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/d1debe4069bd",
       "code": "",
@@ -4385,7 +4574,8 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "数资】厂长 其他类别考试 数资】厂长 链接：https://pan.quark.cn/s/d1debe4069bd quark https://pan.quark.cn/s/d1debe4069bd"
+      "searchText": "数资】厂长 其他类别考试 数资】厂长 链接：https://pan.quark.cn/s/d1debe4069bd quark https://pan.quark.cn/s/d1debe4069bd 数资 厂长",
+      "sourceTitle": "数资】厂长"
     },
     {
       "id": "r256",
@@ -4406,7 +4596,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r257",
-      "title": "数量】小赖数量",
+      "title": "数量 小赖数量",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/ea73ca17df57",
       "code": "",
@@ -4419,7 +4609,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "数量】小赖数量 公考类 数量】小赖数量 链接：https://pan.quark.cn/s/ea73ca17df57 quark https://pan.quark.cn/s/ea73ca17df57"
+      "searchText": "数量】小赖数量 公考类 数量】小赖数量 链接：https://pan.quark.cn/s/ea73ca17df57 quark https://pan.quark.cn/s/ea73ca17df57 数量 小赖数量",
+      "sourceTitle": "数量】小赖数量"
     },
     {
       "id": "r258",
@@ -4440,7 +4631,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r259",
-      "title": "资料】2026公考硬算哥资料分析",
+      "title": "资料 2026公考硬算哥资料分析",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/522077f77d45",
       "code": "",
@@ -4453,7 +4644,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "资料】2026公考硬算哥资料分析 公考类 资料】2026公考硬算哥资料分析 链接：https://pan.quark.cn/s/522077f77d45 quark https://pan.quark.cn/s/522077f77d45"
+      "searchText": "资料】2026公考硬算哥资料分析 公考类 资料】2026公考硬算哥资料分析 链接：https://pan.quark.cn/s/522077f77d45 quark https://pan.quark.cn/s/522077f77d45 资料 2026公考硬算哥资料分析",
+      "sourceTitle": "资料】2026公考硬算哥资料分析"
     },
     {
       "id": "r260",
@@ -4508,7 +4700,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r263",
-      "title": "忧郁牛牛【数量",
+      "title": "忧郁牛牛 数量",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/3d31c2e6e5e2",
       "code": "",
@@ -4521,11 +4713,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "忧郁牛牛【数量 公考类 忧郁牛牛【数量 链接：https://pan.quark.cn/s/3d31c2e6e5e2 quark https://pan.quark.cn/s/3d31c2e6e5e2"
+      "searchText": "忧郁牛牛【数量 公考类 忧郁牛牛【数量 链接：https://pan.quark.cn/s/3d31c2e6e5e2 quark https://pan.quark.cn/s/3d31c2e6e5e2 忧郁牛牛 数量",
+      "sourceTitle": "忧郁牛牛【数量"
     },
     {
       "id": "r264",
-      "title": "行测】2026小P公考数资判系统班",
+      "title": "行测 2026小P公考数资判系统班",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/7c8fa60084bf",
       "code": "",
@@ -4538,11 +4731,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "行测】2026小P公考数资判系统班 公考类 行测】2026小P公考数资判系统班 链接：https://pan.quark.cn/s/7c8fa60084bf quark https://pan.quark.cn/s/7c8fa60084bf"
+      "searchText": "行测】2026小P公考数资判系统班 公考类 行测】2026小P公考数资判系统班 链接：https://pan.quark.cn/s/7c8fa60084bf quark https://pan.quark.cn/s/7c8fa60084bf 行测 2026小P公考数资判系统班",
+      "sourceTitle": "行测】2026小P公考数资判系统班"
     },
     {
       "id": "r265",
-      "title": "资料】爱打篮球的公考人",
+      "title": "资料 爱打篮球的公考人",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/ee6dd3f3e831",
       "code": "",
@@ -4555,11 +4749,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "资料】爱打篮球的公考人 公考类 资料】爱打篮球的公考人 链接：https://pan.quark.cn/s/ee6dd3f3e831 quark https://pan.quark.cn/s/ee6dd3f3e831"
+      "searchText": "资料】爱打篮球的公考人 公考类 资料】爱打篮球的公考人 链接：https://pan.quark.cn/s/ee6dd3f3e831 quark https://pan.quark.cn/s/ee6dd3f3e831 资料 爱打篮球的公考人",
+      "sourceTitle": "资料】爱打篮球的公考人"
     },
     {
       "id": "r266",
-      "title": "数量】2026年上岸村王炎数量关系·讲练大满贯",
+      "title": "数量 2026年上岸村王炎数量关系·讲练大满贯",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/35c729d39cf4",
       "code": "",
@@ -4572,11 +4767,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "数量】2026年上岸村王炎数量关系·讲练大满贯 公考类 数量】2026年上岸村王炎数量关系·讲练大满贯 链接：https://pan.quark.cn/s/35c729d39cf4 quark https://pan.quark.cn/s/35c729d39cf4"
+      "searchText": "数量】2026年上岸村王炎数量关系·讲练大满贯 公考类 数量】2026年上岸村王炎数量关系·讲练大满贯 链接：https://pan.quark.cn/s/35c729d39cf4 quark https://pan.quark.cn/s/35c729d39cf4 数量 2026年上岸村王炎数量关系·讲练大满贯",
+      "sourceTitle": "数量】2026年上岸村王炎数量关系·讲练大满贯"
     },
     {
       "id": "r267",
-      "title": "数资】岳飞合集",
+      "title": "数资 岳飞合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/404fec66b23f",
       "code": "",
@@ -4589,11 +4785,12 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "数资】岳飞合集 其他类别考试 数资】岳飞合集 链接：https://pan.quark.cn/s/404fec66b23f quark https://pan.quark.cn/s/404fec66b23f"
+      "searchText": "数资】岳飞合集 其他类别考试 数资】岳飞合集 链接：https://pan.quark.cn/s/404fec66b23f quark https://pan.quark.cn/s/404fec66b23f 数资 岳飞合集",
+      "sourceTitle": "数资】岳飞合集"
     },
     {
       "id": "r268",
-      "title": "☕白鹭合集",
+      "title": "白鹭合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/6654250fe352",
       "code": "",
@@ -4606,11 +4803,12 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "☕白鹭合集 其他类别考试 ☕白鹭合集 链接：https://pan.quark.cn/s/6654250fe352 quark https://pan.quark.cn/s/6654250fe352"
+      "searchText": "☕白鹭合集 其他类别考试 ☕白鹭合集 链接：https://pan.quark.cn/s/6654250fe352 quark https://pan.quark.cn/s/6654250fe352 白鹭合集",
+      "sourceTitle": "☕白鹭合集"
     },
     {
       "id": "r269",
-      "title": "申论】杨天明张琦：天琦",
+      "title": "申论 杨天明张琦：天琦",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/438bcebf6809",
       "code": "",
@@ -4623,11 +4821,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "申论】杨天明张琦：天琦 公考类 申论】杨天明张琦：天琦 链接：https://pan.quark.cn/s/438bcebf6809 quark https://pan.quark.cn/s/438bcebf6809"
+      "searchText": "申论】杨天明张琦：天琦 公考类 申论】杨天明张琦：天琦 链接：https://pan.quark.cn/s/438bcebf6809 quark https://pan.quark.cn/s/438bcebf6809 申论 杨天明张琦：天琦",
+      "sourceTitle": "申论】杨天明张琦：天琦"
     },
     {
       "id": "r270",
-      "title": "申论+面试】小马哥合集",
+      "title": "申论+面试 小马哥合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/2fc752f775d6",
       "code": "",
@@ -4640,11 +4839,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "申论+面试】小马哥合集 面试 申论+面试】小马哥合集 链接：https://pan.quark.cn/s/2fc752f775d6 quark https://pan.quark.cn/s/2fc752f775d6"
+      "searchText": "申论+面试】小马哥合集 面试 申论+面试】小马哥合集 链接：https://pan.quark.cn/s/2fc752f775d6 quark https://pan.quark.cn/s/2fc752f775d6 申论+面试 小马哥合集",
+      "sourceTitle": "申论+面试】小马哥合集"
     },
     {
       "id": "r271",
-      "title": "申论+面试】相丽君合集",
+      "title": "申论+面试 相丽君合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/8b65f2bca343",
       "code": "",
@@ -4657,11 +4857,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "申论+面试】相丽君合集 面试 申论+面试】相丽君合集 链接：https://pan.quark.cn/s/8b65f2bca343 quark https://pan.quark.cn/s/8b65f2bca343"
+      "searchText": "申论+面试】相丽君合集 面试 申论+面试】相丽君合集 链接：https://pan.quark.cn/s/8b65f2bca343 quark https://pan.quark.cn/s/8b65f2bca343 申论+面试 相丽君合集",
+      "sourceTitle": "申论+面试】相丽君合集"
     },
     {
       "id": "r272",
-      "title": "申论+面试】半月谈合集",
+      "title": "申论+面试 半月谈合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/e69943025d2b",
       "code": "",
@@ -4674,7 +4875,8 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "申论+面试】半月谈合集 面试 申论+面试】半月谈合集 链接：https://pan.quark.cn/s/e69943025d2b quark https://pan.quark.cn/s/e69943025d2b"
+      "searchText": "申论+面试】半月谈合集 面试 申论+面试】半月谈合集 链接：https://pan.quark.cn/s/e69943025d2b quark https://pan.quark.cn/s/e69943025d2b 申论+面试 半月谈合集",
+      "sourceTitle": "申论+面试】半月谈合集"
     },
     {
       "id": "r273",
@@ -4712,7 +4914,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r275",
-      "title": "🍊【申论+面试】为民公考（人须在事上磨申论、刘大师）🏯",
+      "title": "申论+面试 为民公考（人须在事上磨申论、刘大师）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/20b31f1c8eee",
       "code": "",
@@ -4725,11 +4927,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "🍊【申论+面试】为民公考（人须在事上磨申论、刘大师）🏯 面试 🍊【申论+面试】为民公考（人须在事上磨申论、刘大师）🏯 链接：https://pan.quark.cn/s/20b31f1c8eee quark https://pan.quark.cn/s/20b31f1c8eee"
+      "searchText": "🍊【申论+面试】为民公考（人须在事上磨申论、刘大师）🏯 面试 🍊【申论+面试】为民公考（人须在事上磨申论、刘大师）🏯 链接：https://pan.quark.cn/s/20b31f1c8eee quark https://pan.quark.cn/s/20b31f1c8eee 申论+面试 为民公考（人须在事上磨申论、刘大师）",
+      "sourceTitle": "🍊【申论+面试】为民公考（人须在事上磨申论、刘大师）🏯"
     },
     {
       "id": "r276",
-      "title": "申论】小张申论（爱写申论的小张）",
+      "title": "申论 小张申论（爱写申论的小张）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/3d7d9978fe00",
       "code": "",
@@ -4742,11 +4945,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "申论】小张申论（爱写申论的小张） 公考类 申论】小张申论（爱写申论的小张） 链接：https://pan.quark.cn/s/3d7d9978fe00 quark https://pan.quark.cn/s/3d7d9978fe00"
+      "searchText": "申论】小张申论（爱写申论的小张） 公考类 申论】小张申论（爱写申论的小张） 链接：https://pan.quark.cn/s/3d7d9978fe00 quark https://pan.quark.cn/s/3d7d9978fe00 申论 小张申论（爱写申论的小张）",
+      "sourceTitle": "申论】小张申论（爱写申论的小张）"
     },
     {
       "id": "r277",
-      "title": "申论】2026刘益超山西省考申论系统课",
+      "title": "申论 2026刘益超山西省考申论系统课",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/5ce522cbfb6f",
       "code": "",
@@ -4759,11 +4963,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "申论】2026刘益超山西省考申论系统课 公考类 申论】2026刘益超山西省考申论系统课 链接：https://pan.quark.cn/s/5ce522cbfb6f quark https://pan.quark.cn/s/5ce522cbfb6f"
+      "searchText": "申论】2026刘益超山西省考申论系统课 公考类 申论】2026刘益超山西省考申论系统课 链接：https://pan.quark.cn/s/5ce522cbfb6f quark https://pan.quark.cn/s/5ce522cbfb6f 申论 2026刘益超山西省考申论系统课",
+      "sourceTitle": "申论】2026刘益超山西省考申论系统课"
     },
     {
       "id": "r278",
-      "title": "行测申论】导氮教育（冀小锋、梦琪）",
+      "title": "行测申论 导氮教育（冀小锋、梦琪）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/724074018ef3",
       "code": "",
@@ -4776,11 +4981,12 @@ window.PAN_SEARCH_DATA = {
           "section": "教招教资"
         }
       ],
-      "searchText": "行测申论】导氮教育（冀小锋、梦琪） 教招教资 行测申论】导氮教育（冀小锋、梦琪） 链接：https://pan.quark.cn/s/724074018ef3 quark https://pan.quark.cn/s/724074018ef3"
+      "searchText": "行测申论】导氮教育（冀小锋、梦琪） 教招教资 行测申论】导氮教育（冀小锋、梦琪） 链接：https://pan.quark.cn/s/724074018ef3 quark https://pan.quark.cn/s/724074018ef3 行测申论 导氮教育（冀小锋、梦琪）",
+      "sourceTitle": "行测申论】导氮教育（冀小锋、梦琪）"
     },
     {
       "id": "r279",
-      "title": "申论-系统课】2026小张申论系统课【第22期",
+      "title": "申论-系统课 2026小张申论系统课 第22期",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/7b773c3046ef",
       "code": "",
@@ -4793,11 +4999,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "申论-系统课】2026小张申论系统课【第22期 公考类 申论-系统课】2026小张申论系统课【第22期 链接：https://pan.quark.cn/s/7b773c3046ef quark https://pan.quark.cn/s/7b773c3046ef"
+      "searchText": "申论-系统课】2026小张申论系统课【第22期 公考类 申论-系统课】2026小张申论系统课【第22期 链接：https://pan.quark.cn/s/7b773c3046ef quark https://pan.quark.cn/s/7b773c3046ef 申论-系统课 2026小张申论系统课 第22期",
+      "sourceTitle": "申论-系统课】2026小张申论系统课【第22期"
     },
     {
       "id": "r280",
-      "title": "2026山东综应高分一本通【王小晨",
+      "title": "2026山东综应高分一本通 王小晨",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/69787b406509",
       "code": "",
@@ -4810,11 +5017,12 @@ window.PAN_SEARCH_DATA = {
           "section": "事业单位"
         }
       ],
-      "searchText": "2026山东综应高分一本通【王小晨 事业单位 2026山东综应高分一本通【王小晨 链接：https://pan.quark.cn/s/69787b406509 quark https://pan.quark.cn/s/69787b406509"
+      "searchText": "2026山东综应高分一本通【王小晨 事业单位 2026山东综应高分一本通【王小晨 链接：https://pan.quark.cn/s/69787b406509 quark https://pan.quark.cn/s/69787b406509 2026山东综应高分一本通 王小晨",
+      "sourceTitle": "2026山东综应高分一本通【王小晨"
     },
     {
       "id": "r281",
-      "title": "申论】千寻合集",
+      "title": "申论 千寻合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/4f2d048a28bc",
       "code": "",
@@ -4827,11 +5035,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "申论】千寻合集 公考类 申论】千寻合集 链接：https://pan.quark.cn/s/4f2d048a28bc quark https://pan.quark.cn/s/4f2d048a28bc"
+      "searchText": "申论】千寻合集 公考类 申论】千寻合集 链接：https://pan.quark.cn/s/4f2d048a28bc quark https://pan.quark.cn/s/4f2d048a28bc 申论 千寻合集",
+      "sourceTitle": "申论】千寻合集"
     },
     {
       "id": "r282",
-      "title": "申论】2026年天晓申论套卷批改班【10期",
+      "title": "申论 2026年天晓申论套卷批改班 10期",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/62c04da69bc3",
       "code": "",
@@ -4844,7 +5053,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "申论】2026年天晓申论套卷批改班【10期 公考类 申论】2026年天晓申论套卷批改班【10期 链接：https://pan.quark.cn/s/62c04da69bc3 quark https://pan.quark.cn/s/62c04da69bc3"
+      "searchText": "申论】2026年天晓申论套卷批改班【10期 公考类 申论】2026年天晓申论套卷批改班【10期 链接：https://pan.quark.cn/s/62c04da69bc3 quark https://pan.quark.cn/s/62c04da69bc3 申论 2026年天晓申论套卷批改班 10期",
+      "sourceTitle": "申论】2026年天晓申论套卷批改班【10期"
     },
     {
       "id": "r283",
@@ -4865,7 +5075,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r284",
-      "title": "申论】隔壁班王老师合集",
+      "title": "申论 隔壁班王老师合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/2f0b4b98574e",
       "code": "",
@@ -4878,7 +5088,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "申论】隔壁班王老师合集 公考类 申论】隔壁班王老师合集 链接：https://pan.quark.cn/s/2f0b4b98574e quark https://pan.quark.cn/s/2f0b4b98574e"
+      "searchText": "申论】隔壁班王老师合集 公考类 申论】隔壁班王老师合集 链接：https://pan.quark.cn/s/2f0b4b98574e quark https://pan.quark.cn/s/2f0b4b98574e 申论 隔壁班王老师合集",
+      "sourceTitle": "申论】隔壁班王老师合集"
     },
     {
       "id": "r285",
@@ -4899,7 +5110,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r286",
-      "title": "申论】2026忠政127省考申论考前磨刀+几页纸+范文",
+      "title": "申论 2026忠政127省考申论考前磨刀+几页纸+范文",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/fc6ccef58181",
       "code": "",
@@ -4912,7 +5123,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "申论】2026忠政127省考申论考前磨刀+几页纸+范文 公考类 申论】2026忠政127省考申论考前磨刀+几页纸+范文 链接：https://pan.quark.cn/s/fc6ccef58181 quark https://pan.quark.cn/s/fc6ccef58181"
+      "searchText": "申论】2026忠政127省考申论考前磨刀+几页纸+范文 公考类 申论】2026忠政127省考申论考前磨刀+几页纸+范文 链接：https://pan.quark.cn/s/fc6ccef58181 quark https://pan.quark.cn/s/fc6ccef58181 申论 2026忠政127省考申论考前磨刀+几页纸+范文",
+      "sourceTitle": "申论】2026忠政127省考申论考前磨刀+几页纸+范文"
     },
     {
       "id": "r287",
@@ -4950,7 +5162,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r289",
-      "title": "148、考公作文素材",
+      "title": "考公作文素材",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/735ad3b80609",
       "code": "",
@@ -4963,11 +5175,12 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "148、考公作文素材 其他类别考试 148、考公作文素材 链接：https://pan.quark.cn/s/735ad3b80609 quark https://pan.quark.cn/s/735ad3b80609"
+      "searchText": "148、考公作文素材 其他类别考试 148、考公作文素材 链接：https://pan.quark.cn/s/735ad3b80609 quark https://pan.quark.cn/s/735ad3b80609 考公作文素材",
+      "sourceTitle": "148、考公作文素材"
     },
     {
       "id": "r290",
-      "title": "申论】小驴申论（GreenDonkey）",
+      "title": "申论 小驴申论（GreenDonkey）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/83546d7e5acc",
       "code": "",
@@ -4980,7 +5193,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "申论】小驴申论（GreenDonkey） 公考类 申论】小驴申论（GreenDonkey） 链接：https://pan.quark.cn/s/83546d7e5acc quark https://pan.quark.cn/s/83546d7e5acc"
+      "searchText": "申论】小驴申论（GreenDonkey） 公考类 申论】小驴申论（GreenDonkey） 链接：https://pan.quark.cn/s/83546d7e5acc quark https://pan.quark.cn/s/83546d7e5acc 申论 小驴申论（GreenDonkey）",
+      "sourceTitle": "申论】小驴申论（GreenDonkey）"
     },
     {
       "id": "r291",
@@ -5018,7 +5232,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r293",
-      "title": "申论】2026贺冲申论作文救急手册",
+      "title": "申论 2026贺冲申论作文救急手册",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/51fc3e1cb301",
       "code": "",
@@ -5031,7 +5245,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "申论】2026贺冲申论作文救急手册 公考类 申论】2026贺冲申论作文救急手册 链接：https://pan.quark.cn/s/51fc3e1cb301 quark https://pan.quark.cn/s/51fc3e1cb301"
+      "searchText": "申论】2026贺冲申论作文救急手册 公考类 申论】2026贺冲申论作文救急手册 链接：https://pan.quark.cn/s/51fc3e1cb301 quark https://pan.quark.cn/s/51fc3e1cb301 申论 2026贺冲申论作文救急手册",
+      "sourceTitle": "申论】2026贺冲申论作文救急手册"
     },
     {
       "id": "r294",
@@ -5069,7 +5284,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r296",
-      "title": "申论】2026张远山国省考行政执法申论80分精讲课",
+      "title": "申论 2026张远山国省考行政执法申论80分精讲课",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/7ee0dfdc073e",
       "code": "",
@@ -5082,11 +5297,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "申论】2026张远山国省考行政执法申论80分精讲课 公考类 申论】2026张远山国省考行政执法申论80分精讲课 链接：https://pan.quark.cn/s/7ee0dfdc073e quark https://pan.quark.cn/s/7ee0dfdc073e"
+      "searchText": "申论】2026张远山国省考行政执法申论80分精讲课 公考类 申论】2026张远山国省考行政执法申论80分精讲课 链接：https://pan.quark.cn/s/7ee0dfdc073e quark https://pan.quark.cn/s/7ee0dfdc073e 申论 2026张远山国省考行政执法申论80分精讲课",
+      "sourceTitle": "申论】2026张远山国省考行政执法申论80分精讲课"
     },
     {
       "id": "r297",
-      "title": "申论】2026年贺冲申论系统课",
+      "title": "申论 2026年贺冲申论系统课",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/034bba5bef37",
       "code": "",
@@ -5099,7 +5315,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "申论】2026年贺冲申论系统课 公考类 申论】2026年贺冲申论系统课 链接：https://pan.quark.cn/s/034bba5bef37 quark https://pan.quark.cn/s/034bba5bef37"
+      "searchText": "申论】2026年贺冲申论系统课 公考类 申论】2026年贺冲申论系统课 链接：https://pan.quark.cn/s/034bba5bef37 quark https://pan.quark.cn/s/034bba5bef37 申论 2026年贺冲申论系统课",
+      "sourceTitle": "申论】2026年贺冲申论系统课"
     },
     {
       "id": "r298",
@@ -5120,7 +5337,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r299",
-      "title": "申论】2026年国考珂佩申论基础班",
+      "title": "申论 2026年国考珂佩申论基础班",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/f058e8277959",
       "code": "",
@@ -5133,11 +5350,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "申论】2026年国考珂佩申论基础班 公考类 申论】2026年国考珂佩申论基础班 链接：https://pan.quark.cn/s/f058e8277959 quark https://pan.quark.cn/s/f058e8277959"
+      "searchText": "申论】2026年国考珂佩申论基础班 公考类 申论】2026年国考珂佩申论基础班 链接：https://pan.quark.cn/s/f058e8277959 quark https://pan.quark.cn/s/f058e8277959 申论 2026年国考珂佩申论基础班",
+      "sourceTitle": "申论】2026年国考珂佩申论基础班"
     },
     {
       "id": "r300",
-      "title": "申论】2026年国考半月谈押题范文16篇",
+      "title": "申论 2026年国考半月谈押题范文16篇",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/c75ab38ed749",
       "code": "",
@@ -5150,11 +5368,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "申论】2026年国考半月谈押题范文16篇 公考类 申论】2026年国考半月谈押题范文16篇 链接：https://pan.quark.cn/s/c75ab38ed749 quark https://pan.quark.cn/s/c75ab38ed749"
+      "searchText": "申论】2026年国考半月谈押题范文16篇 公考类 申论】2026年国考半月谈押题范文16篇 链接：https://pan.quark.cn/s/c75ab38ed749 quark https://pan.quark.cn/s/c75ab38ed749 申论 2026年国考半月谈押题范文16篇",
+      "sourceTitle": "申论】2026年国考半月谈押题范文16篇"
     },
     {
       "id": "r301",
-      "title": "申论】2026相丽君申论政治素养刷题班",
+      "title": "申论 2026相丽君申论政治素养刷题班",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/e17046524bf4",
       "code": "",
@@ -5167,11 +5386,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "申论】2026相丽君申论政治素养刷题班 公考类 申论】2026相丽君申论政治素养刷题班 链接：https://pan.quark.cn/s/e17046524bf4 quark https://pan.quark.cn/s/e17046524bf4"
+      "searchText": "申论】2026相丽君申论政治素养刷题班 公考类 申论】2026相丽君申论政治素养刷题班 链接：https://pan.quark.cn/s/e17046524bf4 quark https://pan.quark.cn/s/e17046524bf4 申论 2026相丽君申论政治素养刷题班",
+      "sourceTitle": "申论】2026相丽君申论政治素养刷题班"
     },
     {
       "id": "r302",
-      "title": "2026年申论专项刷题营【粉刷刷",
+      "title": "2026年申论专项刷题营 粉刷刷",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/e6bba1b95b0d",
       "code": "",
@@ -5184,11 +5404,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "2026年申论专项刷题营【粉刷刷 公考类 2026年申论专项刷题营【粉刷刷 链接：https://pan.quark.cn/s/e6bba1b95b0d quark https://pan.quark.cn/s/e6bba1b95b0d"
+      "searchText": "2026年申论专项刷题营【粉刷刷 公考类 2026年申论专项刷题营【粉刷刷 链接：https://pan.quark.cn/s/e6bba1b95b0d quark https://pan.quark.cn/s/e6bba1b95b0d 2026年申论专项刷题营 粉刷刷",
+      "sourceTitle": "2026年申论专项刷题营【粉刷刷"
     },
     {
       "id": "r303",
-      "title": "申论】申论姜姜",
+      "title": "申论 申论姜姜",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/b4383546a915",
       "code": "",
@@ -5201,11 +5422,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "申论】申论姜姜 公考类 申论】申论姜姜 链接：https://pan.quark.cn/s/b4383546a915 quark https://pan.quark.cn/s/b4383546a915"
+      "searchText": "申论】申论姜姜 公考类 申论】申论姜姜 链接：https://pan.quark.cn/s/b4383546a915 quark https://pan.quark.cn/s/b4383546a915 申论 申论姜姜",
+      "sourceTitle": "申论】申论姜姜"
     },
     {
       "id": "r304",
-      "title": "跟着人民日报学申论】隔壁班王老师",
+      "title": "跟着人民日报学申论 隔壁班王老师",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/c153c785a8ae",
       "code": "",
@@ -5218,11 +5440,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "跟着人民日报学申论】隔壁班王老师 公考类 跟着人民日报学申论】隔壁班王老师 链接：https://pan.quark.cn/s/c153c785a8ae quark https://pan.quark.cn/s/c153c785a8ae"
+      "searchText": "跟着人民日报学申论】隔壁班王老师 公考类 跟着人民日报学申论】隔壁班王老师 链接：https://pan.quark.cn/s/c153c785a8ae quark https://pan.quark.cn/s/c153c785a8ae 跟着人民日报学申论 隔壁班王老师",
+      "sourceTitle": "跟着人民日报学申论】隔壁班王老师"
     },
     {
       "id": "r305",
-      "title": "申论】2026国省考忠政申论小巨人班",
+      "title": "申论 2026国省考忠政申论小巨人班",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/eb178f4360b1",
       "code": "",
@@ -5235,11 +5458,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "申论】2026国省考忠政申论小巨人班 公考类 申论】2026国省考忠政申论小巨人班 链接：https://pan.quark.cn/s/eb178f4360b1 quark https://pan.quark.cn/s/eb178f4360b1"
+      "searchText": "申论】2026国省考忠政申论小巨人班 公考类 申论】2026国省考忠政申论小巨人班 链接：https://pan.quark.cn/s/eb178f4360b1 quark https://pan.quark.cn/s/eb178f4360b1 申论 2026国省考忠政申论小巨人班",
+      "sourceTitle": "申论】2026国省考忠政申论小巨人班"
     },
     {
       "id": "r306",
-      "title": "申论】2026年国考陈老司申论上岸计划基础特训",
+      "title": "申论 2026年国考陈老司申论上岸计划基础特训",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/6035b5a04735",
       "code": "",
@@ -5252,11 +5476,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "申论】2026年国考陈老司申论上岸计划基础特训 公考类 申论】2026年国考陈老司申论上岸计划基础特训 链接：https://pan.quark.cn/s/6035b5a04735 quark https://pan.quark.cn/s/6035b5a04735"
+      "searchText": "申论】2026年国考陈老司申论上岸计划基础特训 公考类 申论】2026年国考陈老司申论上岸计划基础特训 链接：https://pan.quark.cn/s/6035b5a04735 quark https://pan.quark.cn/s/6035b5a04735 申论 2026年国考陈老司申论上岸计划基础特训",
+      "sourceTitle": "申论】2026年国考陈老司申论上岸计划基础特训"
     },
     {
       "id": "r307",
-      "title": "言语】张弓",
+      "title": "言语 张弓",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/a2122793bc16",
       "code": "",
@@ -5269,11 +5494,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "言语】张弓 公考类 言语】张弓 链接：https://pan.quark.cn/s/a2122793bc16 quark https://pan.quark.cn/s/a2122793bc16"
+      "searchText": "言语】张弓 公考类 言语】张弓 链接：https://pan.quark.cn/s/a2122793bc16 quark https://pan.quark.cn/s/a2122793bc16 言语 张弓",
+      "sourceTitle": "言语】张弓"
     },
     {
       "id": "r308",
-      "title": "言语】大宝小宝合集",
+      "title": "言语 大宝小宝合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/0a843c620c4b",
       "code": "",
@@ -5286,11 +5512,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "言语】大宝小宝合集 公考类 言语】大宝小宝合集 链接：https://pan.quark.cn/s/0a843c620c4b 夸克 网盘 网盘链接.txt"
+      "searchText": "言语】大宝小宝合集 公考类 言语】大宝小宝合集 链接：https://pan.quark.cn/s/0a843c620c4b 夸克 网盘 网盘链接.txt 言语 大宝小宝合集",
+      "sourceTitle": "言语】大宝小宝合集"
     },
     {
       "id": "r309",
-      "title": "言语】大懒猫言语合集",
+      "title": "言语 大懒猫言语合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/6efbf4a7c7fc",
       "code": "",
@@ -5303,11 +5530,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "言语】大懒猫言语合集 公考类 言语】大懒猫言语合集 链接：https://pan.quark.cn/s/6efbf4a7c7fc quark https://pan.quark.cn/s/6efbf4a7c7fc"
+      "searchText": "言语】大懒猫言语合集 公考类 言语】大懒猫言语合集 链接：https://pan.quark.cn/s/6efbf4a7c7fc quark https://pan.quark.cn/s/6efbf4a7c7fc 言语 大懒猫言语合集",
+      "sourceTitle": "言语】大懒猫言语合集"
     },
     {
       "id": "r310",
-      "title": "言语】柳岩言语",
+      "title": "言语 柳岩言语",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/e2ec4018faf0",
       "code": "",
@@ -5320,11 +5548,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "言语】柳岩言语 公考类 言语】柳岩言语 链接：https://pan.quark.cn/s/e2ec4018faf0 夸克 网盘 网盘链接.txt"
+      "searchText": "言语】柳岩言语 公考类 言语】柳岩言语 链接：https://pan.quark.cn/s/e2ec4018faf0 夸克 网盘 网盘链接.txt 言语 柳岩言语",
+      "sourceTitle": "言语】柳岩言语"
     },
     {
       "id": "r311",
-      "title": "言语】葛欣合集",
+      "title": "言语 葛欣合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/4a6b5b9b7e5b",
       "code": "",
@@ -5337,11 +5566,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "言语】葛欣合集 公考类 言语】葛欣合集 链接：https://pan.quark.cn/s/4a6b5b9b7e5b 夸克 网盘 网盘链接.txt"
+      "searchText": "言语】葛欣合集 公考类 言语】葛欣合集 链接：https://pan.quark.cn/s/4a6b5b9b7e5b 夸克 网盘 网盘链接.txt 言语 葛欣合集",
+      "sourceTitle": "言语】葛欣合集"
     },
     {
       "id": "r312",
-      "title": "言语】顾斐合集",
+      "title": "言语 顾斐合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/8dc2a9ce257a",
       "code": "",
@@ -5354,7 +5584,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "言语】顾斐合集 公考类 言语】顾斐合集 链接：https://pan.quark.cn/s/8dc2a9ce257a 夸克 网盘 网盘链接.txt"
+      "searchText": "言语】顾斐合集 公考类 言语】顾斐合集 链接：https://pan.quark.cn/s/8dc2a9ce257a 夸克 网盘 网盘链接.txt 言语 顾斐合集",
+      "sourceTitle": "言语】顾斐合集"
     },
     {
       "id": "r313",
@@ -5443,7 +5674,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r318",
-      "title": "言语】2026老闻言语百日攻坚全程班",
+      "title": "言语 2026老闻言语百日攻坚全程班",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/52df0340ce09",
       "code": "",
@@ -5456,11 +5687,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "言语】2026老闻言语百日攻坚全程班 公考类 言语】2026老闻言语百日攻坚全程班 链接：https://pan.quark.cn/s/52df0340ce09 夸克 网盘 网盘链接.txt"
+      "searchText": "言语】2026老闻言语百日攻坚全程班 公考类 言语】2026老闻言语百日攻坚全程班 链接：https://pan.quark.cn/s/52df0340ce09 夸克 网盘 网盘链接.txt 言语 2026老闻言语百日攻坚全程班",
+      "sourceTitle": "言语】2026老闻言语百日攻坚全程班"
     },
     {
       "id": "r319",
-      "title": "言语】2026老闻言语高频成语300词",
+      "title": "言语 2026老闻言语高频成语300词",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/a4ead22a7bb6",
       "code": "",
@@ -5473,7 +5705,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "言语】2026老闻言语高频成语300词 公考类 言语】2026老闻言语高频成语300词 链接：https://pan.quark.cn/s/a4ead22a7bb6 夸克 网盘 网盘链接.txt"
+      "searchText": "言语】2026老闻言语高频成语300词 公考类 言语】2026老闻言语高频成语300词 链接：https://pan.quark.cn/s/a4ead22a7bb6 夸克 网盘 网盘链接.txt 言语 2026老闻言语高频成语300词",
+      "sourceTitle": "言语】2026老闻言语高频成语300词"
     },
     {
       "id": "r320",
@@ -5494,7 +5727,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r321",
-      "title": "言语】2026年晨宇陪你上岸言语大神思维体系课",
+      "title": "言语 2026年晨宇陪你上岸言语大神思维体系课",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/93119cf6ea69",
       "code": "",
@@ -5507,11 +5740,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "言语】2026年晨宇陪你上岸言语大神思维体系课 公考类 言语】2026年晨宇陪你上岸言语大神思维体系课 链接：https://pan.quark.cn/s/93119cf6ea69 夸克 网盘 网盘链接.txt"
+      "searchText": "言语】2026年晨宇陪你上岸言语大神思维体系课 公考类 言语】2026年晨宇陪你上岸言语大神思维体系课 链接：https://pan.quark.cn/s/93119cf6ea69 夸克 网盘 网盘链接.txt 言语 2026年晨宇陪你上岸言语大神思维体系课",
+      "sourceTitle": "言语】2026年晨宇陪你上岸言语大神思维体系课"
     },
     {
       "id": "r322",
-      "title": "言语】2026年晨宇言语理解刷题课",
+      "title": "言语 2026年晨宇言语理解刷题课",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/94e753f4c364",
       "code": "",
@@ -5524,11 +5758,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "言语】2026年晨宇言语理解刷题课 公考类 言语】2026年晨宇言语理解刷题课 链接：https://pan.quark.cn/s/94e753f4c364 夸克 网盘 网盘链接.txt"
+      "searchText": "言语】2026年晨宇言语理解刷题课 公考类 言语】2026年晨宇言语理解刷题课 链接：https://pan.quark.cn/s/94e753f4c364 夸克 网盘 网盘链接.txt 言语 2026年晨宇言语理解刷题课",
+      "sourceTitle": "言语】2026年晨宇言语理解刷题课"
     },
     {
       "id": "r323",
-      "title": "2026年言语专项刷题营【粉刷刷",
+      "title": "2026年言语专项刷题营 粉刷刷",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/d34f73f3ef22",
       "code": "",
@@ -5541,11 +5776,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "2026年言语专项刷题营【粉刷刷 公考类 2026年言语专项刷题营【粉刷刷 链接：https://pan.quark.cn/s/d34f73f3ef22 夸克 网盘 网盘链接.txt"
+      "searchText": "2026年言语专项刷题营【粉刷刷 公考类 2026年言语专项刷题营【粉刷刷 链接：https://pan.quark.cn/s/d34f73f3ef22 夸克 网盘 网盘链接.txt 2026年言语专项刷题营 粉刷刷",
+      "sourceTitle": "2026年言语专项刷题营【粉刷刷"
     },
     {
       "id": "r324",
-      "title": "言语】2026国考四海柳岩逻辑填空必刷300题",
+      "title": "言语 2026国考四海柳岩逻辑填空必刷300题",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/818883c5151e",
       "code": "",
@@ -5558,11 +5794,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "言语】2026国考四海柳岩逻辑填空必刷300题 公考类 言语】2026国考四海柳岩逻辑填空必刷300题 链接：https://pan.quark.cn/s/818883c5151e 夸克 网盘 网盘链接.txt"
+      "searchText": "言语】2026国考四海柳岩逻辑填空必刷300题 公考类 言语】2026国考四海柳岩逻辑填空必刷300题 链接：https://pan.quark.cn/s/818883c5151e 夸克 网盘 网盘链接.txt 言语 2026国考四海柳岩逻辑填空必刷300题",
+      "sourceTitle": "言语】2026国考四海柳岩逻辑填空必刷300题"
     },
     {
       "id": "r325",
-      "title": "政治+常识+公基+时政】李铁合集",
+      "title": "政治+常识+公基+时政 李铁合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/2c13c484cbd1",
       "code": "",
@@ -5575,11 +5812,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "政治+常识+公基+时政】李铁合集 公考类 政治+常识+公基+时政】李铁合集 链接：https://pan.quark.cn/s/2c13c484cbd1 quark https://pan.quark.cn/s/2c13c484cbd1"
+      "searchText": "政治+常识+公基+时政】李铁合集 公考类 政治+常识+公基+时政】李铁合集 链接：https://pan.quark.cn/s/2c13c484cbd1 quark https://pan.quark.cn/s/2c13c484cbd1 政治+常识+公基+时政 李铁合集",
+      "sourceTitle": "政治+常识+公基+时政】李铁合集"
     },
     {
       "id": "r326",
-      "title": "公基+时政】秦明合集",
+      "title": "公基+时政 秦明合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/625d50060899",
       "code": "",
@@ -5592,11 +5830,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "公基+时政】秦明合集 公考类 公基+时政】秦明合集 链接：https://pan.quark.cn/s/625d50060899 quark https://pan.quark.cn/s/625d50060899"
+      "searchText": "公基+时政】秦明合集 公考类 公基+时政】秦明合集 链接：https://pan.quark.cn/s/625d50060899 quark https://pan.quark.cn/s/625d50060899 公基+时政 秦明合集",
+      "sourceTitle": "公基+时政】秦明合集"
     },
     {
       "id": "r327",
-      "title": "时政】2026四海冯泽全年时政课",
+      "title": "时政 2026四海冯泽全年时政课",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/74d7357c7757",
       "code": "",
@@ -5609,11 +5848,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "时政】2026四海冯泽全年时政课 公考类 时政】2026四海冯泽全年时政课 链接：https://pan.quark.cn/s/74d7357c7757 夸克 网盘 网盘链接.txt"
+      "searchText": "时政】2026四海冯泽全年时政课 公考类 时政】2026四海冯泽全年时政课 链接：https://pan.quark.cn/s/74d7357c7757 夸克 网盘 网盘链接.txt 时政 2026四海冯泽全年时政课",
+      "sourceTitle": "时政】2026四海冯泽全年时政课"
     },
     {
       "id": "r328",
-      "title": "2026年每月时政热点【HT",
+      "title": "2026年每月时政热点 HT",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/8edabb51e4f5",
       "code": "",
@@ -5626,11 +5866,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "2026年每月时政热点【HT 公考类 2026年每月时政热点【HT 链接：https://pan.quark.cn/s/8edabb51e4f5 夸克 网盘 网盘链接.txt"
+      "searchText": "2026年每月时政热点【HT 公考类 2026年每月时政热点【HT 链接：https://pan.quark.cn/s/8edabb51e4f5 夸克 网盘 网盘链接.txt 2026年每月时政热点 HT",
+      "sourceTitle": "2026年每月时政热点【HT"
     },
     {
       "id": "r329",
-      "title": "山东考前时政】2026山东政府工作报告+山东时政+省情【必刷180题",
+      "title": "山东考前时政 2026山东政府工作报告+山东时政+省情 必刷180题",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/b931b1a1f8c6",
       "code": "",
@@ -5643,11 +5884,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "山东考前时政】2026山东政府工作报告+山东时政+省情【必刷180题 公考类 山东考前时政】2026山东政府工作报告+山东时政+省情【必刷180题 链接：https://pan.quark.cn/s/b931b1a1f8c6 夸克 网盘 网盘链接.txt"
+      "searchText": "山东考前时政】2026山东政府工作报告+山东时政+省情【必刷180题 公考类 山东考前时政】2026山东政府工作报告+山东时政+省情【必刷180题 链接：https://pan.quark.cn/s/b931b1a1f8c6 夸克 网盘 网盘链接.txt 山东考前时政 2026山东政府工作报告+山东时政+省情 必刷180题",
+      "sourceTitle": "山东考前时政】2026山东政府工作报告+山东时政+省情【必刷180题"
     },
     {
       "id": "r330",
-      "title": "🍇公基时政小黑合集💯🖌️",
+      "title": "公基时政小黑合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/e237c9a0ab42",
       "code": "",
@@ -5660,7 +5902,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "🍇公基时政小黑合集💯🖌️ 公考类 🍇公基时政小黑合集💯🖌️ 链接：https://pan.quark.cn/s/e237c9a0ab42 夸克 网盘 网盘链接.txt"
+      "searchText": "🍇公基时政小黑合集💯🖌️ 公考类 🍇公基时政小黑合集💯🖌️ 链接：https://pan.quark.cn/s/e237c9a0ab42 夸克 网盘 网盘链接.txt 公基时政小黑合集",
+      "sourceTitle": "🍇公基时政小黑合集💯🖌️"
     },
     {
       "id": "r331",
@@ -5681,7 +5924,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r332",
-      "title": "时政】2025四海冯泽全年时政课(1)",
+      "title": "时政 2025四海冯泽全年时政课(1)",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/da5af481b711",
       "code": "",
@@ -5694,11 +5937,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "时政】2025四海冯泽全年时政课(1) 公考类 时政】2025四海冯泽全年时政课(1) 链接：https://pan.quark.cn/s/da5af481b711 夸克 网盘 网盘链接.txt"
+      "searchText": "时政】2025四海冯泽全年时政课(1) 公考类 时政】2025四海冯泽全年时政课(1) 链接：https://pan.quark.cn/s/da5af481b711 夸克 网盘 网盘链接.txt 时政 2025四海冯泽全年时政课(1)",
+      "sourceTitle": "时政】2025四海冯泽全年时政课(1)"
     },
     {
       "id": "r333",
-      "title": "时政】2026四海冯泽全年时政课(1)",
+      "title": "时政 2026四海冯泽全年时政课(1)",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/1522c0ee3871",
       "code": "",
@@ -5711,11 +5955,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "时政】2026四海冯泽全年时政课(1) 公考类 时政】2026四海冯泽全年时政课(1) 链接：https://pan.quark.cn/s/1522c0ee3871 夸克 网盘 网盘链接.txt"
+      "searchText": "时政】2026四海冯泽全年时政课(1) 公考类 时政】2026四海冯泽全年时政课(1) 链接：https://pan.quark.cn/s/1522c0ee3871 夸克 网盘 网盘链接.txt 时政 2026四海冯泽全年时政课(1)",
+      "sourceTitle": "时政】2026四海冯泽全年时政课(1)"
     },
     {
       "id": "r334",
-      "title": "04】2026年每月时政【FB",
+      "title": "04 2026年每月时政 FB",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/5e9afe19852d",
       "code": "",
@@ -5728,7 +5973,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "04】2026年每月时政【FB 公考类 04】2026年每月时政【FB 链接：https://pan.quark.cn/s/5e9afe19852d 夸克 网盘 网盘链接.txt"
+      "searchText": "04】2026年每月时政【FB 公考类 04】2026年每月时政【FB 链接：https://pan.quark.cn/s/5e9afe19852d 夸克 网盘 网盘链接.txt 04 2026年每月时政 FB",
+      "sourceTitle": "04】2026年每月时政【FB"
     },
     {
       "id": "r335",
@@ -5749,7 +5995,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r336",
-      "title": "湖北考前时政】2026湖北政府工作报告+湖北时政+省情【必刷190题",
+      "title": "湖北考前时政 2026湖北政府工作报告+湖北时政+省情 必刷190题",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/debd30a226a7",
       "code": "",
@@ -5762,11 +6008,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "湖北考前时政】2026湖北政府工作报告+湖北时政+省情【必刷190题 公考类 湖北考前时政】2026湖北政府工作报告+湖北时政+省情【必刷190题 链接：https://pan.quark.cn/s/debd30a226a7 夸克 网盘 网盘链接.txt"
+      "searchText": "湖北考前时政】2026湖北政府工作报告+湖北时政+省情【必刷190题 公考类 湖北考前时政】2026湖北政府工作报告+湖北时政+省情【必刷190题 链接：https://pan.quark.cn/s/debd30a226a7 夸克 网盘 网盘链接.txt 湖北考前时政 2026湖北政府工作报告+湖北时政+省情 必刷190题",
+      "sourceTitle": "湖北考前时政】2026湖北政府工作报告+湖北时政+省情【必刷190题"
     },
     {
       "id": "r337",
-      "title": "政治+常识+公基+时政】王军涛(大姨夫)合集",
+      "title": "政治+常识+公基+时政 王军涛(大姨夫)合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/5ae67e08ddbf",
       "code": "",
@@ -5779,11 +6026,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "政治+常识+公基+时政】王军涛(大姨夫)合集 公考类 政治+常识+公基+时政】王军涛(大姨夫)合集 链接：https://pan.quark.cn/s/5ae67e08ddbf 夸克 网盘 网盘链接.txt"
+      "searchText": "政治+常识+公基+时政】王军涛(大姨夫)合集 公考类 政治+常识+公基+时政】王军涛(大姨夫)合集 链接：https://pan.quark.cn/s/5ae67e08ddbf 夸克 网盘 网盘链接.txt 政治+常识+公基+时政 王军涛(大姨夫)合集",
+      "sourceTitle": "政治+常识+公基+时政】王军涛(大姨夫)合集"
     },
     {
       "id": "r338",
-      "title": "公基+时政】马克合集",
+      "title": "公基+时政 马克合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/04e8b665ba4e",
       "code": "",
@@ -5796,11 +6044,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "公基+时政】马克合集 公考类 公基+时政】马克合集 链接：https://pan.quark.cn/s/04e8b665ba4e quark https://pan.quark.cn/s/04e8b665ba4e"
+      "searchText": "公基+时政】马克合集 公考类 公基+时政】马克合集 链接：https://pan.quark.cn/s/04e8b665ba4e quark https://pan.quark.cn/s/04e8b665ba4e 公基+时政 马克合集",
+      "sourceTitle": "公基+时政】马克合集"
     },
     {
       "id": "r339",
-      "title": "政治理论】2026省考王军涛政治理论考前金题冲刺",
+      "title": "政治理论 2026省考王军涛政治理论考前金题冲刺",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/036de0d156cd",
       "code": "",
@@ -5813,7 +6062,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "政治理论】2026省考王军涛政治理论考前金题冲刺 公考类 政治理论】2026省考王军涛政治理论考前金题冲刺 链接：https://pan.quark.cn/s/036de0d156cd 夸克 网盘 网盘链接.txt"
+      "searchText": "政治理论】2026省考王军涛政治理论考前金题冲刺 公考类 政治理论】2026省考王军涛政治理论考前金题冲刺 链接：https://pan.quark.cn/s/036de0d156cd 夸克 网盘 网盘链接.txt 政治理论 2026省考王军涛政治理论考前金题冲刺",
+      "sourceTitle": "政治理论】2026省考王军涛政治理论考前金题冲刺"
     },
     {
       "id": "r340",
@@ -5834,7 +6084,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r341",
-      "title": "政治+常识+公基+时政】李梦娇合集",
+      "title": "政治+常识+公基+时政 李梦娇合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/5184c87f8bc6",
       "code": "",
@@ -5847,11 +6097,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "政治+常识+公基+时政】李梦娇合集 公考类 政治+常识+公基+时政】李梦娇合集 链接：https://pan.quark.cn/s/5184c87f8bc6 夸克 网盘 网盘链接.txt"
+      "searchText": "政治+常识+公基+时政】李梦娇合集 公考类 政治+常识+公基+时政】李梦娇合集 链接：https://pan.quark.cn/s/5184c87f8bc6 夸克 网盘 网盘链接.txt 政治+常识+公基+时政 李梦娇合集",
+      "sourceTitle": "政治+常识+公基+时政】李梦娇合集"
     },
     {
       "id": "r342",
-      "title": "时政】2025四海冯泽全年时政课",
+      "title": "时政 2025四海冯泽全年时政课",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/6175a91e8593",
       "code": "",
@@ -5864,11 +6115,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "时政】2025四海冯泽全年时政课 公考类 时政】2025四海冯泽全年时政课 链接：https://pan.quark.cn/s/6175a91e8593 夸克 网盘 网盘链接.txt"
+      "searchText": "时政】2025四海冯泽全年时政课 公考类 时政】2025四海冯泽全年时政课 链接：https://pan.quark.cn/s/6175a91e8593 夸克 网盘 网盘链接.txt 时政 2025四海冯泽全年时政课",
+      "sourceTitle": "时政】2025四海冯泽全年时政课"
     },
     {
       "id": "r343",
-      "title": "时政】2025年全年时政要问及1950题及答案（更新中）(1)",
+      "title": "时政 2025年全年时政要问及1950题及答案（更新中）(1)",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/93a40494fbee",
       "code": "",
@@ -5881,11 +6133,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "时政】2025年全年时政要问及1950题及答案（更新中）(1) 公考类 时政】2025年全年时政要问及1950题及答案（更新中）(1) 链接：https://pan.quark.cn/s/93a40494fbee 夸克 网盘 网盘链接.txt"
+      "searchText": "时政】2025年全年时政要问及1950题及答案（更新中）(1) 公考类 时政】2025年全年时政要问及1950题及答案（更新中）(1) 链接：https://pan.quark.cn/s/93a40494fbee 夸克 网盘 网盘链接.txt 时政 2025年全年时政要问及1950题及答案（更新中）(1)",
+      "sourceTitle": "时政】2025年全年时政要问及1950题及答案（更新中）(1)"
     },
     {
       "id": "r344",
-      "title": "时政】2025千君常识时政专项梳理",
+      "title": "时政 2025千君常识时政专项梳理",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/cff2a85e217c",
       "code": "",
@@ -5898,11 +6151,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "时政】2025千君常识时政专项梳理 公考类 时政】2025千君常识时政专项梳理 链接：https://pan.quark.cn/s/cff2a85e217c 夸克 网盘 网盘链接.txt"
+      "searchText": "时政】2025千君常识时政专项梳理 公考类 时政】2025千君常识时政专项梳理 链接：https://pan.quark.cn/s/cff2a85e217c 夸克 网盘 网盘链接.txt 时政 2025千君常识时政专项梳理",
+      "sourceTitle": "时政】2025千君常识时政专项梳理"
     },
     {
       "id": "r345",
-      "title": "政治+常识+公基+时政】丹丹合集",
+      "title": "政治+常识+公基+时政 丹丹合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/222319256aa5",
       "code": "",
@@ -5915,7 +6169,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "政治+常识+公基+时政】丹丹合集 公考类 政治+常识+公基+时政】丹丹合集 链接：https://pan.quark.cn/s/222319256aa5 夸克 网盘 网盘链接.txt"
+      "searchText": "政治+常识+公基+时政】丹丹合集 公考类 政治+常识+公基+时政】丹丹合集 链接：https://pan.quark.cn/s/222319256aa5 夸克 网盘 网盘链接.txt 政治+常识+公基+时政 丹丹合集",
+      "sourceTitle": "政治+常识+公基+时政】丹丹合集"
     },
     {
       "id": "r346",
@@ -5953,7 +6208,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r348",
-      "title": "2026广东事考公基刷题【李铁&李卜",
+      "title": "2026广东事考公基刷题 李铁&李卜",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/5c00e79ec019",
       "code": "",
@@ -5966,11 +6221,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "2026广东事考公基刷题【李铁&李卜 公考类 2026广东事考公基刷题【李铁&李卜 链接：https://pan.quark.cn/s/5c00e79ec019 夸克 网盘 网盘链接.txt"
+      "searchText": "2026广东事考公基刷题【李铁&李卜 公考类 2026广东事考公基刷题【李铁&李卜 链接：https://pan.quark.cn/s/5c00e79ec019 夸克 网盘 网盘链接.txt 2026广东事考公基刷题 李铁&李卜",
+      "sourceTitle": "2026广东事考公基刷题【李铁&李卜"
     },
     {
       "id": "r349",
-      "title": "00】2025每月时政【F",
+      "title": "00 2025每月时政 F",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/54cc9174c105",
       "code": "",
@@ -5983,11 +6239,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "00】2025每月时政【F 公考类 00】2025每月时政【F 链接：https://pan.quark.cn/s/54cc9174c105 夸克 网盘 网盘链接.txt"
+      "searchText": "00】2025每月时政【F 公考类 00】2025每月时政【F 链接：https://pan.quark.cn/s/54cc9174c105 夸克 网盘 网盘链接.txt 00 2025每月时政 F",
+      "sourceTitle": "00】2025每月时政【F"
     },
     {
       "id": "r350",
-      "title": "时政】2026山东省考政治时政最后一押【李卜",
+      "title": "时政 2026山东省考政治时政最后一押 李卜",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/b998153c4eeb",
       "code": "",
@@ -6000,7 +6257,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "时政】2026山东省考政治时政最后一押【李卜 公考类 时政】2026山东省考政治时政最后一押【李卜 链接：https://pan.quark.cn/s/b998153c4eeb 夸克 网盘 网盘链接.txt"
+      "searchText": "时政】2026山东省考政治时政最后一押【李卜 公考类 时政】2026山东省考政治时政最后一押【李卜 链接：https://pan.quark.cn/s/b998153c4eeb 夸克 网盘 网盘链接.txt 时政 2026山东省考政治时政最后一押 李卜",
+      "sourceTitle": "时政】2026山东省考政治时政最后一押【李卜"
     },
     {
       "id": "r351",
@@ -6055,7 +6313,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r354",
-      "title": "时政】2026山东时政&省情400题【李卜",
+      "title": "时政 2026山东时政&省情400题 李卜",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/bfb5fa178e07",
       "code": "",
@@ -6068,7 +6326,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "时政】2026山东时政&省情400题【李卜 公考类 时政】2026山东时政&省情400题【李卜 链接：https://pan.quark.cn/s/bfb5fa178e07 夸克 网盘 网盘链接.txt"
+      "searchText": "时政】2026山东时政&省情400题【李卜 公考类 时政】2026山东时政&省情400题【李卜 链接：https://pan.quark.cn/s/bfb5fa178e07 夸克 网盘 网盘链接.txt 时政 2026山东时政&省情400题 李卜",
+      "sourceTitle": "时政】2026山东时政&省情400题【李卜"
     },
     {
       "id": "r355",
@@ -6089,7 +6348,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r356",
-      "title": "时政】2025年马克时政梳理",
+      "title": "时政 2025年马克时政梳理",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/08b6ebd02d4d",
       "code": "",
@@ -6102,7 +6361,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "时政】2025年马克时政梳理 公考类 时政】2025年马克时政梳理 链接：https://pan.quark.cn/s/08b6ebd02d4d 夸克 网盘 网盘链接.txt"
+      "searchText": "时政】2025年马克时政梳理 公考类 时政】2025年马克时政梳理 链接：https://pan.quark.cn/s/08b6ebd02d4d 夸克 网盘 网盘链接.txt 时政 2025年马克时政梳理",
+      "sourceTitle": "时政】2025年马克时政梳理"
     },
     {
       "id": "r357",
@@ -6123,7 +6383,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r358",
-      "title": "时政】2025年全年时政要问及1950题及答案（更新中）",
+      "title": "时政 2025年全年时政要问及1950题及答案（更新中）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/a8de4edb8440",
       "code": "",
@@ -6136,11 +6396,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "时政】2025年全年时政要问及1950题及答案（更新中） 公考类 时政】2025年全年时政要问及1950题及答案（更新中） 链接：https://pan.quark.cn/s/a8de4edb8440 夸克 网盘 网盘链接.txt"
+      "searchText": "时政】2025年全年时政要问及1950题及答案（更新中） 公考类 时政】2025年全年时政要问及1950题及答案（更新中） 链接：https://pan.quark.cn/s/a8de4edb8440 夸克 网盘 网盘链接.txt 时政 2025年全年时政要问及1950题及答案（更新中）",
+      "sourceTitle": "时政】2025年全年时政要问及1950题及答案（更新中）"
     },
     {
       "id": "r359",
-      "title": "常识】2026年国省考王军涛常识判断理论课",
+      "title": "常识 2026年国省考王军涛常识判断理论课",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/22f9b86fe9ed",
       "code": "",
@@ -6153,7 +6414,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "常识】2026年国省考王军涛常识判断理论课 公考类 常识】2026年国省考王军涛常识判断理论课 链接：https://pan.quark.cn/s/22f9b86fe9ed 夸克 网盘 网盘链接.txt"
+      "searchText": "常识】2026年国省考王军涛常识判断理论课 公考类 常识】2026年国省考王军涛常识判断理论课 链接：https://pan.quark.cn/s/22f9b86fe9ed 夸克 网盘 网盘链接.txt 常识 2026年国省考王军涛常识判断理论课",
+      "sourceTitle": "常识】2026年国省考王军涛常识判断理论课"
     },
     {
       "id": "r360",
@@ -6174,7 +6436,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r361",
-      "title": "公基+时政】公考杰出青年",
+      "title": "公基+时政 公考杰出青年",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/7d3e677ed9c0",
       "code": "",
@@ -6187,11 +6449,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "公基+时政】公考杰出青年 公考类 公基+时政】公考杰出青年 链接：https://pan.quark.cn/s/7d3e677ed9c0 夸克 网盘 网盘链接.txt"
+      "searchText": "公基+时政】公考杰出青年 公考类 公基+时政】公考杰出青年 链接：https://pan.quark.cn/s/7d3e677ed9c0 夸克 网盘 网盘链接.txt 公基+时政 公考杰出青年",
+      "sourceTitle": "公基+时政】公考杰出青年"
     },
     {
       "id": "r362",
-      "title": "🍋公基系统班合集",
+      "title": "公基系统班合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/a0963b4d1396",
       "code": "",
@@ -6204,11 +6467,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "🍋公基系统班合集 公考类 🍋公基系统班合集 链接：https://pan.quark.cn/s/a0963b4d1396 夸克 网盘 网盘链接.txt"
+      "searchText": "🍋公基系统班合集 公考类 🍋公基系统班合集 链接：https://pan.quark.cn/s/a0963b4d1396 夸克 网盘 网盘链接.txt 公基系统班合集",
+      "sourceTitle": "🍋公基系统班合集"
     },
     {
       "id": "r363",
-      "title": "🍒 璐璐公基合集🍉 🥭",
+      "title": "璐璐公基合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/b1a3bea389b4",
       "code": "",
@@ -6221,11 +6485,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "🍒 璐璐公基合集🍉 🥭 公考类 🍒 璐璐公基合集🍉 🥭 链接：https://pan.quark.cn/s/b1a3bea389b4 夸克 网盘 网盘链接.txt"
+      "searchText": "🍒 璐璐公基合集🍉 🥭 公考类 🍒 璐璐公基合集🍉 🥭 链接：https://pan.quark.cn/s/b1a3bea389b4 夸克 网盘 网盘链接.txt 璐璐公基合集",
+      "sourceTitle": "🍒 璐璐公基合集🍉 🥭"
     },
     {
       "id": "r364",
-      "title": "26国省考常识判断题本（共63页） 【26新版】.pdf",
+      "title": "26国省考常识判断题本（共63页） 26新版 .pdf",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/d41057d2e874",
       "code": "",
@@ -6238,7 +6503,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "26国省考常识判断题本（共63页） 【26新版】.pdf 公考类 26国省考常识判断题本（共63页） 【26新版】.pdf 链接：https://pan.quark.cn/s/d41057d2e874 夸克 网盘 网盘链接.txt"
+      "searchText": "26国省考常识判断题本（共63页） 【26新版】.pdf 公考类 26国省考常识判断题本（共63页） 【26新版】.pdf 链接：https://pan.quark.cn/s/d41057d2e874 夸克 网盘 网盘链接.txt 26国省考常识判断题本（共63页） 26新版 .pdf",
+      "sourceTitle": "26国省考常识判断题本（共63页） 【26新版】.pdf"
     },
     {
       "id": "r365",
@@ -6259,7 +6525,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r366",
-      "title": "000】2025年晨读材料",
+      "title": "000 2025年晨读材料",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/197600382a44",
       "code": "",
@@ -6272,11 +6538,12 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "000】2025年晨读材料 其他类别考试 000】2025年晨读材料 链接：https://pan.quark.cn/s/197600382a44 夸克 网盘 网盘链接.txt"
+      "searchText": "000】2025年晨读材料 其他类别考试 000】2025年晨读材料 链接：https://pan.quark.cn/s/197600382a44 夸克 网盘 网盘链接.txt 000 2025年晨读材料",
+      "sourceTitle": "000】2025年晨读材料"
     },
     {
       "id": "r367",
-      "title": "00、人民日报每日精读（笔记+思维导图版）",
+      "title": "人民日报每日精读（笔记+思维导图版）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/4b56ba883100",
       "code": "",
@@ -6289,11 +6556,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "00、人民日报每日精读（笔记+思维导图版） 公考类 00、人民日报每日精读（笔记+思维导图版） 链接：https://pan.quark.cn/s/4b56ba883100 夸克 网盘 网盘链接.txt"
+      "searchText": "00、人民日报每日精读（笔记+思维导图版） 公考类 00、人民日报每日精读（笔记+思维导图版） 链接：https://pan.quark.cn/s/4b56ba883100 夸克 网盘 网盘链接.txt 人民日报每日精读（笔记+思维导图版）",
+      "sourceTitle": "00、人民日报每日精读（笔记+思维导图版）"
     },
     {
       "id": "r368",
-      "title": "00、人民日报（成语积累逻辑填空）",
+      "title": "人民日报（成语积累逻辑填空）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/e098823cd332",
       "code": "",
@@ -6306,11 +6574,12 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "00、人民日报（成语积累逻辑填空） 其他类别考试 00、人民日报（成语积累逻辑填空） 链接：https://pan.quark.cn/s/e098823cd332 夸克 网盘 网盘链接.txt"
+      "searchText": "00、人民日报（成语积累逻辑填空） 其他类别考试 00、人民日报（成语积累逻辑填空） 链接：https://pan.quark.cn/s/e098823cd332 夸克 网盘 网盘链接.txt 人民日报（成语积累逻辑填空）",
+      "sourceTitle": "00、人民日报（成语积累逻辑填空）"
     },
     {
       "id": "r369",
-      "title": "00、笔杆子晨读材料",
+      "title": "笔杆子晨读材料",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/060db44cfdc8",
       "code": "",
@@ -6323,11 +6592,12 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "00、笔杆子晨读材料 其他类别考试 00、笔杆子晨读材料 链接：https://pan.quark.cn/s/060db44cfdc8 夸克 网盘 网盘链接.txt"
+      "searchText": "00、笔杆子晨读材料 其他类别考试 00、笔杆子晨读材料 链接：https://pan.quark.cn/s/060db44cfdc8 夸克 网盘 网盘链接.txt 笔杆子晨读材料",
+      "sourceTitle": "00、笔杆子晨读材料"
     },
     {
       "id": "r370",
-      "title": "行测】2026国省考上岸村行测全科全家桶",
+      "title": "行测 2026国省考上岸村行测全科全家桶",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/7c86d5aab98f",
       "code": "",
@@ -6340,7 +6610,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "行测】2026国省考上岸村行测全科全家桶 公考类 行测】2026国省考上岸村行测全科全家桶 链接：https://pan.quark.cn/s/7c86d5aab98f quark https://pan.quark.cn/s/7c86d5aab98f"
+      "searchText": "行测】2026国省考上岸村行测全科全家桶 公考类 行测】2026国省考上岸村行测全科全家桶 链接：https://pan.quark.cn/s/7c86d5aab98f quark https://pan.quark.cn/s/7c86d5aab98f 行测 2026国省考上岸村行测全科全家桶",
+      "sourceTitle": "行测】2026国省考上岸村行测全科全家桶"
     },
     {
       "id": "r371",
@@ -6361,7 +6632,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r372",
-      "title": "2】王炎合集",
+      "title": "2 王炎合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/66d2e0e8f585",
       "code": "",
@@ -6374,11 +6645,12 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "2】王炎合集 其他类别考试 2】王炎合集 链接：https://pan.quark.cn/s/66d2e0e8f585 夸克 网盘 网盘链接.txt"
+      "searchText": "2】王炎合集 其他类别考试 2】王炎合集 链接：https://pan.quark.cn/s/66d2e0e8f585 夸克 网盘 网盘链接.txt 2 王炎合集",
+      "sourceTitle": "2】王炎合集"
     },
     {
       "id": "r373",
-      "title": "5】天晓合集",
+      "title": "5 天晓合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/47f164d41d0d",
       "code": "",
@@ -6391,7 +6663,8 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "5】天晓合集 其他类别考试 5】天晓合集 链接：https://pan.quark.cn/s/47f164d41d0d 夸克 网盘 网盘链接.txt"
+      "searchText": "5】天晓合集 其他类别考试 5】天晓合集 链接：https://pan.quark.cn/s/47f164d41d0d 夸克 网盘 网盘链接.txt 5 天晓合集",
+      "sourceTitle": "5】天晓合集"
     },
     {
       "id": "r374",
@@ -6429,7 +6702,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r376",
-      "title": "押题】2026年国考&小省考上岸村行测预测卷【3套",
+      "title": "押题 2026年国考&小省考上岸村行测预测卷 3套",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/4b297c618062",
       "code": "",
@@ -6442,7 +6715,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "押题】2026年国考&小省考上岸村行测预测卷【3套 公考类 押题】2026年国考&小省考上岸村行测预测卷【3套 链接：https://pan.quark.cn/s/4b297c618062 夸克 网盘 网盘链接.txt"
+      "searchText": "押题】2026年国考&小省考上岸村行测预测卷【3套 公考类 押题】2026年国考&小省考上岸村行测预测卷【3套 链接：https://pan.quark.cn/s/4b297c618062 夸克 网盘 网盘链接.txt 押题 2026年国考&小省考上岸村行测预测卷 3套",
+      "sourceTitle": "押题】2026年国考&小省考上岸村行测预测卷【3套"
     },
     {
       "id": "r377",
@@ -6463,7 +6737,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r378",
-      "title": "1】章晓铭合集",
+      "title": "1 章晓铭合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/97026ee5f618",
       "code": "",
@@ -6476,7 +6750,8 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "1】章晓铭合集 其他类别考试 1】章晓铭合集 链接：https://pan.quark.cn/s/97026ee5f618 夸克 网盘 网盘链接.txt"
+      "searchText": "1】章晓铭合集 其他类别考试 1】章晓铭合集 链接：https://pan.quark.cn/s/97026ee5f618 夸克 网盘 网盘链接.txt 1 章晓铭合集",
+      "sourceTitle": "1】章晓铭合集"
     },
     {
       "id": "r379",
@@ -6497,7 +6772,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r380",
-      "title": "0】雨菲合集",
+      "title": "0 雨菲合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/b35eaf4adf04",
       "code": "",
@@ -6510,11 +6785,12 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "0】雨菲合集 其他类别考试 0】雨菲合集 链接：https://pan.quark.cn/s/b35eaf4adf04 夸克 网盘 网盘链接.txt"
+      "searchText": "0】雨菲合集 其他类别考试 0】雨菲合集 链接：https://pan.quark.cn/s/b35eaf4adf04 夸克 网盘 网盘链接.txt 0 雨菲合集",
+      "sourceTitle": "0】雨菲合集"
     },
     {
       "id": "r381",
-      "title": "3】王永恒合集",
+      "title": "3 王永恒合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/512d95e82b78",
       "code": "",
@@ -6527,11 +6803,12 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "3】王永恒合集 其他类别考试 3】王永恒合集 链接：https://pan.quark.cn/s/512d95e82b78 夸克 网盘 网盘链接.txt"
+      "searchText": "3】王永恒合集 其他类别考试 3】王永恒合集 链接：https://pan.quark.cn/s/512d95e82b78 夸克 网盘 网盘链接.txt 3 王永恒合集",
+      "sourceTitle": "3】王永恒合集"
     },
     {
       "id": "r382",
-      "title": "4】忠政合集",
+      "title": "4 忠政合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/7ae1bbf2de9c",
       "code": "",
@@ -6544,11 +6821,12 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "4】忠政合集 其他类别考试 4】忠政合集 链接：https://pan.quark.cn/s/7ae1bbf2de9c 夸克 网盘 网盘链接.txt"
+      "searchText": "4】忠政合集 其他类别考试 4】忠政合集 链接：https://pan.quark.cn/s/7ae1bbf2de9c 夸克 网盘 网盘链接.txt 4 忠政合集",
+      "sourceTitle": "4】忠政合集"
     },
     {
       "id": "r383",
-      "title": "6】司马合集",
+      "title": "6 司马合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/44cb09ead2b8",
       "code": "",
@@ -6561,11 +6839,12 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "6】司马合集 其他类别考试 6】司马合集 链接：https://pan.quark.cn/s/44cb09ead2b8 夸克 网盘 网盘链接.txt"
+      "searchText": "6】司马合集 其他类别考试 6】司马合集 链接：https://pan.quark.cn/s/44cb09ead2b8 夸克 网盘 网盘链接.txt 6 司马合集",
+      "sourceTitle": "6】司马合集"
     },
     {
       "id": "r384",
-      "title": "7】丁旭合集",
+      "title": "7 丁旭合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/05e4d63162eb",
       "code": "",
@@ -6578,11 +6857,12 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "7】丁旭合集 其他类别考试 7】丁旭合集 链接：https://pan.quark.cn/s/05e4d63162eb 夸克 网盘 网盘链接.txt"
+      "searchText": "7】丁旭合集 其他类别考试 7】丁旭合集 链接：https://pan.quark.cn/s/05e4d63162eb 夸克 网盘 网盘链接.txt 7 丁旭合集",
+      "sourceTitle": "7】丁旭合集"
     },
     {
       "id": "r385",
-      "title": "8】刁叔公基宪法课程",
+      "title": "8 刁叔公基宪法课程",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/75cfd838d0fa",
       "code": "",
@@ -6595,11 +6875,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "8】刁叔公基宪法课程 公考类 8】刁叔公基宪法课程 链接：https://pan.quark.cn/s/75cfd838d0fa 夸克 网盘 网盘链接.txt"
+      "searchText": "8】刁叔公基宪法课程 公考类 8】刁叔公基宪法课程 链接：https://pan.quark.cn/s/75cfd838d0fa 夸克 网盘 网盘链接.txt 8 刁叔公基宪法课程",
+      "sourceTitle": "8】刁叔公基宪法课程"
     },
     {
       "id": "r386",
-      "title": "8】上岸村公安",
+      "title": "8 上岸村公安",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/cba6d05eb8e9",
       "code": "",
@@ -6612,11 +6893,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公安、公专"
         }
       ],
-      "searchText": "8】上岸村公安 公安、公专 8】上岸村公安 链接：https://pan.quark.cn/s/cba6d05eb8e9 夸克 网盘 网盘链接.txt"
+      "searchText": "8】上岸村公安 公安、公专 8】上岸村公安 链接：https://pan.quark.cn/s/cba6d05eb8e9 夸克 网盘 网盘链接.txt 8 上岸村公安",
+      "sourceTitle": "8】上岸村公安"
     },
     {
       "id": "r387",
-      "title": "9】2024国省考上岸村系统班",
+      "title": "9 2024国省考上岸村系统班",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/412a88032ee7",
       "code": "",
@@ -6629,11 +6911,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "9】2024国省考上岸村系统班 公考类 9】2024国省考上岸村系统班 链接：https://pan.quark.cn/s/412a88032ee7 夸克 网盘 网盘链接.txt"
+      "searchText": "9】2024国省考上岸村系统班 公考类 9】2024国省考上岸村系统班 链接：https://pan.quark.cn/s/412a88032ee7 夸克 网盘 网盘链接.txt 9 2024国省考上岸村系统班",
+      "sourceTitle": "9】2024国省考上岸村系统班"
     },
     {
       "id": "r388",
-      "title": "9】2024上岸村广东省考科学推理套卷班",
+      "title": "9 2024上岸村广东省考科学推理套卷班",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/14d7d77937d0",
       "code": "",
@@ -6646,11 +6929,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "9】2024上岸村广东省考科学推理套卷班 公考类 9】2024上岸村广东省考科学推理套卷班 链接：https://pan.quark.cn/s/14d7d77937d0 夸克 网盘 网盘链接.txt"
+      "searchText": "9】2024上岸村广东省考科学推理套卷班 公考类 9】2024上岸村广东省考科学推理套卷班 链接：https://pan.quark.cn/s/14d7d77937d0 夸克 网盘 网盘链接.txt 9 2024上岸村广东省考科学推理套卷班",
+      "sourceTitle": "9】2024上岸村广东省考科学推理套卷班"
     },
     {
       "id": "r389",
-      "title": "10】上岸村申论集结号+规范手册",
+      "title": "10 上岸村申论集结号+规范手册",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/1ce7d35e7300",
       "code": "",
@@ -6663,11 +6947,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "10】上岸村申论集结号+规范手册 公考类 10】上岸村申论集结号+规范手册 链接：https://pan.quark.cn/s/1ce7d35e7300 夸克 网盘 网盘链接.txt"
+      "searchText": "10】上岸村申论集结号+规范手册 公考类 10】上岸村申论集结号+规范手册 链接：https://pan.quark.cn/s/1ce7d35e7300 夸克 网盘 网盘链接.txt 10 上岸村申论集结号+规范手册",
+      "sourceTitle": "10】上岸村申论集结号+规范手册"
     },
     {
       "id": "r390",
-      "title": "面试】2024上岸村国省考1980面试pdf",
+      "title": "面试 2024上岸村国省考1980面试pdf",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/1d32f01dd416",
       "code": "",
@@ -6680,11 +6965,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "面试】2024上岸村国省考1980面试pdf 面试 面试】2024上岸村国省考1980面试pdf 链接：https://pan.quark.cn/s/1d32f01dd416 夸克 网盘 网盘链接.txt"
+      "searchText": "面试】2024上岸村国省考1980面试pdf 面试 面试】2024上岸村国省考1980面试pdf 链接：https://pan.quark.cn/s/1d32f01dd416 夸克 网盘 网盘链接.txt 面试 2024上岸村国省考1980面试pdf",
+      "sourceTitle": "面试】2024上岸村国省考1980面试pdf"
     },
     {
       "id": "r391",
-      "title": "面试】2025年省考上岸村结构化面试理论班",
+      "title": "面试 2025年省考上岸村结构化面试理论班",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/562c27a44545",
       "code": "",
@@ -6697,11 +6983,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "面试】2025年省考上岸村结构化面试理论班 面试 面试】2025年省考上岸村结构化面试理论班 链接：https://pan.quark.cn/s/562c27a44545 夸克 网盘 网盘链接.txt"
+      "searchText": "面试】2025年省考上岸村结构化面试理论班 面试 面试】2025年省考上岸村结构化面试理论班 链接：https://pan.quark.cn/s/562c27a44545 夸克 网盘 网盘链接.txt 面试 2025年省考上岸村结构化面试理论班",
+      "sourceTitle": "面试】2025年省考上岸村结构化面试理论班"
     },
     {
       "id": "r392",
-      "title": "批改班】2025国考上岸村申论批改班",
+      "title": "批改班 2025国考上岸村申论批改班",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/e7df9762fd1a",
       "code": "",
@@ -6714,11 +7001,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "批改班】2025国考上岸村申论批改班 公考类 批改班】2025国考上岸村申论批改班 链接：https://pan.quark.cn/s/e7df9762fd1a 夸克 网盘 网盘链接.txt"
+      "searchText": "批改班】2025国考上岸村申论批改班 公考类 批改班】2025国考上岸村申论批改班 链接：https://pan.quark.cn/s/e7df9762fd1a 夸克 网盘 网盘链接.txt 批改班 2025国考上岸村申论批改班",
+      "sourceTitle": "批改班】2025国考上岸村申论批改班"
     },
     {
       "id": "r393",
-      "title": "行测申论】2026年上岸村国省考行测申论一卡通",
+      "title": "行测申论 2026年上岸村国省考行测申论一卡通",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/d3fe176280ce",
       "code": "",
@@ -6731,11 +7019,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "行测申论】2026年上岸村国省考行测申论一卡通 公考类 行测申论】2026年上岸村国省考行测申论一卡通 链接：https://pan.quark.cn/s/d3fe176280ce 夸克 网盘 网盘链接.txt"
+      "searchText": "行测申论】2026年上岸村国省考行测申论一卡通 公考类 行测申论】2026年上岸村国省考行测申论一卡通 链接：https://pan.quark.cn/s/d3fe176280ce 夸克 网盘 网盘链接.txt 行测申论 2026年上岸村国省考行测申论一卡通",
+      "sourceTitle": "行测申论】2026年上岸村国省考行测申论一卡通"
     },
     {
       "id": "r394",
-      "title": "判断】龙飞合集",
+      "title": "判断 龙飞合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/cdd2bd6522a3",
       "code": "",
@@ -6748,11 +7037,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "判断】龙飞合集 公考类 判断】龙飞合集 链接：https://pan.quark.cn/s/cdd2bd6522a3 quark https://pan.quark.cn/s/cdd2bd6522a3"
+      "searchText": "判断】龙飞合集 公考类 判断】龙飞合集 链接：https://pan.quark.cn/s/cdd2bd6522a3 quark https://pan.quark.cn/s/cdd2bd6522a3 判断 龙飞合集",
+      "sourceTitle": "判断】龙飞合集"
     },
     {
       "id": "r395",
-      "title": "判断】2026龙飞立体图推理论刷题班",
+      "title": "判断 2026龙飞立体图推理论刷题班",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/b2249789e457",
       "code": "",
@@ -6765,11 +7055,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "判断】2026龙飞立体图推理论刷题班 公考类 判断】2026龙飞立体图推理论刷题班 链接：https://pan.quark.cn/s/b2249789e457 夸克 网盘 网盘链接.txt"
+      "searchText": "判断】2026龙飞立体图推理论刷题班 公考类 判断】2026龙飞立体图推理论刷题班 链接：https://pan.quark.cn/s/b2249789e457 夸克 网盘 网盘链接.txt 判断 2026龙飞立体图推理论刷题班",
+      "sourceTitle": "判断】2026龙飞立体图推理论刷题班"
     },
     {
       "id": "r396",
-      "title": "图推+成语】AJ-GK合集",
+      "title": "图推+成语 AJ-GK合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/2957944af2fe",
       "code": "",
@@ -6782,11 +7073,12 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "图推+成语】AJ-GK合集 其他类别考试 图推+成语】AJ-GK合集 链接：https://pan.quark.cn/s/2957944af2fe 夸克 网盘 网盘链接.txt"
+      "searchText": "图推+成语】AJ-GK合集 其他类别考试 图推+成语】AJ-GK合集 链接：https://pan.quark.cn/s/2957944af2fe 夸克 网盘 网盘链接.txt 图推+成语 AJ-GK合集",
+      "sourceTitle": "图推+成语】AJ-GK合集"
     },
     {
       "id": "r397",
-      "title": "图推】2026程日升世面最强图形推理600题（适用26国考&广东省考)",
+      "title": "图推 2026程日升世面最强图形推理600题（适用26国考&广东省考)",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/262563e9e463",
       "code": "",
@@ -6799,11 +7091,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "图推】2026程日升世面最强图形推理600题（适用26国考&广东省考) 公考类 图推】2026程日升世面最强图形推理600题（适用26国考&广东省考) 链接：https://pan.quark.cn/s/262563e9e463 夸克 网盘 网盘链接.txt"
+      "searchText": "图推】2026程日升世面最强图形推理600题（适用26国考&广东省考) 公考类 图推】2026程日升世面最强图形推理600题（适用26国考&广东省考) 链接：https://pan.quark.cn/s/262563e9e463 夸克 网盘 网盘链接.txt 图推 2026程日升世面最强图形推理600题（适用26国考&广东省考)",
+      "sourceTitle": "图推】2026程日升世面最强图形推理600题（适用26国考&广东省考)"
     },
     {
       "id": "r398",
-      "title": "图推】2026版AJGK图推1000题",
+      "title": "图推 2026版AJGK图推1000题",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/5e228b6fe557",
       "code": "",
@@ -6816,11 +7109,12 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "图推】2026版AJGK图推1000题 其他类别考试 图推】2026版AJGK图推1000题 链接：https://pan.quark.cn/s/5e228b6fe557 夸克 网盘 网盘链接.txt"
+      "searchText": "图推】2026版AJGK图推1000题 其他类别考试 图推】2026版AJGK图推1000题 链接：https://pan.quark.cn/s/5e228b6fe557 夸克 网盘 网盘链接.txt 图推 2026版AJGK图推1000题",
+      "sourceTitle": "图推】2026版AJGK图推1000题"
     },
     {
       "id": "r399",
-      "title": "2026年判断专项刷题营【粉刷刷",
+      "title": "2026年判断专项刷题营 粉刷刷",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/6a9199e9c460",
       "code": "",
@@ -6833,11 +7127,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "2026年判断专项刷题营【粉刷刷 公考类 2026年判断专项刷题营【粉刷刷 链接：https://pan.quark.cn/s/6a9199e9c460 夸克 网盘 网盘链接.txt"
+      "searchText": "2026年判断专项刷题营【粉刷刷 公考类 2026年判断专项刷题营【粉刷刷 链接：https://pan.quark.cn/s/6a9199e9c460 夸克 网盘 网盘链接.txt 2026年判断专项刷题营 粉刷刷",
+      "sourceTitle": "2026年判断专项刷题营【粉刷刷"
     },
     {
       "id": "r400",
-      "title": "判断】聂佳全部资料",
+      "title": "判断 聂佳全部资料",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/29841d0346d1",
       "code": "",
@@ -6850,7 +7145,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "判断】聂佳全部资料 公考类 判断】聂佳全部资料 链接：https://pan.quark.cn/s/29841d0346d1 quark https://pan.quark.cn/s/29841d0346d1"
+      "searchText": "判断】聂佳全部资料 公考类 判断】聂佳全部资料 链接：https://pan.quark.cn/s/29841d0346d1 quark https://pan.quark.cn/s/29841d0346d1 判断 聂佳全部资料",
+      "sourceTitle": "判断】聂佳全部资料"
     },
     {
       "id": "r401",
@@ -6922,7 +7218,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r405",
-      "title": "模考复盘】陈怀安(1)",
+      "title": "模考复盘 陈怀安(1)",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/ea0e155e4ca7",
       "code": "",
@@ -6935,7 +7231,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "模考复盘】陈怀安(1) 公考类 模考复盘】陈怀安(1) 链接：https://pan.quark.cn/s/ea0e155e4ca7 夸克 网盘 网盘链接.txt"
+      "searchText": "模考复盘】陈怀安(1) 公考类 模考复盘】陈怀安(1) 链接：https://pan.quark.cn/s/ea0e155e4ca7 夸克 网盘 网盘链接.txt 模考复盘 陈怀安(1)",
+      "sourceTitle": "模考复盘】陈怀安(1)"
     },
     {
       "id": "r406",
@@ -6956,7 +7253,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r407",
-      "title": "模考复盘】陈怀安",
+      "title": "模考复盘 陈怀安",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/2510e1743772",
       "code": "",
@@ -6969,11 +7266,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "模考复盘】陈怀安 公考类 模考复盘】陈怀安 链接：https://pan.quark.cn/s/2510e1743772 夸克 网盘 网盘链接.txt"
+      "searchText": "模考复盘】陈怀安 公考类 模考复盘】陈怀安 链接：https://pan.quark.cn/s/2510e1743772 夸克 网盘 网盘链接.txt 模考复盘 陈怀安",
+      "sourceTitle": "模考复盘】陈怀安"
     },
     {
       "id": "r408",
-      "title": "模考复盘】网友红领巾",
+      "title": "模考复盘 网友红领巾",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/44c0bf83ca5a",
       "code": "",
@@ -6986,11 +7284,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "模考复盘】网友红领巾 公考类 模考复盘】网友红领巾 链接：https://pan.quark.cn/s/44c0bf83ca5a 夸克 网盘 网盘链接.txt"
+      "searchText": "模考复盘】网友红领巾 公考类 模考复盘】网友红领巾 链接：https://pan.quark.cn/s/44c0bf83ca5a 夸克 网盘 网盘链接.txt 模考复盘 网友红领巾",
+      "sourceTitle": "模考复盘】网友红领巾"
     },
     {
       "id": "r409",
-      "title": "公考】网友红领巾模考复盘解析合集",
+      "title": "公考 网友红领巾模考复盘解析合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/126b545e08a7",
       "code": "",
@@ -7003,7 +7302,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "公考】网友红领巾模考复盘解析合集 公考类 公考】网友红领巾模考复盘解析合集 链接：https://pan.quark.cn/s/126b545e08a7 夸克 网盘 网盘链接.txt"
+      "searchText": "公考】网友红领巾模考复盘解析合集 公考类 公考】网友红领巾模考复盘解析合集 链接：https://pan.quark.cn/s/126b545e08a7 夸克 网盘 网盘链接.txt 公考 网友红领巾模考复盘解析合集",
+      "sourceTitle": "公考】网友红领巾模考复盘解析合集"
     },
     {
       "id": "r410",
@@ -7075,7 +7375,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r414",
-      "title": "2026国省考（模拟&预测&押题）】(1)",
+      "title": "2026国省考（模拟&预测&押题） (1)",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/b73ed57ada21",
       "code": "",
@@ -7088,7 +7388,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "2026国省考（模拟&预测&押题）】(1) 公考类 2026国省考（模拟&预测&押题）】(1) 链接：https://pan.quark.cn/s/b73ed57ada21 夸克 网盘 网盘链接.txt"
+      "searchText": "2026国省考（模拟&预测&押题）】(1) 公考类 2026国省考（模拟&预测&押题）】(1) 链接：https://pan.quark.cn/s/b73ed57ada21 夸克 网盘 网盘链接.txt 2026国省考（模拟&预测&押题） (1)",
+      "sourceTitle": "2026国省考（模拟&预测&押题）】(1)"
     },
     {
       "id": "r415",
@@ -7160,7 +7461,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r419",
-      "title": "✏️省考合集",
+      "title": "省考合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/c94e620ff884",
       "code": "",
@@ -7173,11 +7474,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "✏️省考合集 公考类 ✏️省考合集 链接：https://pan.quark.cn/s/c94e620ff884 夸克 网盘 网盘链接.txt"
+      "searchText": "✏️省考合集 公考类 ✏️省考合集 链接：https://pan.quark.cn/s/c94e620ff884 夸克 网盘 网盘链接.txt 省考合集",
+      "sourceTitle": "✏️省考合集"
     },
     {
       "id": "r420",
-      "title": "✏️行政执法",
+      "title": "行政执法",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/db33d54b0f8b",
       "code": "",
@@ -7190,11 +7492,12 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "✏️行政执法 其他类别考试 ✏️行政执法 链接：https://pan.quark.cn/s/db33d54b0f8b 夸克 网盘 网盘链接.txt"
+      "searchText": "✏️行政执法 其他类别考试 ✏️行政执法 链接：https://pan.quark.cn/s/db33d54b0f8b 夸克 网盘 网盘链接.txt 行政执法",
+      "sourceTitle": "✏️行政执法"
     },
     {
       "id": "r421",
-      "title": "国考】2000-2025真题pdf",
+      "title": "国考 2000-2025真题pdf",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/70fe30446e26",
       "code": "",
@@ -7207,7 +7510,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "国考】2000-2025真题pdf 公考类 国考】2000-2025真题pdf 链接：https://pan.quark.cn/s/70fe30446e26 夸克 网盘 网盘链接.txt"
+      "searchText": "国考】2000-2025真题pdf 公考类 国考】2000-2025真题pdf 链接：https://pan.quark.cn/s/70fe30446e26 夸克 网盘 网盘链接.txt 国考 2000-2025真题pdf",
+      "sourceTitle": "国考】2000-2025真题pdf"
     },
     {
       "id": "r422",
@@ -7347,7 +7651,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r430",
-      "title": "公专】2027母志文公专",
+      "title": "公专 2027母志文公专",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/fc65b2bf8acf",
       "code": "",
@@ -7360,11 +7664,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公安、公专"
         }
       ],
-      "searchText": "公专】2027母志文公专 公安、公专 公专】2027母志文公专 链接：https://pan.quark.cn/s/fc65b2bf8acf quark https://pan.quark.cn/s/fc65b2bf8acf"
+      "searchText": "公专】2027母志文公专 公安、公专 公专】2027母志文公专 链接：https://pan.quark.cn/s/fc65b2bf8acf quark https://pan.quark.cn/s/fc65b2bf8acf 公专 2027母志文公专",
+      "sourceTitle": "公专】2027母志文公专"
     },
     {
       "id": "r431",
-      "title": "09】辅警",
+      "title": "09 辅警",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/aa3a8960bf41",
       "code": "",
@@ -7377,7 +7682,8 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "09】辅警 其他类别考试 09】辅警 链接：https://pan.quark.cn/s/aa3a8960bf41 quark https://pan.quark.cn/s/aa3a8960bf41"
+      "searchText": "09】辅警 其他类别考试 09】辅警 链接：https://pan.quark.cn/s/aa3a8960bf41 quark https://pan.quark.cn/s/aa3a8960bf41 09 辅警",
+      "sourceTitle": "09】辅警"
     },
     {
       "id": "r432",
@@ -7432,7 +7738,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r435",
-      "title": "公专】2026白宁公专【国省考",
+      "title": "公专 2026白宁公专 国省考",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/71ba907efea5",
       "code": "",
@@ -7445,11 +7751,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公安、公专"
         }
       ],
-      "searchText": "公专】2026白宁公专【国省考 公安、公专 公专】2026白宁公专【国省考 链接：https://pan.quark.cn/s/71ba907efea5 quark https://pan.quark.cn/s/71ba907efea5"
+      "searchText": "公专】2026白宁公专【国省考 公安、公专 公专】2026白宁公专【国省考 链接：https://pan.quark.cn/s/71ba907efea5 quark https://pan.quark.cn/s/71ba907efea5 公专 2026白宁公专 国省考",
+      "sourceTitle": "公专】2026白宁公专【国省考"
     },
     {
       "id": "r436",
-      "title": "公专】2026国省考保保公专全程课",
+      "title": "公专 2026国省考保保公专全程课",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/ca59e3e9f7ac",
       "code": "",
@@ -7462,11 +7769,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公安、公专"
         }
       ],
-      "searchText": "公专】2026国省考保保公专全程课 公安、公专 公专】2026国省考保保公专全程课 链接：https://pan.quark.cn/s/ca59e3e9f7ac quark https://pan.quark.cn/s/ca59e3e9f7ac"
+      "searchText": "公专】2026国省考保保公专全程课 公安、公专 公专】2026国省考保保公专全程课 链接：https://pan.quark.cn/s/ca59e3e9f7ac quark https://pan.quark.cn/s/ca59e3e9f7ac 公专 2026国省考保保公专全程课",
+      "sourceTitle": "公专】2026国省考保保公专全程课"
     },
     {
       "id": "r437",
-      "title": "公专】2026波波公安专业科目全年课",
+      "title": "公专 2026波波公安专业科目全年课",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/9dcc7d2eb7b0",
       "code": "",
@@ -7479,11 +7787,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公安、公专"
         }
       ],
-      "searchText": "公专】2026波波公安专业科目全年课 公安、公专 公专】2026波波公安专业科目全年课 链接：https://pan.quark.cn/s/9dcc7d2eb7b0 quark https://pan.quark.cn/s/9dcc7d2eb7b0"
+      "searchText": "公专】2026波波公安专业科目全年课 公安、公专 公专】2026波波公安专业科目全年课 链接：https://pan.quark.cn/s/9dcc7d2eb7b0 quark https://pan.quark.cn/s/9dcc7d2eb7b0 公专 2026波波公安专业科目全年课",
+      "sourceTitle": "公专】2026波波公安专业科目全年课"
     },
     {
       "id": "r438",
-      "title": "公专】2026母志文公专",
+      "title": "公专 2026母志文公专",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/bd4b6f9ab569",
       "code": "",
@@ -7496,7 +7805,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公安、公专"
         }
       ],
-      "searchText": "公专】2026母志文公专 公安、公专 公专】2026母志文公专 链接：https://pan.quark.cn/s/bd4b6f9ab569 quark https://pan.quark.cn/s/bd4b6f9ab569"
+      "searchText": "公专】2026母志文公专 公安、公专 公专】2026母志文公专 链接：https://pan.quark.cn/s/bd4b6f9ab569 quark https://pan.quark.cn/s/bd4b6f9ab569 公专 2026母志文公专",
+      "sourceTitle": "公专】2026母志文公专"
     },
     {
       "id": "r439",
@@ -7517,7 +7827,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r440",
-      "title": "公专-广东】2026年广东小新公考公专必刷1000题",
+      "title": "公专-广东 2026年广东小新公考公专必刷1000题",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/01b3ca0b9454",
       "code": "",
@@ -7530,11 +7840,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公安、公专"
         }
       ],
-      "searchText": "公专-广东】2026年广东小新公考公专必刷1000题 公安、公专 公专-广东】2026年广东小新公考公专必刷1000题 链接：https://pan.quark.cn/s/01b3ca0b9454 quark https://pan.quark.cn/s/01b3ca0b9454"
+      "searchText": "公专-广东】2026年广东小新公考公专必刷1000题 公安、公专 公专-广东】2026年广东小新公考公专必刷1000题 链接：https://pan.quark.cn/s/01b3ca0b9454 quark https://pan.quark.cn/s/01b3ca0b9454 公专-广东 2026年广东小新公考公专必刷1000题",
+      "sourceTitle": "公专-广东】2026年广东小新公考公专必刷1000题"
     },
     {
       "id": "r441",
-      "title": "公专-广东】2026年广东小新公专系统课",
+      "title": "公专-广东 2026年广东小新公专系统课",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/25c06f4dc066",
       "code": "",
@@ -7547,11 +7858,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公安、公专"
         }
       ],
-      "searchText": "公专-广东】2026年广东小新公专系统课 公安、公专 公专-广东】2026年广东小新公专系统课 链接：https://pan.quark.cn/s/25c06f4dc066 quark https://pan.quark.cn/s/25c06f4dc066"
+      "searchText": "公专-广东】2026年广东小新公专系统课 公安、公专 公专-广东】2026年广东小新公专系统课 链接：https://pan.quark.cn/s/25c06f4dc066 quark https://pan.quark.cn/s/25c06f4dc066 公专-广东 2026年广东小新公专系统课",
+      "sourceTitle": "公专-广东】2026年广东小新公专系统课"
     },
     {
       "id": "r442",
-      "title": "警考通】2026年警考通精讲精炼&习题册&带学班",
+      "title": "警考通 2026年警考通精讲精炼&习题册&带学班",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/8a013a3b9da0",
       "code": "",
@@ -7564,11 +7876,12 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "警考通】2026年警考通精讲精炼&习题册&带学班 其他类别考试 警考通】2026年警考通精讲精炼&习题册&带学班 链接：https://pan.quark.cn/s/8a013a3b9da0 quark https://pan.quark.cn/s/8a013a3b9da0"
+      "searchText": "警考通】2026年警考通精讲精炼&习题册&带学班 其他类别考试 警考通】2026年警考通精讲精炼&习题册&带学班 链接：https://pan.quark.cn/s/8a013a3b9da0 quark https://pan.quark.cn/s/8a013a3b9da0 警考通 2026年警考通精讲精炼&习题册&带学班",
+      "sourceTitle": "警考通】2026年警考通精讲精炼&习题册&带学班"
     },
     {
       "id": "r443",
-      "title": "公专】2026年桐哥讲公专-小题狂刷【第二阶段",
+      "title": "公专 2026年桐哥讲公专-小题狂刷 第二阶段",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/57ff3b4e0499",
       "code": "",
@@ -7581,11 +7894,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公安、公专"
         }
       ],
-      "searchText": "公专】2026年桐哥讲公专-小题狂刷【第二阶段 公安、公专 公专】2026年桐哥讲公专-小题狂刷【第二阶段 链接：https://pan.quark.cn/s/57ff3b4e0499 quark https://pan.quark.cn/s/57ff3b4e0499"
+      "searchText": "公专】2026年桐哥讲公专-小题狂刷【第二阶段 公安、公专 公专】2026年桐哥讲公专-小题狂刷【第二阶段 链接：https://pan.quark.cn/s/57ff3b4e0499 quark https://pan.quark.cn/s/57ff3b4e0499 公专 2026年桐哥讲公专-小题狂刷 第二阶段",
+      "sourceTitle": "公专】2026年桐哥讲公专-小题狂刷【第二阶段"
     },
     {
       "id": "r444",
-      "title": "面试】2025年钟言公安专业面试基础课",
+      "title": "面试 2025年钟言公安专业面试基础课",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/5c24d68b3c2e",
       "code": "",
@@ -7598,11 +7912,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公安、公专"
         }
       ],
-      "searchText": "面试】2025年钟言公安专业面试基础课 公安、公专 面试】2025年钟言公安专业面试基础课 链接：https://pan.quark.cn/s/5c24d68b3c2e quark https://pan.quark.cn/s/5c24d68b3c2e"
+      "searchText": "面试】2025年钟言公安专业面试基础课 公安、公专 面试】2025年钟言公安专业面试基础课 链接：https://pan.quark.cn/s/5c24d68b3c2e quark https://pan.quark.cn/s/5c24d68b3c2e 面试 2025年钟言公安专业面试基础课",
+      "sourceTitle": "面试】2025年钟言公安专业面试基础课"
     },
     {
       "id": "r445",
-      "title": "面试】2024年公安执法面试系统课【中芽",
+      "title": "面试 2024年公安执法面试系统课 中芽",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/96903669cb90",
       "code": "",
@@ -7615,11 +7930,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公安、公专"
         }
       ],
-      "searchText": "面试】2024年公安执法面试系统课【中芽 公安、公专 面试】2024年公安执法面试系统课【中芽 链接：https://pan.quark.cn/s/96903669cb90 quark https://pan.quark.cn/s/96903669cb90"
+      "searchText": "面试】2024年公安执法面试系统课【中芽 公安、公专 面试】2024年公安执法面试系统课【中芽 链接：https://pan.quark.cn/s/96903669cb90 quark https://pan.quark.cn/s/96903669cb90 面试 2024年公安执法面试系统课 中芽",
+      "sourceTitle": "面试】2024年公安执法面试系统课【中芽"
     },
     {
       "id": "r446",
-      "title": "面试】2024年保保公安专项面试理论精讲",
+      "title": "面试 2024年保保公安专项面试理论精讲",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/dd6c849a632d",
       "code": "",
@@ -7632,11 +7948,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公安、公专"
         }
       ],
-      "searchText": "面试】2024年保保公安专项面试理论精讲 公安、公专 面试】2024年保保公安专项面试理论精讲 链接：https://pan.quark.cn/s/dd6c849a632d quark https://pan.quark.cn/s/dd6c849a632d"
+      "searchText": "面试】2024年保保公安专项面试理论精讲 公安、公专 面试】2024年保保公安专项面试理论精讲 链接：https://pan.quark.cn/s/dd6c849a632d quark https://pan.quark.cn/s/dd6c849a632d 面试 2024年保保公安专项面试理论精讲",
+      "sourceTitle": "面试】2024年保保公安专项面试理论精讲"
     },
     {
       "id": "r447",
-      "title": "面试】2025年保保老师结构化面试理论课",
+      "title": "面试 2025年保保老师结构化面试理论课",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/16d3ca13efbd",
       "code": "",
@@ -7649,11 +7966,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "面试】2025年保保老师结构化面试理论课 面试 面试】2025年保保老师结构化面试理论课 链接：https://pan.quark.cn/s/16d3ca13efbd quark https://pan.quark.cn/s/16d3ca13efbd"
+      "searchText": "面试】2025年保保老师结构化面试理论课 面试 面试】2025年保保老师结构化面试理论课 链接：https://pan.quark.cn/s/16d3ca13efbd quark https://pan.quark.cn/s/16d3ca13efbd 面试 2025年保保老师结构化面试理论课",
+      "sourceTitle": "面试】2025年保保老师结构化面试理论课"
     },
     {
       "id": "r448",
-      "title": "橙子】公安专业科目考前冲刺1250题",
+      "title": "橙子 公安专业科目考前冲刺1250题",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/725f8d460b22",
       "code": "",
@@ -7666,11 +7984,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公安、公专"
         }
       ],
-      "searchText": "橙子】公安专业科目考前冲刺1250题 公安、公专 橙子】公安专业科目考前冲刺1250题 链接：https://pan.quark.cn/s/725f8d460b22 quark https://pan.quark.cn/s/725f8d460b22"
+      "searchText": "橙子】公安专业科目考前冲刺1250题 公安、公专 橙子】公安专业科目考前冲刺1250题 链接：https://pan.quark.cn/s/725f8d460b22 quark https://pan.quark.cn/s/725f8d460b22 橙子 公安专业科目考前冲刺1250题",
+      "sourceTitle": "橙子】公安专业科目考前冲刺1250题"
     },
     {
       "id": "r449",
-      "title": "真题】近五年省考《公安专业知识》笔试题及答案",
+      "title": "真题 近五年省考《公安专业知识》笔试题及答案",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/d4cec38b956c",
       "code": "",
@@ -7683,11 +8002,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公安、公专"
         }
       ],
-      "searchText": "真题】近五年省考《公安专业知识》笔试题及答案 公安、公专 真题】近五年省考《公安专业知识》笔试题及答案 链接：https://pan.quark.cn/s/d4cec38b956c quark https://pan.quark.cn/s/d4cec38b956c"
+      "searchText": "真题】近五年省考《公安专业知识》笔试题及答案 公安、公专 真题】近五年省考《公安专业知识》笔试题及答案 链接：https://pan.quark.cn/s/d4cec38b956c quark https://pan.quark.cn/s/d4cec38b956c 真题 近五年省考《公安专业知识》笔试题及答案",
+      "sourceTitle": "真题】近五年省考《公安专业知识》笔试题及答案"
     },
     {
       "id": "r450",
-      "title": "真题】公安真题",
+      "title": "真题 公安真题",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/85aa0c1cb886",
       "code": "",
@@ -7700,11 +8020,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公安、公专"
         }
       ],
-      "searchText": "真题】公安真题 公安、公专 真题】公安真题 链接：https://pan.quark.cn/s/85aa0c1cb886 quark https://pan.quark.cn/s/85aa0c1cb886"
+      "searchText": "真题】公安真题 公安、公专 真题】公安真题 链接：https://pan.quark.cn/s/85aa0c1cb886 quark https://pan.quark.cn/s/85aa0c1cb886 真题 公安真题",
+      "sourceTitle": "真题】公安真题"
     },
     {
       "id": "r451",
-      "title": "公专】2026白宁公专",
+      "title": "公专 2026白宁公专",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/5064b211cbe5",
       "code": "",
@@ -7717,11 +8038,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公安、公专"
         }
       ],
-      "searchText": "公专】2026白宁公专 公安、公专 公专】2026白宁公专 链接：https://pan.quark.cn/s/5064b211cbe5 quark https://pan.quark.cn/s/5064b211cbe5"
+      "searchText": "公专】2026白宁公专 公安、公专 公专】2026白宁公专 链接：https://pan.quark.cn/s/5064b211cbe5 quark https://pan.quark.cn/s/5064b211cbe5 公专 2026白宁公专",
+      "sourceTitle": "公专】2026白宁公专"
     },
     {
       "id": "r452",
-      "title": "公专】2026年桐哥讲公专-公安宝典【第一阶段",
+      "title": "公专 2026年桐哥讲公专-公安宝典 第一阶段",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/eec9447fd7ce",
       "code": "",
@@ -7734,7 +8056,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公安、公专"
         }
       ],
-      "searchText": "公专】2026年桐哥讲公专-公安宝典【第一阶段 公安、公专 公专】2026年桐哥讲公专-公安宝典【第一阶段 链接：https://pan.quark.cn/s/eec9447fd7ce quark https://pan.quark.cn/s/eec9447fd7ce"
+      "searchText": "公专】2026年桐哥讲公专-公安宝典【第一阶段 公安、公专 公专】2026年桐哥讲公专-公安宝典【第一阶段 链接：https://pan.quark.cn/s/eec9447fd7ce quark https://pan.quark.cn/s/eec9447fd7ce 公专 2026年桐哥讲公专-公安宝典 第一阶段",
+      "sourceTitle": "公专】2026年桐哥讲公专-公安宝典【第一阶段"
     },
     {
       "id": "r453",
@@ -7772,7 +8095,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r455",
-      "title": "02】三支一扶-分省份",
+      "title": "02 三支一扶-分省份",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/ffc790868fc7",
       "code": "",
@@ -7785,11 +8108,12 @@ window.PAN_SEARCH_DATA = {
           "section": "三支一扶"
         }
       ],
-      "searchText": "02】三支一扶-分省份 三支一扶 02】三支一扶-分省份 链接：https://pan.quark.cn/s/ffc790868fc7 夸克 网盘 网盘链接.txt"
+      "searchText": "02】三支一扶-分省份 三支一扶 02】三支一扶-分省份 链接：https://pan.quark.cn/s/ffc790868fc7 夸克 网盘 网盘链接.txt 02 三支一扶-分省份",
+      "sourceTitle": "02】三支一扶-分省份"
     },
     {
       "id": "r456",
-      "title": "05】大学生村官(专干)",
+      "title": "05 大学生村官(专干)",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/48c6d9928771",
       "code": "",
@@ -7802,11 +8126,12 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "05】大学生村官(专干) 其他类别考试 05】大学生村官(专干) 链接：https://pan.quark.cn/s/48c6d9928771 夸克 网盘 网盘链接.txt"
+      "searchText": "05】大学生村官(专干) 其他类别考试 05】大学生村官(专干) 链接：https://pan.quark.cn/s/48c6d9928771 夸克 网盘 网盘链接.txt 05 大学生村官(专干)",
+      "sourceTitle": "05】大学生村官(专干)"
     },
     {
       "id": "r457",
-      "title": "01】三支一扶-通用",
+      "title": "01 三支一扶-通用",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/2ad5f1eeff35",
       "code": "",
@@ -7819,11 +8144,12 @@ window.PAN_SEARCH_DATA = {
           "section": "三支一扶"
         }
       ],
-      "searchText": "01】三支一扶-通用 三支一扶 01】三支一扶-通用 链接：https://pan.quark.cn/s/2ad5f1eeff35 夸克 网盘 网盘链接.txt"
+      "searchText": "01】三支一扶-通用 三支一扶 01】三支一扶-通用 链接：https://pan.quark.cn/s/2ad5f1eeff35 夸克 网盘 网盘链接.txt 01 三支一扶-通用",
+      "sourceTitle": "01】三支一扶-通用"
     },
     {
       "id": "r458",
-      "title": "03】三支一扶-面试",
+      "title": "03 三支一扶-面试",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/4381c7305261",
       "code": "",
@@ -7836,11 +8162,12 @@ window.PAN_SEARCH_DATA = {
           "section": "三支一扶"
         }
       ],
-      "searchText": "03】三支一扶-面试 三支一扶 03】三支一扶-面试 链接：https://pan.quark.cn/s/4381c7305261 夸克 网盘 网盘链接.txt"
+      "searchText": "03】三支一扶-面试 三支一扶 03】三支一扶-面试 链接：https://pan.quark.cn/s/4381c7305261 夸克 网盘 网盘链接.txt 03 三支一扶-面试",
+      "sourceTitle": "03】三支一扶-面试"
     },
     {
       "id": "r459",
-      "title": "04】三支一扶历年真题",
+      "title": "04 三支一扶历年真题",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/7c795e041801",
       "code": "",
@@ -7853,11 +8180,12 @@ window.PAN_SEARCH_DATA = {
           "section": "三支一扶"
         }
       ],
-      "searchText": "04】三支一扶历年真题 三支一扶 04】三支一扶历年真题 链接：https://pan.quark.cn/s/7c795e041801 夸克 网盘 网盘链接.txt"
+      "searchText": "04】三支一扶历年真题 三支一扶 04】三支一扶历年真题 链接：https://pan.quark.cn/s/7c795e041801 夸克 网盘 网盘链接.txt 04 三支一扶历年真题",
+      "sourceTitle": "04】三支一扶历年真题"
     },
     {
       "id": "r460",
-      "title": "05】三支一扶-支医综合知识",
+      "title": "05 三支一扶-支医综合知识",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/1c28cc215077",
       "code": "",
@@ -7870,7 +8198,8 @@ window.PAN_SEARCH_DATA = {
           "section": "三支一扶"
         }
       ],
-      "searchText": "05】三支一扶-支医综合知识 三支一扶 05】三支一扶-支医综合知识 链接：https://pan.quark.cn/s/1c28cc215077 夸克 网盘 网盘链接.txt"
+      "searchText": "05】三支一扶-支医综合知识 三支一扶 05】三支一扶-支医综合知识 链接：https://pan.quark.cn/s/1c28cc215077 夸克 网盘 网盘链接.txt 05 三支一扶-支医综合知识",
+      "sourceTitle": "05】三支一扶-支医综合知识"
     },
     {
       "id": "r461",
@@ -8452,7 +8781,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r495",
-      "title": "综应】陈老司合集",
+      "title": "综应 陈老司合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/efeb9bc4ac6b",
       "code": "",
@@ -8465,7 +8794,8 @@ window.PAN_SEARCH_DATA = {
           "section": "事业单位"
         }
       ],
-      "searchText": "综应】陈老司合集 事业单位 综应】陈老司合集 链接：https://pan.quark.cn/s/efeb9bc4ac6b 夸克 网盘 网盘链接.txt"
+      "searchText": "综应】陈老司合集 事业单位 综应】陈老司合集 链接：https://pan.quark.cn/s/efeb9bc4ac6b 夸克 网盘 网盘链接.txt 综应 陈老司合集",
+      "sourceTitle": "综应】陈老司合集"
     },
     {
       "id": "r496",
@@ -8588,7 +8918,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r503",
-      "title": "真题】2024年各省公务员面试真题含解析",
+      "title": "真题 2024年各省公务员面试真题含解析",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/04308305e4e7",
       "code": "",
@@ -8601,11 +8931,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "真题】2024年各省公务员面试真题含解析 面试 真题】2024年各省公务员面试真题含解析 链接：https://pan.quark.cn/s/04308305e4e7 quark https://pan.quark.cn/s/04308305e4e7"
+      "searchText": "真题】2024年各省公务员面试真题含解析 面试 真题】2024年各省公务员面试真题含解析 链接：https://pan.quark.cn/s/04308305e4e7 quark https://pan.quark.cn/s/04308305e4e7 真题 2024年各省公务员面试真题含解析",
+      "sourceTitle": "真题】2024年各省公务员面试真题含解析"
     },
     {
       "id": "r504",
-      "title": "真题】2024年各省事业单位面试真题含解析",
+      "title": "真题 2024年各省事业单位面试真题含解析",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/f39b68d5c70b",
       "code": "",
@@ -8618,7 +8949,8 @@ window.PAN_SEARCH_DATA = {
           "section": "事业单位"
         }
       ],
-      "searchText": "真题】2024年各省事业单位面试真题含解析 事业单位 真题】2024年各省事业单位面试真题含解析 链接：https://pan.quark.cn/s/f39b68d5c70b quark https://pan.quark.cn/s/f39b68d5c70b"
+      "searchText": "真题】2024年各省事业单位面试真题含解析 事业单位 真题】2024年各省事业单位面试真题含解析 链接：https://pan.quark.cn/s/f39b68d5c70b quark https://pan.quark.cn/s/f39b68d5c70b 真题 2024年各省事业单位面试真题含解析",
+      "sourceTitle": "真题】2024年各省事业单位面试真题含解析"
     },
     {
       "id": "r505",
@@ -8639,7 +8971,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r506",
-      "title": "面试】卷心菜",
+      "title": "面试 卷心菜",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/9c6d271b2b63",
       "code": "",
@@ -8652,11 +8984,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "面试】卷心菜 面试 面试】卷心菜 链接：https://pan.quark.cn/s/9c6d271b2b63 夸克 网盘 网盘链接.txt"
+      "searchText": "面试】卷心菜 面试 面试】卷心菜 链接：https://pan.quark.cn/s/9c6d271b2b63 夸克 网盘 网盘链接.txt 面试 卷心菜",
+      "sourceTitle": "面试】卷心菜"
     },
     {
       "id": "r507",
-      "title": "面试】老夏合集",
+      "title": "面试 老夏合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/d8917b54d6d5",
       "code": "",
@@ -8669,11 +9002,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "面试】老夏合集 面试 面试】老夏合集 链接：https://pan.quark.cn/s/d8917b54d6d5 夸克 网盘 网盘链接.txt"
+      "searchText": "面试】老夏合集 面试 面试】老夏合集 链接：https://pan.quark.cn/s/d8917b54d6d5 夸克 网盘 网盘链接.txt 面试 老夏合集",
+      "sourceTitle": "面试】老夏合集"
     },
     {
       "id": "r508",
-      "title": "面试】2024上岸村国省考1980面试pdf",
+      "title": "面试 2024上岸村国省考1980面试pdf",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/458434d72868",
       "code": "",
@@ -8686,7 +9020,8 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "面试】2024上岸村国省考1980面试pdf 面试 面试】2024上岸村国省考1980面试pdf 链接：https://pan.quark.cn/s/458434d72868 夸克 网盘 网盘链接.txt"
+      "searchText": "面试】2024上岸村国省考1980面试pdf 面试 面试】2024上岸村国省考1980面试pdf 链接：https://pan.quark.cn/s/458434d72868 夸克 网盘 网盘链接.txt 面试 2024上岸村国省考1980面试pdf",
+      "sourceTitle": "面试】2024上岸村国省考1980面试pdf"
     },
     {
       "id": "r509",
@@ -8707,7 +9042,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r510",
-      "title": "章飞学姐】2024章飞学姐699面试提升课",
+      "title": "章飞学姐 2024章飞学姐699面试提升课",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/dbbe5d716704",
       "code": "",
@@ -8720,11 +9055,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "章飞学姐】2024章飞学姐699面试提升课 面试 章飞学姐】2024章飞学姐699面试提升课 链接：https://pan.quark.cn/s/dbbe5d716704 夸克 网盘 网盘链接.txt"
+      "searchText": "章飞学姐】2024章飞学姐699面试提升课 面试 章飞学姐】2024章飞学姐699面试提升课 链接：https://pan.quark.cn/s/dbbe5d716704 夸克 网盘 网盘链接.txt 章飞学姐 2024章飞学姐699面试提升课",
+      "sourceTitle": "章飞学姐】2024章飞学姐699面试提升课"
     },
     {
       "id": "r511",
-      "title": "镇元学长】-申论面试干货逐字稿",
+      "title": "镇元学长 -申论面试干货逐字稿",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/1076e124b59e",
       "code": "",
@@ -8737,11 +9073,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "镇元学长】-申论面试干货逐字稿 面试 镇元学长】-申论面试干货逐字稿 链接：https://pan.quark.cn/s/1076e124b59e 夸克 网盘 网盘链接.txt"
+      "searchText": "镇元学长】-申论面试干货逐字稿 面试 镇元学长】-申论面试干货逐字稿 链接：https://pan.quark.cn/s/1076e124b59e 夸克 网盘 网盘链接.txt 镇元学长 -申论面试干货逐字稿",
+      "sourceTitle": "镇元学长】-申论面试干货逐字稿"
     },
     {
       "id": "r512",
-      "title": "面试】7号公路",
+      "title": "面试 7号公路",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/12191ed6fa0a",
       "code": "",
@@ -8754,11 +9091,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "面试】7号公路 面试 面试】7号公路 链接：https://pan.quark.cn/s/12191ed6fa0a 夸克 网盘 网盘链接.txt"
+      "searchText": "面试】7号公路 面试 面试】7号公路 链接：https://pan.quark.cn/s/12191ed6fa0a 夸克 网盘 网盘链接.txt 面试 7号公路",
+      "sourceTitle": "面试】7号公路"
     },
     {
       "id": "r513",
-      "title": "面试】及第街面试积累手册",
+      "title": "面试 及第街面试积累手册",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/3c4bafa92cb8",
       "code": "",
@@ -8771,11 +9109,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "面试】及第街面试积累手册 面试 面试】及第街面试积累手册 链接：https://pan.quark.cn/s/3c4bafa92cb8 夸克 网盘 网盘链接.txt"
+      "searchText": "面试】及第街面试积累手册 面试 面试】及第街面试积累手册 链接：https://pan.quark.cn/s/3c4bafa92cb8 夸克 网盘 网盘链接.txt 面试 及第街面试积累手册",
+      "sourceTitle": "面试】及第街面试积累手册"
     },
     {
       "id": "r514",
-      "title": "知功】机关思维面试实战案例课",
+      "title": "知功 机关思维面试实战案例课",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/eced8b1a2832",
       "code": "",
@@ -8788,11 +9127,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "知功】机关思维面试实战案例课 面试 知功】机关思维面试实战案例课 链接：https://pan.quark.cn/s/eced8b1a2832 夸克 网盘 网盘链接.txt"
+      "searchText": "知功】机关思维面试实战案例课 面试 知功】机关思维面试实战案例课 链接：https://pan.quark.cn/s/eced8b1a2832 夸克 网盘 网盘链接.txt 知功 机关思维面试实战案例课",
+      "sourceTitle": "知功】机关思维面试实战案例课"
     },
     {
       "id": "r515",
-      "title": "知功】公职面试升维课",
+      "title": "知功 公职面试升维课",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/59bb46db576d",
       "code": "",
@@ -8805,11 +9145,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "知功】公职面试升维课 面试 知功】公职面试升维课 链接：https://pan.quark.cn/s/59bb46db576d 夸克 网盘 网盘链接.txt"
+      "searchText": "知功】公职面试升维课 面试 知功】公职面试升维课 链接：https://pan.quark.cn/s/59bb46db576d 夸克 网盘 网盘链接.txt 知功 公职面试升维课",
+      "sourceTitle": "知功】公职面试升维课"
     },
     {
       "id": "r516",
-      "title": "庄高】2024年庄高说面试",
+      "title": "庄高 2024年庄高说面试",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/02366e2e4f73",
       "code": "",
@@ -8822,11 +9163,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "庄高】2024年庄高说面试 面试 庄高】2024年庄高说面试 链接：https://pan.quark.cn/s/02366e2e4f73 夸克 网盘 网盘链接.txt"
+      "searchText": "庄高】2024年庄高说面试 面试 庄高】2024年庄高说面试 链接：https://pan.quark.cn/s/02366e2e4f73 夸克 网盘 网盘链接.txt 庄高 2024年庄高说面试",
+      "sourceTitle": "庄高】2024年庄高说面试"
     },
     {
       "id": "r517",
-      "title": "易文】2024易文面试核心理论进阶课",
+      "title": "易文 2024易文面试核心理论进阶课",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/a2c799d79b21",
       "code": "",
@@ -8839,11 +9181,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "易文】2024易文面试核心理论进阶课 面试 易文】2024易文面试核心理论进阶课 链接：https://pan.quark.cn/s/a2c799d79b21 夸克 网盘 网盘链接.txt"
+      "searchText": "易文】2024易文面试核心理论进阶课 面试 易文】2024易文面试核心理论进阶课 链接：https://pan.quark.cn/s/a2c799d79b21 夸克 网盘 网盘链接.txt 易文 2024易文面试核心理论进阶课",
+      "sourceTitle": "易文】2024易文面试核心理论进阶课"
     },
     {
       "id": "r518",
-      "title": "面试】面试学长",
+      "title": "面试 面试学长",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/a39f6ca796c4",
       "code": "",
@@ -8856,11 +9199,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "面试】面试学长 面试 面试】面试学长 链接：https://pan.quark.cn/s/a39f6ca796c4 夸克 网盘 网盘链接.txt"
+      "searchText": "面试】面试学长 面试 面试】面试学长 链接：https://pan.quark.cn/s/a39f6ca796c4 夸克 网盘 网盘链接.txt 面试 面试学长",
+      "sourceTitle": "面试】面试学长"
     },
     {
       "id": "r519",
-      "title": "杨柳岸】2024杨柳岸面试",
+      "title": "杨柳岸 2024杨柳岸面试",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/f5dd92fac009",
       "code": "",
@@ -8873,11 +9217,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "杨柳岸】2024杨柳岸面试 面试 杨柳岸】2024杨柳岸面试 链接：https://pan.quark.cn/s/f5dd92fac009 夸克 网盘 网盘链接.txt"
+      "searchText": "杨柳岸】2024杨柳岸面试 面试 杨柳岸】2024杨柳岸面试 链接：https://pan.quark.cn/s/f5dd92fac009 夸克 网盘 网盘链接.txt 杨柳岸 2024杨柳岸面试",
+      "sourceTitle": "杨柳岸】2024杨柳岸面试"
     },
     {
       "id": "r520",
-      "title": "小野鸭】小野鸭合集",
+      "title": "小野鸭 小野鸭合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/c839b8601938",
       "code": "",
@@ -8890,11 +9235,12 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "小野鸭】小野鸭合集 其他类别考试 小野鸭】小野鸭合集 链接：https://pan.quark.cn/s/c839b8601938 夸克 网盘 网盘链接.txt"
+      "searchText": "小野鸭】小野鸭合集 其他类别考试 小野鸭】小野鸭合集 链接：https://pan.quark.cn/s/c839b8601938 夸克 网盘 网盘链接.txt 小野鸭 小野鸭合集",
+      "sourceTitle": "小野鸭】小野鸭合集"
     },
     {
       "id": "r521",
-      "title": "为民】2024为民面试合集",
+      "title": "为民 2024为民面试合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/ee5b154cbb58",
       "code": "",
@@ -8907,11 +9253,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "为民】2024为民面试合集 面试 为民】2024为民面试合集 链接：https://pan.quark.cn/s/ee5b154cbb58 夸克 网盘 网盘链接.txt"
+      "searchText": "为民】2024为民面试合集 面试 为民】2024为民面试合集 链接：https://pan.quark.cn/s/ee5b154cbb58 夸克 网盘 网盘链接.txt 为民 2024为民面试合集",
+      "sourceTitle": "为民】2024为民面试合集"
     },
     {
       "id": "r522",
-      "title": "杜杨松】广东面试",
+      "title": "杜杨松 广东面试",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/9f349416f243",
       "code": "",
@@ -8924,11 +9271,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "杜杨松】广东面试 面试 杜杨松】广东面试 链接：https://pan.quark.cn/s/9f349416f243 夸克 网盘 网盘链接.txt"
+      "searchText": "杜杨松】广东面试 面试 杜杨松】广东面试 链接：https://pan.quark.cn/s/9f349416f243 夸克 网盘 网盘链接.txt 杜杨松 广东面试",
+      "sourceTitle": "杜杨松】广东面试"
     },
     {
       "id": "r523",
-      "title": "天琦】2024省考天琦教育面试高分采分点总结",
+      "title": "天琦 2024省考天琦教育面试高分采分点总结",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/d2af09025cc9",
       "code": "",
@@ -8941,11 +9289,12 @@ window.PAN_SEARCH_DATA = {
           "section": "教招教资"
         }
       ],
-      "searchText": "天琦】2024省考天琦教育面试高分采分点总结 教招教资 天琦】2024省考天琦教育面试高分采分点总结 链接：https://pan.quark.cn/s/d2af09025cc9 夸克 网盘 网盘链接.txt"
+      "searchText": "天琦】2024省考天琦教育面试高分采分点总结 教招教资 天琦】2024省考天琦教育面试高分采分点总结 链接：https://pan.quark.cn/s/d2af09025cc9 夸克 网盘 网盘链接.txt 天琦 2024省考天琦教育面试高分采分点总结",
+      "sourceTitle": "天琦】2024省考天琦教育面试高分采分点总结"
     },
     {
       "id": "r524",
-      "title": "冀小锋】2024年冀小锋结构化面试基础课程",
+      "title": "冀小锋 2024年冀小锋结构化面试基础课程",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/910d348f5833",
       "code": "",
@@ -8958,11 +9307,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "冀小锋】2024年冀小锋结构化面试基础课程 面试 冀小锋】2024年冀小锋结构化面试基础课程 链接：https://pan.quark.cn/s/910d348f5833 夸克 网盘 网盘链接.txt"
+      "searchText": "冀小锋】2024年冀小锋结构化面试基础课程 面试 冀小锋】2024年冀小锋结构化面试基础课程 链接：https://pan.quark.cn/s/910d348f5833 夸克 网盘 网盘链接.txt 冀小锋 2024年冀小锋结构化面试基础课程",
+      "sourceTitle": "冀小锋】2024年冀小锋结构化面试基础课程"
     },
     {
       "id": "r525",
-      "title": "面试】2025省考导氮冀小锋面试深度做答讲解",
+      "title": "面试 2025省考导氮冀小锋面试深度做答讲解",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/cc6111e1d442",
       "code": "",
@@ -8975,11 +9325,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "面试】2025省考导氮冀小锋面试深度做答讲解 面试 面试】2025省考导氮冀小锋面试深度做答讲解 链接：https://pan.quark.cn/s/cc6111e1d442 夸克 网盘 网盘链接.txt"
+      "searchText": "面试】2025省考导氮冀小锋面试深度做答讲解 面试 面试】2025省考导氮冀小锋面试深度做答讲解 链接：https://pan.quark.cn/s/cc6111e1d442 夸克 网盘 网盘链接.txt 面试 2025省考导氮冀小锋面试深度做答讲解",
+      "sourceTitle": "面试】2025省考导氮冀小锋面试深度做答讲解"
     },
     {
       "id": "r526",
-      "title": "公考-执法】执法类面试尚可为",
+      "title": "公考-执法 执法类面试尚可为",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/985c26c2adac",
       "code": "",
@@ -8992,11 +9343,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "公考-执法】执法类面试尚可为 面试 公考-执法】执法类面试尚可为 链接：https://pan.quark.cn/s/985c26c2adac 夸克 网盘 网盘链接.txt"
+      "searchText": "公考-执法】执法类面试尚可为 面试 公考-执法】执法类面试尚可为 链接：https://pan.quark.cn/s/985c26c2adac 夸克 网盘 网盘链接.txt 公考-执法 执法类面试尚可为",
+      "sourceTitle": "公考-执法】执法类面试尚可为"
     },
     {
       "id": "r527",
-      "title": "面试】2025执法类面试尚可为",
+      "title": "面试 2025执法类面试尚可为",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/de5a1f1218ff",
       "code": "",
@@ -9009,11 +9361,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "面试】2025执法类面试尚可为 面试 面试】2025执法类面试尚可为 链接：https://pan.quark.cn/s/de5a1f1218ff 夸克 网盘 网盘链接.txt"
+      "searchText": "面试】2025执法类面试尚可为 面试 面试】2025执法类面试尚可为 链接：https://pan.quark.cn/s/de5a1f1218ff 夸克 网盘 网盘链接.txt 面试 2025执法类面试尚可为",
+      "sourceTitle": "面试】2025执法类面试尚可为"
     },
     {
       "id": "r528",
-      "title": "登科七月】2024面试结构化论证素材课（广东强烈推荐）",
+      "title": "登科七月 2024面试结构化论证素材课（广东强烈推荐）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/cf7341b878da",
       "code": "",
@@ -9026,11 +9379,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "登科七月】2024面试结构化论证素材课（广东强烈推荐） 面试 登科七月】2024面试结构化论证素材课（广东强烈推荐） 链接：https://pan.quark.cn/s/cf7341b878da 夸克 网盘 网盘链接.txt"
+      "searchText": "登科七月】2024面试结构化论证素材课（广东强烈推荐） 面试 登科七月】2024面试结构化论证素材课（广东强烈推荐） 链接：https://pan.quark.cn/s/cf7341b878da 夸克 网盘 网盘链接.txt 登科七月 2024面试结构化论证素材课（广东强烈推荐）",
+      "sourceTitle": "登科七月】2024面试结构化论证素材课（广东强烈推荐）"
     },
     {
       "id": "r529",
-      "title": "十点课堂】公务员面试全攻略【完结",
+      "title": "十点课堂 公务员面试全攻略 完结",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/c81a5627fc5b",
       "code": "",
@@ -9043,11 +9397,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "十点课堂】公务员面试全攻略【完结 面试 十点课堂】公务员面试全攻略【完结 链接：https://pan.quark.cn/s/c81a5627fc5b 夸克 网盘 网盘链接.txt"
+      "searchText": "十点课堂】公务员面试全攻略【完结 面试 十点课堂】公务员面试全攻略【完结 链接：https://pan.quark.cn/s/c81a5627fc5b 夸克 网盘 网盘链接.txt 十点课堂 公务员面试全攻略 完结",
+      "sourceTitle": "十点课堂】公务员面试全攻略【完结"
     },
     {
       "id": "r530",
-      "title": "瓜叔】瓜叔结构化面试高阶模板课",
+      "title": "瓜叔 瓜叔结构化面试高阶模板课",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/a1d1e86f6f26",
       "code": "",
@@ -9060,11 +9415,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "瓜叔】瓜叔结构化面试高阶模板课 面试 瓜叔】瓜叔结构化面试高阶模板课 链接：https://pan.quark.cn/s/a1d1e86f6f26 夸克 网盘 网盘链接.txt"
+      "searchText": "瓜叔】瓜叔结构化面试高阶模板课 面试 瓜叔】瓜叔结构化面试高阶模板课 链接：https://pan.quark.cn/s/a1d1e86f6f26 夸克 网盘 网盘链接.txt 瓜叔 瓜叔结构化面试高阶模板课",
+      "sourceTitle": "瓜叔】瓜叔结构化面试高阶模板课"
     },
     {
       "id": "r531",
-      "title": "瓜叔】瓜叔结构化面试高阶理论课",
+      "title": "瓜叔 瓜叔结构化面试高阶理论课",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/cac9164ebc8a",
       "code": "",
@@ -9077,11 +9433,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "瓜叔】瓜叔结构化面试高阶理论课 面试 瓜叔】瓜叔结构化面试高阶理论课 链接：https://pan.quark.cn/s/cac9164ebc8a 夸克 网盘 网盘链接.txt"
+      "searchText": "瓜叔】瓜叔结构化面试高阶理论课 面试 瓜叔】瓜叔结构化面试高阶理论课 链接：https://pan.quark.cn/s/cac9164ebc8a 夸克 网盘 网盘链接.txt 瓜叔 瓜叔结构化面试高阶理论课",
+      "sourceTitle": "瓜叔】瓜叔结构化面试高阶理论课"
     },
     {
       "id": "r532",
-      "title": "李思思】2024公考李思思面试经典真题100题",
+      "title": "李思思 2024公考李思思面试经典真题100题",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/8d4dec78246c",
       "code": "",
@@ -9094,11 +9451,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "李思思】2024公考李思思面试经典真题100题 面试 李思思】2024公考李思思面试经典真题100题 链接：https://pan.quark.cn/s/8d4dec78246c 夸克 网盘 网盘链接.txt"
+      "searchText": "李思思】2024公考李思思面试经典真题100题 面试 李思思】2024公考李思思面试经典真题100题 链接：https://pan.quark.cn/s/8d4dec78246c 夸克 网盘 网盘链接.txt 李思思 2024公考李思思面试经典真题100题",
+      "sourceTitle": "李思思】2024公考李思思面试经典真题100题"
     },
     {
       "id": "r533",
-      "title": "老曲】直播间精选题目演示作答",
+      "title": "老曲 直播间精选题目演示作答",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/e983334d81b8",
       "code": "",
@@ -9111,11 +9469,12 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "老曲】直播间精选题目演示作答 其他类别考试 老曲】直播间精选题目演示作答 链接：https://pan.quark.cn/s/e983334d81b8 夸克 网盘 网盘链接.txt"
+      "searchText": "老曲】直播间精选题目演示作答 其他类别考试 老曲】直播间精选题目演示作答 链接：https://pan.quark.cn/s/e983334d81b8 夸克 网盘 网盘链接.txt 老曲 直播间精选题目演示作答",
+      "sourceTitle": "老曲】直播间精选题目演示作答"
     },
     {
       "id": "r534",
-      "title": "老牧】老牧面试合集",
+      "title": "老牧 老牧面试合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/bcea284889a0",
       "code": "",
@@ -9128,11 +9487,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "老牧】老牧面试合集 面试 老牧】老牧面试合集 链接：https://pan.quark.cn/s/bcea284889a0 夸克 网盘 网盘链接.txt"
+      "searchText": "老牧】老牧面试合集 面试 老牧】老牧面试合集 链接：https://pan.quark.cn/s/bcea284889a0 夸克 网盘 网盘链接.txt 老牧 老牧面试合集",
+      "sourceTitle": "老牧】老牧面试合集"
     },
     {
       "id": "r535",
-      "title": "吕老师】2024吕老师公考面试热点100题",
+      "title": "吕老师 2024吕老师公考面试热点100题",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/58572eb665d6",
       "code": "",
@@ -9145,7 +9505,8 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "吕老师】2024吕老师公考面试热点100题 面试 吕老师】2024吕老师公考面试热点100题 链接：https://pan.quark.cn/s/58572eb665d6 夸克 网盘 网盘链接.txt"
+      "searchText": "吕老师】2024吕老师公考面试热点100题 面试 吕老师】2024吕老师公考面试热点100题 链接：https://pan.quark.cn/s/58572eb665d6 夸克 网盘 网盘链接.txt 吕老师 2024吕老师公考面试热点100题",
+      "sourceTitle": "吕老师】2024吕老师公考面试热点100题"
     },
     {
       "id": "r536",
@@ -9166,7 +9527,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r537",
-      "title": "老李带躺平】老李爱躺平结构化面试十年磨一剑降维打击全套理论课",
+      "title": "老李带躺平 老李爱躺平结构化面试十年磨一剑降维打击全套理论课",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/e2b996149f09",
       "code": "",
@@ -9179,11 +9540,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "老李带躺平】老李爱躺平结构化面试十年磨一剑降维打击全套理论课 面试 老李带躺平】老李爱躺平结构化面试十年磨一剑降维打击全套理论课 链接：https://pan.quark.cn/s/e2b996149f09 夸克 网盘 网盘链接.txt"
+      "searchText": "老李带躺平】老李爱躺平结构化面试十年磨一剑降维打击全套理论课 面试 老李带躺平】老李爱躺平结构化面试十年磨一剑降维打击全套理论课 链接：https://pan.quark.cn/s/e2b996149f09 夸克 网盘 网盘链接.txt 老李带躺平 老李爱躺平结构化面试十年磨一剑降维打击全套理论课",
+      "sourceTitle": "老李带躺平】老李爱躺平结构化面试十年磨一剑降维打击全套理论课"
     },
     {
       "id": "r538",
-      "title": "老李爱躺平】无领导小组讨论理论课",
+      "title": "老李爱躺平 无领导小组讨论理论课",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/d5b999888b20",
       "code": "",
@@ -9196,11 +9558,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "老李爱躺平】无领导小组讨论理论课 面试 老李爱躺平】无领导小组讨论理论课 链接：https://pan.quark.cn/s/d5b999888b20 夸克 网盘 网盘链接.txt"
+      "searchText": "老李爱躺平】无领导小组讨论理论课 面试 老李爱躺平】无领导小组讨论理论课 链接：https://pan.quark.cn/s/d5b999888b20 夸克 网盘 网盘链接.txt 老李爱躺平 无领导小组讨论理论课",
+      "sourceTitle": "老李爱躺平】无领导小组讨论理论课"
     },
     {
       "id": "r539",
-      "title": "逻辑mao 】公考面试合集",
+      "title": "逻辑mao 公考面试合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/45be2104b99a",
       "code": "",
@@ -9213,11 +9576,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "逻辑mao 】公考面试合集 面试 逻辑mao 】公考面试合集 链接：https://pan.quark.cn/s/45be2104b99a 夸克 网盘 网盘链接.txt"
+      "searchText": "逻辑mao 】公考面试合集 面试 逻辑mao 】公考面试合集 链接：https://pan.quark.cn/s/45be2104b99a 夸克 网盘 网盘链接.txt 逻辑mao 公考面试合集",
+      "sourceTitle": "逻辑mao 】公考面试合集"
     },
     {
       "id": "r540",
-      "title": "李卜】2024李卜公考面霸资料",
+      "title": "李卜 2024李卜公考面霸资料",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/17fb97f3c03f",
       "code": "",
@@ -9230,11 +9594,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "李卜】2024李卜公考面霸资料 公考类 李卜】2024李卜公考面霸资料 链接：https://pan.quark.cn/s/17fb97f3c03f 夸克 网盘 网盘链接.txt"
+      "searchText": "李卜】2024李卜公考面霸资料 公考类 李卜】2024李卜公考面霸资料 链接：https://pan.quark.cn/s/17fb97f3c03f 夸克 网盘 网盘链接.txt 李卜 2024李卜公考面霸资料",
+      "sourceTitle": "李卜】2024李卜公考面霸资料"
     },
     {
       "id": "r541",
-      "title": "相丽君】2024公考相丽君面试小白入门系统课",
+      "title": "相丽君 2024公考相丽君面试小白入门系统课",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/490957961972",
       "code": "",
@@ -9247,11 +9612,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "相丽君】2024公考相丽君面试小白入门系统课 面试 相丽君】2024公考相丽君面试小白入门系统课 链接：https://pan.quark.cn/s/490957961972 夸克 网盘 网盘链接.txt"
+      "searchText": "相丽君】2024公考相丽君面试小白入门系统课 面试 相丽君】2024公考相丽君面试小白入门系统课 链接：https://pan.quark.cn/s/490957961972 夸克 网盘 网盘链接.txt 相丽君 2024公考相丽君面试小白入门系统课",
+      "sourceTitle": "相丽君】2024公考相丽君面试小白入门系统课"
     },
     {
       "id": "r542",
-      "title": "面试】2025相丽君面试个性化技巧精讲班",
+      "title": "面试 2025相丽君面试个性化技巧精讲班",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/74741b3bee54",
       "code": "",
@@ -9264,11 +9630,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "面试】2025相丽君面试个性化技巧精讲班 面试 面试】2025相丽君面试个性化技巧精讲班 链接：https://pan.quark.cn/s/74741b3bee54 夸克 网盘 网盘链接.txt"
+      "searchText": "面试】2025相丽君面试个性化技巧精讲班 面试 面试】2025相丽君面试个性化技巧精讲班 链接：https://pan.quark.cn/s/74741b3bee54 夸克 网盘 网盘链接.txt 面试 2025相丽君面试个性化技巧精讲班",
+      "sourceTitle": "面试】2025相丽君面试个性化技巧精讲班"
     },
     {
       "id": "r543",
-      "title": "面试】2025年相丽君面试全程预测带练营",
+      "title": "面试 2025年相丽君面试全程预测带练营",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/aefa93f6cb14",
       "code": "",
@@ -9281,11 +9648,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "面试】2025年相丽君面试全程预测带练营 面试 面试】2025年相丽君面试全程预测带练营 链接：https://pan.quark.cn/s/aefa93f6cb14 夸克 网盘 网盘链接.txt"
+      "searchText": "面试】2025年相丽君面试全程预测带练营 面试 面试】2025年相丽君面试全程预测带练营 链接：https://pan.quark.cn/s/aefa93f6cb14 夸克 网盘 网盘链接.txt 面试 2025年相丽君面试全程预测带练营",
+      "sourceTitle": "面试】2025年相丽君面试全程预测带练营"
     },
     {
       "id": "r544",
-      "title": "公考】熊晨越 公考面试理论讲解和答题演示",
+      "title": "公考 熊晨越 公考面试理论讲解和答题演示",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/2ce184756bea",
       "code": "",
@@ -9298,11 +9666,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "公考】熊晨越 公考面试理论讲解和答题演示 面试 公考】熊晨越 公考面试理论讲解和答题演示 链接：https://pan.quark.cn/s/2ce184756bea 夸克 网盘 网盘链接.txt"
+      "searchText": "公考】熊晨越 公考面试理论讲解和答题演示 面试 公考】熊晨越 公考面试理论讲解和答题演示 链接：https://pan.quark.cn/s/2ce184756bea 夸克 网盘 网盘链接.txt 公考 熊晨越 公考面试理论讲解和答题演示",
+      "sourceTitle": "公考】熊晨越 公考面试理论讲解和答题演示"
     },
     {
       "id": "r545",
-      "title": "9+1公考】面试热点逐字稿",
+      "title": "9+1公考 面试热点逐字稿",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/57312961ddee",
       "code": "",
@@ -9315,11 +9684,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "9+1公考】面试热点逐字稿 面试 9+1公考】面试热点逐字稿 链接：https://pan.quark.cn/s/57312961ddee 夸克 网盘 网盘链接.txt"
+      "searchText": "9+1公考】面试热点逐字稿 面试 9+1公考】面试热点逐字稿 链接：https://pan.quark.cn/s/57312961ddee 夸克 网盘 网盘链接.txt 9+1公考 面试热点逐字稿",
+      "sourceTitle": "9+1公考】面试热点逐字稿"
     },
     {
       "id": "r546",
-      "title": "上岸村】2023 上岸村公考面试90分解题思维",
+      "title": "上岸村 2023 上岸村公考面试90分解题思维",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/455241029ddd",
       "code": "",
@@ -9332,11 +9702,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "上岸村】2023 上岸村公考面试90分解题思维 面试 上岸村】2023 上岸村公考面试90分解题思维 链接：https://pan.quark.cn/s/455241029ddd 夸克 网盘 网盘链接.txt"
+      "searchText": "上岸村】2023 上岸村公考面试90分解题思维 面试 上岸村】2023 上岸村公考面试90分解题思维 链接：https://pan.quark.cn/s/455241029ddd 夸克 网盘 网盘链接.txt 上岸村 2023 上岸村公考面试90分解题思维",
+      "sourceTitle": "上岸村】2023 上岸村公考面试90分解题思维"
     },
     {
       "id": "r547",
-      "title": "丁旭】2024上岸村丁旭面试",
+      "title": "丁旭 2024上岸村丁旭面试",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/97ec7be5c7bb",
       "code": "",
@@ -9349,11 +9720,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "丁旭】2024上岸村丁旭面试 面试 丁旭】2024上岸村丁旭面试 链接：https://pan.quark.cn/s/97ec7be5c7bb 夸克 网盘 网盘链接.txt"
+      "searchText": "丁旭】2024上岸村丁旭面试 面试 丁旭】2024上岸村丁旭面试 链接：https://pan.quark.cn/s/97ec7be5c7bb 夸克 网盘 网盘链接.txt 丁旭 2024上岸村丁旭面试",
+      "sourceTitle": "丁旭】2024上岸村丁旭面试"
     },
     {
       "id": "r548",
-      "title": "华图】往年刘须宽结构化面试",
+      "title": "华图 往年刘须宽结构化面试",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/bf21338afef6",
       "code": "",
@@ -9366,11 +9738,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "华图】往年刘须宽结构化面试 面试 华图】往年刘须宽结构化面试 链接：https://pan.quark.cn/s/bf21338afef6 夸克 网盘 网盘链接.txt"
+      "searchText": "华图】往年刘须宽结构化面试 面试 华图】往年刘须宽结构化面试 链接：https://pan.quark.cn/s/bf21338afef6 夸克 网盘 网盘链接.txt 华图 往年刘须宽结构化面试",
+      "sourceTitle": "华图】往年刘须宽结构化面试"
     },
     {
       "id": "r549",
-      "title": "华图】面试-结构化精品组合班·（ 郜爽 刘须宽 )",
+      "title": "华图 面试-结构化精品组合班·（ 郜爽 刘须宽 )",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/786c30849c6d",
       "code": "",
@@ -9383,11 +9756,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "华图】面试-结构化精品组合班·（ 郜爽 刘须宽 ) 面试 华图】面试-结构化精品组合班·（ 郜爽 刘须宽 ) 链接：https://pan.quark.cn/s/786c30849c6d 夸克 网盘 网盘链接.txt"
+      "searchText": "华图】面试-结构化精品组合班·（ 郜爽 刘须宽 ) 面试 华图】面试-结构化精品组合班·（ 郜爽 刘须宽 ) 链接：https://pan.quark.cn/s/786c30849c6d 夸克 网盘 网盘链接.txt 华图 面试-结构化精品组合班·（ 郜爽 刘须宽 )",
+      "sourceTitle": "华图】面试-结构化精品组合班·（ 郜爽 刘须宽 )"
     },
     {
       "id": "r550",
-      "title": "华图】2023华图惠丹事业单位面试",
+      "title": "华图 2023华图惠丹事业单位面试",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/79ee54e2ce15",
       "code": "",
@@ -9400,11 +9774,12 @@ window.PAN_SEARCH_DATA = {
           "section": "事业单位"
         }
       ],
-      "searchText": "华图】2023华图惠丹事业单位面试 事业单位 华图】2023华图惠丹事业单位面试 链接：https://pan.quark.cn/s/79ee54e2ce15 夸克 网盘 网盘链接.txt"
+      "searchText": "华图】2023华图惠丹事业单位面试 事业单位 华图】2023华图惠丹事业单位面试 链接：https://pan.quark.cn/s/79ee54e2ce15 夸克 网盘 网盘链接.txt 华图 2023华图惠丹事业单位面试",
+      "sourceTitle": "华图】2023华图惠丹事业单位面试"
     },
     {
       "id": "r551",
-      "title": "惠丹】2024华图线上名师惠丹面试",
+      "title": "惠丹 2024华图线上名师惠丹面试",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/ffd59408f172",
       "code": "",
@@ -9417,11 +9792,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "惠丹】2024华图线上名师惠丹面试 面试 惠丹】2024华图线上名师惠丹面试 链接：https://pan.quark.cn/s/ffd59408f172 夸克 网盘 网盘链接.txt"
+      "searchText": "惠丹】2024华图线上名师惠丹面试 面试 惠丹】2024华图线上名师惠丹面试 链接：https://pan.quark.cn/s/ffd59408f172 夸克 网盘 网盘链接.txt 惠丹 2024华图线上名师惠丹面试",
+      "sourceTitle": "惠丹】2024华图线上名师惠丹面试"
     },
     {
       "id": "r552",
-      "title": "华图】《结构化面试》必达班",
+      "title": "华图 《结构化面试》必达班",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/79c7c7edd663",
       "code": "",
@@ -9434,11 +9810,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "华图】《结构化面试》必达班 面试 华图】《结构化面试》必达班 链接：https://pan.quark.cn/s/79c7c7edd663 夸克 网盘 网盘链接.txt"
+      "searchText": "华图】《结构化面试》必达班 面试 华图】《结构化面试》必达班 链接：https://pan.quark.cn/s/79c7c7edd663 夸克 网盘 网盘链接.txt 华图 《结构化面试》必达班",
+      "sourceTitle": "华图】《结构化面试》必达班"
     },
     {
       "id": "r553",
-      "title": "远山】：2023公考面试通识课（理论+刷题）",
+      "title": "远山 ：2023公考面试通识课（理论+刷题）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/ed17f79a808c",
       "code": "",
@@ -9451,11 +9828,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "远山】：2023公考面试通识课（理论+刷题） 面试 远山】：2023公考面试通识课（理论+刷题） 链接：https://pan.quark.cn/s/ed17f79a808c 夸克 网盘 网盘链接.txt"
+      "searchText": "远山】：2023公考面试通识课（理论+刷题） 面试 远山】：2023公考面试通识课（理论+刷题） 链接：https://pan.quark.cn/s/ed17f79a808c 夸克 网盘 网盘链接.txt 远山 ：2023公考面试通识课（理论+刷题）",
+      "sourceTitle": "远山】：2023公考面试通识课（理论+刷题）"
     },
     {
       "id": "r554",
-      "title": "超格】2024超格山东事业编结构化面试",
+      "title": "超格 2024超格山东事业编结构化面试",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/a25506922fd8",
       "code": "",
@@ -9468,11 +9846,12 @@ window.PAN_SEARCH_DATA = {
           "section": "事业单位"
         }
       ],
-      "searchText": "超格】2024超格山东事业编结构化面试 事业单位 超格】2024超格山东事业编结构化面试 链接：https://pan.quark.cn/s/a25506922fd8 夸克 网盘 网盘链接.txt"
+      "searchText": "超格】2024超格山东事业编结构化面试 事业单位 超格】2024超格山东事业编结构化面试 链接：https://pan.quark.cn/s/a25506922fd8 夸克 网盘 网盘链接.txt 超格 2024超格山东事业编结构化面试",
+      "sourceTitle": "超格】2024超格山东事业编结构化面试"
     },
     {
       "id": "r555",
-      "title": "面试】2025超格结构化面试5000题",
+      "title": "面试 2025超格结构化面试5000题",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/e0865e82a5a5",
       "code": "",
@@ -9485,11 +9864,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "面试】2025超格结构化面试5000题 面试 面试】2025超格结构化面试5000题 链接：https://pan.quark.cn/s/e0865e82a5a5 quark https://pan.quark.cn/s/e0865e82a5a5"
+      "searchText": "面试】2025超格结构化面试5000题 面试 面试】2025超格结构化面试5000题 链接：https://pan.quark.cn/s/e0865e82a5a5 quark https://pan.quark.cn/s/e0865e82a5a5 面试 2025超格结构化面试5000题",
+      "sourceTitle": "面试】2025超格结构化面试5000题"
     },
     {
       "id": "r556",
-      "title": "面试】2025年结构化面试学至考前班【CG",
+      "title": "面试 2025年结构化面试学至考前班 CG",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/942a289cdd25",
       "code": "",
@@ -9502,11 +9882,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "面试】2025年结构化面试学至考前班【CG 面试 面试】2025年结构化面试学至考前班【CG 链接：https://pan.quark.cn/s/942a289cdd25 quark https://pan.quark.cn/s/942a289cdd25"
+      "searchText": "面试】2025年结构化面试学至考前班【CG 面试 面试】2025年结构化面试学至考前班【CG 链接：https://pan.quark.cn/s/942a289cdd25 quark https://pan.quark.cn/s/942a289cdd25 面试 2025年结构化面试学至考前班 CG",
+      "sourceTitle": "面试】2025年结构化面试学至考前班【CG"
     },
     {
       "id": "r557",
-      "title": "刘文超】面试模板【强推！必背",
+      "title": "刘文超 面试模板 强推！必背",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/7a6d282c7a4b",
       "code": "",
@@ -9519,11 +9900,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "刘文超】面试模板【强推！必背 面试 刘文超】面试模板【强推！必背 链接：https://pan.quark.cn/s/7a6d282c7a4b 夸克 网盘 网盘链接.txt"
+      "searchText": "刘文超】面试模板【强推！必背 面试 刘文超】面试模板【强推！必背 链接：https://pan.quark.cn/s/7a6d282c7a4b 夸克 网盘 网盘链接.txt 刘文超 面试模板 强推！必背",
+      "sourceTitle": "刘文超】面试模板【强推！必背"
     },
     {
       "id": "r558",
-      "title": "公考】小马哥三力模板",
+      "title": "公考 小马哥三力模板",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/3318c640e626",
       "code": "",
@@ -9536,11 +9918,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "公考】小马哥三力模板 公考类 公考】小马哥三力模板 链接：https://pan.quark.cn/s/3318c640e626 夸克 网盘 网盘链接.txt"
+      "searchText": "公考】小马哥三力模板 公考类 公考】小马哥三力模板 链接：https://pan.quark.cn/s/3318c640e626 夸克 网盘 网盘链接.txt 公考 小马哥三力模板",
+      "sourceTitle": "公考】小马哥三力模板"
     },
     {
       "id": "r559",
-      "title": "小马哥｜25考公结构化面试笔记【公众号：樱有尽有",
+      "title": "小马哥｜25考公结构化面试笔记 公众号：樱有尽有",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/944a143cee85",
       "code": "",
@@ -9553,11 +9936,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "小马哥｜25考公结构化面试笔记【公众号：樱有尽有 面试 小马哥｜25考公结构化面试笔记【公众号：樱有尽有 链接：https://pan.quark.cn/s/944a143cee85 夸克 网盘 网盘链接.txt"
+      "searchText": "小马哥｜25考公结构化面试笔记【公众号：樱有尽有 面试 小马哥｜25考公结构化面试笔记【公众号：樱有尽有 链接：https://pan.quark.cn/s/944a143cee85 夸克 网盘 网盘链接.txt 小马哥｜25考公结构化面试笔记 公众号：樱有尽有",
+      "sourceTitle": "小马哥｜25考公结构化面试笔记【公众号：樱有尽有"
     },
     {
       "id": "r560",
-      "title": "面试】2022刘文超小马哥国省考面试（￥1980）",
+      "title": "面试 2022刘文超小马哥国省考面试（￥1980）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/3bb043c6c697",
       "code": "",
@@ -9570,11 +9954,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "面试】2022刘文超小马哥国省考面试（￥1980） 面试 面试】2022刘文超小马哥国省考面试（￥1980） 链接：https://pan.quark.cn/s/3bb043c6c697 夸克 网盘 网盘链接.txt"
+      "searchText": "面试】2022刘文超小马哥国省考面试（￥1980） 面试 面试】2022刘文超小马哥国省考面试（￥1980） 链接：https://pan.quark.cn/s/3bb043c6c697 夸克 网盘 网盘链接.txt 面试 2022刘文超小马哥国省考面试（￥1980）",
+      "sourceTitle": "面试】2022刘文超小马哥国省考面试（￥1980）"
     },
     {
       "id": "r561",
-      "title": "面试】2024小马哥面试1980【强烈推荐",
+      "title": "面试 2024小马哥面试1980 强烈推荐",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/4d8eb5981426",
       "code": "",
@@ -9587,11 +9972,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "面试】2024小马哥面试1980【强烈推荐 面试 面试】2024小马哥面试1980【强烈推荐 链接：https://pan.quark.cn/s/4d8eb5981426 夸克 网盘 网盘链接.txt"
+      "searchText": "面试】2024小马哥面试1980【强烈推荐 面试 面试】2024小马哥面试1980【强烈推荐 链接：https://pan.quark.cn/s/4d8eb5981426 夸克 网盘 网盘链接.txt 面试 2024小马哥面试1980 强烈推荐",
+      "sourceTitle": "面试】2024小马哥面试1980【强烈推荐"
     },
     {
       "id": "r562",
-      "title": "面试】2025年公考小马哥1980超长线上面试班",
+      "title": "面试 2025年公考小马哥1980超长线上面试班",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/e2497d0734f4",
       "code": "",
@@ -9604,11 +9990,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "面试】2025年公考小马哥1980超长线上面试班 面试 面试】2025年公考小马哥1980超长线上面试班 链接：https://pan.quark.cn/s/e2497d0734f4 夸克 网盘 网盘链接.txt"
+      "searchText": "面试】2025年公考小马哥1980超长线上面试班 面试 面试】2025年公考小马哥1980超长线上面试班 链接：https://pan.quark.cn/s/e2497d0734f4 夸克 网盘 网盘链接.txt 面试 2025年公考小马哥1980超长线上面试班",
+      "sourceTitle": "面试】2025年公考小马哥1980超长线上面试班"
     },
     {
       "id": "r563",
-      "title": "电子版资料】半月谈面试预测18题",
+      "title": "电子版资料 半月谈面试预测18题",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/47e8f6663f96",
       "code": "",
@@ -9621,11 +10008,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "电子版资料】半月谈面试预测18题 面试 电子版资料】半月谈面试预测18题 链接：https://pan.quark.cn/s/47e8f6663f96 夸克 网盘 网盘链接.txt"
+      "searchText": "电子版资料】半月谈面试预测18题 面试 电子版资料】半月谈面试预测18题 链接：https://pan.quark.cn/s/47e8f6663f96 夸克 网盘 网盘链接.txt 电子版资料 半月谈面试预测18题",
+      "sourceTitle": "电子版资料】半月谈面试预测18题"
     },
     {
       "id": "r564",
-      "title": "半月谈】2024年半月谈刷出面试90+",
+      "title": "半月谈 2024年半月谈刷出面试90+",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/792f18406310",
       "code": "",
@@ -9638,11 +10026,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "半月谈】2024年半月谈刷出面试90+ 面试 半月谈】2024年半月谈刷出面试90+ 链接：https://pan.quark.cn/s/792f18406310 夸克 网盘 网盘链接.txt"
+      "searchText": "半月谈】2024年半月谈刷出面试90+ 面试 半月谈】2024年半月谈刷出面试90+ 链接：https://pan.quark.cn/s/792f18406310 夸克 网盘 网盘链接.txt 半月谈 2024年半月谈刷出面试90+",
+      "sourceTitle": "半月谈】2024年半月谈刷出面试90+"
     },
     {
       "id": "r565",
-      "title": "半月谈】2024半月谈前部委考官眼中的面试高分",
+      "title": "半月谈 2024半月谈前部委考官眼中的面试高分",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/dd473562bc59",
       "code": "",
@@ -9655,11 +10044,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "半月谈】2024半月谈前部委考官眼中的面试高分 面试 半月谈】2024半月谈前部委考官眼中的面试高分 链接：https://pan.quark.cn/s/dd473562bc59 夸克 网盘 网盘链接.txt"
+      "searchText": "半月谈】2024半月谈前部委考官眼中的面试高分 面试 半月谈】2024半月谈前部委考官眼中的面试高分 链接：https://pan.quark.cn/s/dd473562bc59 夸克 网盘 网盘链接.txt 半月谈 2024半月谈前部委考官眼中的面试高分",
+      "sourceTitle": "半月谈】2024半月谈前部委考官眼中的面试高分"
     },
     {
       "id": "r566",
-      "title": "半月谈】2024半月谈面试开口必杀技",
+      "title": "半月谈 2024半月谈面试开口必杀技",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/6ae5a296fbbf",
       "code": "",
@@ -9672,11 +10062,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "半月谈】2024半月谈面试开口必杀技 面试 半月谈】2024半月谈面试开口必杀技 链接：https://pan.quark.cn/s/6ae5a296fbbf 夸克 网盘 网盘链接.txt"
+      "searchText": "半月谈】2024半月谈面试开口必杀技 面试 半月谈】2024半月谈面试开口必杀技 链接：https://pan.quark.cn/s/6ae5a296fbbf 夸克 网盘 网盘链接.txt 半月谈 2024半月谈面试开口必杀技",
+      "sourceTitle": "半月谈】2024半月谈面试开口必杀技"
     },
     {
       "id": "r567",
-      "title": "半月谈】2024半月谈结构化基础",
+      "title": "半月谈 2024半月谈结构化基础",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/db26986fcffc",
       "code": "",
@@ -9689,11 +10080,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "半月谈】2024半月谈结构化基础 面试 半月谈】2024半月谈结构化基础 链接：https://pan.quark.cn/s/db26986fcffc 夸克 网盘 网盘链接.txt"
+      "searchText": "半月谈】2024半月谈结构化基础 面试 半月谈】2024半月谈结构化基础 链接：https://pan.quark.cn/s/db26986fcffc 夸克 网盘 网盘链接.txt 半月谈 2024半月谈结构化基础",
+      "sourceTitle": "半月谈】2024半月谈结构化基础"
     },
     {
       "id": "r568",
-      "title": "面试】2025半月谈名师带你练面试",
+      "title": "面试 2025半月谈名师带你练面试",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/76134ddd6875",
       "code": "",
@@ -9706,11 +10098,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "面试】2025半月谈名师带你练面试 面试 面试】2025半月谈名师带你练面试 链接：https://pan.quark.cn/s/76134ddd6875 夸克 网盘 网盘链接.txt"
+      "searchText": "面试】2025半月谈名师带你练面试 面试 面试】2025半月谈名师带你练面试 链接：https://pan.quark.cn/s/76134ddd6875 夸克 网盘 网盘链接.txt 面试 2025半月谈名师带你练面试",
+      "sourceTitle": "面试】2025半月谈名师带你练面试"
     },
     {
       "id": "r569",
-      "title": "面试】2025半月谈面试启航课",
+      "title": "面试 2025半月谈面试启航课",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/0b38d2baf8b3",
       "code": "",
@@ -9723,7 +10116,8 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "面试】2025半月谈面试启航课 面试 面试】2025半月谈面试启航课 链接：https://pan.quark.cn/s/0b38d2baf8b3 夸克 网盘 网盘链接.txt"
+      "searchText": "面试】2025半月谈面试启航课 面试 面试】2025半月谈面试启航课 链接：https://pan.quark.cn/s/0b38d2baf8b3 夸克 网盘 网盘链接.txt 面试 2025半月谈面试启航课",
+      "sourceTitle": "面试】2025半月谈面试启航课"
     },
     {
       "id": "r570",
@@ -9744,7 +10138,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r571",
-      "title": "电子版资料】老夏喊你来吃面",
+      "title": "电子版资料 老夏喊你来吃面",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/fbcf767e1cfe",
       "code": "",
@@ -9757,7 +10151,8 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "电子版资料】老夏喊你来吃面 其他类别考试 电子版资料】老夏喊你来吃面 链接：https://pan.quark.cn/s/fbcf767e1cfe 夸克 网盘 网盘链接.txt"
+      "searchText": "电子版资料】老夏喊你来吃面 其他类别考试 电子版资料】老夏喊你来吃面 链接：https://pan.quark.cn/s/fbcf767e1cfe 夸克 网盘 网盘链接.txt 电子版资料 老夏喊你来吃面",
+      "sourceTitle": "电子版资料】老夏喊你来吃面"
     },
     {
       "id": "r572",
@@ -9778,7 +10173,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r573",
-      "title": "面试】2026税务结构化小组面试基础课【老夏团队】(1)",
+      "title": "面试 2026税务结构化小组面试基础课 老夏团队 (1)",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/bc93f42965db",
       "code": "",
@@ -9791,11 +10186,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "面试】2026税务结构化小组面试基础课【老夏团队】(1) 面试 面试】2026税务结构化小组面试基础课【老夏团队】(1) 链接：https://pan.quark.cn/s/bc93f42965db 夸克 网盘 网盘链接.txt"
+      "searchText": "面试】2026税务结构化小组面试基础课【老夏团队】(1) 面试 面试】2026税务结构化小组面试基础课【老夏团队】(1) 链接：https://pan.quark.cn/s/bc93f42965db 夸克 网盘 网盘链接.txt 面试 2026税务结构化小组面试基础课 老夏团队 (1)",
+      "sourceTitle": "面试】2026税务结构化小组面试基础课【老夏团队】(1)"
     },
     {
       "id": "r574",
-      "title": "面试】2025老夏加更课程",
+      "title": "面试 2025老夏加更课程",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/b6af524d5fcc",
       "code": "",
@@ -9808,11 +10204,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "面试】2025老夏加更课程 面试 面试】2025老夏加更课程 链接：https://pan.quark.cn/s/b6af524d5fcc 夸克 网盘 网盘链接.txt"
+      "searchText": "面试】2025老夏加更课程 面试 面试】2025老夏加更课程 链接：https://pan.quark.cn/s/b6af524d5fcc 夸克 网盘 网盘链接.txt 面试 2025老夏加更课程",
+      "sourceTitle": "面试】2025老夏加更课程"
     },
     {
       "id": "r575",
-      "title": "面试】2025老夏说公务员面试：从小白到面霸（2025年适用）",
+      "title": "面试 2025老夏说公务员面试：从小白到面霸（2025年适用）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/c1d1bf83a496",
       "code": "",
@@ -9825,11 +10222,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "面试】2025老夏说公务员面试：从小白到面霸（2025年适用） 面试 面试】2025老夏说公务员面试：从小白到面霸（2025年适用） 链接：https://pan.quark.cn/s/c1d1bf83a496 夸克 网盘 网盘链接.txt"
+      "searchText": "面试】2025老夏说公务员面试：从小白到面霸（2025年适用） 面试 面试】2025老夏说公务员面试：从小白到面霸（2025年适用） 链接：https://pan.quark.cn/s/c1d1bf83a496 夸克 网盘 网盘链接.txt 面试 2025老夏说公务员面试：从小白到面霸（2025年适用）",
+      "sourceTitle": "面试】2025老夏说公务员面试：从小白到面霸（2025年适用）"
     },
     {
       "id": "r576",
-      "title": "面试】2026老夏说公务员面试：从小白到面霸",
+      "title": "面试 2026老夏说公务员面试：从小白到面霸",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/e9a193db1ab7",
       "code": "",
@@ -9842,11 +10240,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "面试】2026老夏说公务员面试：从小白到面霸 面试 面试】2026老夏说公务员面试：从小白到面霸 链接：https://pan.quark.cn/s/e9a193db1ab7 夸克 网盘 网盘链接.txt"
+      "searchText": "面试】2026老夏说公务员面试：从小白到面霸 面试 面试】2026老夏说公务员面试：从小白到面霸 链接：https://pan.quark.cn/s/e9a193db1ab7 夸克 网盘 网盘链接.txt 面试 2026老夏说公务员面试：从小白到面霸",
+      "sourceTitle": "面试】2026老夏说公务员面试：从小白到面霸"
     },
     {
       "id": "r577",
-      "title": "面试】2025梅矛盾小礼包典题60题",
+      "title": "面试 2025梅矛盾小礼包典题60题",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/8c28d6b46905",
       "code": "",
@@ -9859,11 +10258,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "面试】2025梅矛盾小礼包典题60题 面试 面试】2025梅矛盾小礼包典题60题 链接：https://pan.quark.cn/s/8c28d6b46905 夸克 网盘 网盘链接.txt"
+      "searchText": "面试】2025梅矛盾小礼包典题60题 面试 面试】2025梅矛盾小礼包典题60题 链接：https://pan.quark.cn/s/8c28d6b46905 夸克 网盘 网盘链接.txt 面试 2025梅矛盾小礼包典题60题",
+      "sourceTitle": "面试】2025梅矛盾小礼包典题60题"
     },
     {
       "id": "r578",
-      "title": "面试】2025梅矛盾小礼包热点解读",
+      "title": "面试 2025梅矛盾小礼包热点解读",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/28327a0cc5a5",
       "code": "",
@@ -9876,11 +10276,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "面试】2025梅矛盾小礼包热点解读 面试 面试】2025梅矛盾小礼包热点解读 链接：https://pan.quark.cn/s/28327a0cc5a5 夸克 网盘 网盘链接.txt"
+      "searchText": "面试】2025梅矛盾小礼包热点解读 面试 面试】2025梅矛盾小礼包热点解读 链接：https://pan.quark.cn/s/28327a0cc5a5 夸克 网盘 网盘链接.txt 面试 2025梅矛盾小礼包热点解读",
+      "sourceTitle": "面试】2025梅矛盾小礼包热点解读"
     },
     {
       "id": "r579",
-      "title": "老梅梅矛盾面试理论1.0【完整版",
+      "title": "老梅梅矛盾面试理论1.0 完整版",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/b12c39f1331f",
       "code": "",
@@ -9893,7 +10294,8 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "老梅梅矛盾面试理论1.0【完整版 面试 老梅梅矛盾面试理论1.0【完整版 链接：https://pan.quark.cn/s/b12c39f1331f 夸克 网盘 网盘链接.txt"
+      "searchText": "老梅梅矛盾面试理论1.0【完整版 面试 老梅梅矛盾面试理论1.0【完整版 链接：https://pan.quark.cn/s/b12c39f1331f 夸克 网盘 网盘链接.txt 老梅梅矛盾面试理论1.0 完整版",
+      "sourceTitle": "老梅梅矛盾面试理论1.0【完整版"
     },
     {
       "id": "r580",
@@ -9914,7 +10316,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r581",
-      "title": "2024进阶版梅矛盾2.0【理论课",
+      "title": "2024进阶版梅矛盾2.0 理论课",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/f08cf36b13dc",
       "code": "",
@@ -9927,11 +10329,12 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "2024进阶版梅矛盾2.0【理论课 其他类别考试 2024进阶版梅矛盾2.0【理论课 链接：https://pan.quark.cn/s/f08cf36b13dc 夸克 网盘 网盘链接.txt"
+      "searchText": "2024进阶版梅矛盾2.0【理论课 其他类别考试 2024进阶版梅矛盾2.0【理论课 链接：https://pan.quark.cn/s/f08cf36b13dc 夸克 网盘 网盘链接.txt 2024进阶版梅矛盾2.0 理论课",
+      "sourceTitle": "2024进阶版梅矛盾2.0【理论课"
     },
     {
       "id": "r582",
-      "title": "面试】2025梅矛盾发展理论",
+      "title": "面试 2025梅矛盾发展理论",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/4c60faf505ee",
       "code": "",
@@ -9944,11 +10347,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "面试】2025梅矛盾发展理论 面试 面试】2025梅矛盾发展理论 链接：https://pan.quark.cn/s/4c60faf505ee 夸克 网盘 网盘链接.txt"
+      "searchText": "面试】2025梅矛盾发展理论 面试 面试】2025梅矛盾发展理论 链接：https://pan.quark.cn/s/4c60faf505ee 夸克 网盘 网盘链接.txt 面试 2025梅矛盾发展理论",
+      "sourceTitle": "面试】2025梅矛盾发展理论"
     },
     {
       "id": "r583",
-      "title": "面试】老梅面试基础课【面试红宝石",
+      "title": "面试 老梅面试基础课 面试红宝石",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/6809f007df0e",
       "code": "",
@@ -9961,11 +10365,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "面试】老梅面试基础课【面试红宝石 面试 面试】老梅面试基础课【面试红宝石 链接：https://pan.quark.cn/s/6809f007df0e 夸克 网盘 网盘链接.txt"
+      "searchText": "面试】老梅面试基础课【面试红宝石 面试 面试】老梅面试基础课【面试红宝石 链接：https://pan.quark.cn/s/6809f007df0e 夸克 网盘 网盘链接.txt 面试 老梅面试基础课 面试红宝石",
+      "sourceTitle": "面试】老梅面试基础课【面试红宝石"
     },
     {
       "id": "r584",
-      "title": "面试】2025老梅公考面试理论课【梅矛盾2.5版",
+      "title": "面试 2025老梅公考面试理论课 梅矛盾2.5版",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/52b0ae4bb512",
       "code": "",
@@ -9978,7 +10383,8 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "面试】2025老梅公考面试理论课【梅矛盾2.5版 面试 面试】2025老梅公考面试理论课【梅矛盾2.5版 链接：https://pan.quark.cn/s/52b0ae4bb512 夸克 网盘 网盘链接.txt"
+      "searchText": "面试】2025老梅公考面试理论课【梅矛盾2.5版 面试 面试】2025老梅公考面试理论课【梅矛盾2.5版 链接：https://pan.quark.cn/s/52b0ae4bb512 夸克 网盘 网盘链接.txt 面试 2025老梅公考面试理论课 梅矛盾2.5版",
+      "sourceTitle": "面试】2025老梅公考面试理论课【梅矛盾2.5版"
     },
     {
       "id": "r585",
@@ -9999,7 +10405,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r586",
-      "title": "事业单位】医学教育网事业单位E类-医疗结构化面试【全",
+      "title": "事业单位 医学教育网事业单位E类-医疗结构化面试 全",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/c7f6a0b27f76",
       "code": "",
@@ -10012,7 +10418,8 @@ window.PAN_SEARCH_DATA = {
           "section": "教招教资"
         }
       ],
-      "searchText": "事业单位】医学教育网事业单位E类-医疗结构化面试【全 教招教资 事业单位】医学教育网事业单位E类-医疗结构化面试【全 链接：https://pan.quark.cn/s/c7f6a0b27f76 夸克 网盘 网盘链接.txt"
+      "searchText": "事业单位】医学教育网事业单位E类-医疗结构化面试【全 教招教资 事业单位】医学教育网事业单位E类-医疗结构化面试【全 链接：https://pan.quark.cn/s/c7f6a0b27f76 夸克 网盘 网盘链接.txt 事业单位 医学教育网事业单位E类-医疗结构化面试 全",
+      "sourceTitle": "事业单位】医学教育网事业单位E类-医疗结构化面试【全"
     },
     {
       "id": "r587",
@@ -10084,7 +10491,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r591",
-      "title": "税务】2024杨济瑞税务面试作答",
+      "title": "税务 2024杨济瑞税务面试作答",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/06f955174d2a",
       "code": "",
@@ -10097,11 +10504,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "税务】2024杨济瑞税务面试作答 面试 税务】2024杨济瑞税务面试作答 链接：https://pan.quark.cn/s/06f955174d2a 夸克 网盘 网盘链接.txt"
+      "searchText": "税务】2024杨济瑞税务面试作答 面试 税务】2024杨济瑞税务面试作答 链接：https://pan.quark.cn/s/06f955174d2a 夸克 网盘 网盘链接.txt 税务 2024杨济瑞税务面试作答",
+      "sourceTitle": "税务】2024杨济瑞税务面试作答"
     },
     {
       "id": "r592",
-      "title": "面试】2025刘方舟国考税务面试金榜课",
+      "title": "面试 2025刘方舟国考税务面试金榜课",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/a13c834824b5",
       "code": "",
@@ -10114,11 +10522,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "面试】2025刘方舟国考税务面试金榜课 面试 面试】2025刘方舟国考税务面试金榜课 链接：https://pan.quark.cn/s/a13c834824b5 夸克 网盘 网盘链接.txt"
+      "searchText": "面试】2025刘方舟国考税务面试金榜课 面试 面试】2025刘方舟国考税务面试金榜课 链接：https://pan.quark.cn/s/a13c834824b5 夸克 网盘 网盘链接.txt 面试 2025刘方舟国考税务面试金榜课",
+      "sourceTitle": "面试】2025刘方舟国考税务面试金榜课"
     },
     {
       "id": "r593",
-      "title": "面试】2026税务结构化小组面试基础课【老夏团队",
+      "title": "面试 2026税务结构化小组面试基础课 老夏团队",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/f14bc85ee1bf",
       "code": "",
@@ -10131,7 +10540,8 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "面试】2026税务结构化小组面试基础课【老夏团队 面试 面试】2026税务结构化小组面试基础课【老夏团队 链接：https://pan.quark.cn/s/f14bc85ee1bf 夸克 网盘 网盘链接.txt"
+      "searchText": "面试】2026税务结构化小组面试基础课【老夏团队 面试 面试】2026税务结构化小组面试基础课【老夏团队 链接：https://pan.quark.cn/s/f14bc85ee1bf 夸克 网盘 网盘链接.txt 面试 2026税务结构化小组面试基础课 老夏团队",
+      "sourceTitle": "面试】2026税务结构化小组面试基础课【老夏团队"
     },
     {
       "id": "r594",
@@ -10220,7 +10630,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r599",
-      "title": "面试】2026年超格结构化面试学至考前班课程",
+      "title": "面试 2026年超格结构化面试学至考前班课程",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/3414b71bfb25",
       "code": "",
@@ -10233,11 +10643,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "面试】2026年超格结构化面试学至考前班课程 面试 面试】2026年超格结构化面试学至考前班课程 链接：https://pan.quark.cn/s/3414b71bfb25 quark https://pan.quark.cn/s/3414b71bfb25"
+      "searchText": "面试】2026年超格结构化面试学至考前班课程 面试 面试】2026年超格结构化面试学至考前班课程 链接：https://pan.quark.cn/s/3414b71bfb25 quark https://pan.quark.cn/s/3414b71bfb25 面试 2026年超格结构化面试学至考前班课程",
+      "sourceTitle": "面试】2026年超格结构化面试学至考前班课程"
     },
     {
       "id": "r600",
-      "title": "面试】卷心菜面试",
+      "title": "面试 卷心菜面试",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/31f33ea0ccc9",
       "code": "",
@@ -10250,7 +10661,8 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "面试】卷心菜面试 面试 面试】卷心菜面试 链接：https://pan.quark.cn/s/31f33ea0ccc9 夸克 网盘 网盘链接.txt"
+      "searchText": "面试】卷心菜面试 面试 面试】卷心菜面试 链接：https://pan.quark.cn/s/31f33ea0ccc9 夸克 网盘 网盘链接.txt 面试 卷心菜面试",
+      "sourceTitle": "面试】卷心菜面试"
     },
     {
       "id": "r601",
@@ -10271,7 +10683,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r602",
-      "title": "2026年广东省考面试必学最新材料结构化十套真题解析【跃跃公考",
+      "title": "2026年广东省考面试必学最新材料结构化十套真题解析 跃跃公考",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/f5a39df63766",
       "code": "",
@@ -10284,11 +10696,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "2026年广东省考面试必学最新材料结构化十套真题解析【跃跃公考 面试 2026年广东省考面试必学最新材料结构化十套真题解析【跃跃公考 链接：https://pan.quark.cn/s/f5a39df63766 夸克 网盘 网盘链接.txt"
+      "searchText": "2026年广东省考面试必学最新材料结构化十套真题解析【跃跃公考 面试 2026年广东省考面试必学最新材料结构化十套真题解析【跃跃公考 链接：https://pan.quark.cn/s/f5a39df63766 夸克 网盘 网盘链接.txt 2026年广东省考面试必学最新材料结构化十套真题解析 跃跃公考",
+      "sourceTitle": "2026年广东省考面试必学最新材料结构化十套真题解析【跃跃公考"
     },
     {
       "id": "r603",
-      "title": "面试】2026国考央选特招面试素养提升课",
+      "title": "面试 2026国考央选特招面试素养提升课",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/8fc0765c19cf",
       "code": "",
@@ -10301,11 +10714,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "面试】2026国考央选特招面试素养提升课 面试 面试】2026国考央选特招面试素养提升课 链接：https://pan.quark.cn/s/8fc0765c19cf 夸克 网盘 网盘链接.txt"
+      "searchText": "面试】2026国考央选特招面试素养提升课 面试 面试】2026国考央选特招面试素养提升课 链接：https://pan.quark.cn/s/8fc0765c19cf 夸克 网盘 网盘链接.txt 面试 2026国考央选特招面试素养提升课",
+      "sourceTitle": "面试】2026国考央选特招面试素养提升课"
     },
     {
       "id": "r604",
-      "title": "面试】2026相丽君面试技巧精讲班",
+      "title": "面试 2026相丽君面试技巧精讲班",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/8b018cae3507",
       "code": "",
@@ -10318,11 +10732,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "面试】2026相丽君面试技巧精讲班 面试 面试】2026相丽君面试技巧精讲班 链接：https://pan.quark.cn/s/8b018cae3507 夸克 网盘 网盘链接.txt"
+      "searchText": "面试】2026相丽君面试技巧精讲班 面试 面试】2026相丽君面试技巧精讲班 链接：https://pan.quark.cn/s/8b018cae3507 夸克 网盘 网盘链接.txt 面试 2026相丽君面试技巧精讲班",
+      "sourceTitle": "面试】2026相丽君面试技巧精讲班"
     },
     {
       "id": "r606",
-      "title": "面试】2026税务结构化小组面试基础课【老夏团队",
+      "title": "面试 2026税务结构化小组面试基础课 老夏团队",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/12895ce04e34",
       "code": "",
@@ -10335,11 +10750,12 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "面试】2026税务结构化小组面试基础课【老夏团队 面试 面试】2026税务结构化小组面试基础课【老夏团队 链接：https://pan.quark.cn/s/12895ce04e34 夸克 网盘 网盘链接.txt"
+      "searchText": "面试】2026税务结构化小组面试基础课【老夏团队 面试 面试】2026税务结构化小组面试基础课【老夏团队 链接：https://pan.quark.cn/s/12895ce04e34 夸克 网盘 网盘链接.txt 面试 2026税务结构化小组面试基础课 老夏团队",
+      "sourceTitle": "面试】2026税务结构化小组面试基础课【老夏团队"
     },
     {
       "id": "r607",
-      "title": "面试】2026老夏说公务员面试：从小白到面霸",
+      "title": "面试 2026老夏说公务员面试：从小白到面霸",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/1bacb88a1f9e",
       "code": "",
@@ -10352,7 +10768,8 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "面试】2026老夏说公务员面试：从小白到面霸 面试 面试】2026老夏说公务员面试：从小白到面霸 链接：https://pan.quark.cn/s/1bacb88a1f9e 夸克 网盘 网盘链接.txt"
+      "searchText": "面试】2026老夏说公务员面试：从小白到面霸 面试 面试】2026老夏说公务员面试：从小白到面霸 链接：https://pan.quark.cn/s/1bacb88a1f9e 夸克 网盘 网盘链接.txt 面试 2026老夏说公务员面试：从小白到面霸",
+      "sourceTitle": "面试】2026老夏说公务员面试：从小白到面霸"
     },
     {
       "id": "r608",
@@ -10458,7 +10875,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r614",
-      "title": "05.【刘晓燕四六级保命班",
+      "title": "刘晓燕四六级保命班",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/f33c225f067c",
       "code": "",
@@ -10471,7 +10888,8 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "05.【刘晓燕四六级保命班 其他类别考试 05.【刘晓燕四六级保命班 链接：https://pan.quark.cn/s/f33c225f067c 夸克 网盘 网盘链接.txt"
+      "searchText": "05.【刘晓燕四六级保命班 其他类别考试 05.【刘晓燕四六级保命班 链接：https://pan.quark.cn/s/f33c225f067c 夸克 网盘 网盘链接.txt 刘晓燕四六级保命班",
+      "sourceTitle": "05.【刘晓燕四六级保命班"
     },
     {
       "id": "r615",
@@ -10543,7 +10961,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r619",
-      "title": "01】英语专四专八",
+      "title": "01 英语专四专八",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/526602953e33",
       "code": "",
@@ -10556,7 +10974,8 @@ window.PAN_SEARCH_DATA = {
           "section": "教招教资"
         }
       ],
-      "searchText": "01】英语专四专八 教招教资 01】英语专四专八 链接：https://pan.quark.cn/s/526602953e33 夸克 网盘 网盘链接.txt"
+      "searchText": "01】英语专四专八 教招教资 01】英语专四专八 链接：https://pan.quark.cn/s/526602953e33 夸克 网盘 网盘链接.txt 01 英语专四专八",
+      "sourceTitle": "01】英语专四专八"
     },
     {
       "id": "r620",
@@ -10730,7 +11149,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r630",
-      "title": "5、📺电视剧 软件🥭",
+      "title": "电视剧 软件",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/d29447b6a01c",
       "code": "",
@@ -10743,11 +11162,12 @@ window.PAN_SEARCH_DATA = {
           "section": "影视资源"
         }
       ],
-      "searchText": "5、📺电视剧 软件🥭 影视资源 5、📺电视剧 软件🥭 链接：https://pan.quark.cn/s/d29447b6a01c 夸克 网盘 网盘链接.txt"
+      "searchText": "5、📺电视剧 软件🥭 影视资源 5、📺电视剧 软件🥭 链接：https://pan.quark.cn/s/d29447b6a01c 夸克 网盘 网盘链接.txt 电视剧 软件",
+      "sourceTitle": "5、📺电视剧 软件🥭"
     },
     {
       "id": "r631",
-      "title": "2、教资教招💫",
+      "title": "教资教招",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/17a20beb391e",
       "code": "",
@@ -10760,11 +11180,12 @@ window.PAN_SEARCH_DATA = {
           "section": "教招教资"
         }
       ],
-      "searchText": "2、教资教招💫 教招教资 2、教资教招💫 链接：https://pan.quark.cn/s/17a20beb391e 夸克 网盘 网盘链接.txt"
+      "searchText": "2、教资教招💫 教招教资 2、教资教招💫 链接：https://pan.quark.cn/s/17a20beb391e 夸克 网盘 网盘链接.txt 教资教招",
+      "sourceTitle": "2、教资教招💫"
     },
     {
       "id": "r632",
-      "title": "9、音乐",
+      "title": "音乐",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/a52bb1026849",
       "code": "",
@@ -10777,11 +11198,12 @@ window.PAN_SEARCH_DATA = {
           "section": "影视资源"
         }
       ],
-      "searchText": "9、音乐 影视资源 9、音乐 链接：https://pan.quark.cn/s/a52bb1026849 夸克 网盘 网盘链接.txt"
+      "searchText": "9、音乐 影视资源 9、音乐 链接：https://pan.quark.cn/s/a52bb1026849 夸克 网盘 网盘链接.txt 音乐",
+      "sourceTitle": "9、音乐"
     },
     {
       "id": "r633",
-      "title": "8、考研🚩",
+      "title": "考研",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/a3d38f1acd7e",
       "code": "",
@@ -10794,11 +11216,12 @@ window.PAN_SEARCH_DATA = {
           "section": "考研"
         }
       ],
-      "searchText": "8、考研🚩 考研 8、考研🚩 链接：https://pan.quark.cn/s/a3d38f1acd7e 夸克 网盘 网盘链接.txt"
+      "searchText": "8、考研🚩 考研 8、考研🚩 链接：https://pan.quark.cn/s/a3d38f1acd7e 夸克 网盘 网盘链接.txt 考研",
+      "sourceTitle": "8、考研🚩"
     },
     {
       "id": "r634",
-      "title": "4、📖书库",
+      "title": "书库",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/7904aa814d98",
       "code": "",
@@ -10811,11 +11234,12 @@ window.PAN_SEARCH_DATA = {
           "section": "电子书"
         }
       ],
-      "searchText": "4、📖书库 电子书 4、📖书库 链接：https://pan.quark.cn/s/7904aa814d98 夸克 网盘 网盘链接.txt"
+      "searchText": "4、📖书库 电子书 4、📖书库 链接：https://pan.quark.cn/s/7904aa814d98 夸克 网盘 网盘链接.txt 书库",
+      "sourceTitle": "4、📖书库"
     },
     {
       "id": "r635",
-      "title": "3、💻计算机",
+      "title": "计算机",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/91b677440701",
       "code": "",
@@ -10828,11 +11252,12 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "3、💻计算机 其他类别考试 3、💻计算机 链接：https://pan.quark.cn/s/91b677440701 夸克 网盘 网盘链接.txt"
+      "searchText": "3、💻计算机 其他类别考试 3、💻计算机 链接：https://pan.quark.cn/s/91b677440701 夸克 网盘 网盘链接.txt 计算机",
+      "sourceTitle": "3、💻计算机"
     },
     {
       "id": "r636",
-      "title": "7、🎃壁纸🍁",
+      "title": "壁纸",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/25a56492b5c6",
       "code": "",
@@ -10845,11 +11270,12 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "7、🎃壁纸🍁 其他类别考试 7、🎃壁纸🍁 链接：https://pan.quark.cn/s/25a56492b5c6 夸克 网盘 网盘链接.txt"
+      "searchText": "7、🎃壁纸🍁 其他类别考试 7、🎃壁纸🍁 链接：https://pan.quark.cn/s/25a56492b5c6 夸克 网盘 网盘链接.txt 壁纸",
+      "sourceTitle": "7、🎃壁纸🍁"
     },
     {
       "id": "r637",
-      "title": "09】多媒体应用设计师",
+      "title": "09 多媒体应用设计师",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/91a757ec6756",
       "code": "",
@@ -10862,11 +11288,12 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "09】多媒体应用设计师 其他类别考试 09】多媒体应用设计师 链接：https://pan.quark.cn/s/91a757ec6756 夸克 网盘 网盘链接.txt"
+      "searchText": "09】多媒体应用设计师 其他类别考试 09】多媒体应用设计师 链接：https://pan.quark.cn/s/91a757ec6756 夸克 网盘 网盘链接.txt 09 多媒体应用设计师",
+      "sourceTitle": "09】多媒体应用设计师"
     },
     {
       "id": "r638",
-      "title": "08】电子商务设计师",
+      "title": "08 电子商务设计师",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/f650f6469113",
       "code": "",
@@ -10879,11 +11306,12 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "08】电子商务设计师 其他类别考试 08】电子商务设计师 链接：https://pan.quark.cn/s/f650f6469113 夸克 网盘 网盘链接.txt"
+      "searchText": "08】电子商务设计师 其他类别考试 08】电子商务设计师 链接：https://pan.quark.cn/s/f650f6469113 夸克 网盘 网盘链接.txt 08 电子商务设计师",
+      "sourceTitle": "08】电子商务设计师"
     },
     {
       "id": "r639",
-      "title": "07】中级信息系统监理师",
+      "title": "07 中级信息系统监理师",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/a6de2b9f07fc",
       "code": "",
@@ -10896,11 +11324,12 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "07】中级信息系统监理师 其他类别考试 07】中级信息系统监理师 链接：https://pan.quark.cn/s/a6de2b9f07fc 夸克 网盘 网盘链接.txt"
+      "searchText": "07】中级信息系统监理师 其他类别考试 07】中级信息系统监理师 链接：https://pan.quark.cn/s/a6de2b9f07fc 夸克 网盘 网盘链接.txt 07 中级信息系统监理师",
+      "sourceTitle": "07】中级信息系统监理师"
     },
     {
       "id": "r640",
-      "title": "06】软考中级 嵌入式系统设计师",
+      "title": "06 软考中级 嵌入式系统设计师",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/b0e6b7193938",
       "code": "",
@@ -10913,11 +11342,12 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "06】软考中级 嵌入式系统设计师 其他类别考试 06】软考中级 嵌入式系统设计师 链接：https://pan.quark.cn/s/b0e6b7193938 夸克 网盘 网盘链接.txt"
+      "searchText": "06】软考中级 嵌入式系统设计师 其他类别考试 06】软考中级 嵌入式系统设计师 链接：https://pan.quark.cn/s/b0e6b7193938 夸克 网盘 网盘链接.txt 06 软考中级 嵌入式系统设计师",
+      "sourceTitle": "06】软考中级 嵌入式系统设计师"
     },
     {
       "id": "r641",
-      "title": "05】系统集成项目管理师",
+      "title": "05 系统集成项目管理师",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/3c7963c278c5",
       "code": "",
@@ -10930,11 +11360,12 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "05】系统集成项目管理师 其他类别考试 05】系统集成项目管理师 链接：https://pan.quark.cn/s/3c7963c278c5 夸克 网盘 网盘链接.txt"
+      "searchText": "05】系统集成项目管理师 其他类别考试 05】系统集成项目管理师 链接：https://pan.quark.cn/s/3c7963c278c5 夸克 网盘 网盘链接.txt 05 系统集成项目管理师",
+      "sourceTitle": "05】系统集成项目管理师"
     },
     {
       "id": "r642",
-      "title": "04】数据库系统工程师",
+      "title": "04 数据库系统工程师",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/1d1774e36300",
       "code": "",
@@ -10947,11 +11378,12 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "04】数据库系统工程师 其他类别考试 04】数据库系统工程师 链接：https://pan.quark.cn/s/1d1774e36300 夸克 网盘 网盘链接.txt"
+      "searchText": "04】数据库系统工程师 其他类别考试 04】数据库系统工程师 链接：https://pan.quark.cn/s/1d1774e36300 夸克 网盘 网盘链接.txt 04 数据库系统工程师",
+      "sourceTitle": "04】数据库系统工程师"
     },
     {
       "id": "r643",
-      "title": "03】网络工程师",
+      "title": "03 网络工程师",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/608f0b090085",
       "code": "",
@@ -10964,11 +11396,12 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "03】网络工程师 其他类别考试 03】网络工程师 链接：https://pan.quark.cn/s/608f0b090085 夸克 网盘 网盘链接.txt"
+      "searchText": "03】网络工程师 其他类别考试 03】网络工程师 链接：https://pan.quark.cn/s/608f0b090085 夸克 网盘 网盘链接.txt 03 网络工程师",
+      "sourceTitle": "03】网络工程师"
     },
     {
       "id": "r644",
-      "title": "02】软件设计师",
+      "title": "02 软件设计师",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/63a9dec1ee80",
       "code": "",
@@ -10981,11 +11414,12 @@ window.PAN_SEARCH_DATA = {
           "section": "影视资源"
         }
       ],
-      "searchText": "02】软件设计师 影视资源 02】软件设计师 链接：https://pan.quark.cn/s/63a9dec1ee80 夸克 网盘 网盘链接.txt"
+      "searchText": "02】软件设计师 影视资源 02】软件设计师 链接：https://pan.quark.cn/s/63a9dec1ee80 夸克 网盘 网盘链接.txt 02 软件设计师",
+      "sourceTitle": "02】软件设计师"
     },
     {
       "id": "r645",
-      "title": "01】软件测评师",
+      "title": "01 软件测评师",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/078dd739103b",
       "code": "",
@@ -10998,7 +11432,8 @@ window.PAN_SEARCH_DATA = {
           "section": "影视资源"
         }
       ],
-      "searchText": "01】软件测评师 影视资源 01】软件测评师 链接：https://pan.quark.cn/s/078dd739103b 夸克 网盘 网盘链接.txt"
+      "searchText": "01】软件测评师 影视资源 01】软件测评师 链接：https://pan.quark.cn/s/078dd739103b 夸克 网盘 网盘链接.txt 01 软件测评师",
+      "sourceTitle": "01】软件测评师"
     },
     {
       "id": "r646",
@@ -11104,7 +11539,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r652",
-      "title": "软考【信息安全工程师】（Summer夏 2025年11月）",
+      "title": "软考 信息安全工程师 （Summer夏 2025年11月）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/2ca16bcbc02f",
       "code": "",
@@ -11117,7 +11552,8 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "软考【信息安全工程师】（Summer夏 2025年11月） 其他类别考试 软考【信息安全工程师】（Summer夏 2025年11月） 链接：https://pan.quark.cn/s/2ca16bcbc02f 夸克 网盘 网盘链接.txt"
+      "searchText": "软考【信息安全工程师】（Summer夏 2025年11月） 其他类别考试 软考【信息安全工程师】（Summer夏 2025年11月） 链接：https://pan.quark.cn/s/2ca16bcbc02f 夸克 网盘 网盘链接.txt 软考 信息安全工程师 （Summer夏 2025年11月）",
+      "sourceTitle": "软考【信息安全工程师】（Summer夏 2025年11月）"
     },
     {
       "id": "r653",
@@ -11138,7 +11574,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r654",
-      "title": "环球软考【高项】2025年5月--无忧班试看VIP",
+      "title": "环球软考 高项 2025年5月--无忧班试看VIP",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/430b054576a4",
       "code": "",
@@ -11151,7 +11587,8 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "环球软考【高项】2025年5月--无忧班试看VIP 其他类别考试 环球软考【高项】2025年5月--无忧班试看VIP 链接：https://pan.quark.cn/s/430b054576a4 夸克 网盘 网盘链接.txt"
+      "searchText": "环球软考【高项】2025年5月--无忧班试看VIP 其他类别考试 环球软考【高项】2025年5月--无忧班试看VIP 链接：https://pan.quark.cn/s/430b054576a4 夸克 网盘 网盘链接.txt 环球软考 高项 2025年5月--无忧班试看VIP",
+      "sourceTitle": "环球软考【高项】2025年5月--无忧班试看VIP"
     },
     {
       "id": "r655",
@@ -11172,7 +11609,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r656",
-      "title": "🍊C++项目",
+      "title": "C++项目",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/0743c75078d8",
       "code": "",
@@ -11185,7 +11622,8 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "🍊C++项目 其他类别考试 🍊C++项目 链接：https://pan.quark.cn/s/0743c75078d8 夸克 网盘 网盘链接.txt"
+      "searchText": "🍊C++项目 其他类别考试 🍊C++项目 链接：https://pan.quark.cn/s/0743c75078d8 夸克 网盘 网盘链接.txt C++项目",
+      "sourceTitle": "🍊C++项目"
     },
     {
       "id": "r657",
@@ -11223,7 +11661,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r659",
-      "title": "🍒嵌入式课程",
+      "title": "嵌入式课程",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/4311dba6e8eb",
       "code": "",
@@ -11236,7 +11674,8 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "🍒嵌入式课程 其他类别考试 🍒嵌入式课程 链接：https://pan.quark.cn/s/4311dba6e8eb 夸克 网盘 网盘链接.txt"
+      "searchText": "🍒嵌入式课程 其他类别考试 🍒嵌入式课程 链接：https://pan.quark.cn/s/4311dba6e8eb 夸克 网盘 网盘链接.txt 嵌入式课程",
+      "sourceTitle": "🍒嵌入式课程"
     },
     {
       "id": "r660",
@@ -11257,7 +11696,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r661",
-      "title": "🍉C++课程",
+      "title": "C++课程",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/44a3193c047c",
       "code": "",
@@ -11270,7 +11709,8 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "🍉C++课程 其他类别考试 🍉C++课程 链接：https://pan.quark.cn/s/44a3193c047c 夸克 网盘 网盘链接.txt"
+      "searchText": "🍉C++课程 其他类别考试 🍉C++课程 链接：https://pan.quark.cn/s/44a3193c047c 夸克 网盘 网盘链接.txt C++课程",
+      "sourceTitle": "🍉C++课程"
     },
     {
       "id": "r662",
@@ -11291,7 +11731,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r663",
-      "title": "02.计算机",
+      "title": "计算机",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/732d544f98c1",
       "code": "",
@@ -11304,11 +11744,12 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "02.计算机 其他类别考试 02.计算机 链接：https://pan.quark.cn/s/732d544f98c1 夸克 网盘 网盘链接.txt"
+      "searchText": "02.计算机 其他类别考试 02.计算机 链接：https://pan.quark.cn/s/732d544f98c1 夸克 网盘 网盘链接.txt 计算机",
+      "sourceTitle": "02.计算机"
     },
     {
       "id": "r664",
-      "title": "408思维导图【精简版",
+      "title": "408思维导图 精简版",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/4542875c7bee",
       "code": "",
@@ -11321,11 +11762,12 @@ window.PAN_SEARCH_DATA = {
           "section": "考研"
         }
       ],
-      "searchText": "408思维导图【精简版 考研 408思维导图【精简版 链接：https://pan.quark.cn/s/4542875c7bee 夸克 网盘 网盘链接.txt"
+      "searchText": "408思维导图【精简版 考研 408思维导图【精简版 链接：https://pan.quark.cn/s/4542875c7bee 夸克 网盘 网盘链接.txt 408思维导图 精简版",
+      "sourceTitle": "408思维导图【精简版"
     },
     {
       "id": "r665",
-      "title": "01.王道",
+      "title": "王道",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/a4837488ed0a",
       "code": "",
@@ -11338,7 +11780,8 @@ window.PAN_SEARCH_DATA = {
           "section": "考研"
         }
       ],
-      "searchText": "01.王道 考研 01.王道 链接：https://pan.quark.cn/s/a4837488ed0a 夸克 网盘 网盘链接.txt"
+      "searchText": "01.王道 考研 01.王道 链接：https://pan.quark.cn/s/a4837488ed0a 夸克 网盘 网盘链接.txt 王道",
+      "sourceTitle": "01.王道"
     },
     {
       "id": "r666",
@@ -11699,7 +12142,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r687",
-      "title": "超格】2025河南特岗教师",
+      "title": "超格 2025河南特岗教师",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/0baa9cb00d56",
       "code": "",
@@ -11712,11 +12155,12 @@ window.PAN_SEARCH_DATA = {
           "section": "教招教资"
         }
       ],
-      "searchText": "超格】2025河南特岗教师 教招教资 超格】2025河南特岗教师 链接：https://pan.quark.cn/s/0baa9cb00d56 夸克 网盘 网盘链接.txt"
+      "searchText": "超格】2025河南特岗教师 教招教资 超格】2025河南特岗教师 链接：https://pan.quark.cn/s/0baa9cb00d56 夸克 网盘 网盘链接.txt 超格 2025河南特岗教师",
+      "sourceTitle": "超格】2025河南特岗教师"
     },
     {
       "id": "r688",
-      "title": "超格】2025教基快学版-通用版[CG]",
+      "title": "超格 2025教基快学版-通用版 CG",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/d7a3ea8a6ec2",
       "code": "",
@@ -11729,7 +12173,8 @@ window.PAN_SEARCH_DATA = {
           "section": "教招教资"
         }
       ],
-      "searchText": "超格】2025教基快学版-通用版[CG] 教招教资 超格】2025教基快学版-通用版[CG] 链接：https://pan.quark.cn/s/d7a3ea8a6ec2 夸克 网盘 网盘链接.txt"
+      "searchText": "超格】2025教基快学版-通用版[CG] 教招教资 超格】2025教基快学版-通用版[CG] 链接：https://pan.quark.cn/s/d7a3ea8a6ec2 夸克 网盘 网盘链接.txt 超格 2025教基快学版-通用版 CG",
+      "sourceTitle": "超格】2025教基快学版-通用版[CG]"
     },
     {
       "id": "r689",
@@ -11767,7 +12212,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r691",
-      "title": "01】中职结构化通用网课",
+      "title": "01 中职结构化通用网课",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/8d1fcad87967",
       "code": "",
@@ -11780,11 +12225,12 @@ window.PAN_SEARCH_DATA = {
           "section": "教招教资"
         }
       ],
-      "searchText": "01】中职结构化通用网课 教招教资 01】中职结构化通用网课 链接：https://pan.quark.cn/s/8d1fcad87967 夸克 网盘 网盘链接.txt"
+      "searchText": "01】中职结构化通用网课 教招教资 01】中职结构化通用网课 链接：https://pan.quark.cn/s/8d1fcad87967 夸克 网盘 网盘链接.txt 01 中职结构化通用网课",
+      "sourceTitle": "01】中职结构化通用网课"
     },
     {
       "id": "r692",
-      "title": "超格】2025公基快学版-通用版[CG]",
+      "title": "超格 2025公基快学版-通用版 CG",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/ee32b036d63c",
       "code": "",
@@ -11797,7 +12243,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "超格】2025公基快学版-通用版[CG] 公考类 超格】2025公基快学版-通用版[CG] 链接：https://pan.quark.cn/s/ee32b036d63c 夸克 网盘 网盘链接.txt"
+      "searchText": "超格】2025公基快学版-通用版[CG] 公考类 超格】2025公基快学版-通用版[CG] 链接：https://pan.quark.cn/s/ee32b036d63c 夸克 网盘 网盘链接.txt 超格 2025公基快学版-通用版 CG",
+      "sourceTitle": "超格】2025公基快学版-通用版[CG]"
     },
     {
       "id": "r693",
@@ -11835,7 +12282,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r695",
-      "title": "21】2025年教育时政及预测题",
+      "title": "21 2025年教育时政及预测题",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/a7be6e4225c1",
       "code": "",
@@ -11848,7 +12295,8 @@ window.PAN_SEARCH_DATA = {
           "section": "教招教资"
         }
       ],
-      "searchText": "21】2025年教育时政及预测题 教招教资 21】2025年教育时政及预测题 链接：https://pan.quark.cn/s/a7be6e4225c1 夸克 网盘 网盘链接.txt"
+      "searchText": "21】2025年教育时政及预测题 教招教资 21】2025年教育时政及预测题 链接：https://pan.quark.cn/s/a7be6e4225c1 夸克 网盘 网盘链接.txt 21 2025年教育时政及预测题",
+      "sourceTitle": "21】2025年教育时政及预测题"
     },
     {
       "id": "r696",
@@ -11920,7 +12368,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r700",
-      "title": "CG】2026通用课程（时政+主观题+快学版+模考等）",
+      "title": "CG 2026通用课程（时政+主观题+快学版+模考等）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/27fd39967621",
       "code": "",
@@ -11933,11 +12381,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "CG】2026通用课程（时政+主观题+快学版+模考等） 公考类 CG】2026通用课程（时政+主观题+快学版+模考等） 链接：https://pan.quark.cn/s/27fd39967621 quark https://pan.quark.cn/s/27fd39967621"
+      "searchText": "CG】2026通用课程（时政+主观题+快学版+模考等） 公考类 CG】2026通用课程（时政+主观题+快学版+模考等） 链接：https://pan.quark.cn/s/27fd39967621 quark https://pan.quark.cn/s/27fd39967621 CG 2026通用课程（时政+主观题+快学版+模考等）",
+      "sourceTitle": "CG】2026通用课程（时政+主观题+快学版+模考等）"
     },
     {
       "id": "r701",
-      "title": "山香】2025山香6600题",
+      "title": "山香 2025山香6600题",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/bfef82496981",
       "code": "",
@@ -11950,11 +12399,12 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "山香】2025山香6600题 其他类别考试 山香】2025山香6600题 链接：https://pan.quark.cn/s/bfef82496981 quark https://pan.quark.cn/s/bfef82496981"
+      "searchText": "山香】2025山香6600题 其他类别考试 山香】2025山香6600题 链接：https://pan.quark.cn/s/bfef82496981 quark https://pan.quark.cn/s/bfef82496981 山香 2025山香6600题",
+      "sourceTitle": "山香】2025山香6600题"
     },
     {
       "id": "r702",
-      "title": "押题】2025山香教招总部模拟卷打印版",
+      "title": "押题 2025山香教招总部模拟卷打印版",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/3c45a4ce71f4",
       "code": "",
@@ -11967,7 +12417,8 @@ window.PAN_SEARCH_DATA = {
           "section": "教招教资"
         }
       ],
-      "searchText": "押题】2025山香教招总部模拟卷打印版 教招教资 押题】2025山香教招总部模拟卷打印版 链接：https://pan.quark.cn/s/3c45a4ce71f4 quark https://pan.quark.cn/s/3c45a4ce71f4"
+      "searchText": "押题】2025山香教招总部模拟卷打印版 教招教资 押题】2025山香教招总部模拟卷打印版 链接：https://pan.quark.cn/s/3c45a4ce71f4 quark https://pan.quark.cn/s/3c45a4ce71f4 押题 2025山香教招总部模拟卷打印版",
+      "sourceTitle": "押题】2025山香教招总部模拟卷打印版"
     },
     {
       "id": "r703",
@@ -12192,7 +12643,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r716",
-      "title": "F家】2026湖北教招综合",
+      "title": "F家 2026湖北教招综合",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/d2b632f83354",
       "code": "",
@@ -12205,11 +12656,12 @@ window.PAN_SEARCH_DATA = {
           "section": "教招教资"
         }
       ],
-      "searchText": "F家】2026湖北教招综合 教招教资 F家】2026湖北教招综合 链接：https://pan.quark.cn/s/d2b632f83354 quark https://pan.quark.cn/s/d2b632f83354"
+      "searchText": "F家】2026湖北教招综合 教招教资 F家】2026湖北教招综合 链接：https://pan.quark.cn/s/d2b632f83354 quark https://pan.quark.cn/s/d2b632f83354 F家 2026湖北教招综合",
+      "sourceTitle": "F家】2026湖北教招综合"
     },
     {
       "id": "r717",
-      "title": "F家】2026湖北农教数学",
+      "title": "F家 2026湖北农教数学",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/6bc9cd353af8",
       "code": "",
@@ -12222,11 +12674,12 @@ window.PAN_SEARCH_DATA = {
           "section": "教招教资"
         }
       ],
-      "searchText": "F家】2026湖北农教数学 教招教资 F家】2026湖北农教数学 链接：https://pan.quark.cn/s/6bc9cd353af8 quark https://pan.quark.cn/s/6bc9cd353af8"
+      "searchText": "F家】2026湖北农教数学 教招教资 F家】2026湖北农教数学 链接：https://pan.quark.cn/s/6bc9cd353af8 quark https://pan.quark.cn/s/6bc9cd353af8 F家 2026湖北农教数学",
+      "sourceTitle": "F家】2026湖北农教数学"
     },
     {
       "id": "r718",
-      "title": "F家】2026湖北农教英语",
+      "title": "F家 2026湖北农教英语",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/7ed31dc0aa43",
       "code": "",
@@ -12239,11 +12692,12 @@ window.PAN_SEARCH_DATA = {
           "section": "教招教资"
         }
       ],
-      "searchText": "F家】2026湖北农教英语 教招教资 F家】2026湖北农教英语 链接：https://pan.quark.cn/s/7ed31dc0aa43 quark https://pan.quark.cn/s/7ed31dc0aa43"
+      "searchText": "F家】2026湖北农教英语 教招教资 F家】2026湖北农教英语 链接：https://pan.quark.cn/s/7ed31dc0aa43 quark https://pan.quark.cn/s/7ed31dc0aa43 F家 2026湖北农教英语",
+      "sourceTitle": "F家】2026湖北农教英语"
     },
     {
       "id": "r719",
-      "title": "F家】2026湖北语文教招",
+      "title": "F家 2026湖北语文教招",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/452351dea113",
       "code": "",
@@ -12256,11 +12710,12 @@ window.PAN_SEARCH_DATA = {
           "section": "教招教资"
         }
       ],
-      "searchText": "F家】2026湖北语文教招 教招教资 F家】2026湖北语文教招 链接：https://pan.quark.cn/s/452351dea113 quark https://pan.quark.cn/s/452351dea113"
+      "searchText": "F家】2026湖北语文教招 教招教资 F家】2026湖北语文教招 链接：https://pan.quark.cn/s/452351dea113 quark https://pan.quark.cn/s/452351dea113 F家 2026湖北语文教招",
+      "sourceTitle": "F家】2026湖北语文教招"
     },
     {
       "id": "r720",
-      "title": "SX】2026江苏教基精讲",
+      "title": "SX 2026江苏教基精讲",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/98c1f4edece4",
       "code": "",
@@ -12273,11 +12728,12 @@ window.PAN_SEARCH_DATA = {
           "section": "教招教资"
         }
       ],
-      "searchText": "SX】2026江苏教基精讲 教招教资 SX】2026江苏教基精讲 链接：https://pan.quark.cn/s/98c1f4edece4 quark https://pan.quark.cn/s/98c1f4edece4"
+      "searchText": "SX】2026江苏教基精讲 教招教资 SX】2026江苏教基精讲 链接：https://pan.quark.cn/s/98c1f4edece4 quark https://pan.quark.cn/s/98c1f4edece4 SX 2026江苏教基精讲",
+      "sourceTitle": "SX】2026江苏教基精讲"
     },
     {
       "id": "r721",
-      "title": "SX】2026河北教综暑期复盘",
+      "title": "SX 2026河北教综暑期复盘",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/bf4e7723bfbd",
       "code": "",
@@ -12290,11 +12746,12 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "SX】2026河北教综暑期复盘 其他类别考试 SX】2026河北教综暑期复盘 链接：https://pan.quark.cn/s/bf4e7723bfbd quark https://pan.quark.cn/s/bf4e7723bfbd"
+      "searchText": "SX】2026河北教综暑期复盘 其他类别考试 SX】2026河北教综暑期复盘 链接：https://pan.quark.cn/s/bf4e7723bfbd quark https://pan.quark.cn/s/bf4e7723bfbd SX 2026河北教综暑期复盘",
+      "sourceTitle": "SX】2026河北教综暑期复盘"
     },
     {
       "id": "r722",
-      "title": "CG】2026上四川全程班",
+      "title": "CG 2026上四川全程班",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/3fc91b59602c",
       "code": "",
@@ -12307,11 +12764,12 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "CG】2026上四川全程班 其他类别考试 CG】2026上四川全程班 链接：https://pan.quark.cn/s/3fc91b59602c quark https://pan.quark.cn/s/3fc91b59602c"
+      "searchText": "CG】2026上四川全程班 其他类别考试 CG】2026上四川全程班 链接：https://pan.quark.cn/s/3fc91b59602c quark https://pan.quark.cn/s/3fc91b59602c CG 2026上四川全程班",
+      "sourceTitle": "CG】2026上四川全程班"
     },
     {
       "id": "r723",
-      "title": "CG】2026河北公基",
+      "title": "CG 2026河北公基",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/125d135a8f75",
       "code": "",
@@ -12324,11 +12782,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "CG】2026河北公基 公考类 CG】2026河北公基 链接：https://pan.quark.cn/s/125d135a8f75 quark https://pan.quark.cn/s/125d135a8f75"
+      "searchText": "CG】2026河北公基 公考类 CG】2026河北公基 链接：https://pan.quark.cn/s/125d135a8f75 quark https://pan.quark.cn/s/125d135a8f75 CG 2026河北公基",
+      "sourceTitle": "CG】2026河北公基"
     },
     {
       "id": "r724",
-      "title": "CG】2026河北教基",
+      "title": "CG 2026河北教基",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/bb04cf40b6ae",
       "code": "",
@@ -12341,11 +12800,12 @@ window.PAN_SEARCH_DATA = {
           "section": "教招教资"
         }
       ],
-      "searchText": "CG】2026河北教基 教招教资 CG】2026河北教基 链接：https://pan.quark.cn/s/bb04cf40b6ae quark https://pan.quark.cn/s/bb04cf40b6ae"
+      "searchText": "CG】2026河北教基 教招教资 CG】2026河北教基 链接：https://pan.quark.cn/s/bb04cf40b6ae quark https://pan.quark.cn/s/bb04cf40b6ae CG 2026河北教基",
+      "sourceTitle": "CG】2026河北教基"
     },
     {
       "id": "r725",
-      "title": "CG】2026河南教基",
+      "title": "CG 2026河南教基",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/88de0226fea0",
       "code": "",
@@ -12358,11 +12818,12 @@ window.PAN_SEARCH_DATA = {
           "section": "教招教资"
         }
       ],
-      "searchText": "CG】2026河南教基 教招教资 CG】2026河南教基 链接：https://pan.quark.cn/s/88de0226fea0 quark https://pan.quark.cn/s/88de0226fea0"
+      "searchText": "CG】2026河南教基 教招教资 CG】2026河南教基 链接：https://pan.quark.cn/s/88de0226fea0 quark https://pan.quark.cn/s/88de0226fea0 CG 2026河南教基",
+      "sourceTitle": "CG】2026河南教基"
     },
     {
       "id": "r726",
-      "title": "CG】2026山东教基",
+      "title": "CG 2026山东教基",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/e7bb04184361",
       "code": "",
@@ -12375,11 +12836,12 @@ window.PAN_SEARCH_DATA = {
           "section": "教招教资"
         }
       ],
-      "searchText": "CG】2026山东教基 教招教资 CG】2026山东教基 链接：https://pan.quark.cn/s/e7bb04184361 quark https://pan.quark.cn/s/e7bb04184361"
+      "searchText": "CG】2026山东教基 教招教资 CG】2026山东教基 链接：https://pan.quark.cn/s/e7bb04184361 quark https://pan.quark.cn/s/e7bb04184361 CG 2026山东教基",
+      "sourceTitle": "CG】2026山东教基"
     },
     {
       "id": "r727",
-      "title": "CG】2026福建教招",
+      "title": "CG 2026福建教招",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/76c8439e1c72",
       "code": "",
@@ -12392,11 +12854,12 @@ window.PAN_SEARCH_DATA = {
           "section": "教招教资"
         }
       ],
-      "searchText": "CG】2026福建教招 教招教资 CG】2026福建教招 链接：https://pan.quark.cn/s/76c8439e1c72 quark https://pan.quark.cn/s/76c8439e1c72"
+      "searchText": "CG】2026福建教招 教招教资 CG】2026福建教招 链接：https://pan.quark.cn/s/76c8439e1c72 quark https://pan.quark.cn/s/76c8439e1c72 CG 2026福建教招",
+      "sourceTitle": "CG】2026福建教招"
     },
     {
       "id": "r728",
-      "title": "CG】2026安徽超格超全版（含快学版）",
+      "title": "CG 2026安徽超格超全版（含快学版）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/90b77696ddf7",
       "code": "",
@@ -12409,11 +12872,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "CG】2026安徽超格超全版（含快学版） 公考类 CG】2026安徽超格超全版（含快学版） 链接：https://pan.quark.cn/s/90b77696ddf7 quark https://pan.quark.cn/s/90b77696ddf7"
+      "searchText": "CG】2026安徽超格超全版（含快学版） 公考类 CG】2026安徽超格超全版（含快学版） 链接：https://pan.quark.cn/s/90b77696ddf7 quark https://pan.quark.cn/s/90b77696ddf7 CG 2026安徽超格超全版（含快学版）",
+      "sourceTitle": "CG】2026安徽超格超全版（含快学版）"
     },
     {
       "id": "r729",
-      "title": "CG】2026教招体育",
+      "title": "CG 2026教招体育",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/9e7090eae7e2",
       "code": "",
@@ -12426,11 +12890,12 @@ window.PAN_SEARCH_DATA = {
           "section": "教招教资"
         }
       ],
-      "searchText": "CG】2026教招体育 教招教资 CG】2026教招体育 链接：https://pan.quark.cn/s/9e7090eae7e2 quark https://pan.quark.cn/s/9e7090eae7e2"
+      "searchText": "CG】2026教招体育 教招教资 CG】2026教招体育 链接：https://pan.quark.cn/s/9e7090eae7e2 quark https://pan.quark.cn/s/9e7090eae7e2 CG 2026教招体育",
+      "sourceTitle": "CG】2026教招体育"
     },
     {
       "id": "r730",
-      "title": "CG】2026教招音乐",
+      "title": "CG 2026教招音乐",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/350d703a1122",
       "code": "",
@@ -12443,11 +12908,12 @@ window.PAN_SEARCH_DATA = {
           "section": "影视资源"
         }
       ],
-      "searchText": "CG】2026教招音乐 影视资源 CG】2026教招音乐 链接：https://pan.quark.cn/s/350d703a1122 quark https://pan.quark.cn/s/350d703a1122"
+      "searchText": "CG】2026教招音乐 影视资源 CG】2026教招音乐 链接：https://pan.quark.cn/s/350d703a1122 quark https://pan.quark.cn/s/350d703a1122 CG 2026教招音乐",
+      "sourceTitle": "CG】2026教招音乐"
     },
     {
       "id": "r731",
-      "title": "CG】2026教招英语",
+      "title": "CG 2026教招英语",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/f51d4f597a30",
       "code": "",
@@ -12460,11 +12926,12 @@ window.PAN_SEARCH_DATA = {
           "section": "教招教资"
         }
       ],
-      "searchText": "CG】2026教招英语 教招教资 CG】2026教招英语 链接：https://pan.quark.cn/s/f51d4f597a30 quark https://pan.quark.cn/s/f51d4f597a30"
+      "searchText": "CG】2026教招英语 教招教资 CG】2026教招英语 链接：https://pan.quark.cn/s/f51d4f597a30 quark https://pan.quark.cn/s/f51d4f597a30 CG 2026教招英语",
+      "sourceTitle": "CG】2026教招英语"
     },
     {
       "id": "r732",
-      "title": "CG】2026教招数学",
+      "title": "CG 2026教招数学",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/cfcccb1573df",
       "code": "",
@@ -12477,11 +12944,12 @@ window.PAN_SEARCH_DATA = {
           "section": "教招教资"
         }
       ],
-      "searchText": "CG】2026教招数学 教招教资 CG】2026教招数学 链接：https://pan.quark.cn/s/cfcccb1573df quark https://pan.quark.cn/s/cfcccb1573df"
+      "searchText": "CG】2026教招数学 教招教资 CG】2026教招数学 链接：https://pan.quark.cn/s/cfcccb1573df quark https://pan.quark.cn/s/cfcccb1573df CG 2026教招数学",
+      "sourceTitle": "CG】2026教招数学"
     },
     {
       "id": "r733",
-      "title": "CG】2026教招语文",
+      "title": "CG 2026教招语文",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/87f2dc0d1299",
       "code": "",
@@ -12494,11 +12962,12 @@ window.PAN_SEARCH_DATA = {
           "section": "教招教资"
         }
       ],
-      "searchText": "CG】2026教招语文 教招教资 CG】2026教招语文 链接：https://pan.quark.cn/s/87f2dc0d1299 quark https://pan.quark.cn/s/87f2dc0d1299"
+      "searchText": "CG】2026教招语文 教招教资 CG】2026教招语文 链接：https://pan.quark.cn/s/87f2dc0d1299 quark https://pan.quark.cn/s/87f2dc0d1299 CG 2026教招语文",
+      "sourceTitle": "CG】2026教招语文"
     },
     {
       "id": "r734",
-      "title": "CG】2026教招幼儿",
+      "title": "CG 2026教招幼儿",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/90d7bae08ac6",
       "code": "",
@@ -12511,11 +12980,12 @@ window.PAN_SEARCH_DATA = {
           "section": "教招教资"
         }
       ],
-      "searchText": "CG】2026教招幼儿 教招教资 CG】2026教招幼儿 链接：https://pan.quark.cn/s/90d7bae08ac6 quark https://pan.quark.cn/s/90d7bae08ac6"
+      "searchText": "CG】2026教招幼儿 教招教资 CG】2026教招幼儿 链接：https://pan.quark.cn/s/90d7bae08ac6 quark https://pan.quark.cn/s/90d7bae08ac6 CG 2026教招幼儿",
+      "sourceTitle": "CG】2026教招幼儿"
     },
     {
       "id": "r735",
-      "title": "CG】2026全国教基（通用）",
+      "title": "CG 2026全国教基（通用）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/4a0bf053fd20",
       "code": "",
@@ -12528,11 +12998,12 @@ window.PAN_SEARCH_DATA = {
           "section": "教招教资"
         }
       ],
-      "searchText": "CG】2026全国教基（通用） 教招教资 CG】2026全国教基（通用） 链接：https://pan.quark.cn/s/4a0bf053fd20 quark https://pan.quark.cn/s/4a0bf053fd20"
+      "searchText": "CG】2026全国教基（通用） 教招教资 CG】2026全国教基（通用） 链接：https://pan.quark.cn/s/4a0bf053fd20 quark https://pan.quark.cn/s/4a0bf053fd20 CG 2026全国教基（通用）",
+      "sourceTitle": "CG】2026全国教基（通用）"
     },
     {
       "id": "r736",
-      "title": "CG】2026全国公基（通用）",
+      "title": "CG 2026全国公基（通用）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/44260821bf7a",
       "code": "",
@@ -12545,11 +13016,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "CG】2026全国公基（通用） 公考类 CG】2026全国公基（通用） 链接：https://pan.quark.cn/s/44260821bf7a quark https://pan.quark.cn/s/44260821bf7a"
+      "searchText": "CG】2026全国公基（通用） 公考类 CG】2026全国公基（通用） 链接：https://pan.quark.cn/s/44260821bf7a quark https://pan.quark.cn/s/44260821bf7a CG 2026全国公基（通用）",
+      "sourceTitle": "CG】2026全国公基（通用）"
     },
     {
       "id": "r737",
-      "title": "语文】26晓M语文合集",
+      "title": "语文 26晓M语文合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/1f3ead1ba1a4",
       "code": "",
@@ -12562,11 +13034,12 @@ window.PAN_SEARCH_DATA = {
           "section": "教招教资"
         }
       ],
-      "searchText": "语文】26晓M语文合集 教招教资 语文】26晓M语文合集 链接：https://pan.quark.cn/s/1f3ead1ba1a4 quark https://pan.quark.cn/s/1f3ead1ba1a4"
+      "searchText": "语文】26晓M语文合集 教招教资 语文】26晓M语文合集 链接：https://pan.quark.cn/s/1f3ead1ba1a4 quark https://pan.quark.cn/s/1f3ead1ba1a4 语文 26晓M语文合集",
+      "sourceTitle": "语文】26晓M语文合集"
     },
     {
       "id": "r738",
-      "title": "语文】26桂yi鹤语文合集",
+      "title": "语文 26桂yi鹤语文合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/c9678a394a8e",
       "code": "",
@@ -12579,11 +13052,12 @@ window.PAN_SEARCH_DATA = {
           "section": "教招教资"
         }
       ],
-      "searchText": "语文】26桂yi鹤语文合集 教招教资 语文】26桂yi鹤语文合集 链接：https://pan.quark.cn/s/c9678a394a8e quark https://pan.quark.cn/s/c9678a394a8e"
+      "searchText": "语文】26桂yi鹤语文合集 教招教资 语文】26桂yi鹤语文合集 链接：https://pan.quark.cn/s/c9678a394a8e quark https://pan.quark.cn/s/c9678a394a8e 语文 26桂yi鹤语文合集",
+      "sourceTitle": "语文】26桂yi鹤语文合集"
     },
     {
       "id": "r739",
-      "title": "CG】2026冲刺讲练合集",
+      "title": "CG 2026冲刺讲练合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/41b7baa401fc",
       "code": "",
@@ -12596,11 +13070,12 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "CG】2026冲刺讲练合集 其他类别考试 CG】2026冲刺讲练合集 链接：https://pan.quark.cn/s/41b7baa401fc quark https://pan.quark.cn/s/41b7baa401fc"
+      "searchText": "CG】2026冲刺讲练合集 其他类别考试 CG】2026冲刺讲练合集 链接：https://pan.quark.cn/s/41b7baa401fc quark https://pan.quark.cn/s/41b7baa401fc CG 2026冲刺讲练合集",
+      "sourceTitle": "CG】2026冲刺讲练合集"
     },
     {
       "id": "r740",
-      "title": "教资面试】26上教资",
+      "title": "教资面试 26上教资",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/b09ee148e69d",
       "code": "",
@@ -12613,7 +13088,8 @@ window.PAN_SEARCH_DATA = {
           "section": "教招教资"
         }
       ],
-      "searchText": "教资面试】26上教资 教招教资 教资面试】26上教资 链接：https://pan.quark.cn/s/b09ee148e69d 夸克 网盘 网盘链接.txt"
+      "searchText": "教资面试】26上教资 教招教资 教资面试】26上教资 链接：https://pan.quark.cn/s/b09ee148e69d 夸克 网盘 网盘链接.txt 教资面试 26上教资",
+      "sourceTitle": "教资面试】26上教资"
     },
     {
       "id": "r741",
@@ -12634,7 +13110,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r742",
-      "title": "教资面试】教资面试资料包+卢姨面试",
+      "title": "教资面试 教资面试资料包+卢姨面试",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/20a4e362514d",
       "code": "",
@@ -12647,11 +13123,12 @@ window.PAN_SEARCH_DATA = {
           "section": "教招教资"
         }
       ],
-      "searchText": "教资面试】教资面试资料包+卢姨面试 教招教资 教资面试】教资面试资料包+卢姨面试 链接：https://pan.quark.cn/s/20a4e362514d 夸克 网盘 网盘链接.txt"
+      "searchText": "教资面试】教资面试资料包+卢姨面试 教招教资 教资面试】教资面试资料包+卢姨面试 链接：https://pan.quark.cn/s/20a4e362514d 夸克 网盘 网盘链接.txt 教资面试 教资面试资料包+卢姨面试",
+      "sourceTitle": "教资面试】教资面试资料包+卢姨面试"
     },
     {
       "id": "r743",
-      "title": "教资面试】25下教资",
+      "title": "教资面试 25下教资",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/be4cbe250368",
       "code": "",
@@ -12664,7 +13141,8 @@ window.PAN_SEARCH_DATA = {
           "section": "教招教资"
         }
       ],
-      "searchText": "教资面试】25下教资 教招教资 教资面试】25下教资 链接：https://pan.quark.cn/s/be4cbe250368 夸克 网盘 网盘链接.txt"
+      "searchText": "教资面试】25下教资 教招教资 教资面试】25下教资 链接：https://pan.quark.cn/s/be4cbe250368 夸克 网盘 网盘链接.txt 教资面试 25下教资",
+      "sourceTitle": "教资面试】25下教资"
     },
     {
       "id": "r744",
@@ -12736,7 +13214,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r748",
-      "title": "教资笔试】25下教资",
+      "title": "教资笔试 25下教资",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/0b04841879b3",
       "code": "",
@@ -12749,11 +13227,12 @@ window.PAN_SEARCH_DATA = {
           "section": "教招教资"
         }
       ],
-      "searchText": "教资笔试】25下教资 教招教资 教资笔试】25下教资 链接：https://pan.quark.cn/s/0b04841879b3 夸克 网盘 网盘链接.txt"
+      "searchText": "教资笔试】25下教资 教招教资 教资笔试】25下教资 链接：https://pan.quark.cn/s/0b04841879b3 夸克 网盘 网盘链接.txt 教资笔试 25下教资",
+      "sourceTitle": "教资笔试】25下教资"
     },
     {
       "id": "r749",
-      "title": "教资面试】25下教资",
+      "title": "教资面试 25下教资",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/11ea8b87dc0d",
       "code": "",
@@ -12766,11 +13245,12 @@ window.PAN_SEARCH_DATA = {
           "section": "教招教资"
         }
       ],
-      "searchText": "教资面试】25下教资 教招教资 教资面试】25下教资 链接：https://pan.quark.cn/s/11ea8b87dc0d 夸克 网盘 网盘链接.txt"
+      "searchText": "教资面试】25下教资 教招教资 教资面试】25下教资 链接：https://pan.quark.cn/s/11ea8b87dc0d 夸克 网盘 网盘链接.txt 教资面试 25下教资",
+      "sourceTitle": "教资面试】25下教资"
     },
     {
       "id": "r750",
-      "title": "教资笔试】26上教资",
+      "title": "教资笔试 26上教资",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/adb2c0c04389",
       "code": "",
@@ -12783,11 +13263,12 @@ window.PAN_SEARCH_DATA = {
           "section": "教招教资"
         }
       ],
-      "searchText": "教资笔试】26上教资 教招教资 教资笔试】26上教资 链接：https://pan.quark.cn/s/adb2c0c04389 夸克 网盘 网盘链接.txt"
+      "searchText": "教资笔试】26上教资 教招教资 教资笔试】26上教资 链接：https://pan.quark.cn/s/adb2c0c04389 夸克 网盘 网盘链接.txt 教资笔试 26上教资",
+      "sourceTitle": "教资笔试】26上教资"
     },
     {
       "id": "r751",
-      "title": "教资笔试】中小学幼儿园教资真题（2011-2024）",
+      "title": "教资笔试 中小学幼儿园教资真题（2011-2024）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/d569f9fe03ee",
       "code": "",
@@ -12800,7 +13281,8 @@ window.PAN_SEARCH_DATA = {
           "section": "教招教资"
         }
       ],
-      "searchText": "教资笔试】中小学幼儿园教资真题（2011-2024） 教招教资 教资笔试】中小学幼儿园教资真题（2011-2024） 链接：https://pan.quark.cn/s/d569f9fe03ee 夸克 网盘 网盘链接.txt"
+      "searchText": "教资笔试】中小学幼儿园教资真题（2011-2024） 教招教资 教资笔试】中小学幼儿园教资真题（2011-2024） 链接：https://pan.quark.cn/s/d569f9fe03ee 夸克 网盘 网盘链接.txt 教资笔试 中小学幼儿园教资真题（2011-2024）",
+      "sourceTitle": "教资笔试】中小学幼儿园教资真题（2011-2024）"
     },
     {
       "id": "r752",
@@ -12974,7 +13456,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r762",
-      "title": "给教师的建议 ([苏]B.A.苏霍姆林斯基)",
+      "title": "给教师的建议 ( 苏 B.A.苏霍姆林斯基)",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/e0e2fd8b9dcc",
       "code": "",
@@ -12987,7 +13469,8 @@ window.PAN_SEARCH_DATA = {
           "section": "电子书"
         }
       ],
-      "searchText": "给教师的建议 ([苏]B.A.苏霍姆林斯基) 电子书 给教师的建议 ([苏]B.A.苏霍姆林斯基) 链接：https://pan.quark.cn/s/e0e2fd8b9dcc 夸克 网盘 电子书 pasted-text.txt"
+      "searchText": "给教师的建议 ([苏]B.A.苏霍姆林斯基) 电子书 给教师的建议 ([苏]B.A.苏霍姆林斯基) 链接：https://pan.quark.cn/s/e0e2fd8b9dcc 夸克 网盘 电子书 pasted-text.txt 给教师的建议 ( 苏 B.A.苏霍姆林斯基)",
+      "sourceTitle": "给教师的建议 ([苏]B.A.苏霍姆林斯基)"
     },
     {
       "id": "r763",
@@ -13042,7 +13525,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r766",
-      "title": "精排】哈利·波特全集 (J.K.罗琳,马爱农,马爱新)",
+      "title": "精排 哈利·波特全集 (J.K.罗琳,马爱农,马爱新)",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/6cc8d9d88d56",
       "code": "",
@@ -13055,7 +13538,8 @@ window.PAN_SEARCH_DATA = {
           "section": "电子书"
         }
       ],
-      "searchText": "精排】哈利·波特全集 (J.K.罗琳,马爱农,马爱新) 电子书 精排】哈利·波特全集 (J.K.罗琳,马爱农,马爱新) 链接：https://pan.quark.cn/s/6cc8d9d88d56 夸克 网盘 电子书 pasted-text.txt"
+      "searchText": "精排】哈利·波特全集 (J.K.罗琳,马爱农,马爱新) 电子书 精排】哈利·波特全集 (J.K.罗琳,马爱农,马爱新) 链接：https://pan.quark.cn/s/6cc8d9d88d56 夸克 网盘 电子书 pasted-text.txt 精排 哈利·波特全集 (J.K.罗琳,马爱农,马爱新)",
+      "sourceTitle": "精排】哈利·波特全集 (J.K.罗琳,马爱农,马爱新)"
     },
     {
       "id": "r767",
@@ -13076,7 +13560,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r768",
-      "title": "民国大师周作人作品大全集（套装七十八册）【一生作品悉数囊括！包括自编集38册和译文作品40册！感受一代文学大师周作人一生智慧和精神！鲁迅... (z-library.sk, 1lib.sk, z-li...",
+      "title": "民国大师周作人作品大全集（套装七十八册） 一生作品悉数囊括！包括自编集38册和译文作品40册！感受一代文学大师周作人一生智慧和精神！鲁迅... (z-library.sk, 1lib.sk, z-li...",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/a3eff6fde095",
       "code": "",
@@ -13089,7 +13573,8 @@ window.PAN_SEARCH_DATA = {
           "section": "电子书"
         }
       ],
-      "searchText": "民国大师周作人作品大全集（套装七十八册）【一生作品悉数囊括！包括自编集38册和译文作品40册！感受一代文学大师周作人一生智慧和精神！鲁迅... (z-library.sk, 1lib.sk, z-li... 电子书 民国大师周作人作品大全集（套装七十八册）【一生作品悉数囊括！包括自编集38册和译文作品40册！感受一代文学大师周作人一生智慧和精神！鲁迅... (z-library.sk, 1lib.sk, z-li... 链接：https://pan.quark.cn/s/a3eff6fde095 夸克 网盘 电子书 pasted-text.txt"
+      "searchText": "民国大师周作人作品大全集（套装七十八册）【一生作品悉数囊括！包括自编集38册和译文作品40册！感受一代文学大师周作人一生智慧和精神！鲁迅... (z-library.sk, 1lib.sk, z-li... 电子书 民国大师周作人作品大全集（套装七十八册）【一生作品悉数囊括！包括自编集38册和译文作品40册！感受一代文学大师周作人一生智慧和精神！鲁迅... (z-library.sk, 1lib.sk, z-li... 链接：https://pan.quark.cn/s/a3eff6fde095 夸克 网盘 电子书 pasted-text.txt 民国大师周作人作品大全集（套装七十八册） 一生作品悉数囊括！包括自编集38册和译文作品40册！感受一代文学大师周作人一生智慧和精神！鲁迅... (z-library.sk, 1lib.sk, z-li...",
+      "sourceTitle": "民国大师周作人作品大全集（套装七十八册）【一生作品悉数囊括！包括自编集38册和译文作品40册！感受一代文学大师周作人一生智慧和精神！鲁迅... (z-library.sk, 1lib.sk, z-li..."
     },
     {
       "id": "r769",
@@ -13314,7 +13799,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r782",
-      "title": "里程碑书系 (吉姆·贝尔 [吉姆·贝尔])",
+      "title": "里程碑书系 (吉姆·贝尔 吉姆·贝尔 )",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/98ac68fef50b",
       "code": "",
@@ -13327,7 +13812,8 @@ window.PAN_SEARCH_DATA = {
           "section": "电子书"
         }
       ],
-      "searchText": "里程碑书系 (吉姆·贝尔 [吉姆·贝尔]) 电子书 里程碑书系 (吉姆·贝尔 [吉姆·贝尔]) 链接：https://pan.quark.cn/s/98ac68fef50b 夸克 网盘 电子书 pasted-text.txt"
+      "searchText": "里程碑书系 (吉姆·贝尔 [吉姆·贝尔]) 电子书 里程碑书系 (吉姆·贝尔 [吉姆·贝尔]) 链接：https://pan.quark.cn/s/98ac68fef50b 夸克 网盘 电子书 pasted-text.txt 里程碑书系 (吉姆·贝尔 吉姆·贝尔 )",
+      "sourceTitle": "里程碑书系 (吉姆·贝尔 [吉姆·贝尔])"
     },
     {
       "id": "r783",
@@ -13365,7 +13851,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r785",
-      "title": "世界的逻辑：如何让我们生活的世界更理性、更可控 = The Ways of the World ([美] 大卫 · 哈维 (David Harvey) 著 周大昕 译) (z-library.sk,...",
+      "title": "世界的逻辑：如何让我们生活的世界更理性、更可控 = The Ways of the World ( 美 大卫 · 哈维 (David Harvey) 著 周大昕 译) (z-library.sk,...",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/e450c2c616b9",
       "code": "",
@@ -13378,7 +13864,8 @@ window.PAN_SEARCH_DATA = {
           "section": "电子书"
         }
       ],
-      "searchText": "世界的逻辑：如何让我们生活的世界更理性、更可控 = The Ways of the World ([美] 大卫 · 哈维 (David Harvey) 著 周大昕 译) (z-library.sk,... 电子书 世界的逻辑：如何让我们生活的世界更理性、更可控 = The Ways of the World ([美] 大卫 · 哈维 (David Harvey) 著 周大昕 译) (z-library.sk,... 链接：https://pan.quark.cn/s/e450c2c616b9 夸克 网盘 电子书 pasted-text.txt"
+      "searchText": "世界的逻辑：如何让我们生活的世界更理性、更可控 = The Ways of the World ([美] 大卫 · 哈维 (David Harvey) 著 周大昕 译) (z-library.sk,... 电子书 世界的逻辑：如何让我们生活的世界更理性、更可控 = The Ways of the World ([美] 大卫 · 哈维 (David Harvey) 著 周大昕 译) (z-library.sk,... 链接：https://pan.quark.cn/s/e450c2c616b9 夸克 网盘 电子书 pasted-text.txt 世界的逻辑：如何让我们生活的世界更理性、更可控 = The Ways of the World ( 美 大卫 · 哈维 (David Harvey) 著 周大昕 译) (z-library.sk,...",
+      "sourceTitle": "世界的逻辑：如何让我们生活的世界更理性、更可控 = The Ways of the World ([美] 大卫 · 哈维 (David Harvey) 著 周大昕 译) (z-library.sk,..."
     },
     {
       "id": "r786",
@@ -13552,7 +14039,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r796",
-      "title": "呼啸山庄：插图珍藏本 (【英】艾米莉·勃朗特（Emily Bronte）方平译)",
+      "title": "呼啸山庄：插图珍藏本 ( 英 艾米莉·勃朗特（Emily Bronte）方平译)",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/49e3b33f4c45",
       "code": "",
@@ -13565,7 +14052,8 @@ window.PAN_SEARCH_DATA = {
           "section": "电子书"
         }
       ],
-      "searchText": "呼啸山庄：插图珍藏本 (【英】艾米莉·勃朗特（Emily Bronte）方平译) 电子书 呼啸山庄：插图珍藏本 (【英】艾米莉·勃朗特（Emily Bronte）方平译) 链接：https://pan.quark.cn/s/49e3b33f4c45 夸克 网盘 电子书 pasted-text.txt"
+      "searchText": "呼啸山庄：插图珍藏本 (【英】艾米莉·勃朗特（Emily Bronte）方平译) 电子书 呼啸山庄：插图珍藏本 (【英】艾米莉·勃朗特（Emily Bronte）方平译) 链接：https://pan.quark.cn/s/49e3b33f4c45 夸克 网盘 电子书 pasted-text.txt 呼啸山庄：插图珍藏本 ( 英 艾米莉·勃朗特（Emily Bronte）方平译)",
+      "sourceTitle": "呼啸山庄：插图珍藏本 (【英】艾米莉·勃朗特（Emily Bronte）方平译)"
     },
     {
       "id": "r797",
@@ -13620,7 +14108,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r800",
-      "title": "人类群星闪耀时：十四篇历史特写 = Sternstunden der Menschheit：Vierzehn historische Miniaturen ([奧] 斯蒂芬 · 茨威格 (Stefan...",
+      "title": "人类群星闪耀时：十四篇历史特写 = Sternstunden der Menschheit：Vierzehn historische Miniaturen ( 奧 斯蒂芬 · 茨威格 (Stefan...",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/211ab92aa67e",
       "code": "",
@@ -13633,7 +14121,8 @@ window.PAN_SEARCH_DATA = {
           "section": "电子书"
         }
       ],
-      "searchText": "人类群星闪耀时：十四篇历史特写 = Sternstunden der Menschheit：Vierzehn historische Miniaturen ([奧] 斯蒂芬 · 茨威格 (Stefan... 电子书 人类群星闪耀时：十四篇历史特写 = Sternstunden der Menschheit：Vierzehn historische Miniaturen ([奧] 斯蒂芬 · 茨威格 (Stefan... 链接：https://pan.quark.cn/s/211ab92aa67e 夸克 网盘 电子书 pasted-text.txt"
+      "searchText": "人类群星闪耀时：十四篇历史特写 = Sternstunden der Menschheit：Vierzehn historische Miniaturen ([奧] 斯蒂芬 · 茨威格 (Stefan... 电子书 人类群星闪耀时：十四篇历史特写 = Sternstunden der Menschheit：Vierzehn historische Miniaturen ([奧] 斯蒂芬 · 茨威格 (Stefan... 链接：https://pan.quark.cn/s/211ab92aa67e 夸克 网盘 电子书 pasted-text.txt 人类群星闪耀时：十四篇历史特写 = Sternstunden der Menschheit：Vierzehn historische Miniaturen ( 奧 斯蒂芬 · 茨威格 (Stefan...",
+      "sourceTitle": "人类群星闪耀时：十四篇历史特写 = Sternstunden der Menschheit：Vierzehn historische Miniaturen ([奧] 斯蒂芬 · 茨威格 (Stefan..."
     },
     {
       "id": "r801",
@@ -13654,7 +14143,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r802",
-      "title": "菩提十书(全10册) 你心柔软，却有力量 人生最美是清欢（套装共12册） (林清玄 [林清玄])",
+      "title": "菩提十书(全10册) 你心柔软，却有力量 人生最美是清欢（套装共12册） (林清玄 林清玄 )",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/521025fa0cfc",
       "code": "",
@@ -13667,7 +14156,8 @@ window.PAN_SEARCH_DATA = {
           "section": "电子书"
         }
       ],
-      "searchText": "菩提十书(全10册) 你心柔软，却有力量 人生最美是清欢（套装共12册） (林清玄 [林清玄]) 电子书 菩提十书(全10册) 你心柔软，却有力量 人生最美是清欢（套装共12册） (林清玄 [林清玄]) 链接：https://pan.quark.cn/s/521025fa0cfc 夸克 网盘 电子书 pasted-text.txt"
+      "searchText": "菩提十书(全10册) 你心柔软，却有力量 人生最美是清欢（套装共12册） (林清玄 [林清玄]) 电子书 菩提十书(全10册) 你心柔软，却有力量 人生最美是清欢（套装共12册） (林清玄 [林清玄]) 链接：https://pan.quark.cn/s/521025fa0cfc 夸克 网盘 电子书 pasted-text.txt 菩提十书(全10册) 你心柔软，却有力量 人生最美是清欢（套装共12册） (林清玄 林清玄 )",
+      "sourceTitle": "菩提十书(全10册) 你心柔软，却有力量 人生最美是清欢（套装共12册） (林清玄 [林清玄])"
     },
     {
       "id": "r803",
@@ -13722,7 +14212,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r806",
-      "title": "《晚熟的人》a late bloomer (莫言 [莫言])",
+      "title": "《晚熟的人》a late bloomer (莫言 莫言 )",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/13be381e979d",
       "code": "",
@@ -13735,7 +14225,8 @@ window.PAN_SEARCH_DATA = {
           "section": "电子书"
         }
       ],
-      "searchText": "《晚熟的人》a late bloomer (莫言 [莫言]) 电子书 《晚熟的人》a late bloomer (莫言 [莫言]) 链接：https://pan.quark.cn/s/13be381e979d 夸克 网盘 电子书 pasted-text.txt"
+      "searchText": "《晚熟的人》a late bloomer (莫言 [莫言]) 电子书 《晚熟的人》a late bloomer (莫言 [莫言]) 链接：https://pan.quark.cn/s/13be381e979d 夸克 网盘 电子书 pasted-text.txt 《晚熟的人》a late bloomer (莫言 莫言 )",
+      "sourceTitle": "《晚熟的人》a late bloomer (莫言 [莫言])"
     },
     {
       "id": "r807",
@@ -13756,7 +14247,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r808",
-      "title": "别想太多啦 在复杂的世界里, 做一个简单的人 = 気にしない練習 不安,怒り, 煩悩を放念するヒント ([日] 名取芳彦 著 范宏涛 译) (z-library.sk, 1lib.sk, z-l...",
+      "title": "别想太多啦 在复杂的世界里, 做一个简单的人 = 気にしない練習 不安,怒り, 煩悩を放念するヒント ( 日 名取芳彦 著 范宏涛 译) (z-library.sk, 1lib.sk, z-l...",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/86e1be03bef3",
       "code": "",
@@ -13769,7 +14260,8 @@ window.PAN_SEARCH_DATA = {
           "section": "电子书"
         }
       ],
-      "searchText": "别想太多啦 在复杂的世界里, 做一个简单的人 = 気にしない練習 不安,怒り, 煩悩を放念するヒント ([日] 名取芳彦 著 范宏涛 译) (z-library.sk, 1lib.sk, z-l... 电子书 别想太多啦 在复杂的世界里, 做一个简单的人 = 気にしない練習 不安,怒り, 煩悩を放念するヒント ([日] 名取芳彦 著 范宏涛 译) (z-library.sk, 1lib.sk, z-l... 链接：https://pan.quark.cn/s/86e1be03bef3 夸克 网盘 电子书 pasted-text.txt"
+      "searchText": "别想太多啦 在复杂的世界里, 做一个简单的人 = 気にしない練習 不安,怒り, 煩悩を放念するヒント ([日] 名取芳彦 著 范宏涛 译) (z-library.sk, 1lib.sk, z-l... 电子书 别想太多啦 在复杂的世界里, 做一个简单的人 = 気にしない練習 不安,怒り, 煩悩を放念するヒント ([日] 名取芳彦 著 范宏涛 译) (z-library.sk, 1lib.sk, z-l... 链接：https://pan.quark.cn/s/86e1be03bef3 夸克 网盘 电子书 pasted-text.txt 别想太多啦 在复杂的世界里, 做一个简单的人 = 気にしない練習 不安,怒り, 煩悩を放念するヒント ( 日 名取芳彦 著 范宏涛 译) (z-library.sk, 1lib.sk, z-l...",
+      "sourceTitle": "别想太多啦 在复杂的世界里, 做一个简单的人 = 気にしない練習 不安,怒り, 煩悩を放念するヒント ([日] 名取芳彦 著 范宏涛 译) (z-library.sk, 1lib.sk, z-l..."
     },
     {
       "id": "r809",
@@ -13790,7 +14282,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r810",
-      "title": "麦家作品精选集 (麦家 [麦家])",
+      "title": "麦家作品精选集 (麦家 麦家 )",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/783b208a113a",
       "code": "",
@@ -13803,7 +14295,8 @@ window.PAN_SEARCH_DATA = {
           "section": "电子书"
         }
       ],
-      "searchText": "麦家作品精选集 (麦家 [麦家]) 电子书 麦家作品精选集 (麦家 [麦家]) 链接：https://pan.quark.cn/s/783b208a113a 夸克 网盘 电子书 pasted-text.txt"
+      "searchText": "麦家作品精选集 (麦家 [麦家]) 电子书 麦家作品精选集 (麦家 [麦家]) 链接：https://pan.quark.cn/s/783b208a113a 夸克 网盘 电子书 pasted-text.txt 麦家作品精选集 (麦家 麦家 )",
+      "sourceTitle": "麦家作品精选集 (麦家 [麦家])"
     },
     {
       "id": "r811",
@@ -13841,7 +14334,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r813",
-      "title": "愤怒的葡萄 ([美] 约翰·斯坦贝克 (John Steinbeck)著, 王一凡译)",
+      "title": "愤怒的葡萄 ( 美 约翰·斯坦贝克 (John Steinbeck)著, 王一凡译)",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/f2ea3d9ad96c",
       "code": "",
@@ -13854,11 +14347,12 @@ window.PAN_SEARCH_DATA = {
           "section": "电子书"
         }
       ],
-      "searchText": "愤怒的葡萄 ([美] 约翰·斯坦贝克 (John Steinbeck)著, 王一凡译) 电子书 愤怒的葡萄 ([美] 约翰·斯坦贝克 (John Steinbeck)著, 王一凡译) 链接：https://pan.quark.cn/s/f2ea3d9ad96c 夸克 网盘 电子书 pasted-text.txt"
+      "searchText": "愤怒的葡萄 ([美] 约翰·斯坦贝克 (John Steinbeck)著, 王一凡译) 电子书 愤怒的葡萄 ([美] 约翰·斯坦贝克 (John Steinbeck)著, 王一凡译) 链接：https://pan.quark.cn/s/f2ea3d9ad96c 夸克 网盘 电子书 pasted-text.txt 愤怒的葡萄 ( 美 约翰·斯坦贝克 (John Steinbeck)著, 王一凡译)",
+      "sourceTitle": "愤怒的葡萄 ([美] 约翰·斯坦贝克 (John Steinbeck)著, 王一凡译)"
     },
     {
       "id": "r814",
-      "title": "快乐的知识 (【德】尼采)",
+      "title": "快乐的知识 ( 德 尼采)",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/ed8cb4acb82a",
       "code": "",
@@ -13871,7 +14365,8 @@ window.PAN_SEARCH_DATA = {
           "section": "电子书"
         }
       ],
-      "searchText": "快乐的知识 (【德】尼采) 电子书 快乐的知识 (【德】尼采) 链接：https://pan.quark.cn/s/ed8cb4acb82a 夸克 网盘 电子书 pasted-text.txt"
+      "searchText": "快乐的知识 (【德】尼采) 电子书 快乐的知识 (【德】尼采) 链接：https://pan.quark.cn/s/ed8cb4acb82a 夸克 网盘 电子书 pasted-text.txt 快乐的知识 ( 德 尼采)",
+      "sourceTitle": "快乐的知识 (【德】尼采)"
     },
     {
       "id": "r815",
@@ -13892,7 +14387,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r816",
-      "title": "思考致富 (【美】希尔(Hill,N. ))",
+      "title": "思考致富 ( 美 希尔(Hill,N. ))",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/21b4eb61609f",
       "code": "",
@@ -13905,7 +14400,8 @@ window.PAN_SEARCH_DATA = {
           "section": "电子书"
         }
       ],
-      "searchText": "思考致富 (【美】希尔(Hill,N. )) 电子书 思考致富 (【美】希尔(Hill,N. )) 链接：https://pan.quark.cn/s/21b4eb61609f 夸克 网盘 电子书 pasted-text.txt"
+      "searchText": "思考致富 (【美】希尔(Hill,N. )) 电子书 思考致富 (【美】希尔(Hill,N. )) 链接：https://pan.quark.cn/s/21b4eb61609f 夸克 网盘 电子书 pasted-text.txt 思考致富 ( 美 希尔(Hill,N. ))",
+      "sourceTitle": "思考致富 (【美】希尔(Hill,N. ))"
     },
     {
       "id": "r817",
@@ -13994,7 +14490,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r822",
-      "title": "不原谅也没关系：复杂性创伤后压力综合征自我疗愈圣经 = Complex PTSD From Surviving to Thriving ([美] 皮特 · 沃克 (Pete Walker) 著 严菲...",
+      "title": "不原谅也没关系：复杂性创伤后压力综合征自我疗愈圣经 = Complex PTSD From Surviving to Thriving ( 美 皮特 · 沃克 (Pete Walker) 著 严菲...",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/9510777b385e",
       "code": "",
@@ -14007,7 +14503,8 @@ window.PAN_SEARCH_DATA = {
           "section": "电子书"
         }
       ],
-      "searchText": "不原谅也没关系：复杂性创伤后压力综合征自我疗愈圣经 = Complex PTSD From Surviving to Thriving ([美] 皮特 · 沃克 (Pete Walker) 著 严菲... 电子书 不原谅也没关系：复杂性创伤后压力综合征自我疗愈圣经 = Complex PTSD From Surviving to Thriving ([美] 皮特 · 沃克 (Pete Walker) 著 严菲... 链接：https://pan.quark.cn/s/9510777b385e 夸克 网盘 电子书 pasted-text.txt"
+      "searchText": "不原谅也没关系：复杂性创伤后压力综合征自我疗愈圣经 = Complex PTSD From Surviving to Thriving ([美] 皮特 · 沃克 (Pete Walker) 著 严菲... 电子书 不原谅也没关系：复杂性创伤后压力综合征自我疗愈圣经 = Complex PTSD From Surviving to Thriving ([美] 皮特 · 沃克 (Pete Walker) 著 严菲... 链接：https://pan.quark.cn/s/9510777b385e 夸克 网盘 电子书 pasted-text.txt 不原谅也没关系：复杂性创伤后压力综合征自我疗愈圣经 = Complex PTSD From Surviving to Thriving ( 美 皮特 · 沃克 (Pete Walker) 著 严菲...",
+      "sourceTitle": "不原谅也没关系：复杂性创伤后压力综合征自我疗愈圣经 = Complex PTSD From Surviving to Thriving ([美] 皮特 · 沃克 (Pete Walker) 著 严菲..."
     },
     {
       "id": "r823",
@@ -14028,7 +14525,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r824",
-      "title": "精排】南京大屠杀 (张纯如 [张纯如])",
+      "title": "精排 南京大屠杀 (张纯如 张纯如 )",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/00ef906d4fdd",
       "code": "",
@@ -14041,7 +14538,8 @@ window.PAN_SEARCH_DATA = {
           "section": "电子书"
         }
       ],
-      "searchText": "精排】南京大屠杀 (张纯如 [张纯如]) 电子书 精排】南京大屠杀 (张纯如 [张纯如]) 链接：https://pan.quark.cn/s/00ef906d4fdd 夸克 网盘 电子书 pasted-text.txt"
+      "searchText": "精排】南京大屠杀 (张纯如 [张纯如]) 电子书 精排】南京大屠杀 (张纯如 [张纯如]) 链接：https://pan.quark.cn/s/00ef906d4fdd 夸克 网盘 电子书 pasted-text.txt 精排 南京大屠杀 (张纯如 张纯如 )",
+      "sourceTitle": "精排】南京大屠杀 (张纯如 [张纯如])"
     },
     {
       "id": "r825",
@@ -14317,7 +14815,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r841",
-      "title": "毛泽东诗词全编鉴赏 (毛泽东 [毛泽东])",
+      "title": "毛泽东诗词全编鉴赏 (毛泽东 毛泽东 )",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/488ad5ea35ef",
       "code": "",
@@ -14330,7 +14828,8 @@ window.PAN_SEARCH_DATA = {
           "section": "电子书"
         }
       ],
-      "searchText": "毛泽东诗词全编鉴赏 (毛泽东 [毛泽东]) 电子书 毛泽东诗词全编鉴赏 (毛泽东 [毛泽东]) 链接：https://pan.quark.cn/s/488ad5ea35ef 夸克 网盘 电子书 pasted-text.txt"
+      "searchText": "毛泽东诗词全编鉴赏 (毛泽东 [毛泽东]) 电子书 毛泽东诗词全编鉴赏 (毛泽东 [毛泽东]) 链接：https://pan.quark.cn/s/488ad5ea35ef 夸克 网盘 电子书 pasted-text.txt 毛泽东诗词全编鉴赏 (毛泽东 毛泽东 )",
+      "sourceTitle": "毛泽东诗词全编鉴赏 (毛泽东 [毛泽东])"
     },
     {
       "id": "r842",
@@ -14453,7 +14952,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r849",
-      "title": "资治通鉴 ([宋] 司马光 著 胡三省 注)",
+      "title": "资治通鉴 ( 宋 司马光 著 胡三省 注)",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/ede4edff8f81",
       "code": "",
@@ -14466,7 +14965,8 @@ window.PAN_SEARCH_DATA = {
           "section": "电子书"
         }
       ],
-      "searchText": "资治通鉴 ([宋] 司马光 著 胡三省 注) 电子书 资治通鉴 ([宋] 司马光 著 胡三省 注) 链接：https://pan.quark.cn/s/ede4edff8f81 夸克 网盘 电子书 pasted-text.txt"
+      "searchText": "资治通鉴 ([宋] 司马光 著 胡三省 注) 电子书 资治通鉴 ([宋] 司马光 著 胡三省 注) 链接：https://pan.quark.cn/s/ede4edff8f81 夸克 网盘 电子书 pasted-text.txt 资治通鉴 ( 宋 司马光 著 胡三省 注)",
+      "sourceTitle": "资治通鉴 ([宋] 司马光 著 胡三省 注)"
     },
     {
       "id": "r850",
@@ -14487,7 +14987,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r851",
-      "title": "译文名著精选·第二辑（套装共28册）【上海译文出品！打造中文电子书市场一套完整的世界文学阅读体系！你口袋里的终身文学阅读计划！从简·奥... (z-library.sk, 1lib.sk, z-lib...",
+      "title": "译文名著精选·第二辑（套装共28册） 上海译文出品！打造中文电子书市场一套完整的世界文学阅读体系！你口袋里的终身文学阅读计划！从简·奥... (z-library.sk, 1lib.sk, z-lib...",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/efd5cf84e6e5",
       "code": "",
@@ -14500,7 +15000,8 @@ window.PAN_SEARCH_DATA = {
           "section": "电子书"
         }
       ],
-      "searchText": "译文名著精选·第二辑（套装共28册）【上海译文出品！打造中文电子书市场一套完整的世界文学阅读体系！你口袋里的终身文学阅读计划！从简·奥... (z-library.sk, 1lib.sk, z-lib... 电子书 译文名著精选·第二辑（套装共28册）【上海译文出品！打造中文电子书市场一套完整的世界文学阅读体系！你口袋里的终身文学阅读计划！从简·奥... (z-library.sk, 1lib.sk, z-lib... 链接：https://pan.quark.cn/s/efd5cf84e6e5 夸克 网盘 电子书 pasted-text.txt"
+      "searchText": "译文名著精选·第二辑（套装共28册）【上海译文出品！打造中文电子书市场一套完整的世界文学阅读体系！你口袋里的终身文学阅读计划！从简·奥... (z-library.sk, 1lib.sk, z-lib... 电子书 译文名著精选·第二辑（套装共28册）【上海译文出品！打造中文电子书市场一套完整的世界文学阅读体系！你口袋里的终身文学阅读计划！从简·奥... (z-library.sk, 1lib.sk, z-lib... 链接：https://pan.quark.cn/s/efd5cf84e6e5 夸克 网盘 电子书 pasted-text.txt 译文名著精选·第二辑（套装共28册） 上海译文出品！打造中文电子书市场一套完整的世界文学阅读体系！你口袋里的终身文学阅读计划！从简·奥... (z-library.sk, 1lib.sk, z-lib...",
+      "sourceTitle": "译文名著精选·第二辑（套装共28册）【上海译文出品！打造中文电子书市场一套完整的世界文学阅读体系！你口袋里的终身文学阅读计划！从简·奥... (z-library.sk, 1lib.sk, z-lib..."
     },
     {
       "id": "r852",
@@ -14521,7 +15022,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r853",
-      "title": "1、国省考名师、模块分类",
+      "title": "国省考名师、模块分类",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1YSchBLrdhrGXhXRL6pdB3g?pwd=qryk",
       "code": "qryk",
@@ -14534,11 +15035,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "1、国省考名师、模块分类 公考类 1、国省考名师、模块分类 链接：https://pan.baidu.com/s/1YSchBLrdhrGXhXRL6pdB3g?pwd=qryk 提取码：qryk qryk baidu https://pan.baidu.com/s/1YSchBLrdhrGXhXRL6pdB3g?pwd=qryk"
+      "searchText": "1、国省考名师、模块分类 公考类 1、国省考名师、模块分类 链接：https://pan.baidu.com/s/1YSchBLrdhrGXhXRL6pdB3g?pwd=qryk 提取码：qryk qryk baidu https://pan.baidu.com/s/1YSchBLrdhrGXhXRL6pdB3g?pwd=qryk 国省考名师、模块分类",
+      "sourceTitle": "1、国省考名师、模块分类"
     },
     {
       "id": "r854",
-      "title": "6、教资教招",
+      "title": "教资教招",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1_OKuqMomgmgP-8IIV8iJGQ?pwd=qryk",
       "code": "qryk",
@@ -14551,11 +15053,12 @@ window.PAN_SEARCH_DATA = {
           "section": "教招教资"
         }
       ],
-      "searchText": "6、教资教招 教招教资 6、教资教招 链接：https://pan.baidu.com/s/1_OKuqMomgmgP-8IIV8iJGQ?pwd=qryk 提取码：qryk qryk baidu https://pan.baidu.com/s/1_OKuqMomgmgP-8IIV8iJGQ?pwd=qryk"
+      "searchText": "6、教资教招 教招教资 6、教资教招 链接：https://pan.baidu.com/s/1_OKuqMomgmgP-8IIV8iJGQ?pwd=qryk 提取码：qryk qryk baidu https://pan.baidu.com/s/1_OKuqMomgmgP-8IIV8iJGQ?pwd=qryk 教资教招",
+      "sourceTitle": "6、教资教招"
     },
     {
       "id": "r855",
-      "title": "2、事业单位合集",
+      "title": "事业单位合集",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1BT6Dt0YLcdFKhyE9oclfTQ?pwd=qryk",
       "code": "qryk",
@@ -14568,11 +15071,12 @@ window.PAN_SEARCH_DATA = {
           "section": "事业单位"
         }
       ],
-      "searchText": "2、事业单位合集 事业单位 2、事业单位合集 链接：https://pan.baidu.com/s/1BT6Dt0YLcdFKhyE9oclfTQ?pwd=qryk 提取码：qryk qryk baidu https://pan.baidu.com/s/1BT6Dt0YLcdFKhyE9oclfTQ?pwd=qryk"
+      "searchText": "2、事业单位合集 事业单位 2、事业单位合集 链接：https://pan.baidu.com/s/1BT6Dt0YLcdFKhyE9oclfTQ?pwd=qryk 提取码：qryk qryk baidu https://pan.baidu.com/s/1BT6Dt0YLcdFKhyE9oclfTQ?pwd=qryk 事业单位合集",
+      "sourceTitle": "2、事业单位合集"
     },
     {
       "id": "r856",
-      "title": "4、公安、公专",
+      "title": "公安、公专",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1idDg8IMoxhVIo9eJ1p6f0w?pwd=qryk",
       "code": "qryk",
@@ -14585,11 +15089,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公安、公专"
         }
       ],
-      "searchText": "4、公安、公专 公安、公专 4、公安、公专 链接：https://pan.baidu.com/s/1idDg8IMoxhVIo9eJ1p6f0w?pwd=qryk 提取码：qryk qryk baidu https://pan.baidu.com/s/1idDg8IMoxhVIo9eJ1p6f0w?pwd=qryk"
+      "searchText": "4、公安、公专 公安、公专 4、公安、公专 链接：https://pan.baidu.com/s/1idDg8IMoxhVIo9eJ1p6f0w?pwd=qryk 提取码：qryk qryk baidu https://pan.baidu.com/s/1idDg8IMoxhVIo9eJ1p6f0w?pwd=qryk 公安、公专",
+      "sourceTitle": "4、公安、公专"
     },
     {
       "id": "r857",
-      "title": "3、三扶一支",
+      "title": "三扶一支",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1W8272V7hoixIIg3roA3o_A?pwd=qryk",
       "code": "qryk",
@@ -14602,11 +15107,12 @@ window.PAN_SEARCH_DATA = {
           "section": "三支一扶"
         }
       ],
-      "searchText": "3、三扶一支 三支一扶 3、三扶一支 链接：https://pan.baidu.com/s/1W8272V7hoixIIg3roA3o_A?pwd=qryk 提取码：qryk qryk baidu https://pan.baidu.com/s/1W8272V7hoixIIg3roA3o_A?pwd=qryk"
+      "searchText": "3、三扶一支 三支一扶 3、三扶一支 链接：https://pan.baidu.com/s/1W8272V7hoixIIg3roA3o_A?pwd=qryk 提取码：qryk qryk baidu https://pan.baidu.com/s/1W8272V7hoixIIg3roA3o_A?pwd=qryk 三扶一支",
+      "sourceTitle": "3、三扶一支"
     },
     {
       "id": "r858",
-      "title": "5、面试",
+      "title": "面试",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1Tb2b0ns7-j5QnKWn8EgoZQ?pwd=qryk",
       "code": "qryk",
@@ -14619,7 +15125,8 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "5、面试 面试 5、面试 链接：https://pan.baidu.com/s/1Tb2b0ns7-j5QnKWn8EgoZQ?pwd=qryk 提取码：qryk qryk baidu https://pan.baidu.com/s/1Tb2b0ns7-j5QnKWn8EgoZQ?pwd=qryk"
+      "searchText": "5、面试 面试 5、面试 链接：https://pan.baidu.com/s/1Tb2b0ns7-j5QnKWn8EgoZQ?pwd=qryk 提取码：qryk qryk baidu https://pan.baidu.com/s/1Tb2b0ns7-j5QnKWn8EgoZQ?pwd=qryk 面试",
+      "sourceTitle": "5、面试"
     },
     {
       "id": "r859",
@@ -14997,7 +15504,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r881",
-      "title": "行测申论】2027超格行测+申论全家桶课程（实战桶）",
+      "title": "行测申论 2027超格行测+申论全家桶课程（实战桶）",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1Kldzavg_nwuzDmWFBipqIQ?pwd=bssm",
       "code": "bssm",
@@ -15010,7 +15517,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "行测申论】2027超格行测+申论全家桶课程（实战桶） 公考类 行测申论】2027超格行测+申论全家桶课程（实战桶） 链接：https://pan.baidu.com/s/1Kldzavg_nwuzDmWFBipqIQ?pwd=bssm 提取码：bssm bssm baidu https://pan.baidu.com/s/1Kldzavg_nwuzDmWFBipqIQ?pwd=bssm"
+      "searchText": "行测申论】2027超格行测+申论全家桶课程（实战桶） 公考类 行测申论】2027超格行测+申论全家桶课程（实战桶） 链接：https://pan.baidu.com/s/1Kldzavg_nwuzDmWFBipqIQ?pwd=bssm 提取码：bssm bssm baidu https://pan.baidu.com/s/1Kldzavg_nwuzDmWFBipqIQ?pwd=bssm 行测申论 2027超格行测+申论全家桶课程（实战桶）",
+      "sourceTitle": "行测申论】2027超格行测+申论全家桶课程（实战桶）"
     },
     {
       "id": "r882",
@@ -15048,7 +15556,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r884",
-      "title": "政治理论】2027超哥国省考政治理论刷题课",
+      "title": "政治理论 2027超哥国省考政治理论刷题课",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/19EY22hYL71LGQkBr4WVXyA?pwd=m5nm",
       "code": "m5nm",
@@ -15061,7 +15569,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "政治理论】2027超哥国省考政治理论刷题课 公考类 政治理论】2027超哥国省考政治理论刷题课 链接：https://pan.baidu.com/s/19EY22hYL71LGQkBr4WVXyA?pwd=m5nm 提取码：m5nm m5nm baidu https://pan.baidu.com/s/19EY22hYL71LGQkBr4WVXyA?pwd=m5nm"
+      "searchText": "政治理论】2027超哥国省考政治理论刷题课 公考类 政治理论】2027超哥国省考政治理论刷题课 链接：https://pan.baidu.com/s/19EY22hYL71LGQkBr4WVXyA?pwd=m5nm 提取码：m5nm m5nm baidu https://pan.baidu.com/s/19EY22hYL71LGQkBr4WVXyA?pwd=m5nm 政治理论 2027超哥国省考政治理论刷题课",
+      "sourceTitle": "政治理论】2027超哥国省考政治理论刷题课"
     },
     {
       "id": "r885",
@@ -15082,7 +15591,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r886",
-      "title": "行测申论】2027超格行测+申论（五合一）夸夸刷刷题营",
+      "title": "行测申论 2027超格行测+申论（五合一）夸夸刷刷题营",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1zfqZnGm64J08EeQIwhZq4g?pwd=bssm",
       "code": "bssm",
@@ -15095,7 +15604,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "行测申论】2027超格行测+申论（五合一）夸夸刷刷题营 公考类 行测申论】2027超格行测+申论（五合一）夸夸刷刷题营 链接：https://pan.baidu.com/s/1zfqZnGm64J08EeQIwhZq4g?pwd=bssm 提取码：bssm bssm baidu https://pan.baidu.com/s/1zfqZnGm64J08EeQIwhZq4g?pwd=bssm"
+      "searchText": "行测申论】2027超格行测+申论（五合一）夸夸刷刷题营 公考类 行测申论】2027超格行测+申论（五合一）夸夸刷刷题营 链接：https://pan.baidu.com/s/1zfqZnGm64J08EeQIwhZq4g?pwd=bssm 提取码：bssm bssm baidu https://pan.baidu.com/s/1zfqZnGm64J08EeQIwhZq4g?pwd=bssm 行测申论 2027超格行测+申论（五合一）夸夸刷刷题营",
+      "sourceTitle": "行测申论】2027超格行测+申论（五合一）夸夸刷刷题营"
     },
     {
       "id": "r887",
@@ -15116,7 +15626,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r888",
-      "title": "2027年国省考、选调笔试基础通关课【JS",
+      "title": "2027年国省考、选调笔试基础通关课 JS",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/15FYOEdoOaf0PajD4THayVQ?pwd=jhf6",
       "code": "jhf6",
@@ -15129,7 +15639,8 @@ window.PAN_SEARCH_DATA = {
           "section": "选调遴选"
         }
       ],
-      "searchText": "2027年国省考、选调笔试基础通关课【JS 选调遴选 2027年国省考、选调笔试基础通关课【JS 链接：https://pan.baidu.com/s/15FYOEdoOaf0PajD4THayVQ?pwd=jhf6 提取码：jhf6 jhf6 baidu https://pan.baidu.com/s/15FYOEdoOaf0PajD4THayVQ?pwd=jhf6"
+      "searchText": "2027年国省考、选调笔试基础通关课【JS 选调遴选 2027年国省考、选调笔试基础通关课【JS 链接：https://pan.baidu.com/s/15FYOEdoOaf0PajD4THayVQ?pwd=jhf6 提取码：jhf6 jhf6 baidu https://pan.baidu.com/s/15FYOEdoOaf0PajD4THayVQ?pwd=jhf6 2027年国省考、选调笔试基础通关课 JS",
+      "sourceTitle": "2027年国省考、选调笔试基础通关课【JS"
     },
     {
       "id": "r889",
@@ -15167,7 +15678,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r891",
-      "title": "024】2027小P公考国省考数资判系统班",
+      "title": "024 2027小P公考国省考数资判系统班",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/15yecNucKeFSAkKMl6PsmyA?pwd=jhf6",
       "code": "jhf6",
@@ -15180,11 +15691,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "024】2027小P公考国省考数资判系统班 公考类 024】2027小P公考国省考数资判系统班 链接：https://pan.baidu.com/s/15yecNucKeFSAkKMl6PsmyA?pwd=jhf6 提取码：jhf6 jhf6 baidu https://pan.baidu.com/s/15yecNucKeFSAkKMl6PsmyA?pwd=jhf6"
+      "searchText": "024】2027小P公考国省考数资判系统班 公考类 024】2027小P公考国省考数资判系统班 链接：https://pan.baidu.com/s/15yecNucKeFSAkKMl6PsmyA?pwd=jhf6 提取码：jhf6 jhf6 baidu https://pan.baidu.com/s/15yecNucKeFSAkKMl6PsmyA?pwd=jhf6 024 2027小P公考国省考数资判系统班",
+      "sourceTitle": "024】2027小P公考国省考数资判系统班"
     },
     {
       "id": "r892",
-      "title": "政治理论】2027超哥政治理论时政热点小锦囊",
+      "title": "政治理论 2027超哥政治理论时政热点小锦囊",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1aJP5IDcdKZt24iZ9Xi0vvg?pwd=m5nm",
       "code": "m5nm",
@@ -15197,7 +15709,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "政治理论】2027超哥政治理论时政热点小锦囊 公考类 政治理论】2027超哥政治理论时政热点小锦囊 链接：https://pan.baidu.com/s/1aJP5IDcdKZt24iZ9Xi0vvg?pwd=m5nm 提取码：m5nm m5nm baidu https://pan.baidu.com/s/1aJP5IDcdKZt24iZ9Xi0vvg?pwd=m5nm"
+      "searchText": "政治理论】2027超哥政治理论时政热点小锦囊 公考类 政治理论】2027超哥政治理论时政热点小锦囊 链接：https://pan.baidu.com/s/1aJP5IDcdKZt24iZ9Xi0vvg?pwd=m5nm 提取码：m5nm m5nm baidu https://pan.baidu.com/s/1aJP5IDcdKZt24iZ9Xi0vvg?pwd=m5nm 政治理论 2027超哥政治理论时政热点小锦囊",
+      "sourceTitle": "政治理论】2027超哥政治理论时政热点小锦囊"
     },
     {
       "id": "r893",
@@ -15218,7 +15731,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r894",
-      "title": "言语】2027雨菲言语图文带背800词",
+      "title": "言语 2027雨菲言语图文带背800词",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1fqpMecX7LlotwGRvg-thqQ?pwd=ixpg",
       "code": "ixpg",
@@ -15231,11 +15744,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "言语】2027雨菲言语图文带背800词 公考类 言语】2027雨菲言语图文带背800词 链接：https://pan.baidu.com/s/1fqpMecX7LlotwGRvg-thqQ?pwd=ixpg 提取码：ixpg ixpg baidu https://pan.baidu.com/s/1fqpMecX7LlotwGRvg-thqQ?pwd=ixpg"
+      "searchText": "言语】2027雨菲言语图文带背800词 公考类 言语】2027雨菲言语图文带背800词 链接：https://pan.baidu.com/s/1fqpMecX7LlotwGRvg-thqQ?pwd=ixpg 提取码：ixpg ixpg baidu https://pan.baidu.com/s/1fqpMecX7LlotwGRvg-thqQ?pwd=ixpg 言语 2027雨菲言语图文带背800词",
+      "sourceTitle": "言语】2027雨菲言语图文带背800词"
     },
     {
       "id": "r895",
-      "title": "言语】2027雨菲言语选词填空大满贯",
+      "title": "言语 2027雨菲言语选词填空大满贯",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1EzGxJA9lfH3rVf_fsMkaTw?pwd=ixpg",
       "code": "ixpg",
@@ -15248,7 +15762,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "言语】2027雨菲言语选词填空大满贯 公考类 言语】2027雨菲言语选词填空大满贯 链接：https://pan.baidu.com/s/1EzGxJA9lfH3rVf_fsMkaTw?pwd=ixpg 提取码：ixpg ixpg baidu https://pan.baidu.com/s/1EzGxJA9lfH3rVf_fsMkaTw?pwd=ixpg"
+      "searchText": "言语】2027雨菲言语选词填空大满贯 公考类 言语】2027雨菲言语选词填空大满贯 链接：https://pan.baidu.com/s/1EzGxJA9lfH3rVf_fsMkaTw?pwd=ixpg 提取码：ixpg ixpg baidu https://pan.baidu.com/s/1EzGxJA9lfH3rVf_fsMkaTw?pwd=ixpg 言语 2027雨菲言语选词填空大满贯",
+      "sourceTitle": "言语】2027雨菲言语选词填空大满贯"
     },
     {
       "id": "r896",
@@ -15405,7 +15920,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r905",
-      "title": "政治常识】2027国省事考小黑政治理论常识全家桶",
+      "title": "政治常识 2027国省事考小黑政治理论常识全家桶",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1Bs0vPoCH7oqz4tppwdxryg?pwd=f6q1",
       "code": "f6q1",
@@ -15418,7 +15933,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "政治常识】2027国省事考小黑政治理论常识全家桶 公考类 政治常识】2027国省事考小黑政治理论常识全家桶 链接：https://pan.baidu.com/s/1Bs0vPoCH7oqz4tppwdxryg?pwd=f6q1 提取码：f6q1 f6q1 baidu https://pan.baidu.com/s/1Bs0vPoCH7oqz4tppwdxryg?pwd=f6q1"
+      "searchText": "政治常识】2027国省事考小黑政治理论常识全家桶 公考类 政治常识】2027国省事考小黑政治理论常识全家桶 链接：https://pan.baidu.com/s/1Bs0vPoCH7oqz4tppwdxryg?pwd=f6q1 提取码：f6q1 f6q1 baidu https://pan.baidu.com/s/1Bs0vPoCH7oqz4tppwdxryg?pwd=f6q1 政治常识 2027国省事考小黑政治理论常识全家桶",
+      "sourceTitle": "政治常识】2027国省事考小黑政治理论常识全家桶"
     },
     {
       "id": "r906",
@@ -15541,7 +16057,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r913",
-      "title": "图推】2027刘义恒图推以练代背",
+      "title": "图推 2027刘义恒图推以练代背",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1-a8eZnLCqGr6oyhqToeynA?pwd=vfih",
       "code": "vfih",
@@ -15554,7 +16070,8 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "图推】2027刘义恒图推以练代背 其他类别考试 图推】2027刘义恒图推以练代背 链接：https://pan.baidu.com/s/1-a8eZnLCqGr6oyhqToeynA?pwd=vfih 提取码：vfih vfih baidu https://pan.baidu.com/s/1-a8eZnLCqGr6oyhqToeynA?pwd=vfih"
+      "searchText": "图推】2027刘义恒图推以练代背 其他类别考试 图推】2027刘义恒图推以练代背 链接：https://pan.baidu.com/s/1-a8eZnLCqGr6oyhqToeynA?pwd=vfih 提取码：vfih vfih baidu https://pan.baidu.com/s/1-a8eZnLCqGr6oyhqToeynA?pwd=vfih 图推 2027刘义恒图推以练代背",
+      "sourceTitle": "图推】2027刘义恒图推以练代背"
     },
     {
       "id": "r914",
@@ -15609,7 +16126,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r917",
-      "title": "数资】2027牟立志数资夜生活",
+      "title": "数资 2027牟立志数资夜生活",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1Uup0XnfRI4lTeOkyXqUmmQ?pwd=ixpg",
       "code": "ixpg",
@@ -15622,7 +16139,8 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "数资】2027牟立志数资夜生活 其他类别考试 数资】2027牟立志数资夜生活 链接：https://pan.baidu.com/s/1Uup0XnfRI4lTeOkyXqUmmQ?pwd=ixpg 提取码：ixpg ixpg baidu https://pan.baidu.com/s/1Uup0XnfRI4lTeOkyXqUmmQ?pwd=ixpg"
+      "searchText": "数资】2027牟立志数资夜生活 其他类别考试 数资】2027牟立志数资夜生活 链接：https://pan.baidu.com/s/1Uup0XnfRI4lTeOkyXqUmmQ?pwd=ixpg 提取码：ixpg ixpg baidu https://pan.baidu.com/s/1Uup0XnfRI4lTeOkyXqUmmQ?pwd=ixpg 数资 2027牟立志数资夜生活",
+      "sourceTitle": "数资】2027牟立志数资夜生活"
     },
     {
       "id": "r918",
@@ -15677,7 +16195,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r921",
-      "title": "海绵公考】省考十日速通，李焕&楚香凝&韩超&刘亚男",
+      "title": "海绵公考 省考十日速通，李焕&楚香凝&韩超&刘亚男",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1fKBMFerkWCm7bgmntWyq9w?pwd=jhf6",
       "code": "jhf6",
@@ -15690,7 +16208,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "海绵公考】省考十日速通，李焕&楚香凝&韩超&刘亚男 公考类 海绵公考】省考十日速通，李焕&楚香凝&韩超&刘亚男 链接：https://pan.baidu.com/s/1fKBMFerkWCm7bgmntWyq9w?pwd=jhf6 提取码：jhf6 jhf6 baidu https://pan.baidu.com/s/1fKBMFerkWCm7bgmntWyq9w?pwd=jhf6"
+      "searchText": "海绵公考】省考十日速通，李焕&楚香凝&韩超&刘亚男 公考类 海绵公考】省考十日速通，李焕&楚香凝&韩超&刘亚男 链接：https://pan.baidu.com/s/1fKBMFerkWCm7bgmntWyq9w?pwd=jhf6 提取码：jhf6 jhf6 baidu https://pan.baidu.com/s/1fKBMFerkWCm7bgmntWyq9w?pwd=jhf6 海绵公考 省考十日速通，李焕&楚香凝&韩超&刘亚男",
+      "sourceTitle": "海绵公考】省考十日速通，李焕&楚香凝&韩超&刘亚男"
     },
     {
       "id": "r923",
@@ -15762,7 +16281,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r927",
-      "title": "1、2026国省考名师课程",
+      "title": "2026国省考名师课程",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1W2BrqNJqHsjXPMLRjx-yGA?pwd=s1ya",
       "code": "s1ya",
@@ -15775,7 +16294,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "1、2026国省考名师课程 公考类 1、2026国省考名师课程 链接：https://pan.baidu.com/s/1W2BrqNJqHsjXPMLRjx-yGA?pwd=s1ya 提取码：s1ya s1ya 百度 网盘 百度网盘链接.txt"
+      "searchText": "1、2026国省考名师课程 公考类 1、2026国省考名师课程 链接：https://pan.baidu.com/s/1W2BrqNJqHsjXPMLRjx-yGA?pwd=s1ya 提取码：s1ya s1ya 百度 网盘 百度网盘链接.txt 2026国省考名师课程",
+      "sourceTitle": "1、2026国省考名师课程"
     },
     {
       "id": "r928",
@@ -15847,7 +16367,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r932",
-      "title": "2026年天晓申论套卷批改班【10期",
+      "title": "2026年天晓申论套卷批改班 10期",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1AqeBEPO72OrH6j5_A6wV5w?pwd=bzsd",
       "code": "bzsd",
@@ -15860,11 +16380,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "2026年天晓申论套卷批改班【10期 公考类 2026年天晓申论套卷批改班【10期 链接：https://pan.baidu.com/s/1AqeBEPO72OrH6j5_A6wV5w?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1AqeBEPO72OrH6j5_A6wV5w?pwd=bzsd"
+      "searchText": "2026年天晓申论套卷批改班【10期 公考类 2026年天晓申论套卷批改班【10期 链接：https://pan.baidu.com/s/1AqeBEPO72OrH6j5_A6wV5w?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1AqeBEPO72OrH6j5_A6wV5w?pwd=bzsd 2026年天晓申论套卷批改班 10期",
+      "sourceTitle": "2026年天晓申论套卷批改班【10期"
     },
     {
       "id": "r933",
-      "title": "027】2026岳飞资料每日跟刷题",
+      "title": "027 2026岳飞资料每日跟刷题",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1r2AVJEftl8QTQoMcxhRbBQ?pwd=bzsd",
       "code": "bzsd",
@@ -15877,11 +16398,12 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "027】2026岳飞资料每日跟刷题 其他类别考试 027】2026岳飞资料每日跟刷题 链接：https://pan.baidu.com/s/1r2AVJEftl8QTQoMcxhRbBQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1r2AVJEftl8QTQoMcxhRbBQ?pwd=bzsd"
+      "searchText": "027】2026岳飞资料每日跟刷题 其他类别考试 027】2026岳飞资料每日跟刷题 链接：https://pan.baidu.com/s/1r2AVJEftl8QTQoMcxhRbBQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1r2AVJEftl8QTQoMcxhRbBQ?pwd=bzsd 027 2026岳飞资料每日跟刷题",
+      "sourceTitle": "027】2026岳飞资料每日跟刷题"
     },
     {
       "id": "r934",
-      "title": "077】2026年四海拾伊15天速算训练营",
+      "title": "077 2026年四海拾伊15天速算训练营",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1uqUGPFQFyhtrj36ZLsRd1A?pwd=bzsd",
       "code": "bzsd",
@@ -15894,11 +16416,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "077】2026年四海拾伊15天速算训练营 公考类 077】2026年四海拾伊15天速算训练营 链接：https://pan.baidu.com/s/1uqUGPFQFyhtrj36ZLsRd1A?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1uqUGPFQFyhtrj36ZLsRd1A?pwd=bzsd"
+      "searchText": "077】2026年四海拾伊15天速算训练营 公考类 077】2026年四海拾伊15天速算训练营 链接：https://pan.baidu.com/s/1uqUGPFQFyhtrj36ZLsRd1A?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1uqUGPFQFyhtrj36ZLsRd1A?pwd=bzsd 077 2026年四海拾伊15天速算训练营",
+      "sourceTitle": "077】2026年四海拾伊15天速算训练营"
     },
     {
       "id": "r935",
-      "title": "100】小新公考",
+      "title": "100 小新公考",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/11fZbBBx2ak1cTYlbZgTuXw?pwd=bzsd",
       "code": "bzsd",
@@ -15911,7 +16434,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "100】小新公考 公考类 100】小新公考 链接：https://pan.baidu.com/s/11fZbBBx2ak1cTYlbZgTuXw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/11fZbBBx2ak1cTYlbZgTuXw?pwd=bzsd"
+      "searchText": "100】小新公考 公考类 100】小新公考 链接：https://pan.baidu.com/s/11fZbBBx2ak1cTYlbZgTuXw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/11fZbBBx2ak1cTYlbZgTuXw?pwd=bzsd 100 小新公考",
+      "sourceTitle": "100】小新公考"
     },
     {
       "id": "r936",
@@ -15932,7 +16456,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r937",
-      "title": "037】2026年大懒猫言语专项600题",
+      "title": "037 2026年大懒猫言语专项600题",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1_9Q9kFY_5-L_1tl025npzw?pwd=bzsd",
       "code": "bzsd",
@@ -15945,7 +16469,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "037】2026年大懒猫言语专项600题 公考类 037】2026年大懒猫言语专项600题 链接：https://pan.baidu.com/s/1_9Q9kFY_5-L_1tl025npzw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1_9Q9kFY_5-L_1tl025npzw?pwd=bzsd"
+      "searchText": "037】2026年大懒猫言语专项600题 公考类 037】2026年大懒猫言语专项600题 链接：https://pan.baidu.com/s/1_9Q9kFY_5-L_1tl025npzw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1_9Q9kFY_5-L_1tl025npzw?pwd=bzsd 037 2026年大懒猫言语专项600题",
+      "sourceTitle": "037】2026年大懒猫言语专项600题"
     },
     {
       "id": "r938",
@@ -16000,7 +16525,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r941",
-      "title": "112】2026年为民公考国考真题精讲提升冲刺班",
+      "title": "112 2026年为民公考国考真题精讲提升冲刺班",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1Od3oZzNCMOgCKkkMwArZyw?pwd=bzsd",
       "code": "bzsd",
@@ -16013,11 +16538,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "112】2026年为民公考国考真题精讲提升冲刺班 公考类 112】2026年为民公考国考真题精讲提升冲刺班 链接：https://pan.baidu.com/s/1Od3oZzNCMOgCKkkMwArZyw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1Od3oZzNCMOgCKkkMwArZyw?pwd=bzsd"
+      "searchText": "112】2026年为民公考国考真题精讲提升冲刺班 公考类 112】2026年为民公考国考真题精讲提升冲刺班 链接：https://pan.baidu.com/s/1Od3oZzNCMOgCKkkMwArZyw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1Od3oZzNCMOgCKkkMwArZyw?pwd=bzsd 112 2026年为民公考国考真题精讲提升冲刺班",
+      "sourceTitle": "112】2026年为民公考国考真题精讲提升冲刺班"
     },
     {
       "id": "r942",
-      "title": "05】李铁公基12000题刷题课（近五年最新公基真题）",
+      "title": "05 李铁公基12000题刷题课（近五年最新公基真题）",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1TPjkYrlb77QTE6CYSIbcFA?pwd=bzsd",
       "code": "bzsd",
@@ -16030,11 +16556,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "05】李铁公基12000题刷题课（近五年最新公基真题） 公考类 05】李铁公基12000题刷题课（近五年最新公基真题） 链接：https://pan.baidu.com/s/1TPjkYrlb77QTE6CYSIbcFA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1TPjkYrlb77QTE6CYSIbcFA?pwd=bzsd"
+      "searchText": "05】李铁公基12000题刷题课（近五年最新公基真题） 公考类 05】李铁公基12000题刷题课（近五年最新公基真题） 链接：https://pan.baidu.com/s/1TPjkYrlb77QTE6CYSIbcFA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1TPjkYrlb77QTE6CYSIbcFA?pwd=bzsd 05 李铁公基12000题刷题课（近五年最新公基真题）",
+      "sourceTitle": "05】李铁公基12000题刷题课（近五年最新公基真题）"
     },
     {
       "id": "r943",
-      "title": "177】2026年省考袁东申论领跑营理论刷题班",
+      "title": "177 2026年省考袁东申论领跑营理论刷题班",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1mH6AqJ-fxZlU4eBB1cESqg?pwd=bzsd",
       "code": "bzsd",
@@ -16047,11 +16574,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "177】2026年省考袁东申论领跑营理论刷题班 公考类 177】2026年省考袁东申论领跑营理论刷题班 链接：https://pan.baidu.com/s/1mH6AqJ-fxZlU4eBB1cESqg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1mH6AqJ-fxZlU4eBB1cESqg?pwd=bzsd"
+      "searchText": "177】2026年省考袁东申论领跑营理论刷题班 公考类 177】2026年省考袁东申论领跑营理论刷题班 链接：https://pan.baidu.com/s/1mH6AqJ-fxZlU4eBB1cESqg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1mH6AqJ-fxZlU4eBB1cESqg?pwd=bzsd 177 2026年省考袁东申论领跑营理论刷题班",
+      "sourceTitle": "177】2026年省考袁东申论领跑营理论刷题班"
     },
     {
       "id": "r944",
-      "title": "2026天晓申论套卷批改班【10期",
+      "title": "2026天晓申论套卷批改班 10期",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1C1LOxIQ1IWko67NyWpnj2Q?pwd=bzsd",
       "code": "bzsd",
@@ -16064,11 +16592,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "2026天晓申论套卷批改班【10期 公考类 2026天晓申论套卷批改班【10期 链接：https://pan.baidu.com/s/1C1LOxIQ1IWko67NyWpnj2Q?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1C1LOxIQ1IWko67NyWpnj2Q?pwd=bzsd"
+      "searchText": "2026天晓申论套卷批改班【10期 公考类 2026天晓申论套卷批改班【10期 链接：https://pan.baidu.com/s/1C1LOxIQ1IWko67NyWpnj2Q?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1C1LOxIQ1IWko67NyWpnj2Q?pwd=bzsd 2026天晓申论套卷批改班 10期",
+      "sourceTitle": "2026天晓申论套卷批改班【10期"
     },
     {
       "id": "r945",
-      "title": "145】2026年申论系统课：手把手教你零基础到高分【未雨",
+      "title": "145 2026年申论系统课：手把手教你零基础到高分 未雨",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1duSibBPWscLYZUfJuQPYbw?pwd=bzsd",
       "code": "bzsd",
@@ -16081,11 +16610,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "145】2026年申论系统课：手把手教你零基础到高分【未雨 公考类 145】2026年申论系统课：手把手教你零基础到高分【未雨 链接：https://pan.baidu.com/s/1duSibBPWscLYZUfJuQPYbw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1duSibBPWscLYZUfJuQPYbw?pwd=bzsd"
+      "searchText": "145】2026年申论系统课：手把手教你零基础到高分【未雨 公考类 145】2026年申论系统课：手把手教你零基础到高分【未雨 链接：https://pan.baidu.com/s/1duSibBPWscLYZUfJuQPYbw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1duSibBPWscLYZUfJuQPYbw?pwd=bzsd 145 2026年申论系统课：手把手教你零基础到高分 未雨",
+      "sourceTitle": "145】2026年申论系统课：手把手教你零基础到高分【未雨"
     },
     {
       "id": "r946",
-      "title": "公考行测-数量关系】2026国考省考通用，朱曦老师精讲，独创体系147个命题思维题型技巧思维总结",
+      "title": "公考行测-数量关系 2026国考省考通用，朱曦老师精讲，独创体系147个命题思维题型技巧思维总结",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/11Aw3hk1Cax9gqjqPkeWyHA?pwd=bzsd",
       "code": "bzsd",
@@ -16098,11 +16628,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "公考行测-数量关系】2026国考省考通用，朱曦老师精讲，独创体系147个命题思维题型技巧思维总结 公考类 公考行测-数量关系】2026国考省考通用，朱曦老师精讲，独创体系147个命题思维题型技巧思维总结 链接：https://pan.baidu.com/s/11Aw3hk1Cax9gqjqPkeWyHA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/11Aw3hk1Cax9gqjqPkeWyHA?pwd=bzsd"
+      "searchText": "公考行测-数量关系】2026国考省考通用，朱曦老师精讲，独创体系147个命题思维题型技巧思维总结 公考类 公考行测-数量关系】2026国考省考通用，朱曦老师精讲，独创体系147个命题思维题型技巧思维总结 链接：https://pan.baidu.com/s/11Aw3hk1Cax9gqjqPkeWyHA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/11Aw3hk1Cax9gqjqPkeWyHA?pwd=bzsd 公考行测-数量关系 2026国考省考通用，朱曦老师精讲，独创体系147个命题思维题型技巧思维总结",
+      "sourceTitle": "公考行测-数量关系】2026国考省考通用，朱曦老师精讲，独创体系147个命题思维题型技巧思维总结"
     },
     {
       "id": "r947",
-      "title": "019】白鹭26申论扎马步+易行",
+      "title": "019 白鹭26申论扎马步+易行",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1hC7XvLE9Erm28UvlFtxpng?pwd=bzsd",
       "code": "bzsd",
@@ -16115,11 +16646,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "019】白鹭26申论扎马步+易行 公考类 019】白鹭26申论扎马步+易行 链接：https://pan.baidu.com/s/1hC7XvLE9Erm28UvlFtxpng?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1hC7XvLE9Erm28UvlFtxpng?pwd=bzsd"
+      "searchText": "019】白鹭26申论扎马步+易行 公考类 019】白鹭26申论扎马步+易行 链接：https://pan.baidu.com/s/1hC7XvLE9Erm28UvlFtxpng?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1hC7XvLE9Erm28UvlFtxpng?pwd=bzsd 019 白鹭26申论扎马步+易行",
+      "sourceTitle": "019】白鹭26申论扎马步+易行"
     },
     {
       "id": "r948",
-      "title": "言语】2026省考雨菲言语速解36计",
+      "title": "言语 2026省考雨菲言语速解36计",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1FXC7tGCH2YjqU5Nav2zIlw?pwd=bzsd",
       "code": "bzsd",
@@ -16132,11 +16664,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "言语】2026省考雨菲言语速解36计 公考类 言语】2026省考雨菲言语速解36计 链接：https://pan.baidu.com/s/1FXC7tGCH2YjqU5Nav2zIlw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1FXC7tGCH2YjqU5Nav2zIlw?pwd=bzsd"
+      "searchText": "言语】2026省考雨菲言语速解36计 公考类 言语】2026省考雨菲言语速解36计 链接：https://pan.baidu.com/s/1FXC7tGCH2YjqU5Nav2zIlw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1FXC7tGCH2YjqU5Nav2zIlw?pwd=bzsd 言语 2026省考雨菲言语速解36计",
+      "sourceTitle": "言语】2026省考雨菲言语速解36计"
     },
     {
       "id": "r949",
-      "title": "116】2026年飞扬申论公文题早课",
+      "title": "116 2026年飞扬申论公文题早课",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1nf1fFr8r3quJh52YHijChA?pwd=bzsd",
       "code": "bzsd",
@@ -16149,11 +16682,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "116】2026年飞扬申论公文题早课 公考类 116】2026年飞扬申论公文题早课 链接：https://pan.baidu.com/s/1nf1fFr8r3quJh52YHijChA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1nf1fFr8r3quJh52YHijChA?pwd=bzsd"
+      "searchText": "116】2026年飞扬申论公文题早课 公考类 116】2026年飞扬申论公文题早课 链接：https://pan.baidu.com/s/1nf1fFr8r3quJh52YHijChA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1nf1fFr8r3quJh52YHijChA?pwd=bzsd 116 2026年飞扬申论公文题早课",
+      "sourceTitle": "116】2026年飞扬申论公文题早课"
     },
     {
       "id": "r950",
-      "title": "007】2026年逻辑不楠判断推理理论课",
+      "title": "007 2026年逻辑不楠判断推理理论课",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1_LdupKkxxf5g3gDm4iVxPA?pwd=bzsd",
       "code": "bzsd",
@@ -16166,11 +16700,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "007】2026年逻辑不楠判断推理理论课 公考类 007】2026年逻辑不楠判断推理理论课 链接：https://pan.baidu.com/s/1_LdupKkxxf5g3gDm4iVxPA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1_LdupKkxxf5g3gDm4iVxPA?pwd=bzsd"
+      "searchText": "007】2026年逻辑不楠判断推理理论课 公考类 007】2026年逻辑不楠判断推理理论课 链接：https://pan.baidu.com/s/1_LdupKkxxf5g3gDm4iVxPA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1_LdupKkxxf5g3gDm4iVxPA?pwd=bzsd 007 2026年逻辑不楠判断推理理论课",
+      "sourceTitle": "007】2026年逻辑不楠判断推理理论课"
     },
     {
       "id": "r951",
-      "title": "086】2026爱打篮球的公考人资料分析800题（160篇）",
+      "title": "086 2026爱打篮球的公考人资料分析800题（160篇）",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1JnYWMMVWMcM4NvMEXFzIUA?pwd=bzsd",
       "code": "bzsd",
@@ -16183,11 +16718,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "086】2026爱打篮球的公考人资料分析800题（160篇） 公考类 086】2026爱打篮球的公考人资料分析800题（160篇） 链接：https://pan.baidu.com/s/1JnYWMMVWMcM4NvMEXFzIUA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1JnYWMMVWMcM4NvMEXFzIUA?pwd=bzsd"
+      "searchText": "086】2026爱打篮球的公考人资料分析800题（160篇） 公考类 086】2026爱打篮球的公考人资料分析800题（160篇） 链接：https://pan.baidu.com/s/1JnYWMMVWMcM4NvMEXFzIUA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1JnYWMMVWMcM4NvMEXFzIUA?pwd=bzsd 086 2026爱打篮球的公考人资料分析800题（160篇）",
+      "sourceTitle": "086】2026爱打篮球的公考人资料分析800题（160篇）"
     },
     {
       "id": "r952",
-      "title": "044】合并套题版：数量最新五年国省联选（59套）【叽叽喳喳的公考",
+      "title": "044 合并套题版：数量最新五年国省联选（59套） 叽叽喳喳的公考",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1ax2FezVAm67mEVBYhOoJ2w?pwd=bzsd",
       "code": "bzsd",
@@ -16200,11 +16736,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "044】合并套题版：数量最新五年国省联选（59套）【叽叽喳喳的公考 公考类 044】合并套题版：数量最新五年国省联选（59套）【叽叽喳喳的公考 链接：https://pan.baidu.com/s/1ax2FezVAm67mEVBYhOoJ2w?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1ax2FezVAm67mEVBYhOoJ2w?pwd=bzsd"
+      "searchText": "044】合并套题版：数量最新五年国省联选（59套）【叽叽喳喳的公考 公考类 044】合并套题版：数量最新五年国省联选（59套）【叽叽喳喳的公考 链接：https://pan.baidu.com/s/1ax2FezVAm67mEVBYhOoJ2w?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1ax2FezVAm67mEVBYhOoJ2w?pwd=bzsd 044 合并套题版：数量最新五年国省联选（59套） 叽叽喳喳的公考",
+      "sourceTitle": "044】合并套题版：数量最新五年国省联选（59套）【叽叽喳喳的公考"
     },
     {
       "id": "r953",
-      "title": "066】2026年杨攀行测政治理论一课通",
+      "title": "066 2026年杨攀行测政治理论一课通",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1m66oLcmn3b7To6jNtKMVUQ?pwd=bzsd",
       "code": "bzsd",
@@ -16217,11 +16754,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "066】2026年杨攀行测政治理论一课通 公考类 066】2026年杨攀行测政治理论一课通 链接：https://pan.baidu.com/s/1m66oLcmn3b7To6jNtKMVUQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1m66oLcmn3b7To6jNtKMVUQ?pwd=bzsd"
+      "searchText": "066】2026年杨攀行测政治理论一课通 公考类 066】2026年杨攀行测政治理论一课通 链接：https://pan.baidu.com/s/1m66oLcmn3b7To6jNtKMVUQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1m66oLcmn3b7To6jNtKMVUQ?pwd=bzsd 066 2026年杨攀行测政治理论一课通",
+      "sourceTitle": "066】2026年杨攀行测政治理论一课通"
     },
     {
       "id": "r954",
-      "title": "2026年多省联考数资常三合一冲刺刷题课【小Y在日记",
+      "title": "2026年多省联考数资常三合一冲刺刷题课 小Y在日记",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1x1cL7HE2Ht-2zQtzvCRmqQ?pwd=bzsd",
       "code": "bzsd",
@@ -16234,11 +16772,12 @@ window.PAN_SEARCH_DATA = {
           "section": "事业单位"
         }
       ],
-      "searchText": "2026年多省联考数资常三合一冲刺刷题课【小Y在日记 事业单位 2026年多省联考数资常三合一冲刺刷题课【小Y在日记 链接：https://pan.baidu.com/s/1x1cL7HE2Ht-2zQtzvCRmqQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1x1cL7HE2Ht-2zQtzvCRmqQ?pwd=bzsd"
+      "searchText": "2026年多省联考数资常三合一冲刺刷题课【小Y在日记 事业单位 2026年多省联考数资常三合一冲刺刷题课【小Y在日记 链接：https://pan.baidu.com/s/1x1cL7HE2Ht-2zQtzvCRmqQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1x1cL7HE2Ht-2zQtzvCRmqQ?pwd=bzsd 2026年多省联考数资常三合一冲刺刷题课 小Y在日记",
+      "sourceTitle": "2026年多省联考数资常三合一冲刺刷题课【小Y在日记"
     },
     {
       "id": "r955",
-      "title": "075】2026年国考&广东省考程日升图形推理600题",
+      "title": "075 2026年国考&广东省考程日升图形推理600题",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/15XAzriluz_PMfWd_V_OfvQ?pwd=bzsd",
       "code": "bzsd",
@@ -16251,7 +16790,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "075】2026年国考&广东省考程日升图形推理600题 公考类 075】2026年国考&广东省考程日升图形推理600题 链接：https://pan.baidu.com/s/15XAzriluz_PMfWd_V_OfvQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/15XAzriluz_PMfWd_V_OfvQ?pwd=bzsd"
+      "searchText": "075】2026年国考&广东省考程日升图形推理600题 公考类 075】2026年国考&广东省考程日升图形推理600题 链接：https://pan.baidu.com/s/15XAzriluz_PMfWd_V_OfvQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/15XAzriluz_PMfWd_V_OfvQ?pwd=bzsd 075 2026年国考&广东省考程日升图形推理600题",
+      "sourceTitle": "075】2026年国考&广东省考程日升图形推理600题"
     },
     {
       "id": "r956",
@@ -16272,7 +16812,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r957",
-      "title": "014】2026年叽叽喳喳数量精讲快解50套题",
+      "title": "014 2026年叽叽喳喳数量精讲快解50套题",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1tvm-b99nWIdKD5rsibTr9w?pwd=bzsd",
       "code": "bzsd",
@@ -16285,11 +16825,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "014】2026年叽叽喳喳数量精讲快解50套题 公考类 014】2026年叽叽喳喳数量精讲快解50套题 链接：https://pan.baidu.com/s/1tvm-b99nWIdKD5rsibTr9w?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1tvm-b99nWIdKD5rsibTr9w?pwd=bzsd"
+      "searchText": "014】2026年叽叽喳喳数量精讲快解50套题 公考类 014】2026年叽叽喳喳数量精讲快解50套题 链接：https://pan.baidu.com/s/1tvm-b99nWIdKD5rsibTr9w?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1tvm-b99nWIdKD5rsibTr9w?pwd=bzsd 014 2026年叽叽喳喳数量精讲快解50套题",
+      "sourceTitle": "014】2026年叽叽喳喳数量精讲快解50套题"
     },
     {
       "id": "r958",
-      "title": "143】2026年天津市考冀小锋申论考前冲刺",
+      "title": "143 2026年天津市考冀小锋申论考前冲刺",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1QkQDjQFkM8hBRU4wVEdTZg?pwd=bzsd",
       "code": "bzsd",
@@ -16302,11 +16843,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "143】2026年天津市考冀小锋申论考前冲刺 公考类 143】2026年天津市考冀小锋申论考前冲刺 链接：https://pan.baidu.com/s/1QkQDjQFkM8hBRU4wVEdTZg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1QkQDjQFkM8hBRU4wVEdTZg?pwd=bzsd"
+      "searchText": "143】2026年天津市考冀小锋申论考前冲刺 公考类 143】2026年天津市考冀小锋申论考前冲刺 链接：https://pan.baidu.com/s/1QkQDjQFkM8hBRU4wVEdTZg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1QkQDjQFkM8hBRU4wVEdTZg?pwd=bzsd 143 2026年天津市考冀小锋申论考前冲刺",
+      "sourceTitle": "143】2026年天津市考冀小锋申论考前冲刺"
     },
     {
       "id": "r959",
-      "title": "117】2026忧郁牛牛考前冲刺押题全家桶（国考+小联考）",
+      "title": "117 2026忧郁牛牛考前冲刺押题全家桶（国考+小联考）",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/12oKAErMapCFCPMuQtDLBEg?pwd=bzsd",
       "code": "bzsd",
@@ -16319,11 +16861,12 @@ window.PAN_SEARCH_DATA = {
           "section": "事业单位"
         }
       ],
-      "searchText": "117】2026忧郁牛牛考前冲刺押题全家桶（国考+小联考） 事业单位 117】2026忧郁牛牛考前冲刺押题全家桶（国考+小联考） 链接：https://pan.baidu.com/s/12oKAErMapCFCPMuQtDLBEg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/12oKAErMapCFCPMuQtDLBEg?pwd=bzsd"
+      "searchText": "117】2026忧郁牛牛考前冲刺押题全家桶（国考+小联考） 事业单位 117】2026忧郁牛牛考前冲刺押题全家桶（国考+小联考） 链接：https://pan.baidu.com/s/12oKAErMapCFCPMuQtDLBEg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/12oKAErMapCFCPMuQtDLBEg?pwd=bzsd 117 2026忧郁牛牛考前冲刺押题全家桶（国考+小联考）",
+      "sourceTitle": "117】2026忧郁牛牛考前冲刺押题全家桶（国考+小联考）"
     },
     {
       "id": "r960",
-      "title": "015】2026年国考大懒猫言语理解理论课",
+      "title": "015 2026年国考大懒猫言语理解理论课",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/17CIXvyF6hsDBBlQVvV9olw?pwd=bzsd",
       "code": "bzsd",
@@ -16336,11 +16879,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "015】2026年国考大懒猫言语理解理论课 公考类 015】2026年国考大懒猫言语理解理论课 链接：https://pan.baidu.com/s/17CIXvyF6hsDBBlQVvV9olw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/17CIXvyF6hsDBBlQVvV9olw?pwd=bzsd"
+      "searchText": "015】2026年国考大懒猫言语理解理论课 公考类 015】2026年国考大懒猫言语理解理论课 链接：https://pan.baidu.com/s/17CIXvyF6hsDBBlQVvV9olw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/17CIXvyF6hsDBBlQVvV9olw?pwd=bzsd 015 2026年国考大懒猫言语理解理论课",
+      "sourceTitle": "015】2026年国考大懒猫言语理解理论课"
     },
     {
       "id": "r961",
-      "title": "104】2026年时政是条线冲刺课",
+      "title": "104 2026年时政是条线冲刺课",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/15utDXNFlAwWEZ_E7WYkXfw?pwd=bzsd",
       "code": "bzsd",
@@ -16353,11 +16897,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "104】2026年时政是条线冲刺课 公考类 104】2026年时政是条线冲刺课 链接：https://pan.baidu.com/s/15utDXNFlAwWEZ_E7WYkXfw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/15utDXNFlAwWEZ_E7WYkXfw?pwd=bzsd"
+      "searchText": "104】2026年时政是条线冲刺课 公考类 104】2026年时政是条线冲刺课 链接：https://pan.baidu.com/s/15utDXNFlAwWEZ_E7WYkXfw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/15utDXNFlAwWEZ_E7WYkXfw?pwd=bzsd 104 2026年时政是条线冲刺课",
+      "sourceTitle": "104】2026年时政是条线冲刺课"
     },
     {
       "id": "r962",
-      "title": "011】26爱打篮球的公考人资料分析加速度（速算＋理论+专项刷题）",
+      "title": "011 26爱打篮球的公考人资料分析加速度（速算＋理论+专项刷题）",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1Bv9y3-Xo0LlK-DwDk55KGg?pwd=bzsd",
       "code": "bzsd",
@@ -16370,11 +16915,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "011】26爱打篮球的公考人资料分析加速度（速算＋理论+专项刷题） 公考类 011】26爱打篮球的公考人资料分析加速度（速算＋理论+专项刷题） 链接：https://pan.baidu.com/s/1Bv9y3-Xo0LlK-DwDk55KGg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1Bv9y3-Xo0LlK-DwDk55KGg?pwd=bzsd"
+      "searchText": "011】26爱打篮球的公考人资料分析加速度（速算＋理论+专项刷题） 公考类 011】26爱打篮球的公考人资料分析加速度（速算＋理论+专项刷题） 链接：https://pan.baidu.com/s/1Bv9y3-Xo0LlK-DwDk55KGg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1Bv9y3-Xo0LlK-DwDk55KGg?pwd=bzsd 011 26爱打篮球的公考人资料分析加速度（速算＋理论+专项刷题）",
+      "sourceTitle": "011】26爱打篮球的公考人资料分析加速度（速算＋理论+专项刷题）"
     },
     {
       "id": "r963",
-      "title": "058】苏金鹏2026数量关系通关课（理论+拔高刷题）",
+      "title": "058 苏金鹏2026数量关系通关课（理论+拔高刷题）",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/14IRdyNdlGIz9RdiCBXBnvg?pwd=bzsd",
       "code": "bzsd",
@@ -16387,11 +16933,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "058】苏金鹏2026数量关系通关课（理论+拔高刷题） 公考类 058】苏金鹏2026数量关系通关课（理论+拔高刷题） 链接：https://pan.baidu.com/s/14IRdyNdlGIz9RdiCBXBnvg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/14IRdyNdlGIz9RdiCBXBnvg?pwd=bzsd"
+      "searchText": "058】苏金鹏2026数量关系通关课（理论+拔高刷题） 公考类 058】苏金鹏2026数量关系通关课（理论+拔高刷题） 链接：https://pan.baidu.com/s/14IRdyNdlGIz9RdiCBXBnvg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/14IRdyNdlGIz9RdiCBXBnvg?pwd=bzsd 058 苏金鹏2026数量关系通关课（理论+拔高刷题）",
+      "sourceTitle": "058】苏金鹏2026数量关系通关课（理论+拔高刷题）"
     },
     {
       "id": "r964",
-      "title": "033】2026年CG（五合一）行测+申论夸夸刷",
+      "title": "033 2026年CG（五合一）行测+申论夸夸刷",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1z_XLv84IHqWoXvCHGQ9Kzg?pwd=bzsd",
       "code": "bzsd",
@@ -16404,11 +16951,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "033】2026年CG（五合一）行测+申论夸夸刷 公考类 033】2026年CG（五合一）行测+申论夸夸刷 链接：https://pan.baidu.com/s/1z_XLv84IHqWoXvCHGQ9Kzg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1z_XLv84IHqWoXvCHGQ9Kzg?pwd=bzsd"
+      "searchText": "033】2026年CG（五合一）行测+申论夸夸刷 公考类 033】2026年CG（五合一）行测+申论夸夸刷 链接：https://pan.baidu.com/s/1z_XLv84IHqWoXvCHGQ9Kzg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1z_XLv84IHqWoXvCHGQ9Kzg?pwd=bzsd 033 2026年CG（五合一）行测+申论夸夸刷",
+      "sourceTitle": "033】2026年CG（五合一）行测+申论夸夸刷"
     },
     {
       "id": "r965",
-      "title": "76】2026小驴申论笔试系统课",
+      "title": "76 2026小驴申论笔试系统课",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1TlJvDQhj5b006RJxXWcwLg?pwd=bzsd",
       "code": "bzsd",
@@ -16421,7 +16969,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "76】2026小驴申论笔试系统课 公考类 76】2026小驴申论笔试系统课 链接：https://pan.baidu.com/s/1TlJvDQhj5b006RJxXWcwLg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1TlJvDQhj5b006RJxXWcwLg?pwd=bzsd"
+      "searchText": "76】2026小驴申论笔试系统课 公考类 76】2026小驴申论笔试系统课 链接：https://pan.baidu.com/s/1TlJvDQhj5b006RJxXWcwLg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1TlJvDQhj5b006RJxXWcwLg?pwd=bzsd 76 2026小驴申论笔试系统课",
+      "sourceTitle": "76】2026小驴申论笔试系统课"
     },
     {
       "id": "r966",
@@ -16459,7 +17008,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r968",
-      "title": "05】超好运小bud",
+      "title": "05 超好运小bud",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1SXyTnDjYn4VD6dV0HUfpbA?pwd=bzsd",
       "code": "bzsd",
@@ -16472,11 +17021,12 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "05】超好运小bud 其他类别考试 05】超好运小bud 链接：https://pan.baidu.com/s/1SXyTnDjYn4VD6dV0HUfpbA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1SXyTnDjYn4VD6dV0HUfpbA?pwd=bzsd"
+      "searchText": "05】超好运小bud 其他类别考试 05】超好运小bud 链接：https://pan.baidu.com/s/1SXyTnDjYn4VD6dV0HUfpbA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1SXyTnDjYn4VD6dV0HUfpbA?pwd=bzsd 05 超好运小bud",
+      "sourceTitle": "05】超好运小bud"
     },
     {
       "id": "r969",
-      "title": "047】2026年白鹭申论破题阵突破营",
+      "title": "047 2026年白鹭申论破题阵突破营",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1IUX4j1hDuVZIs4GL3ynWfw?pwd=bzsd",
       "code": "bzsd",
@@ -16489,7 +17039,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "047】2026年白鹭申论破题阵突破营 公考类 047】2026年白鹭申论破题阵突破营 链接：https://pan.baidu.com/s/1IUX4j1hDuVZIs4GL3ynWfw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1IUX4j1hDuVZIs4GL3ynWfw?pwd=bzsd"
+      "searchText": "047】2026年白鹭申论破题阵突破营 公考类 047】2026年白鹭申论破题阵突破营 链接：https://pan.baidu.com/s/1IUX4j1hDuVZIs4GL3ynWfw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1IUX4j1hDuVZIs4GL3ynWfw?pwd=bzsd 047 2026年白鹭申论破题阵突破营",
+      "sourceTitle": "047】2026年白鹭申论破题阵突破营"
     },
     {
       "id": "r970",
@@ -16510,7 +17061,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r971",
-      "title": "002】2026年国省事三考大姨夫三合一全家桶",
+      "title": "002 2026年国省事三考大姨夫三合一全家桶",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/17lMZzgKSMsF9ifdZIAoCKQ?pwd=bzsd",
       "code": "bzsd",
@@ -16523,7 +17074,8 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "002】2026年国省事三考大姨夫三合一全家桶 其他类别考试 002】2026年国省事三考大姨夫三合一全家桶 链接：https://pan.baidu.com/s/17lMZzgKSMsF9ifdZIAoCKQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/17lMZzgKSMsF9ifdZIAoCKQ?pwd=bzsd"
+      "searchText": "002】2026年国省事三考大姨夫三合一全家桶 其他类别考试 002】2026年国省事三考大姨夫三合一全家桶 链接：https://pan.baidu.com/s/17lMZzgKSMsF9ifdZIAoCKQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/17lMZzgKSMsF9ifdZIAoCKQ?pwd=bzsd 002 2026年国省事三考大姨夫三合一全家桶",
+      "sourceTitle": "002】2026年国省事三考大姨夫三合一全家桶"
     },
     {
       "id": "r972",
@@ -16561,7 +17113,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r974",
-      "title": "152】2026年天晓申论套卷刷题课（11套卷）",
+      "title": "152 2026年天晓申论套卷刷题课（11套卷）",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1JJE1ZXEVOmyeY17XhWrfAg?pwd=bzsd",
       "code": "bzsd",
@@ -16574,11 +17126,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "152】2026年天晓申论套卷刷题课（11套卷） 公考类 152】2026年天晓申论套卷刷题课（11套卷） 链接：https://pan.baidu.com/s/1JJE1ZXEVOmyeY17XhWrfAg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1JJE1ZXEVOmyeY17XhWrfAg?pwd=bzsd"
+      "searchText": "152】2026年天晓申论套卷刷题课（11套卷） 公考类 152】2026年天晓申论套卷刷题课（11套卷） 链接：https://pan.baidu.com/s/1JJE1ZXEVOmyeY17XhWrfAg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1JJE1ZXEVOmyeY17XhWrfAg?pwd=bzsd 152 2026年天晓申论套卷刷题课（11套卷）",
+      "sourceTitle": "152】2026年天晓申论套卷刷题课（11套卷）"
     },
     {
       "id": "r975",
-      "title": "006】2026年超格行测申论（六合一）理论实战班",
+      "title": "006 2026年超格行测申论（六合一）理论实战班",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1r305bpr-Eoo7KAKoISNzYw?pwd=bzsd",
       "code": "bzsd",
@@ -16591,7 +17144,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "006】2026年超格行测申论（六合一）理论实战班 公考类 006】2026年超格行测申论（六合一）理论实战班 链接：https://pan.baidu.com/s/1r305bpr-Eoo7KAKoISNzYw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1r305bpr-Eoo7KAKoISNzYw?pwd=bzsd"
+      "searchText": "006】2026年超格行测申论（六合一）理论实战班 公考类 006】2026年超格行测申论（六合一）理论实战班 链接：https://pan.baidu.com/s/1r305bpr-Eoo7KAKoISNzYw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1r305bpr-Eoo7KAKoISNzYw?pwd=bzsd 006 2026年超格行测申论（六合一）理论实战班",
+      "sourceTitle": "006】2026年超格行测申论（六合一）理论实战班"
     },
     {
       "id": "r976",
@@ -16612,7 +17166,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r977",
-      "title": "001】2026年国省考小黑政治理论+常识判断系统班",
+      "title": "001 2026年国省考小黑政治理论+常识判断系统班",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/11num3HuSByIxqbIPl8wWIA?pwd=bzsd",
       "code": "bzsd",
@@ -16625,7 +17179,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "001】2026年国省考小黑政治理论+常识判断系统班 公考类 001】2026年国省考小黑政治理论+常识判断系统班 链接：https://pan.baidu.com/s/11num3HuSByIxqbIPl8wWIA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/11num3HuSByIxqbIPl8wWIA?pwd=bzsd"
+      "searchText": "001】2026年国省考小黑政治理论+常识判断系统班 公考类 001】2026年国省考小黑政治理论+常识判断系统班 链接：https://pan.baidu.com/s/11num3HuSByIxqbIPl8wWIA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/11num3HuSByIxqbIPl8wWIA?pwd=bzsd 001 2026年国省考小黑政治理论+常识判断系统班",
+      "sourceTitle": "001】2026年国省考小黑政治理论+常识判断系统班"
     },
     {
       "id": "r978",
@@ -16646,7 +17201,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r979",
-      "title": "055】2026小张申论系统课",
+      "title": "055 2026小张申论系统课",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1wVzFoJyM6b6t23PTvy6qBg?pwd=bzsd",
       "code": "bzsd",
@@ -16659,11 +17214,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "055】2026小张申论系统课 公考类 055】2026小张申论系统课 链接：https://pan.baidu.com/s/1wVzFoJyM6b6t23PTvy6qBg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1wVzFoJyM6b6t23PTvy6qBg?pwd=bzsd"
+      "searchText": "055】2026小张申论系统课 公考类 055】2026小张申论系统课 链接：https://pan.baidu.com/s/1wVzFoJyM6b6t23PTvy6qBg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1wVzFoJyM6b6t23PTvy6qBg?pwd=bzsd 055 2026小张申论系统课",
+      "sourceTitle": "055】2026小张申论系统课"
     },
     {
       "id": "r980",
-      "title": "080】2026年超哥政治理论背诵手册",
+      "title": "080 2026年超哥政治理论背诵手册",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/15To29tMgTeNYiQrTxiFROg?pwd=bzsd",
       "code": "bzsd",
@@ -16676,11 +17232,12 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "080】2026年超哥政治理论背诵手册 其他类别考试 080】2026年超哥政治理论背诵手册 链接：https://pan.baidu.com/s/15To29tMgTeNYiQrTxiFROg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/15To29tMgTeNYiQrTxiFROg?pwd=bzsd"
+      "searchText": "080】2026年超哥政治理论背诵手册 其他类别考试 080】2026年超哥政治理论背诵手册 链接：https://pan.baidu.com/s/15To29tMgTeNYiQrTxiFROg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/15To29tMgTeNYiQrTxiFROg?pwd=bzsd 080 2026年超哥政治理论背诵手册",
+      "sourceTitle": "080】2026年超哥政治理论背诵手册"
     },
     {
       "id": "r981",
-      "title": "013】2026晨宇言语大神思维体系课",
+      "title": "013 2026晨宇言语大神思维体系课",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/12DnKyBdg2w4aFOE58CbobQ?pwd=bzsd",
       "code": "bzsd",
@@ -16693,11 +17250,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "013】2026晨宇言语大神思维体系课 公考类 013】2026晨宇言语大神思维体系课 链接：https://pan.baidu.com/s/12DnKyBdg2w4aFOE58CbobQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/12DnKyBdg2w4aFOE58CbobQ?pwd=bzsd"
+      "searchText": "013】2026晨宇言语大神思维体系课 公考类 013】2026晨宇言语大神思维体系课 链接：https://pan.baidu.com/s/12DnKyBdg2w4aFOE58CbobQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/12DnKyBdg2w4aFOE58CbobQ?pwd=bzsd 013 2026晨宇言语大神思维体系课",
+      "sourceTitle": "013】2026晨宇言语大神思维体系课"
     },
     {
       "id": "r982",
-      "title": "174】2026年申论系统课：手把手教你零基础到高分【未雨",
+      "title": "174 2026年申论系统课：手把手教你零基础到高分 未雨",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1LptNtdWXh56YMfNhaZhnQg?pwd=bzsd",
       "code": "bzsd",
@@ -16710,7 +17268,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "174】2026年申论系统课：手把手教你零基础到高分【未雨 公考类 174】2026年申论系统课：手把手教你零基础到高分【未雨 链接：https://pan.baidu.com/s/1LptNtdWXh56YMfNhaZhnQg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1LptNtdWXh56YMfNhaZhnQg?pwd=bzsd"
+      "searchText": "174】2026年申论系统课：手把手教你零基础到高分【未雨 公考类 174】2026年申论系统课：手把手教你零基础到高分【未雨 链接：https://pan.baidu.com/s/1LptNtdWXh56YMfNhaZhnQg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1LptNtdWXh56YMfNhaZhnQg?pwd=bzsd 174 2026年申论系统课：手把手教你零基础到高分 未雨",
+      "sourceTitle": "174】2026年申论系统课：手把手教你零基础到高分【未雨"
     },
     {
       "id": "r983",
@@ -16731,7 +17290,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r984",
-      "title": "039】2026年阿里木江言语系统班",
+      "title": "039 2026年阿里木江言语系统班",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1y-v-ZaYV_o724lGqjgQFFA?pwd=bzsd",
       "code": "bzsd",
@@ -16744,11 +17303,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "039】2026年阿里木江言语系统班 公考类 039】2026年阿里木江言语系统班 链接：https://pan.baidu.com/s/1y-v-ZaYV_o724lGqjgQFFA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1y-v-ZaYV_o724lGqjgQFFA?pwd=bzsd"
+      "searchText": "039】2026年阿里木江言语系统班 公考类 039】2026年阿里木江言语系统班 链接：https://pan.baidu.com/s/1y-v-ZaYV_o724lGqjgQFFA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1y-v-ZaYV_o724lGqjgQFFA?pwd=bzsd 039 2026年阿里木江言语系统班",
+      "sourceTitle": "039】2026年阿里木江言语系统班"
     },
     {
       "id": "r985",
-      "title": "046】2026年柳岩逻辑填空必刷300题",
+      "title": "046 2026年柳岩逻辑填空必刷300题",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/10gVlt2cI23ws_TFdruHQkA?pwd=bzsd",
       "code": "bzsd",
@@ -16761,7 +17321,8 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "046】2026年柳岩逻辑填空必刷300题 其他类别考试 046】2026年柳岩逻辑填空必刷300题 链接：https://pan.baidu.com/s/10gVlt2cI23ws_TFdruHQkA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/10gVlt2cI23ws_TFdruHQkA?pwd=bzsd"
+      "searchText": "046】2026年柳岩逻辑填空必刷300题 其他类别考试 046】2026年柳岩逻辑填空必刷300题 链接：https://pan.baidu.com/s/10gVlt2cI23ws_TFdruHQkA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/10gVlt2cI23ws_TFdruHQkA?pwd=bzsd 046 2026年柳岩逻辑填空必刷300题",
+      "sourceTitle": "046】2026年柳岩逻辑填空必刷300题"
     },
     {
       "id": "r986",
@@ -16782,7 +17343,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r987",
-      "title": "098】2026年广东省考政治理论（考点速通）",
+      "title": "098 2026年广东省考政治理论（考点速通）",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1Vuh85eWm8HdXB_0v-lqXRg?pwd=bzsd",
       "code": "bzsd",
@@ -16795,11 +17356,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "098】2026年广东省考政治理论（考点速通） 公考类 098】2026年广东省考政治理论（考点速通） 链接：https://pan.baidu.com/s/1Vuh85eWm8HdXB_0v-lqXRg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1Vuh85eWm8HdXB_0v-lqXRg?pwd=bzsd"
+      "searchText": "098】2026年广东省考政治理论（考点速通） 公考类 098】2026年广东省考政治理论（考点速通） 链接：https://pan.baidu.com/s/1Vuh85eWm8HdXB_0v-lqXRg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1Vuh85eWm8HdXB_0v-lqXRg?pwd=bzsd 098 2026年广东省考政治理论（考点速通）",
+      "sourceTitle": "098】2026年广东省考政治理论（考点速通）"
     },
     {
       "id": "r988",
-      "title": "045】资料估算拔高9讲+1000道最新五年真题【叽叽喳喳的公考",
+      "title": "045 资料估算拔高9讲+1000道最新五年真题 叽叽喳喳的公考",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1_KC0EfMzp1Yey5sn0MFsfQ?pwd=bzsd",
       "code": "bzsd",
@@ -16812,7 +17374,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "045】资料估算拔高9讲+1000道最新五年真题【叽叽喳喳的公考 公考类 045】资料估算拔高9讲+1000道最新五年真题【叽叽喳喳的公考 链接：https://pan.baidu.com/s/1_KC0EfMzp1Yey5sn0MFsfQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1_KC0EfMzp1Yey5sn0MFsfQ?pwd=bzsd"
+      "searchText": "045】资料估算拔高9讲+1000道最新五年真题【叽叽喳喳的公考 公考类 045】资料估算拔高9讲+1000道最新五年真题【叽叽喳喳的公考 链接：https://pan.baidu.com/s/1_KC0EfMzp1Yey5sn0MFsfQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1_KC0EfMzp1Yey5sn0MFsfQ?pwd=bzsd 045 资料估算拔高9讲+1000道最新五年真题 叽叽喳喳的公考",
+      "sourceTitle": "045】资料估算拔高9讲+1000道最新五年真题【叽叽喳喳的公考"
     },
     {
       "id": "r989",
@@ -16850,7 +17413,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r991",
-      "title": "018】2026年花生十三全科争议题专项解析班",
+      "title": "018 2026年花生十三全科争议题专项解析班",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1lYeKiZQNDLziTyh40wbA7g?pwd=bzsd",
       "code": "bzsd",
@@ -16863,11 +17426,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "018】2026年花生十三全科争议题专项解析班 公考类 018】2026年花生十三全科争议题专项解析班 链接：https://pan.baidu.com/s/1lYeKiZQNDLziTyh40wbA7g?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1lYeKiZQNDLziTyh40wbA7g?pwd=bzsd"
+      "searchText": "018】2026年花生十三全科争议题专项解析班 公考类 018】2026年花生十三全科争议题专项解析班 链接：https://pan.baidu.com/s/1lYeKiZQNDLziTyh40wbA7g?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1lYeKiZQNDLziTyh40wbA7g?pwd=bzsd 018 2026年花生十三全科争议题专项解析班",
+      "sourceTitle": "018】2026年花生十三全科争议题专项解析班"
     },
     {
       "id": "r992",
-      "title": "062】2026年国省考王军涛常识判断理论课",
+      "title": "062 2026年国省考王军涛常识判断理论课",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/17BZiztg1lMdmDNdLqksIsA?pwd=bzsd",
       "code": "bzsd",
@@ -16880,11 +17444,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "062】2026年国省考王军涛常识判断理论课 公考类 062】2026年国省考王军涛常识判断理论课 链接：https://pan.baidu.com/s/17BZiztg1lMdmDNdLqksIsA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/17BZiztg1lMdmDNdLqksIsA?pwd=bzsd"
+      "searchText": "062】2026年国省考王军涛常识判断理论课 公考类 062】2026年国省考王军涛常识判断理论课 链接：https://pan.baidu.com/s/17BZiztg1lMdmDNdLqksIsA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/17BZiztg1lMdmDNdLqksIsA?pwd=bzsd 062 2026年国省考王军涛常识判断理论课",
+      "sourceTitle": "062】2026年国省考王军涛常识判断理论课"
     },
     {
       "id": "r993",
-      "title": "0001】2026袁东（初心公考）合集",
+      "title": "0001 2026袁东（初心公考）合集",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1zmc-F2V107J3jSX9Dtuarw?pwd=bzsd",
       "code": "bzsd",
@@ -16897,7 +17462,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "0001】2026袁东（初心公考）合集 公考类 0001】2026袁东（初心公考）合集 链接：https://pan.baidu.com/s/1zmc-F2V107J3jSX9Dtuarw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1zmc-F2V107J3jSX9Dtuarw?pwd=bzsd"
+      "searchText": "0001】2026袁东（初心公考）合集 公考类 0001】2026袁东（初心公考）合集 链接：https://pan.baidu.com/s/1zmc-F2V107J3jSX9Dtuarw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1zmc-F2V107J3jSX9Dtuarw?pwd=bzsd 0001 2026袁东（初心公考）合集",
+      "sourceTitle": "0001】2026袁东（初心公考）合集"
     },
     {
       "id": "r994",
@@ -16918,7 +17484,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r995",
-      "title": "146】2026年天晓申论理论课（新大纲）",
+      "title": "146 2026年天晓申论理论课（新大纲）",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1WParZPyhYgyHmwdsR3k13w?pwd=bzsd",
       "code": "bzsd",
@@ -16931,11 +17497,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "146】2026年天晓申论理论课（新大纲） 公考类 146】2026年天晓申论理论课（新大纲） 链接：https://pan.baidu.com/s/1WParZPyhYgyHmwdsR3k13w?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1WParZPyhYgyHmwdsR3k13w?pwd=bzsd"
+      "searchText": "146】2026年天晓申论理论课（新大纲） 公考类 146】2026年天晓申论理论课（新大纲） 链接：https://pan.baidu.com/s/1WParZPyhYgyHmwdsR3k13w?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1WParZPyhYgyHmwdsR3k13w?pwd=bzsd 146 2026年天晓申论理论课（新大纲）",
+      "sourceTitle": "146】2026年天晓申论理论课（新大纲）"
     },
     {
       "id": "r996",
-      "title": "106】2026四海逻辑判断600题刷题精讲班",
+      "title": "106 2026四海逻辑判断600题刷题精讲班",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1ykFZIx2jQV_Uo3IW7iPeSA?pwd=bzsd",
       "code": "bzsd",
@@ -16948,11 +17515,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "106】2026四海逻辑判断600题刷题精讲班 公考类 106】2026四海逻辑判断600题刷题精讲班 链接：https://pan.baidu.com/s/1ykFZIx2jQV_Uo3IW7iPeSA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1ykFZIx2jQV_Uo3IW7iPeSA?pwd=bzsd"
+      "searchText": "106】2026四海逻辑判断600题刷题精讲班 公考类 106】2026四海逻辑判断600题刷题精讲班 链接：https://pan.baidu.com/s/1ykFZIx2jQV_Uo3IW7iPeSA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1ykFZIx2jQV_Uo3IW7iPeSA?pwd=bzsd 106 2026四海逻辑判断600题刷题精讲班",
+      "sourceTitle": "106】2026四海逻辑判断600题刷题精讲班"
     },
     {
       "id": "r997",
-      "title": "087】2026年龙飞立体图推理论刷题班",
+      "title": "087 2026年龙飞立体图推理论刷题班",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1MxdhplHozBzZWRmVE25blg?pwd=bzsd",
       "code": "bzsd",
@@ -16965,11 +17533,12 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "087】2026年龙飞立体图推理论刷题班 其他类别考试 087】2026年龙飞立体图推理论刷题班 链接：https://pan.baidu.com/s/1MxdhplHozBzZWRmVE25blg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1MxdhplHozBzZWRmVE25blg?pwd=bzsd"
+      "searchText": "087】2026年龙飞立体图推理论刷题班 其他类别考试 087】2026年龙飞立体图推理论刷题班 链接：https://pan.baidu.com/s/1MxdhplHozBzZWRmVE25blg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1MxdhplHozBzZWRmVE25blg?pwd=bzsd 087 2026年龙飞立体图推理论刷题班",
+      "sourceTitle": "087】2026年龙飞立体图推理论刷题班"
     },
     {
       "id": "r998",
-      "title": "095】2026年花生十三飞扬行测申论套题二期",
+      "title": "095 2026年花生十三飞扬行测申论套题二期",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1kf1ZeeFXlguzRcTEkqLB6w?pwd=bzsd",
       "code": "bzsd",
@@ -16982,11 +17551,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "095】2026年花生十三飞扬行测申论套题二期 公考类 095】2026年花生十三飞扬行测申论套题二期 链接：https://pan.baidu.com/s/1kf1ZeeFXlguzRcTEkqLB6w?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1kf1ZeeFXlguzRcTEkqLB6w?pwd=bzsd"
+      "searchText": "095】2026年花生十三飞扬行测申论套题二期 公考类 095】2026年花生十三飞扬行测申论套题二期 链接：https://pan.baidu.com/s/1kf1ZeeFXlguzRcTEkqLB6w?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1kf1ZeeFXlguzRcTEkqLB6w?pwd=bzsd 095 2026年花生十三飞扬行测申论套题二期",
+      "sourceTitle": "095】2026年花生十三飞扬行测申论套题二期"
     },
     {
       "id": "r999",
-      "title": "124】2026年超哥政治理论冲刺大盘点",
+      "title": "124 2026年超哥政治理论冲刺大盘点",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1qGbNaOMxnTspUEouUjghJw?pwd=bzsd",
       "code": "bzsd",
@@ -16999,11 +17569,12 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "124】2026年超哥政治理论冲刺大盘点 其他类别考试 124】2026年超哥政治理论冲刺大盘点 链接：https://pan.baidu.com/s/1qGbNaOMxnTspUEouUjghJw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1qGbNaOMxnTspUEouUjghJw?pwd=bzsd"
+      "searchText": "124】2026年超哥政治理论冲刺大盘点 其他类别考试 124】2026年超哥政治理论冲刺大盘点 链接：https://pan.baidu.com/s/1qGbNaOMxnTspUEouUjghJw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1qGbNaOMxnTspUEouUjghJw?pwd=bzsd 124 2026年超哥政治理论冲刺大盘点",
+      "sourceTitle": "124】2026年超哥政治理论冲刺大盘点"
     },
     {
       "id": "r1000",
-      "title": "031】2026年青菜白玉汤判断推理体系课",
+      "title": "031 2026年青菜白玉汤判断推理体系课",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1Bbnj2YWTsxi338PVxJeSOw?pwd=bzsd",
       "code": "bzsd",
@@ -17016,7 +17587,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "031】2026年青菜白玉汤判断推理体系课 公考类 031】2026年青菜白玉汤判断推理体系课 链接：https://pan.baidu.com/s/1Bbnj2YWTsxi338PVxJeSOw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1Bbnj2YWTsxi338PVxJeSOw?pwd=bzsd"
+      "searchText": "031】2026年青菜白玉汤判断推理体系课 公考类 031】2026年青菜白玉汤判断推理体系课 链接：https://pan.baidu.com/s/1Bbnj2YWTsxi338PVxJeSOw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1Bbnj2YWTsxi338PVxJeSOw?pwd=bzsd 031 2026年青菜白玉汤判断推理体系课",
+      "sourceTitle": "031】2026年青菜白玉汤判断推理体系课"
     },
     {
       "id": "r1001",
@@ -17037,7 +17609,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1002",
-      "title": "105】2026年超哥政治理论考前200题",
+      "title": "105 2026年超哥政治理论考前200题",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1Jny--nu215dPqOriZE0K0w?pwd=bzsd",
       "code": "bzsd",
@@ -17050,11 +17622,12 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "105】2026年超哥政治理论考前200题 其他类别考试 105】2026年超哥政治理论考前200题 链接：https://pan.baidu.com/s/1Jny--nu215dPqOriZE0K0w?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1Jny--nu215dPqOriZE0K0w?pwd=bzsd"
+      "searchText": "105】2026年超哥政治理论考前200题 其他类别考试 105】2026年超哥政治理论考前200题 链接：https://pan.baidu.com/s/1Jny--nu215dPqOriZE0K0w?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1Jny--nu215dPqOriZE0K0w?pwd=bzsd 105 2026年超哥政治理论考前200题",
+      "sourceTitle": "105】2026年超哥政治理论考前200题"
     },
     {
       "id": "r1003",
-      "title": "017】2026年国考陈八十行测全程无忧学",
+      "title": "017 2026年国考陈八十行测全程无忧学",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1AT1yWhnIoi-vqlVW-cT8sw?pwd=bzsd",
       "code": "bzsd",
@@ -17067,11 +17640,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "017】2026年国考陈八十行测全程无忧学 公考类 017】2026年国考陈八十行测全程无忧学 链接：https://pan.baidu.com/s/1AT1yWhnIoi-vqlVW-cT8sw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1AT1yWhnIoi-vqlVW-cT8sw?pwd=bzsd"
+      "searchText": "017】2026年国考陈八十行测全程无忧学 公考类 017】2026年国考陈八十行测全程无忧学 链接：https://pan.baidu.com/s/1AT1yWhnIoi-vqlVW-cT8sw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1AT1yWhnIoi-vqlVW-cT8sw?pwd=bzsd 017 2026年国考陈八十行测全程无忧学",
+      "sourceTitle": "017】2026年国考陈八十行测全程无忧学"
     },
     {
       "id": "r1004",
-      "title": "003】2026龙飞平面图形推理筑基先行班",
+      "title": "003 2026龙飞平面图形推理筑基先行班",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1S7y4vUw2D9jUR1L_uvBQYg?pwd=bzsd",
       "code": "bzsd",
@@ -17084,11 +17658,12 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "003】2026龙飞平面图形推理筑基先行班 其他类别考试 003】2026龙飞平面图形推理筑基先行班 链接：https://pan.baidu.com/s/1S7y4vUw2D9jUR1L_uvBQYg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1S7y4vUw2D9jUR1L_uvBQYg?pwd=bzsd"
+      "searchText": "003】2026龙飞平面图形推理筑基先行班 其他类别考试 003】2026龙飞平面图形推理筑基先行班 链接：https://pan.baidu.com/s/1S7y4vUw2D9jUR1L_uvBQYg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1S7y4vUw2D9jUR1L_uvBQYg?pwd=bzsd 003 2026龙飞平面图形推理筑基先行班",
+      "sourceTitle": "003】2026龙飞平面图形推理筑基先行班"
     },
     {
       "id": "r1005",
-      "title": "054】2026年CG（五合一）行测+申论超大杯",
+      "title": "054 2026年CG（五合一）行测+申论超大杯",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1lrSR8W2y0d1n3yz2IHQr6g?pwd=bzsd",
       "code": "bzsd",
@@ -17101,11 +17676,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "054】2026年CG（五合一）行测+申论超大杯 公考类 054】2026年CG（五合一）行测+申论超大杯 链接：https://pan.baidu.com/s/1lrSR8W2y0d1n3yz2IHQr6g?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1lrSR8W2y0d1n3yz2IHQr6g?pwd=bzsd"
+      "searchText": "054】2026年CG（五合一）行测+申论超大杯 公考类 054】2026年CG（五合一）行测+申论超大杯 链接：https://pan.baidu.com/s/1lrSR8W2y0d1n3yz2IHQr6g?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1lrSR8W2y0d1n3yz2IHQr6g?pwd=bzsd 054 2026年CG（五合一）行测+申论超大杯",
+      "sourceTitle": "054】2026年CG（五合一）行测+申论超大杯"
     },
     {
       "id": "r1006",
-      "title": "068】2026年晨宇言语理解刷题课",
+      "title": "068 2026年晨宇言语理解刷题课",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1gVCnOLcqlzskZXber-av9w?pwd=bzsd",
       "code": "bzsd",
@@ -17118,7 +17694,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "068】2026年晨宇言语理解刷题课 公考类 068】2026年晨宇言语理解刷题课 链接：https://pan.baidu.com/s/1gVCnOLcqlzskZXber-av9w?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1gVCnOLcqlzskZXber-av9w?pwd=bzsd"
+      "searchText": "068】2026年晨宇言语理解刷题课 公考类 068】2026年晨宇言语理解刷题课 链接：https://pan.baidu.com/s/1gVCnOLcqlzskZXber-av9w?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1gVCnOLcqlzskZXber-av9w?pwd=bzsd 068 2026年晨宇言语理解刷题课",
+      "sourceTitle": "068】2026年晨宇言语理解刷题课"
     },
     {
       "id": "r1007",
@@ -17139,7 +17716,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1008",
-      "title": "012】2026年国考过了暖冬笔试系统班",
+      "title": "012 2026年国考过了暖冬笔试系统班",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1OPiUm0TYILoQ290umfL1eg?pwd=bzsd",
       "code": "bzsd",
@@ -17152,11 +17729,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "012】2026年国考过了暖冬笔试系统班 公考类 012】2026年国考过了暖冬笔试系统班 链接：https://pan.baidu.com/s/1OPiUm0TYILoQ290umfL1eg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1OPiUm0TYILoQ290umfL1eg?pwd=bzsd"
+      "searchText": "012】2026年国考过了暖冬笔试系统班 公考类 012】2026年国考过了暖冬笔试系统班 链接：https://pan.baidu.com/s/1OPiUm0TYILoQ290umfL1eg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1OPiUm0TYILoQ290umfL1eg?pwd=bzsd 012 2026年国考过了暖冬笔试系统班",
+      "sourceTitle": "012】2026年国考过了暖冬笔试系统班"
     },
     {
       "id": "r1009",
-      "title": "016】2026年上岸村国省考行测申论一卡通",
+      "title": "016 2026年上岸村国省考行测申论一卡通",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1VdCTWlxlz04sNgTlEWYJDA?pwd=bzsd",
       "code": "bzsd",
@@ -17169,7 +17747,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "016】2026年上岸村国省考行测申论一卡通 公考类 016】2026年上岸村国省考行测申论一卡通 链接：https://pan.baidu.com/s/1VdCTWlxlz04sNgTlEWYJDA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1VdCTWlxlz04sNgTlEWYJDA?pwd=bzsd"
+      "searchText": "016】2026年上岸村国省考行测申论一卡通 公考类 016】2026年上岸村国省考行测申论一卡通 链接：https://pan.baidu.com/s/1VdCTWlxlz04sNgTlEWYJDA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1VdCTWlxlz04sNgTlEWYJDA?pwd=bzsd 016 2026年上岸村国省考行测申论一卡通",
+      "sourceTitle": "016】2026年上岸村国省考行测申论一卡通"
     },
     {
       "id": "r1010",
@@ -17190,7 +17769,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1011",
-      "title": "052】2026年老闻言语百日攻坚",
+      "title": "052 2026年老闻言语百日攻坚",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1QSyXE7RsJD_Y9aS5wh2qkQ?pwd=bzsd",
       "code": "bzsd",
@@ -17203,7 +17782,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "052】2026年老闻言语百日攻坚 公考类 052】2026年老闻言语百日攻坚 链接：https://pan.baidu.com/s/1QSyXE7RsJD_Y9aS5wh2qkQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1QSyXE7RsJD_Y9aS5wh2qkQ?pwd=bzsd"
+      "searchText": "052】2026年老闻言语百日攻坚 公考类 052】2026年老闻言语百日攻坚 链接：https://pan.baidu.com/s/1QSyXE7RsJD_Y9aS5wh2qkQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1QSyXE7RsJD_Y9aS5wh2qkQ?pwd=bzsd 052 2026年老闻言语百日攻坚",
+      "sourceTitle": "052】2026年老闻言语百日攻坚"
     },
     {
       "id": "r1012",
@@ -17258,7 +17838,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1015",
-      "title": "078】2026年国考李铁政治理论冲刺课",
+      "title": "078 2026年国考李铁政治理论冲刺课",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1Y_iHe1ZVWYo_ye7CSbhj8Q?pwd=bzsd",
       "code": "bzsd",
@@ -17271,11 +17851,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "078】2026年国考李铁政治理论冲刺课 公考类 078】2026年国考李铁政治理论冲刺课 链接：https://pan.baidu.com/s/1Y_iHe1ZVWYo_ye7CSbhj8Q?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1Y_iHe1ZVWYo_ye7CSbhj8Q?pwd=bzsd"
+      "searchText": "078】2026年国考李铁政治理论冲刺课 公考类 078】2026年国考李铁政治理论冲刺课 链接：https://pan.baidu.com/s/1Y_iHe1ZVWYo_ye7CSbhj8Q?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1Y_iHe1ZVWYo_ye7CSbhj8Q?pwd=bzsd 078 2026年国考李铁政治理论冲刺课",
+      "sourceTitle": "078】2026年国考李铁政治理论冲刺课"
     },
     {
       "id": "r1016",
-      "title": "025】2026年老夫子申论公文素养课",
+      "title": "025 2026年老夫子申论公文素养课",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1UeCwhmrvYBNZ4UmHE8AXgg?pwd=bzsd",
       "code": "bzsd",
@@ -17288,11 +17869,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "025】2026年老夫子申论公文素养课 公考类 025】2026年老夫子申论公文素养课 链接：https://pan.baidu.com/s/1UeCwhmrvYBNZ4UmHE8AXgg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1UeCwhmrvYBNZ4UmHE8AXgg?pwd=bzsd"
+      "searchText": "025】2026年老夫子申论公文素养课 公考类 025】2026年老夫子申论公文素养课 链接：https://pan.baidu.com/s/1UeCwhmrvYBNZ4UmHE8AXgg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1UeCwhmrvYBNZ4UmHE8AXgg?pwd=bzsd 025 2026年老夫子申论公文素养课",
+      "sourceTitle": "025】2026年老夫子申论公文素养课"
     },
     {
       "id": "r1017",
-      "title": "121】2026年江苏省考考前行测模考课【启禾",
+      "title": "121 2026年江苏省考考前行测模考课 启禾",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1WSUKrjop5u29VbzVJG9lWQ?pwd=bzsd",
       "code": "bzsd",
@@ -17305,11 +17887,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "121】2026年江苏省考考前行测模考课【启禾 公考类 121】2026年江苏省考考前行测模考课【启禾 链接：https://pan.baidu.com/s/1WSUKrjop5u29VbzVJG9lWQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1WSUKrjop5u29VbzVJG9lWQ?pwd=bzsd"
+      "searchText": "121】2026年江苏省考考前行测模考课【启禾 公考类 121】2026年江苏省考考前行测模考课【启禾 链接：https://pan.baidu.com/s/1WSUKrjop5u29VbzVJG9lWQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1WSUKrjop5u29VbzVJG9lWQ?pwd=bzsd 121 2026年江苏省考考前行测模考课 启禾",
+      "sourceTitle": "121】2026年江苏省考考前行测模考课【启禾"
     },
     {
       "id": "r1018",
-      "title": "101】2026年章晓铭硬核图推600题【上岸村",
+      "title": "101 2026年章晓铭硬核图推600题 上岸村",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/10m9Etm5ereGgCwWCt0rrmQ?pwd=bzsd",
       "code": "bzsd",
@@ -17322,11 +17905,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "101】2026年章晓铭硬核图推600题【上岸村 公考类 101】2026年章晓铭硬核图推600题【上岸村 链接：https://pan.baidu.com/s/10m9Etm5ereGgCwWCt0rrmQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/10m9Etm5ereGgCwWCt0rrmQ?pwd=bzsd"
+      "searchText": "101】2026年章晓铭硬核图推600题【上岸村 公考类 101】2026年章晓铭硬核图推600题【上岸村 链接：https://pan.baidu.com/s/10m9Etm5ereGgCwWCt0rrmQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/10m9Etm5ereGgCwWCt0rrmQ?pwd=bzsd 101 2026年章晓铭硬核图推600题 上岸村",
+      "sourceTitle": "101】2026年章晓铭硬核图推600题【上岸村"
     },
     {
       "id": "r1019",
-      "title": "套题班】2026年省考套卷实战班（10套卷）+冲刺点睛课程",
+      "title": "套题班 2026年省考套卷实战班（10套卷）+冲刺点睛课程",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1n-IFtN3nYk8_Rlr3nZi4ag?pwd=bzsd",
       "code": "bzsd",
@@ -17339,11 +17923,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "套题班】2026年省考套卷实战班（10套卷）+冲刺点睛课程 公考类 套题班】2026年省考套卷实战班（10套卷）+冲刺点睛课程 链接：https://pan.baidu.com/s/1n-IFtN3nYk8_Rlr3nZi4ag?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1n-IFtN3nYk8_Rlr3nZi4ag?pwd=bzsd"
+      "searchText": "套题班】2026年省考套卷实战班（10套卷）+冲刺点睛课程 公考类 套题班】2026年省考套卷实战班（10套卷）+冲刺点睛课程 链接：https://pan.baidu.com/s/1n-IFtN3nYk8_Rlr3nZi4ag?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1n-IFtN3nYk8_Rlr3nZi4ag?pwd=bzsd 套题班 2026年省考套卷实战班（10套卷）+冲刺点睛课程",
+      "sourceTitle": "套题班】2026年省考套卷实战班（10套卷）+冲刺点睛课程"
     },
     {
       "id": "r1020",
-      "title": "003】广东省考名师专属",
+      "title": "003 广东省考名师专属",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1jmBgwnDFUghbWuJA4oIrCQ?pwd=bzsd",
       "code": "bzsd",
@@ -17356,7 +17941,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "003】广东省考名师专属 公考类 003】广东省考名师专属 链接：https://pan.baidu.com/s/1jmBgwnDFUghbWuJA4oIrCQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1jmBgwnDFUghbWuJA4oIrCQ?pwd=bzsd"
+      "searchText": "003】广东省考名师专属 公考类 003】广东省考名师专属 链接：https://pan.baidu.com/s/1jmBgwnDFUghbWuJA4oIrCQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1jmBgwnDFUghbWuJA4oIrCQ?pwd=bzsd 003 广东省考名师专属",
+      "sourceTitle": "003】广东省考名师专属"
     },
     {
       "id": "r1021",
@@ -17377,7 +17963,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1022",
-      "title": "083】2026年飞扬申论大作文早课",
+      "title": "083 2026年飞扬申论大作文早课",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1T_eM5rEELOiqPn7LEhHwCA?pwd=bzsd",
       "code": "bzsd",
@@ -17390,7 +17976,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "083】2026年飞扬申论大作文早课 公考类 083】2026年飞扬申论大作文早课 链接：https://pan.baidu.com/s/1T_eM5rEELOiqPn7LEhHwCA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1T_eM5rEELOiqPn7LEhHwCA?pwd=bzsd"
+      "searchText": "083】2026年飞扬申论大作文早课 公考类 083】2026年飞扬申论大作文早课 链接：https://pan.baidu.com/s/1T_eM5rEELOiqPn7LEhHwCA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1T_eM5rEELOiqPn7LEhHwCA?pwd=bzsd 083 2026年飞扬申论大作文早课",
+      "sourceTitle": "083】2026年飞扬申论大作文早课"
     },
     {
       "id": "r1023",
@@ -17411,7 +17998,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1024",
-      "title": "135】2026年省考CG行测申论超大杯刷题营",
+      "title": "135 2026年省考CG行测申论超大杯刷题营",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1OM6X7qKROzff0VfPlFhYig?pwd=bzsd",
       "code": "bzsd",
@@ -17424,11 +18011,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "135】2026年省考CG行测申论超大杯刷题营 公考类 135】2026年省考CG行测申论超大杯刷题营 链接：https://pan.baidu.com/s/1OM6X7qKROzff0VfPlFhYig?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1OM6X7qKROzff0VfPlFhYig?pwd=bzsd"
+      "searchText": "135】2026年省考CG行测申论超大杯刷题营 公考类 135】2026年省考CG行测申论超大杯刷题营 链接：https://pan.baidu.com/s/1OM6X7qKROzff0VfPlFhYig?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1OM6X7qKROzff0VfPlFhYig?pwd=bzsd 135 2026年省考CG行测申论超大杯刷题营",
+      "sourceTitle": "135】2026年省考CG行测申论超大杯刷题营"
     },
     {
       "id": "r1025",
-      "title": "言语】2026省考柳岩逻辑填空刷题7天抢分计划",
+      "title": "言语 2026省考柳岩逻辑填空刷题7天抢分计划",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1vM-CwtLH1Q3GCQYqM5PLOA?pwd=bzsd",
       "code": "bzsd",
@@ -17441,11 +18029,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "言语】2026省考柳岩逻辑填空刷题7天抢分计划 公考类 言语】2026省考柳岩逻辑填空刷题7天抢分计划 链接：https://pan.baidu.com/s/1vM-CwtLH1Q3GCQYqM5PLOA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1vM-CwtLH1Q3GCQYqM5PLOA?pwd=bzsd"
+      "searchText": "言语】2026省考柳岩逻辑填空刷题7天抢分计划 公考类 言语】2026省考柳岩逻辑填空刷题7天抢分计划 链接：https://pan.baidu.com/s/1vM-CwtLH1Q3GCQYqM5PLOA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1vM-CwtLH1Q3GCQYqM5PLOA?pwd=bzsd 言语 2026省考柳岩逻辑填空刷题7天抢分计划",
+      "sourceTitle": "言语】2026省考柳岩逻辑填空刷题7天抢分计划"
     },
     {
       "id": "r1026",
-      "title": "127】2026年国考飞扬申论热点梳理",
+      "title": "127 2026年国考飞扬申论热点梳理",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1XsgJd1Kq77jDfzoAG0AdYQ?pwd=bzsd",
       "code": "bzsd",
@@ -17458,11 +18047,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "127】2026年国考飞扬申论热点梳理 公考类 127】2026年国考飞扬申论热点梳理 链接：https://pan.baidu.com/s/1XsgJd1Kq77jDfzoAG0AdYQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1XsgJd1Kq77jDfzoAG0AdYQ?pwd=bzsd"
+      "searchText": "127】2026年国考飞扬申论热点梳理 公考类 127】2026年国考飞扬申论热点梳理 链接：https://pan.baidu.com/s/1XsgJd1Kq77jDfzoAG0AdYQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1XsgJd1Kq77jDfzoAG0AdYQ?pwd=bzsd 127 2026年国考飞扬申论热点梳理",
+      "sourceTitle": "127】2026年国考飞扬申论热点梳理"
     },
     {
       "id": "r1027",
-      "title": "010】2026年国考珂佩申论基础班",
+      "title": "010 2026年国考珂佩申论基础班",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1yPy3x2_x070BqvhJrylgSw?pwd=bzsd",
       "code": "bzsd",
@@ -17475,11 +18065,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "010】2026年国考珂佩申论基础班 公考类 010】2026年国考珂佩申论基础班 链接：https://pan.baidu.com/s/1yPy3x2_x070BqvhJrylgSw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1yPy3x2_x070BqvhJrylgSw?pwd=bzsd"
+      "searchText": "010】2026年国考珂佩申论基础班 公考类 010】2026年国考珂佩申论基础班 链接：https://pan.baidu.com/s/1yPy3x2_x070BqvhJrylgSw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1yPy3x2_x070BqvhJrylgSw?pwd=bzsd 010 2026年国考珂佩申论基础班",
+      "sourceTitle": "010】2026年国考珂佩申论基础班"
     },
     {
       "id": "r1028",
-      "title": "032】2026年龙飞平面图推500题刷题精讲班",
+      "title": "032 2026年龙飞平面图推500题刷题精讲班",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1jRd6HnKWRbcNfQNuAWgs3A?pwd=bzsd",
       "code": "bzsd",
@@ -17492,11 +18083,12 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "032】2026年龙飞平面图推500题刷题精讲班 其他类别考试 032】2026年龙飞平面图推500题刷题精讲班 链接：https://pan.baidu.com/s/1jRd6HnKWRbcNfQNuAWgs3A?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1jRd6HnKWRbcNfQNuAWgs3A?pwd=bzsd"
+      "searchText": "032】2026年龙飞平面图推500题刷题精讲班 其他类别考试 032】2026年龙飞平面图推500题刷题精讲班 链接：https://pan.baidu.com/s/1jRd6HnKWRbcNfQNuAWgs3A?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1jRd6HnKWRbcNfQNuAWgs3A?pwd=bzsd 032 2026年龙飞平面图推500题刷题精讲班",
+      "sourceTitle": "032】2026年龙飞平面图推500题刷题精讲班"
     },
     {
       "id": "r1029",
-      "title": "言语】2026省考柳岩逻辑填空1000高频词闭环突破",
+      "title": "言语 2026省考柳岩逻辑填空1000高频词闭环突破",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1rxqGON4-4Jm1L29wZSdLQQ?pwd=bzsd",
       "code": "bzsd",
@@ -17509,11 +18101,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "言语】2026省考柳岩逻辑填空1000高频词闭环突破 公考类 言语】2026省考柳岩逻辑填空1000高频词闭环突破 链接：https://pan.baidu.com/s/1rxqGON4-4Jm1L29wZSdLQQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1rxqGON4-4Jm1L29wZSdLQQ?pwd=bzsd"
+      "searchText": "言语】2026省考柳岩逻辑填空1000高频词闭环突破 公考类 言语】2026省考柳岩逻辑填空1000高频词闭环突破 链接：https://pan.baidu.com/s/1rxqGON4-4Jm1L29wZSdLQQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1rxqGON4-4Jm1L29wZSdLQQ?pwd=bzsd 言语 2026省考柳岩逻辑填空1000高频词闭环突破",
+      "sourceTitle": "言语】2026省考柳岩逻辑填空1000高频词闭环突破"
     },
     {
       "id": "r1030",
-      "title": "2026天晓申论套卷批改班【11期",
+      "title": "2026天晓申论套卷批改班 11期",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1jzMvi6vyTt-nL1wchRCtYg?pwd=bzsd",
       "code": "bzsd",
@@ -17526,11 +18119,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "2026天晓申论套卷批改班【11期 公考类 2026天晓申论套卷批改班【11期 链接：https://pan.baidu.com/s/1jzMvi6vyTt-nL1wchRCtYg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1jzMvi6vyTt-nL1wchRCtYg?pwd=bzsd"
+      "searchText": "2026天晓申论套卷批改班【11期 公考类 2026天晓申论套卷批改班【11期 链接：https://pan.baidu.com/s/1jzMvi6vyTt-nL1wchRCtYg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1jzMvi6vyTt-nL1wchRCtYg?pwd=bzsd 2026天晓申论套卷批改班 11期",
+      "sourceTitle": "2026天晓申论套卷批改班【11期"
     },
     {
       "id": "r1031",
-      "title": "041】数量关系系统理论课【叽叽喳喳的公考",
+      "title": "041 数量关系系统理论课 叽叽喳喳的公考",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1qBzRwvc1cQu2s6SybXiSkA?pwd=bzsd",
       "code": "bzsd",
@@ -17543,11 +18137,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "041】数量关系系统理论课【叽叽喳喳的公考 公考类 041】数量关系系统理论课【叽叽喳喳的公考 链接：https://pan.baidu.com/s/1qBzRwvc1cQu2s6SybXiSkA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1qBzRwvc1cQu2s6SybXiSkA?pwd=bzsd"
+      "searchText": "041】数量关系系统理论课【叽叽喳喳的公考 公考类 041】数量关系系统理论课【叽叽喳喳的公考 链接：https://pan.baidu.com/s/1qBzRwvc1cQu2s6SybXiSkA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1qBzRwvc1cQu2s6SybXiSkA?pwd=bzsd 041 数量关系系统理论课 叽叽喳喳的公考",
+      "sourceTitle": "041】数量关系系统理论课【叽叽喳喳的公考"
     },
     {
       "id": "r1032",
-      "title": "009】2026年金标尺四川定向乡镇公务员高端班",
+      "title": "009 2026年金标尺四川定向乡镇公务员高端班",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1-N9yguYY9SRZKmISathuTw?pwd=bzsd",
       "code": "bzsd",
@@ -17560,7 +18155,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "009】2026年金标尺四川定向乡镇公务员高端班 公考类 009】2026年金标尺四川定向乡镇公务员高端班 链接：https://pan.baidu.com/s/1-N9yguYY9SRZKmISathuTw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1-N9yguYY9SRZKmISathuTw?pwd=bzsd"
+      "searchText": "009】2026年金标尺四川定向乡镇公务员高端班 公考类 009】2026年金标尺四川定向乡镇公务员高端班 链接：https://pan.baidu.com/s/1-N9yguYY9SRZKmISathuTw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1-N9yguYY9SRZKmISathuTw?pwd=bzsd 009 2026年金标尺四川定向乡镇公务员高端班",
+      "sourceTitle": "009】2026年金标尺四川定向乡镇公务员高端班"
     },
     {
       "id": "r1033",
@@ -17598,7 +18194,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1035",
-      "title": "118】2026年飞扬申论综合题早课",
+      "title": "118 2026年飞扬申论综合题早课",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1LBhHCLzcRB4Ppnq-XtewAQ?pwd=bzsd",
       "code": "bzsd",
@@ -17611,11 +18207,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "118】2026年飞扬申论综合题早课 公考类 118】2026年飞扬申论综合题早课 链接：https://pan.baidu.com/s/1LBhHCLzcRB4Ppnq-XtewAQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1LBhHCLzcRB4Ppnq-XtewAQ?pwd=bzsd"
+      "searchText": "118】2026年飞扬申论综合题早课 公考类 118】2026年飞扬申论综合题早课 链接：https://pan.baidu.com/s/1LBhHCLzcRB4Ppnq-XtewAQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1LBhHCLzcRB4Ppnq-XtewAQ?pwd=bzsd 118 2026年飞扬申论综合题早课",
+      "sourceTitle": "118】2026年飞扬申论综合题早课"
     },
     {
       "id": "r1036",
-      "title": "063】2026年上岸村王炎数量关系·讲练大满贯",
+      "title": "063 2026年上岸村王炎数量关系·讲练大满贯",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1aZ9EeSQhjcb-kiefJCGXBQ?pwd=bzsd",
       "code": "bzsd",
@@ -17628,11 +18225,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "063】2026年上岸村王炎数量关系·讲练大满贯 公考类 063】2026年上岸村王炎数量关系·讲练大满贯 链接：https://pan.baidu.com/s/1aZ9EeSQhjcb-kiefJCGXBQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1aZ9EeSQhjcb-kiefJCGXBQ?pwd=bzsd"
+      "searchText": "063】2026年上岸村王炎数量关系·讲练大满贯 公考类 063】2026年上岸村王炎数量关系·讲练大满贯 链接：https://pan.baidu.com/s/1aZ9EeSQhjcb-kiefJCGXBQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1aZ9EeSQhjcb-kiefJCGXBQ?pwd=bzsd 063 2026年上岸村王炎数量关系·讲练大满贯",
+      "sourceTitle": "063】2026年上岸村王炎数量关系·讲练大满贯"
     },
     {
       "id": "r1037",
-      "title": "039】【政治理论】2026公考大姨夫军涛政治理论系统班",
+      "title": "039 政治理论 2026公考大姨夫军涛政治理论系统班",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1LFqTIMJxpsJXqeW-kE4IXw?pwd=bzsd",
       "code": "bzsd",
@@ -17645,11 +18243,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "039】【政治理论】2026公考大姨夫军涛政治理论系统班 公考类 039】【政治理论】2026公考大姨夫军涛政治理论系统班 链接：https://pan.baidu.com/s/1LFqTIMJxpsJXqeW-kE4IXw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1LFqTIMJxpsJXqeW-kE4IXw?pwd=bzsd"
+      "searchText": "039】【政治理论】2026公考大姨夫军涛政治理论系统班 公考类 039】【政治理论】2026公考大姨夫军涛政治理论系统班 链接：https://pan.baidu.com/s/1LFqTIMJxpsJXqeW-kE4IXw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1LFqTIMJxpsJXqeW-kE4IXw?pwd=bzsd 039 政治理论 2026公考大姨夫军涛政治理论系统班",
+      "sourceTitle": "039】【政治理论】2026公考大姨夫军涛政治理论系统班"
     },
     {
       "id": "r1038",
-      "title": "言语】2026省考&事业编雨菲言语冲刺预测班",
+      "title": "言语 2026省考&事业编雨菲言语冲刺预测班",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/15xvyqN2VWOjrDrhSl7Nf2g?pwd=bzsd",
       "code": "bzsd",
@@ -17662,11 +18261,12 @@ window.PAN_SEARCH_DATA = {
           "section": "事业单位"
         }
       ],
-      "searchText": "言语】2026省考&事业编雨菲言语冲刺预测班 事业单位 言语】2026省考&事业编雨菲言语冲刺预测班 链接：https://pan.baidu.com/s/15xvyqN2VWOjrDrhSl7Nf2g?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/15xvyqN2VWOjrDrhSl7Nf2g?pwd=bzsd"
+      "searchText": "言语】2026省考&事业编雨菲言语冲刺预测班 事业单位 言语】2026省考&事业编雨菲言语冲刺预测班 链接：https://pan.baidu.com/s/15xvyqN2VWOjrDrhSl7Nf2g?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/15xvyqN2VWOjrDrhSl7Nf2g?pwd=bzsd 言语 2026省考&事业编雨菲言语冲刺预测班",
+      "sourceTitle": "言语】2026省考&事业编雨菲言语冲刺预测班"
     },
     {
       "id": "r1039",
-      "title": "067】2026国考大宝小宝言语刷题答疑课",
+      "title": "067 2026国考大宝小宝言语刷题答疑课",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1V_6Lf9brJZDNeQwdozcraw?pwd=bzsd",
       "code": "bzsd",
@@ -17679,11 +18279,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "067】2026国考大宝小宝言语刷题答疑课 公考类 067】2026国考大宝小宝言语刷题答疑课 链接：https://pan.baidu.com/s/1V_6Lf9brJZDNeQwdozcraw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1V_6Lf9brJZDNeQwdozcraw?pwd=bzsd"
+      "searchText": "067】2026国考大宝小宝言语刷题答疑课 公考类 067】2026国考大宝小宝言语刷题答疑课 链接：https://pan.baidu.com/s/1V_6Lf9brJZDNeQwdozcraw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1V_6Lf9brJZDNeQwdozcraw?pwd=bzsd 067 2026国考大宝小宝言语刷题答疑课",
+      "sourceTitle": "067】2026国考大宝小宝言语刷题答疑课"
     },
     {
       "id": "r1040",
-      "title": "144】2026年四海拾伊资料分析600题",
+      "title": "144 2026年四海拾伊资料分析600题",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1sZb-peiwk93r1FnCzSaRcQ?pwd=bzsd",
       "code": "bzsd",
@@ -17696,11 +18297,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "144】2026年四海拾伊资料分析600题 公考类 144】2026年四海拾伊资料分析600题 链接：https://pan.baidu.com/s/1sZb-peiwk93r1FnCzSaRcQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1sZb-peiwk93r1FnCzSaRcQ?pwd=bzsd"
+      "searchText": "144】2026年四海拾伊资料分析600题 公考类 144】2026年四海拾伊资料分析600题 链接：https://pan.baidu.com/s/1sZb-peiwk93r1FnCzSaRcQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1sZb-peiwk93r1FnCzSaRcQ?pwd=bzsd 144 2026年四海拾伊资料分析600题",
+      "sourceTitle": "144】2026年四海拾伊资料分析600题"
     },
     {
       "id": "r1041",
-      "title": "021】2026年江牧云申论十全大补抢分课",
+      "title": "021 2026年江牧云申论十全大补抢分课",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1WQBqnBQgivhVUcwAa1hZyA?pwd=bzsd",
       "code": "bzsd",
@@ -17713,7 +18315,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "021】2026年江牧云申论十全大补抢分课 公考类 021】2026年江牧云申论十全大补抢分课 链接：https://pan.baidu.com/s/1WQBqnBQgivhVUcwAa1hZyA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1WQBqnBQgivhVUcwAa1hZyA?pwd=bzsd"
+      "searchText": "021】2026年江牧云申论十全大补抢分课 公考类 021】2026年江牧云申论十全大补抢分课 链接：https://pan.baidu.com/s/1WQBqnBQgivhVUcwAa1hZyA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1WQBqnBQgivhVUcwAa1hZyA?pwd=bzsd 021 2026年江牧云申论十全大补抢分课",
+      "sourceTitle": "021】2026年江牧云申论十全大补抢分课"
     },
     {
       "id": "r1042",
@@ -17734,7 +18337,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1043",
-      "title": "18】忧郁牛牛数量刷题",
+      "title": "18 忧郁牛牛数量刷题",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1YaAZtrWsvb7M8SPY2NGX6Q?pwd=bzsd",
       "code": "bzsd",
@@ -17747,11 +18350,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "18】忧郁牛牛数量刷题 公考类 18】忧郁牛牛数量刷题 链接：https://pan.baidu.com/s/1YaAZtrWsvb7M8SPY2NGX6Q?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1YaAZtrWsvb7M8SPY2NGX6Q?pwd=bzsd"
+      "searchText": "18】忧郁牛牛数量刷题 公考类 18】忧郁牛牛数量刷题 链接：https://pan.baidu.com/s/1YaAZtrWsvb7M8SPY2NGX6Q?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1YaAZtrWsvb7M8SPY2NGX6Q?pwd=bzsd 18 忧郁牛牛数量刷题",
+      "sourceTitle": "18】忧郁牛牛数量刷题"
     },
     {
       "id": "r1044",
-      "title": "038】2026年小黑政治理论常识全家桶",
+      "title": "038 2026年小黑政治理论常识全家桶",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1utBivTMSgUpjwcLVaETvXA?pwd=bzsd",
       "code": "bzsd",
@@ -17764,11 +18368,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "038】2026年小黑政治理论常识全家桶 公考类 038】2026年小黑政治理论常识全家桶 链接：https://pan.baidu.com/s/1utBivTMSgUpjwcLVaETvXA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1utBivTMSgUpjwcLVaETvXA?pwd=bzsd"
+      "searchText": "038】2026年小黑政治理论常识全家桶 公考类 038】2026年小黑政治理论常识全家桶 链接：https://pan.baidu.com/s/1utBivTMSgUpjwcLVaETvXA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1utBivTMSgUpjwcLVaETvXA?pwd=bzsd 038 2026年小黑政治理论常识全家桶",
+      "sourceTitle": "038】2026年小黑政治理论常识全家桶"
     },
     {
       "id": "r1045",
-      "title": "061】2026年陈老司国考申论基础强化",
+      "title": "061 2026年陈老司国考申论基础强化",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1soCONb1z4ZzcO3VVAOw1tg?pwd=bzsd",
       "code": "bzsd",
@@ -17781,7 +18386,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "061】2026年陈老司国考申论基础强化 公考类 061】2026年陈老司国考申论基础强化 链接：https://pan.baidu.com/s/1soCONb1z4ZzcO3VVAOw1tg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1soCONb1z4ZzcO3VVAOw1tg?pwd=bzsd"
+      "searchText": "061】2026年陈老司国考申论基础强化 公考类 061】2026年陈老司国考申论基础强化 链接：https://pan.baidu.com/s/1soCONb1z4ZzcO3VVAOw1tg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1soCONb1z4ZzcO3VVAOw1tg?pwd=bzsd 061 2026年陈老司国考申论基础强化",
+      "sourceTitle": "061】2026年陈老司国考申论基础强化"
     },
     {
       "id": "r1046",
@@ -17802,7 +18408,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1047",
-      "title": "053】2026年老闻言语高频成语300词",
+      "title": "053 2026年老闻言语高频成语300词",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1B7AdpDJTv_TVy0A8v4uvJA?pwd=bzsd",
       "code": "bzsd",
@@ -17815,11 +18421,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "053】2026年老闻言语高频成语300词 公考类 053】2026年老闻言语高频成语300词 链接：https://pan.baidu.com/s/1B7AdpDJTv_TVy0A8v4uvJA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1B7AdpDJTv_TVy0A8v4uvJA?pwd=bzsd"
+      "searchText": "053】2026年老闻言语高频成语300词 公考类 053】2026年老闻言语高频成语300词 链接：https://pan.baidu.com/s/1B7AdpDJTv_TVy0A8v4uvJA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1B7AdpDJTv_TVy0A8v4uvJA?pwd=bzsd 053 2026年老闻言语高频成语300词",
+      "sourceTitle": "053】2026年老闻言语高频成语300词"
     },
     {
       "id": "r1048",
-      "title": "155】2026省考大懒猫言语拔高刷题营",
+      "title": "155 2026省考大懒猫言语拔高刷题营",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1Gf4U93lfwM8sjhSzaGbp_w?pwd=bzsd",
       "code": "bzsd",
@@ -17832,11 +18439,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "155】2026省考大懒猫言语拔高刷题营 公考类 155】2026省考大懒猫言语拔高刷题营 链接：https://pan.baidu.com/s/1Gf4U93lfwM8sjhSzaGbp_w?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1Gf4U93lfwM8sjhSzaGbp_w?pwd=bzsd"
+      "searchText": "155】2026省考大懒猫言语拔高刷题营 公考类 155】2026省考大懒猫言语拔高刷题营 链接：https://pan.baidu.com/s/1Gf4U93lfwM8sjhSzaGbp_w?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1Gf4U93lfwM8sjhSzaGbp_w?pwd=bzsd 155 2026省考大懒猫言语拔高刷题营",
+      "sourceTitle": "155】2026省考大懒猫言语拔高刷题营"
     },
     {
       "id": "r1049",
-      "title": "027-1】岳飞课程",
+      "title": "027-1 岳飞课程",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1DE0TSkrVFI11Aa3ed0sRIA?pwd=bzsd",
       "code": "bzsd",
@@ -17849,11 +18457,12 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "027-1】岳飞课程 其他类别考试 027-1】岳飞课程 链接：https://pan.baidu.com/s/1DE0TSkrVFI11Aa3ed0sRIA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1DE0TSkrVFI11Aa3ed0sRIA?pwd=bzsd"
+      "searchText": "027-1】岳飞课程 其他类别考试 027-1】岳飞课程 链接：https://pan.baidu.com/s/1DE0TSkrVFI11Aa3ed0sRIA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1DE0TSkrVFI11Aa3ed0sRIA?pwd=bzsd 027-1 岳飞课程",
+      "sourceTitle": "027-1】岳飞课程"
     },
     {
       "id": "r1050",
-      "title": "公考冲刺上大分】数量关系冲刺课2026国考省考-叽叽喳喳",
+      "title": "公考冲刺上大分 数量关系冲刺课2026国考省考-叽叽喳喳",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1BlC9TVAB8lwkzj-RRf9-eg?pwd=bzsd",
       "code": "bzsd",
@@ -17866,7 +18475,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "公考冲刺上大分】数量关系冲刺课2026国考省考-叽叽喳喳 公考类 公考冲刺上大分】数量关系冲刺课2026国考省考-叽叽喳喳 链接：https://pan.baidu.com/s/1BlC9TVAB8lwkzj-RRf9-eg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1BlC9TVAB8lwkzj-RRf9-eg?pwd=bzsd"
+      "searchText": "公考冲刺上大分】数量关系冲刺课2026国考省考-叽叽喳喳 公考类 公考冲刺上大分】数量关系冲刺课2026国考省考-叽叽喳喳 链接：https://pan.baidu.com/s/1BlC9TVAB8lwkzj-RRf9-eg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1BlC9TVAB8lwkzj-RRf9-eg?pwd=bzsd 公考冲刺上大分 数量关系冲刺课2026国考省考-叽叽喳喳",
+      "sourceTitle": "公考冲刺上大分】数量关系冲刺课2026国考省考-叽叽喳喳"
     },
     {
       "id": "r1051",
@@ -17887,7 +18497,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1052",
-      "title": "077】2026年四海拾伊15天速算训练营【61&62&63",
+      "title": "077 2026年四海拾伊15天速算训练营 61&62&63",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1wjMyHJkNriwClnUDBQgBvA?pwd=bzsd",
       "code": "bzsd",
@@ -17900,7 +18510,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "077】2026年四海拾伊15天速算训练营【61&62&63 公考类 077】2026年四海拾伊15天速算训练营【61&62&63 链接：https://pan.baidu.com/s/1wjMyHJkNriwClnUDBQgBvA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1wjMyHJkNriwClnUDBQgBvA?pwd=bzsd"
+      "searchText": "077】2026年四海拾伊15天速算训练营【61&62&63 公考类 077】2026年四海拾伊15天速算训练营【61&62&63 链接：https://pan.baidu.com/s/1wjMyHJkNriwClnUDBQgBvA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1wjMyHJkNriwClnUDBQgBvA?pwd=bzsd 077 2026年四海拾伊15天速算训练营 61&62&63",
+      "sourceTitle": "077】2026年四海拾伊15天速算训练营【61&62&63"
     },
     {
       "id": "r1053",
@@ -17921,7 +18532,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1054",
-      "title": "141】2026年程日升广东省考判断推理终极大预测",
+      "title": "141 2026年程日升广东省考判断推理终极大预测",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/19jAMVQiqwBoftsmhooS6iA?pwd=bzsd",
       "code": "bzsd",
@@ -17934,11 +18545,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "141】2026年程日升广东省考判断推理终极大预测 公考类 141】2026年程日升广东省考判断推理终极大预测 链接：https://pan.baidu.com/s/19jAMVQiqwBoftsmhooS6iA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/19jAMVQiqwBoftsmhooS6iA?pwd=bzsd"
+      "searchText": "141】2026年程日升广东省考判断推理终极大预测 公考类 141】2026年程日升广东省考判断推理终极大预测 链接：https://pan.baidu.com/s/19jAMVQiqwBoftsmhooS6iA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/19jAMVQiqwBoftsmhooS6iA?pwd=bzsd 141 2026年程日升广东省考判断推理终极大预测",
+      "sourceTitle": "141】2026年程日升广东省考判断推理终极大预测"
     },
     {
       "id": "r1055",
-      "title": "029】 2026年鸿哥数量关系旗舰班",
+      "title": "029 2026年鸿哥数量关系旗舰班",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1u0zwQdZoSjhJuY_s0BeUHw?pwd=bzsd",
       "code": "bzsd",
@@ -17951,11 +18563,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "029】 2026年鸿哥数量关系旗舰班 公考类 029】 2026年鸿哥数量关系旗舰班 链接：https://pan.baidu.com/s/1u0zwQdZoSjhJuY_s0BeUHw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1u0zwQdZoSjhJuY_s0BeUHw?pwd=bzsd"
+      "searchText": "029】 2026年鸿哥数量关系旗舰班 公考类 029】 2026年鸿哥数量关系旗舰班 链接：https://pan.baidu.com/s/1u0zwQdZoSjhJuY_s0BeUHw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1u0zwQdZoSjhJuY_s0BeUHw?pwd=bzsd 029 2026年鸿哥数量关系旗舰班",
+      "sourceTitle": "029】 2026年鸿哥数量关系旗舰班"
     },
     {
       "id": "r1056",
-      "title": "020】2026年上岸村雨菲言语全新黄金九讲",
+      "title": "020 2026年上岸村雨菲言语全新黄金九讲",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1wv2e93n5yHwqZtOtrHGNvw?pwd=bzsd",
       "code": "bzsd",
@@ -17968,7 +18581,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "020】2026年上岸村雨菲言语全新黄金九讲 公考类 020】2026年上岸村雨菲言语全新黄金九讲 链接：https://pan.baidu.com/s/1wv2e93n5yHwqZtOtrHGNvw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1wv2e93n5yHwqZtOtrHGNvw?pwd=bzsd"
+      "searchText": "020】2026年上岸村雨菲言语全新黄金九讲 公考类 020】2026年上岸村雨菲言语全新黄金九讲 链接：https://pan.baidu.com/s/1wv2e93n5yHwqZtOtrHGNvw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1wv2e93n5yHwqZtOtrHGNvw?pwd=bzsd 020 2026年上岸村雨菲言语全新黄金九讲",
+      "sourceTitle": "020】2026年上岸村雨菲言语全新黄金九讲"
     },
     {
       "id": "r1057",
@@ -17989,7 +18603,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1058",
-      "title": "054】2026年宋捏捏数量关系一本通",
+      "title": "054 2026年宋捏捏数量关系一本通",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1NKBc6-71uQUYhLJW8J1UrA?pwd=bzsd",
       "code": "bzsd",
@@ -18002,11 +18616,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "054】2026年宋捏捏数量关系一本通 公考类 054】2026年宋捏捏数量关系一本通 链接：https://pan.baidu.com/s/1NKBc6-71uQUYhLJW8J1UrA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1NKBc6-71uQUYhLJW8J1UrA?pwd=bzsd"
+      "searchText": "054】2026年宋捏捏数量关系一本通 公考类 054】2026年宋捏捏数量关系一本通 链接：https://pan.baidu.com/s/1NKBc6-71uQUYhLJW8J1UrA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1NKBc6-71uQUYhLJW8J1UrA?pwd=bzsd 054 2026年宋捏捏数量关系一本通",
+      "sourceTitle": "054】2026年宋捏捏数量关系一本通"
     },
     {
       "id": "r1059",
-      "title": "008】2026大宝小宝言语降维体系课",
+      "title": "008 2026大宝小宝言语降维体系课",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1tJQMvFCiTqNm4DcvEYcwzw?pwd=bzsd",
       "code": "bzsd",
@@ -18019,11 +18634,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "008】2026大宝小宝言语降维体系课 公考类 008】2026大宝小宝言语降维体系课 链接：https://pan.baidu.com/s/1tJQMvFCiTqNm4DcvEYcwzw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1tJQMvFCiTqNm4DcvEYcwzw?pwd=bzsd"
+      "searchText": "008】2026大宝小宝言语降维体系课 公考类 008】2026大宝小宝言语降维体系课 链接：https://pan.baidu.com/s/1tJQMvFCiTqNm4DcvEYcwzw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1tJQMvFCiTqNm4DcvEYcwzw?pwd=bzsd 008 2026大宝小宝言语降维体系课",
+      "sourceTitle": "008】2026大宝小宝言语降维体系课"
     },
     {
       "id": "r1060",
-      "title": "116】2026柳岩",
+      "title": "116 2026柳岩",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1Lwg8W0ZFzdt-crMY_4FOCg?pwd=bzsd",
       "code": "bzsd",
@@ -18036,11 +18652,12 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "116】2026柳岩 其他类别考试 116】2026柳岩 链接：https://pan.baidu.com/s/1Lwg8W0ZFzdt-crMY_4FOCg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1Lwg8W0ZFzdt-crMY_4FOCg?pwd=bzsd"
+      "searchText": "116】2026柳岩 其他类别考试 116】2026柳岩 链接：https://pan.baidu.com/s/1Lwg8W0ZFzdt-crMY_4FOCg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1Lwg8W0ZFzdt-crMY_4FOCg?pwd=bzsd 116 2026柳岩",
+      "sourceTitle": "116】2026柳岩"
     },
     {
       "id": "r1061",
-      "title": "071】2026年飞扬申论归纳概括题早课",
+      "title": "071 2026年飞扬申论归纳概括题早课",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1cOEO5g1NAxAr45q577qmHg?pwd=bzsd",
       "code": "bzsd",
@@ -18053,11 +18670,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "071】2026年飞扬申论归纳概括题早课 公考类 071】2026年飞扬申论归纳概括题早课 链接：https://pan.baidu.com/s/1cOEO5g1NAxAr45q577qmHg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1cOEO5g1NAxAr45q577qmHg?pwd=bzsd"
+      "searchText": "071】2026年飞扬申论归纳概括题早课 公考类 071】2026年飞扬申论归纳概括题早课 链接：https://pan.baidu.com/s/1cOEO5g1NAxAr45q577qmHg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1cOEO5g1NAxAr45q577qmHg?pwd=bzsd 071 2026年飞扬申论归纳概括题早课",
+      "sourceTitle": "071】2026年飞扬申论归纳概括题早课"
     },
     {
       "id": "r1062",
-      "title": "069】2026上岸智路白天61节理论课99元全套",
+      "title": "069 2026上岸智路白天61节理论课99元全套",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1ilBD-KCXNVHqgCt2nzfnQw?pwd=bzsd",
       "code": "bzsd",
@@ -18070,11 +18688,12 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "069】2026上岸智路白天61节理论课99元全套 其他类别考试 069】2026上岸智路白天61节理论课99元全套 链接：https://pan.baidu.com/s/1ilBD-KCXNVHqgCt2nzfnQw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1ilBD-KCXNVHqgCt2nzfnQw?pwd=bzsd"
+      "searchText": "069】2026上岸智路白天61节理论课99元全套 其他类别考试 069】2026上岸智路白天61节理论课99元全套 链接：https://pan.baidu.com/s/1ilBD-KCXNVHqgCt2nzfnQw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1ilBD-KCXNVHqgCt2nzfnQw?pwd=bzsd 069 2026上岸智路白天61节理论课99元全套",
+      "sourceTitle": "069】2026上岸智路白天61节理论课99元全套"
     },
     {
       "id": "r1063",
-      "title": "027】2026年宋捏捏资料分析一本通",
+      "title": "027 2026年宋捏捏资料分析一本通",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1_gOsBhkhlF2sU1zUez7yug?pwd=bzsd",
       "code": "bzsd",
@@ -18087,7 +18706,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "027】2026年宋捏捏资料分析一本通 公考类 027】2026年宋捏捏资料分析一本通 链接：https://pan.baidu.com/s/1_gOsBhkhlF2sU1zUez7yug?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1_gOsBhkhlF2sU1zUez7yug?pwd=bzsd"
+      "searchText": "027】2026年宋捏捏资料分析一本通 公考类 027】2026年宋捏捏资料分析一本通 链接：https://pan.baidu.com/s/1_gOsBhkhlF2sU1zUez7yug?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1_gOsBhkhlF2sU1zUez7yug?pwd=bzsd 027 2026年宋捏捏资料分析一本通",
+      "sourceTitle": "027】2026年宋捏捏资料分析一本通"
     },
     {
       "id": "r1064",
@@ -18108,7 +18728,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1065",
-      "title": "097】2026年小张申论系统课【第22期",
+      "title": "097 2026年小张申论系统课 第22期",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1lWA4UoXFoaEXsYIA2ng0NA?pwd=bzsd",
       "code": "bzsd",
@@ -18121,11 +18741,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "097】2026年小张申论系统课【第22期 公考类 097】2026年小张申论系统课【第22期 链接：https://pan.baidu.com/s/1lWA4UoXFoaEXsYIA2ng0NA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1lWA4UoXFoaEXsYIA2ng0NA?pwd=bzsd"
+      "searchText": "097】2026年小张申论系统课【第22期 公考类 097】2026年小张申论系统课【第22期 链接：https://pan.baidu.com/s/1lWA4UoXFoaEXsYIA2ng0NA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1lWA4UoXFoaEXsYIA2ng0NA?pwd=bzsd 097 2026年小张申论系统课 第22期",
+      "sourceTitle": "097】2026年小张申论系统课【第22期"
     },
     {
       "id": "r1066",
-      "title": "065】2026年雨菲言语百题斩刷题课",
+      "title": "065 2026年雨菲言语百题斩刷题课",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1lQcAstqpL36V2K8qCiacHA?pwd=bzsd",
       "code": "bzsd",
@@ -18138,11 +18759,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "065】2026年雨菲言语百题斩刷题课 公考类 065】2026年雨菲言语百题斩刷题课 链接：https://pan.baidu.com/s/1lQcAstqpL36V2K8qCiacHA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1lQcAstqpL36V2K8qCiacHA?pwd=bzsd"
+      "searchText": "065】2026年雨菲言语百题斩刷题课 公考类 065】2026年雨菲言语百题斩刷题课 链接：https://pan.baidu.com/s/1lQcAstqpL36V2K8qCiacHA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1lQcAstqpL36V2K8qCiacHA?pwd=bzsd 065 2026年雨菲言语百题斩刷题课",
+      "sourceTitle": "065】2026年雨菲言语百题斩刷题课"
     },
     {
       "id": "r1067",
-      "title": "036】2026年老牟深算之速算大练兵",
+      "title": "036 2026年老牟深算之速算大练兵",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/17COrL26D3Kthg69NSXCHxA?pwd=bzsd",
       "code": "bzsd",
@@ -18155,11 +18777,12 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "036】2026年老牟深算之速算大练兵 其他类别考试 036】2026年老牟深算之速算大练兵 链接：https://pan.baidu.com/s/17COrL26D3Kthg69NSXCHxA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/17COrL26D3Kthg69NSXCHxA?pwd=bzsd"
+      "searchText": "036】2026年老牟深算之速算大练兵 其他类别考试 036】2026年老牟深算之速算大练兵 链接：https://pan.baidu.com/s/17COrL26D3Kthg69NSXCHxA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/17COrL26D3Kthg69NSXCHxA?pwd=bzsd 036 2026年老牟深算之速算大练兵",
+      "sourceTitle": "036】2026年老牟深算之速算大练兵"
     },
     {
       "id": "r1068",
-      "title": "072】2026AJGK图推视频解析",
+      "title": "072 2026AJGK图推视频解析",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1wgsVw2GiTaHXSNovaO_nVw?pwd=bzsd",
       "code": "bzsd",
@@ -18172,11 +18795,12 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "072】2026AJGK图推视频解析 其他类别考试 072】2026AJGK图推视频解析 链接：https://pan.baidu.com/s/1wgsVw2GiTaHXSNovaO_nVw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1wgsVw2GiTaHXSNovaO_nVw?pwd=bzsd"
+      "searchText": "072】2026AJGK图推视频解析 其他类别考试 072】2026AJGK图推视频解析 链接：https://pan.baidu.com/s/1wgsVw2GiTaHXSNovaO_nVw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1wgsVw2GiTaHXSNovaO_nVw?pwd=bzsd 072 2026AJGK图推视频解析",
+      "sourceTitle": "072】2026AJGK图推视频解析"
     },
     {
       "id": "r1069",
-      "title": "114】2026年广东省考申论理论课【登科七月",
+      "title": "114 2026年广东省考申论理论课 登科七月",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1Ghu95Q7COJMM3e09HVBdqw?pwd=bzsd",
       "code": "bzsd",
@@ -18189,11 +18813,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "114】2026年广东省考申论理论课【登科七月 公考类 114】2026年广东省考申论理论课【登科七月 链接：https://pan.baidu.com/s/1Ghu95Q7COJMM3e09HVBdqw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1Ghu95Q7COJMM3e09HVBdqw?pwd=bzsd"
+      "searchText": "114】2026年广东省考申论理论课【登科七月 公考类 114】2026年广东省考申论理论课【登科七月 链接：https://pan.baidu.com/s/1Ghu95Q7COJMM3e09HVBdqw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1Ghu95Q7COJMM3e09HVBdqw?pwd=bzsd 114 2026年广东省考申论理论课 登科七月",
+      "sourceTitle": "114】2026年广东省考申论理论课【登科七月"
     },
     {
       "id": "r1070",
-      "title": "043】合并模块版：数量真题刷题课（800道）【叽叽喳喳的公考",
+      "title": "043 合并模块版：数量真题刷题课（800道） 叽叽喳喳的公考",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/178fm5ugm9yYUCGLJf0lnTQ?pwd=bzsd",
       "code": "bzsd",
@@ -18206,11 +18831,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "043】合并模块版：数量真题刷题课（800道）【叽叽喳喳的公考 公考类 043】合并模块版：数量真题刷题课（800道）【叽叽喳喳的公考 链接：https://pan.baidu.com/s/178fm5ugm9yYUCGLJf0lnTQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/178fm5ugm9yYUCGLJf0lnTQ?pwd=bzsd"
+      "searchText": "043】合并模块版：数量真题刷题课（800道）【叽叽喳喳的公考 公考类 043】合并模块版：数量真题刷题课（800道）【叽叽喳喳的公考 链接：https://pan.baidu.com/s/178fm5ugm9yYUCGLJf0lnTQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/178fm5ugm9yYUCGLJf0lnTQ?pwd=bzsd 043 合并模块版：数量真题刷题课（800道） 叽叽喳喳的公考",
+      "sourceTitle": "043】合并模块版：数量真题刷题课（800道）【叽叽喳喳的公考"
     },
     {
       "id": "r1071",
-      "title": "137】2026年跃跃公考广东行测1：1套题班",
+      "title": "137 2026年跃跃公考广东行测1：1套题班",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1lAZ1M4DTf42vwfzeUC89NA?pwd=bzsd",
       "code": "bzsd",
@@ -18223,11 +18849,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "137】2026年跃跃公考广东行测1：1套题班 公考类 137】2026年跃跃公考广东行测1：1套题班 链接：https://pan.baidu.com/s/1lAZ1M4DTf42vwfzeUC89NA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1lAZ1M4DTf42vwfzeUC89NA?pwd=bzsd"
+      "searchText": "137】2026年跃跃公考广东行测1：1套题班 公考类 137】2026年跃跃公考广东行测1：1套题班 链接：https://pan.baidu.com/s/1lAZ1M4DTf42vwfzeUC89NA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1lAZ1M4DTf42vwfzeUC89NA?pwd=bzsd 137 2026年跃跃公考广东行测1：1套题班",
+      "sourceTitle": "137】2026年跃跃公考广东行测1：1套题班"
     },
     {
       "id": "r1072",
-      "title": "030】2026年为民公考刘大师申论系统班",
+      "title": "030 2026年为民公考刘大师申论系统班",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1EbOk3RUOye-ohL_2ArfWKg?pwd=bzsd",
       "code": "bzsd",
@@ -18240,7 +18867,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "030】2026年为民公考刘大师申论系统班 公考类 030】2026年为民公考刘大师申论系统班 链接：https://pan.baidu.com/s/1EbOk3RUOye-ohL_2ArfWKg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1EbOk3RUOye-ohL_2ArfWKg?pwd=bzsd"
+      "searchText": "030】2026年为民公考刘大师申论系统班 公考类 030】2026年为民公考刘大师申论系统班 链接：https://pan.baidu.com/s/1EbOk3RUOye-ohL_2ArfWKg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1EbOk3RUOye-ohL_2ArfWKg?pwd=bzsd 030 2026年为民公考刘大师申论系统班",
+      "sourceTitle": "030】2026年为民公考刘大师申论系统班"
     },
     {
       "id": "r1073",
@@ -18312,7 +18940,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1077",
-      "title": "076】2026年言语考前必做100题",
+      "title": "076 2026年言语考前必做100题",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1cVzszUfNaV9RbqgUk0F7jQ?pwd=bzsd",
       "code": "bzsd",
@@ -18325,11 +18953,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "076】2026年言语考前必做100题 公考类 076】2026年言语考前必做100题 链接：https://pan.baidu.com/s/1cVzszUfNaV9RbqgUk0F7jQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1cVzszUfNaV9RbqgUk0F7jQ?pwd=bzsd"
+      "searchText": "076】2026年言语考前必做100题 公考类 076】2026年言语考前必做100题 链接：https://pan.baidu.com/s/1cVzszUfNaV9RbqgUk0F7jQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1cVzszUfNaV9RbqgUk0F7jQ?pwd=bzsd 076 2026年言语考前必做100题",
+      "sourceTitle": "076】2026年言语考前必做100题"
     },
     {
       "id": "r1078",
-      "title": "048】2026年忧郁牛牛行测训练营",
+      "title": "048 2026年忧郁牛牛行测训练营",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1mkA_08SiFwcJb9qI1noZdw?pwd=bzsd",
       "code": "bzsd",
@@ -18342,11 +18971,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "048】2026年忧郁牛牛行测训练营 公考类 048】2026年忧郁牛牛行测训练营 链接：https://pan.baidu.com/s/1mkA_08SiFwcJb9qI1noZdw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1mkA_08SiFwcJb9qI1noZdw?pwd=bzsd"
+      "searchText": "048】2026年忧郁牛牛行测训练营 公考类 048】2026年忧郁牛牛行测训练营 链接：https://pan.baidu.com/s/1mkA_08SiFwcJb9qI1noZdw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1mkA_08SiFwcJb9qI1noZdw?pwd=bzsd 048 2026年忧郁牛牛行测训练营",
+      "sourceTitle": "048】2026年忧郁牛牛行测训练营"
     },
     {
       "id": "r1079",
-      "title": "090】2026年国考大懒猫言语魔鬼冲刺营",
+      "title": "090 2026年国考大懒猫言语魔鬼冲刺营",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/11hE6peLqgIHGCgylOl-ttA?pwd=bzsd",
       "code": "bzsd",
@@ -18359,7 +18989,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "090】2026年国考大懒猫言语魔鬼冲刺营 公考类 090】2026年国考大懒猫言语魔鬼冲刺营 链接：https://pan.baidu.com/s/11hE6peLqgIHGCgylOl-ttA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/11hE6peLqgIHGCgylOl-ttA?pwd=bzsd"
+      "searchText": "090】2026年国考大懒猫言语魔鬼冲刺营 公考类 090】2026年国考大懒猫言语魔鬼冲刺营 链接：https://pan.baidu.com/s/11hE6peLqgIHGCgylOl-ttA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/11hE6peLqgIHGCgylOl-ttA?pwd=bzsd 090 2026年国考大懒猫言语魔鬼冲刺营",
+      "sourceTitle": "090】2026年国考大懒猫言语魔鬼冲刺营"
     },
     {
       "id": "r1080",
@@ -18397,7 +19028,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1082",
-      "title": "042】速算基础+资料分析系统基础课+70道手把手速算例题 【叽叽喳喳的公考",
+      "title": "042 速算基础+资料分析系统基础课+70道手把手速算例题 叽叽喳喳的公考",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1oQAzhhL6lqgjWVI-KGVKUA?pwd=bzsd",
       "code": "bzsd",
@@ -18410,11 +19041,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "042】速算基础+资料分析系统基础课+70道手把手速算例题 【叽叽喳喳的公考 公考类 042】速算基础+资料分析系统基础课+70道手把手速算例题 【叽叽喳喳的公考 链接：https://pan.baidu.com/s/1oQAzhhL6lqgjWVI-KGVKUA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1oQAzhhL6lqgjWVI-KGVKUA?pwd=bzsd"
+      "searchText": "042】速算基础+资料分析系统基础课+70道手把手速算例题 【叽叽喳喳的公考 公考类 042】速算基础+资料分析系统基础课+70道手把手速算例题 【叽叽喳喳的公考 链接：https://pan.baidu.com/s/1oQAzhhL6lqgjWVI-KGVKUA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1oQAzhhL6lqgjWVI-KGVKUA?pwd=bzsd 042 速算基础+资料分析系统基础课+70道手把手速算例题 叽叽喳喳的公考",
+      "sourceTitle": "042】速算基础+资料分析系统基础课+70道手把手速算例题 【叽叽喳喳的公考"
     },
     {
       "id": "r1083",
-      "title": "088】2026年导氮申论基础理论批改班+批改提升班",
+      "title": "088 2026年导氮申论基础理论批改班+批改提升班",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1K4L3FL8-kX28fOGZ45BSkg?pwd=bzsd",
       "code": "bzsd",
@@ -18427,11 +19059,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "088】2026年导氮申论基础理论批改班+批改提升班 公考类 088】2026年导氮申论基础理论批改班+批改提升班 链接：https://pan.baidu.com/s/1K4L3FL8-kX28fOGZ45BSkg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1K4L3FL8-kX28fOGZ45BSkg?pwd=bzsd"
+      "searchText": "088】2026年导氮申论基础理论批改班+批改提升班 公考类 088】2026年导氮申论基础理论批改班+批改提升班 链接：https://pan.baidu.com/s/1K4L3FL8-kX28fOGZ45BSkg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1K4L3FL8-kX28fOGZ45BSkg?pwd=bzsd 088 2026年导氮申论基础理论批改班+批改提升班",
+      "sourceTitle": "088】2026年导氮申论基础理论批改班+批改提升班"
     },
     {
       "id": "r1084",
-      "title": "027-2】岳飞课程 2026模考复盘-岳飞",
+      "title": "027-2 岳飞课程 2026模考复盘-岳飞",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1Vwyt8qFnw3-dV2RIoAcNfQ?pwd=bzsd",
       "code": "bzsd",
@@ -18444,11 +19077,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "027-2】岳飞课程 2026模考复盘-岳飞 公考类 027-2】岳飞课程 2026模考复盘-岳飞 链接：https://pan.baidu.com/s/1Vwyt8qFnw3-dV2RIoAcNfQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1Vwyt8qFnw3-dV2RIoAcNfQ?pwd=bzsd"
+      "searchText": "027-2】岳飞课程 2026模考复盘-岳飞 公考类 027-2】岳飞课程 2026模考复盘-岳飞 链接：https://pan.baidu.com/s/1Vwyt8qFnw3-dV2RIoAcNfQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1Vwyt8qFnw3-dV2RIoAcNfQ?pwd=bzsd 027-2 岳飞课程 2026模考复盘-岳飞",
+      "sourceTitle": "027-2】岳飞课程 2026模考复盘-岳飞"
     },
     {
       "id": "r1085",
-      "title": "19】26科小推车科推推理",
+      "title": "19 26科小推车科推推理",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1_IpvugSmEPISXAPSt5KBKw?pwd=bzsd",
       "code": "bzsd",
@@ -18461,11 +19095,12 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "19】26科小推车科推推理 其他类别考试 19】26科小推车科推推理 链接：https://pan.baidu.com/s/1_IpvugSmEPISXAPSt5KBKw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1_IpvugSmEPISXAPSt5KBKw?pwd=bzsd"
+      "searchText": "19】26科小推车科推推理 其他类别考试 19】26科小推车科推推理 链接：https://pan.baidu.com/s/1_IpvugSmEPISXAPSt5KBKw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1_IpvugSmEPISXAPSt5KBKw?pwd=bzsd 19 26科小推车科推推理",
+      "sourceTitle": "19】26科小推车科推推理"
     },
     {
       "id": "r1086",
-      "title": "073】2026年义恒图形推理700题",
+      "title": "073 2026年义恒图形推理700题",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1hxMKrr1-Si3Runfkvh6-fg?pwd=bzsd",
       "code": "bzsd",
@@ -18478,11 +19113,12 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "073】2026年义恒图形推理700题 其他类别考试 073】2026年义恒图形推理700题 链接：https://pan.baidu.com/s/1hxMKrr1-Si3Runfkvh6-fg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1hxMKrr1-Si3Runfkvh6-fg?pwd=bzsd"
+      "searchText": "073】2026年义恒图形推理700题 其他类别考试 073】2026年义恒图形推理700题 链接：https://pan.baidu.com/s/1hxMKrr1-Si3Runfkvh6-fg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1hxMKrr1-Si3Runfkvh6-fg?pwd=bzsd 073 2026年义恒图形推理700题",
+      "sourceTitle": "073】2026年义恒图形推理700题"
     },
     {
       "id": "r1087",
-      "title": "099】2026年贺冲申论系统课",
+      "title": "099 2026年贺冲申论系统课",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1aVzvH_ctSA8S0mMxBEKTBw?pwd=bzsd",
       "code": "bzsd",
@@ -18495,11 +19131,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "099】2026年贺冲申论系统课 公考类 099】2026年贺冲申论系统课 链接：https://pan.baidu.com/s/1aVzvH_ctSA8S0mMxBEKTBw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1aVzvH_ctSA8S0mMxBEKTBw?pwd=bzsd"
+      "searchText": "099】2026年贺冲申论系统课 公考类 099】2026年贺冲申论系统课 链接：https://pan.baidu.com/s/1aVzvH_ctSA8S0mMxBEKTBw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1aVzvH_ctSA8S0mMxBEKTBw?pwd=bzsd 099 2026年贺冲申论系统课",
+      "sourceTitle": "099】2026年贺冲申论系统课"
     },
     {
       "id": "r1088",
-      "title": "113】2026年国考飞扬申论考前冲刺课",
+      "title": "113 2026年国考飞扬申论考前冲刺课",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/19qvRIM5loDWt0NazUi0llg?pwd=bzsd",
       "code": "bzsd",
@@ -18512,7 +19149,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "113】2026年国考飞扬申论考前冲刺课 公考类 113】2026年国考飞扬申论考前冲刺课 链接：https://pan.baidu.com/s/19qvRIM5loDWt0NazUi0llg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/19qvRIM5loDWt0NazUi0llg?pwd=bzsd"
+      "searchText": "113】2026年国考飞扬申论考前冲刺课 公考类 113】2026年国考飞扬申论考前冲刺课 链接：https://pan.baidu.com/s/19qvRIM5loDWt0NazUi0llg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/19qvRIM5loDWt0NazUi0llg?pwd=bzsd 113 2026年国考飞扬申论考前冲刺课",
+      "sourceTitle": "113】2026年国考飞扬申论考前冲刺课"
     },
     {
       "id": "r1089",
@@ -18533,7 +19171,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1090",
-      "title": "022】2026年小P公考数资判系统班",
+      "title": "022 2026年小P公考数资判系统班",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1uGAJzdjfWyu6URiIwmJwwQ?pwd=bzsd",
       "code": "bzsd",
@@ -18546,11 +19184,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "022】2026年小P公考数资判系统班 公考类 022】2026年小P公考数资判系统班 链接：https://pan.baidu.com/s/1uGAJzdjfWyu6URiIwmJwwQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1uGAJzdjfWyu6URiIwmJwwQ?pwd=bzsd"
+      "searchText": "022】2026年小P公考数资判系统班 公考类 022】2026年小P公考数资判系统班 链接：https://pan.baidu.com/s/1uGAJzdjfWyu6URiIwmJwwQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1uGAJzdjfWyu6URiIwmJwwQ?pwd=bzsd 022 2026年小P公考数资判系统班",
+      "sourceTitle": "022】2026年小P公考数资判系统班"
     },
     {
       "id": "r1091",
-      "title": "103】2026年时政是条线",
+      "title": "103 2026年时政是条线",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1axSt2b4hgqBhkDzEZdpmPw?pwd=bzsd",
       "code": "bzsd",
@@ -18563,7 +19202,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "103】2026年时政是条线 公考类 103】2026年时政是条线 链接：https://pan.baidu.com/s/1axSt2b4hgqBhkDzEZdpmPw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1axSt2b4hgqBhkDzEZdpmPw?pwd=bzsd"
+      "searchText": "103】2026年时政是条线 公考类 103】2026年时政是条线 链接：https://pan.baidu.com/s/1axSt2b4hgqBhkDzEZdpmPw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1axSt2b4hgqBhkDzEZdpmPw?pwd=bzsd 103 2026年时政是条线",
+      "sourceTitle": "103】2026年时政是条线"
     },
     {
       "id": "r1092",
@@ -18601,7 +19241,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1094",
-      "title": "060】2026年国省考忠政申论小巨人班",
+      "title": "060 2026年国省考忠政申论小巨人班",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1FxTmB9UzMbNyn5jb7yQIOA?pwd=bzsd",
       "code": "bzsd",
@@ -18614,11 +19254,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "060】2026年国省考忠政申论小巨人班 公考类 060】2026年国省考忠政申论小巨人班 链接：https://pan.baidu.com/s/1FxTmB9UzMbNyn5jb7yQIOA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1FxTmB9UzMbNyn5jb7yQIOA?pwd=bzsd"
+      "searchText": "060】2026年国省考忠政申论小巨人班 公考类 060】2026年国省考忠政申论小巨人班 链接：https://pan.baidu.com/s/1FxTmB9UzMbNyn5jb7yQIOA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1FxTmB9UzMbNyn5jb7yQIOA?pwd=bzsd 060 2026年国省考忠政申论小巨人班",
+      "sourceTitle": "060】2026年国省考忠政申论小巨人班"
     },
     {
       "id": "r1095",
-      "title": "091】2026年广东省考行政执法申论专项",
+      "title": "091 2026年广东省考行政执法申论专项",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1P4sgKbrO-99VkLF8j9gO3w?pwd=bzsd",
       "code": "bzsd",
@@ -18631,11 +19272,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "091】2026年广东省考行政执法申论专项 公考类 091】2026年广东省考行政执法申论专项 链接：https://pan.baidu.com/s/1P4sgKbrO-99VkLF8j9gO3w?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1P4sgKbrO-99VkLF8j9gO3w?pwd=bzsd"
+      "searchText": "091】2026年广东省考行政执法申论专项 公考类 091】2026年广东省考行政执法申论专项 链接：https://pan.baidu.com/s/1P4sgKbrO-99VkLF8j9gO3w?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1P4sgKbrO-99VkLF8j9gO3w?pwd=bzsd 091 2026年广东省考行政执法申论专项",
+      "sourceTitle": "091】2026年广东省考行政执法申论专项"
     },
     {
       "id": "r1096",
-      "title": "0005】2026苏金朋旗舰班",
+      "title": "0005 2026苏金朋旗舰班",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1b4q9cGl9amXbmIfE5rrsQg?pwd=bzsd",
       "code": "bzsd",
@@ -18648,7 +19290,8 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "0005】2026苏金朋旗舰班 其他类别考试 0005】2026苏金朋旗舰班 链接：https://pan.baidu.com/s/1b4q9cGl9amXbmIfE5rrsQg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1b4q9cGl9amXbmIfE5rrsQg?pwd=bzsd"
+      "searchText": "0005】2026苏金朋旗舰班 其他类别考试 0005】2026苏金朋旗舰班 链接：https://pan.baidu.com/s/1b4q9cGl9amXbmIfE5rrsQg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1b4q9cGl9amXbmIfE5rrsQg?pwd=bzsd 0005 2026苏金朋旗舰班",
+      "sourceTitle": "0005】2026苏金朋旗舰班"
     },
     {
       "id": "r1097",
@@ -18669,7 +19312,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1098",
-      "title": "❤️2026国考&省考资料包【模拟&预测&押题",
+      "title": "2026国考&省考资料包 模拟&预测&押题",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1Oo8RS8cYW34mViDqoIsdig?pwd=bzsd",
       "code": "bzsd",
@@ -18682,11 +19325,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "❤️2026国考&省考资料包【模拟&预测&押题 公考类 ❤️2026国考&省考资料包【模拟&预测&押题 链接：https://pan.baidu.com/s/1Oo8RS8cYW34mViDqoIsdig?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1Oo8RS8cYW34mViDqoIsdig?pwd=bzsd"
+      "searchText": "❤️2026国考&省考资料包【模拟&预测&押题 公考类 ❤️2026国考&省考资料包【模拟&预测&押题 链接：https://pan.baidu.com/s/1Oo8RS8cYW34mViDqoIsdig?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1Oo8RS8cYW34mViDqoIsdig?pwd=bzsd 2026国考&省考资料包 模拟&预测&押题",
+      "sourceTitle": "❤️2026国考&省考资料包【模拟&预测&押题"
     },
     {
       "id": "r1099",
-      "title": "056】花生十三线下绝版课",
+      "title": "056 花生十三线下绝版课",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1cDfekkl-vp9rOUY9Euza5g?pwd=bzsd",
       "code": "bzsd",
@@ -18699,11 +19343,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "056】花生十三线下绝版课 公考类 056】花生十三线下绝版课 链接：https://pan.baidu.com/s/1cDfekkl-vp9rOUY9Euza5g?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1cDfekkl-vp9rOUY9Euza5g?pwd=bzsd"
+      "searchText": "056】花生十三线下绝版课 公考类 056】花生十三线下绝版课 链接：https://pan.baidu.com/s/1cDfekkl-vp9rOUY9Euza5g?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1cDfekkl-vp9rOUY9Euza5g?pwd=bzsd 056 花生十三线下绝版课",
+      "sourceTitle": "056】花生十三线下绝版课"
     },
     {
       "id": "r1100",
-      "title": "123】2026年公考硬算哥资料分析",
+      "title": "123 2026年公考硬算哥资料分析",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1PYAazaf3zh86PfV6F22YoA?pwd=bzsd",
       "code": "bzsd",
@@ -18716,11 +19361,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "123】2026年公考硬算哥资料分析 公考类 123】2026年公考硬算哥资料分析 链接：https://pan.baidu.com/s/1PYAazaf3zh86PfV6F22YoA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1PYAazaf3zh86PfV6F22YoA?pwd=bzsd"
+      "searchText": "123】2026年公考硬算哥资料分析 公考类 123】2026年公考硬算哥资料分析 链接：https://pan.baidu.com/s/1PYAazaf3zh86PfV6F22YoA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1PYAazaf3zh86PfV6F22YoA?pwd=bzsd 123 2026年公考硬算哥资料分析",
+      "sourceTitle": "123】2026年公考硬算哥资料分析"
     },
     {
       "id": "r1101",
-      "title": "093】2026年广东省考行政执法专业科目必刷1000题",
+      "title": "093 2026年广东省考行政执法专业科目必刷1000题",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1g0e79l1XP6o7SchoyN5B3Q?pwd=bzsd",
       "code": "bzsd",
@@ -18733,11 +19379,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "093】2026年广东省考行政执法专业科目必刷1000题 公考类 093】2026年广东省考行政执法专业科目必刷1000题 链接：https://pan.baidu.com/s/1g0e79l1XP6o7SchoyN5B3Q?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1g0e79l1XP6o7SchoyN5B3Q?pwd=bzsd"
+      "searchText": "093】2026年广东省考行政执法专业科目必刷1000题 公考类 093】2026年广东省考行政执法专业科目必刷1000题 链接：https://pan.baidu.com/s/1g0e79l1XP6o7SchoyN5B3Q?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1g0e79l1XP6o7SchoyN5B3Q?pwd=bzsd 093 2026年广东省考行政执法专业科目必刷1000题",
+      "sourceTitle": "093】2026年广东省考行政执法专业科目必刷1000题"
     },
     {
       "id": "r1102",
-      "title": "085】2026国考白天行测申论高分超车班（含行测176绝技）",
+      "title": "085 2026国考白天行测申论高分超车班（含行测176绝技）",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1c28D4aOknOSwVoY6vcWXGg?pwd=bzsd",
       "code": "bzsd",
@@ -18750,11 +19397,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "085】2026国考白天行测申论高分超车班（含行测176绝技） 公考类 085】2026国考白天行测申论高分超车班（含行测176绝技） 链接：https://pan.baidu.com/s/1c28D4aOknOSwVoY6vcWXGg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1c28D4aOknOSwVoY6vcWXGg?pwd=bzsd"
+      "searchText": "085】2026国考白天行测申论高分超车班（含行测176绝技） 公考类 085】2026国考白天行测申论高分超车班（含行测176绝技） 链接：https://pan.baidu.com/s/1c28D4aOknOSwVoY6vcWXGg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1c28D4aOknOSwVoY6vcWXGg?pwd=bzsd 085 2026国考白天行测申论高分超车班（含行测176绝技）",
+      "sourceTitle": "085】2026国考白天行测申论高分超车班（含行测176绝技）"
     },
     {
       "id": "r1103",
-      "title": "092】2026年国考李铁政治理论冲刺课",
+      "title": "092 2026年国考李铁政治理论冲刺课",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1aZNMKktY3dtQ_bLJin5rUA?pwd=bzsd",
       "code": "bzsd",
@@ -18767,11 +19415,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "092】2026年国考李铁政治理论冲刺课 公考类 092】2026年国考李铁政治理论冲刺课 链接：https://pan.baidu.com/s/1aZNMKktY3dtQ_bLJin5rUA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1aZNMKktY3dtQ_bLJin5rUA?pwd=bzsd"
+      "searchText": "092】2026年国考李铁政治理论冲刺课 公考类 092】2026年国考李铁政治理论冲刺课 链接：https://pan.baidu.com/s/1aZNMKktY3dtQ_bLJin5rUA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1aZNMKktY3dtQ_bLJin5rUA?pwd=bzsd 092 2026年国考李铁政治理论冲刺课",
+      "sourceTitle": "092】2026年国考李铁政治理论冲刺课"
     },
     {
       "id": "r1104",
-      "title": "129】2026年国考小黑5套金卷【黑五",
+      "title": "129 2026年国考小黑5套金卷 黑五",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1m4cnATelOXLmE3zgQF976A?pwd=bzsd",
       "code": "bzsd",
@@ -18784,7 +19433,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "129】2026年国考小黑5套金卷【黑五 公考类 129】2026年国考小黑5套金卷【黑五 链接：https://pan.baidu.com/s/1m4cnATelOXLmE3zgQF976A?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1m4cnATelOXLmE3zgQF976A?pwd=bzsd"
+      "searchText": "129】2026年国考小黑5套金卷【黑五 公考类 129】2026年国考小黑5套金卷【黑五 链接：https://pan.baidu.com/s/1m4cnATelOXLmE3zgQF976A?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1m4cnATelOXLmE3zgQF976A?pwd=bzsd 129 2026年国考小黑5套金卷 黑五",
+      "sourceTitle": "129】2026年国考小黑5套金卷【黑五"
     },
     {
       "id": "r1105",
@@ -18839,7 +19489,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1108",
-      "title": "006】小p资料分析刷题150套",
+      "title": "006 小p资料分析刷题150套",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1ywpfUAk5vs3WrBLKABVGPw?pwd=bzsd",
       "code": "bzsd",
@@ -18852,11 +19502,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "006】小p资料分析刷题150套 公考类 006】小p资料分析刷题150套 链接：https://pan.baidu.com/s/1ywpfUAk5vs3WrBLKABVGPw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1ywpfUAk5vs3WrBLKABVGPw?pwd=bzsd"
+      "searchText": "006】小p资料分析刷题150套 公考类 006】小p资料分析刷题150套 链接：https://pan.baidu.com/s/1ywpfUAk5vs3WrBLKABVGPw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1ywpfUAk5vs3WrBLKABVGPw?pwd=bzsd 006 小p资料分析刷题150套",
+      "sourceTitle": "006】小p资料分析刷题150套"
     },
     {
       "id": "r1109",
-      "title": "140】2026年高照数字推理460题",
+      "title": "140 2026年高照数字推理460题",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/17fqtxBRWGgNsJ_Yast_WlQ?pwd=bzsd",
       "code": "bzsd",
@@ -18869,11 +19520,12 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "140】2026年高照数字推理460题 其他类别考试 140】2026年高照数字推理460题 链接：https://pan.baidu.com/s/17fqtxBRWGgNsJ_Yast_WlQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/17fqtxBRWGgNsJ_Yast_WlQ?pwd=bzsd"
+      "searchText": "140】2026年高照数字推理460题 其他类别考试 140】2026年高照数字推理460题 链接：https://pan.baidu.com/s/17fqtxBRWGgNsJ_Yast_WlQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/17fqtxBRWGgNsJ_Yast_WlQ?pwd=bzsd 140 2026年高照数字推理460题",
+      "sourceTitle": "140】2026年高照数字推理460题"
     },
     {
       "id": "r1110",
-      "title": "024】2026年花生十三飞扬笔试系统班",
+      "title": "024 2026年花生十三飞扬笔试系统班",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1R5Kn2wWiCyiTfae2Te-gJg?pwd=bzsd",
       "code": "bzsd",
@@ -18886,11 +19538,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "024】2026年花生十三飞扬笔试系统班 公考类 024】2026年花生十三飞扬笔试系统班 链接：https://pan.baidu.com/s/1R5Kn2wWiCyiTfae2Te-gJg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1R5Kn2wWiCyiTfae2Te-gJg?pwd=bzsd"
+      "searchText": "024】2026年花生十三飞扬笔试系统班 公考类 024】2026年花生十三飞扬笔试系统班 链接：https://pan.baidu.com/s/1R5Kn2wWiCyiTfae2Te-gJg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1R5Kn2wWiCyiTfae2Te-gJg?pwd=bzsd 024 2026年花生十三飞扬笔试系统班",
+      "sourceTitle": "024】2026年花生十三飞扬笔试系统班"
     },
     {
       "id": "r1111",
-      "title": "139】2026年省考四海行测2000题海海刷",
+      "title": "139 2026年省考四海行测2000题海海刷",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1WCCO2ReEWOB481zzsG2GCQ?pwd=bzsd",
       "code": "bzsd",
@@ -18903,11 +19556,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "139】2026年省考四海行测2000题海海刷 公考类 139】2026年省考四海行测2000题海海刷 链接：https://pan.baidu.com/s/1WCCO2ReEWOB481zzsG2GCQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1WCCO2ReEWOB481zzsG2GCQ?pwd=bzsd"
+      "searchText": "139】2026年省考四海行测2000题海海刷 公考类 139】2026年省考四海行测2000题海海刷 链接：https://pan.baidu.com/s/1WCCO2ReEWOB481zzsG2GCQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1WCCO2ReEWOB481zzsG2GCQ?pwd=bzsd 139 2026年省考四海行测2000题海海刷",
+      "sourceTitle": "139】2026年省考四海行测2000题海海刷"
     },
     {
       "id": "r1112",
-      "title": "056】2026年花生十三飞扬行测申论套题一期",
+      "title": "056 2026年花生十三飞扬行测申论套题一期",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1cYWvJnZbPKKl8ek5abGEtw?pwd=bzsd",
       "code": "bzsd",
@@ -18920,11 +19574,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "056】2026年花生十三飞扬行测申论套题一期 公考类 056】2026年花生十三飞扬行测申论套题一期 链接：https://pan.baidu.com/s/1cYWvJnZbPKKl8ek5abGEtw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1cYWvJnZbPKKl8ek5abGEtw?pwd=bzsd"
+      "searchText": "056】2026年花生十三飞扬行测申论套题一期 公考类 056】2026年花生十三飞扬行测申论套题一期 链接：https://pan.baidu.com/s/1cYWvJnZbPKKl8ek5abGEtw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1cYWvJnZbPKKl8ek5abGEtw?pwd=bzsd 056 2026年花生十三飞扬行测申论套题一期",
+      "sourceTitle": "056】2026年花生十三飞扬行测申论套题一期"
     },
     {
       "id": "r1113",
-      "title": "074】2026年飞扬申论提出对策题早课",
+      "title": "074 2026年飞扬申论提出对策题早课",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1cgYUnUCSpo9AppBhLjjl7Q?pwd=bzsd",
       "code": "bzsd",
@@ -18937,11 +19592,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "074】2026年飞扬申论提出对策题早课 公考类 074】2026年飞扬申论提出对策题早课 链接：https://pan.baidu.com/s/1cgYUnUCSpo9AppBhLjjl7Q?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1cgYUnUCSpo9AppBhLjjl7Q?pwd=bzsd"
+      "searchText": "074】2026年飞扬申论提出对策题早课 公考类 074】2026年飞扬申论提出对策题早课 链接：https://pan.baidu.com/s/1cgYUnUCSpo9AppBhLjjl7Q?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1cgYUnUCSpo9AppBhLjjl7Q?pwd=bzsd 074 2026年飞扬申论提出对策题早课",
+      "sourceTitle": "074】2026年飞扬申论提出对策题早课"
     },
     {
       "id": "r1114",
-      "title": "145】2026年国省考忠政申论批改班（1-80期）【个别无视频介意勿看",
+      "title": "145 2026年国省考忠政申论批改班（1-80期） 个别无视频介意勿看",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1SXYsoFqXPM6EDhHmBfDNAQ?pwd=bzsd",
       "code": "bzsd",
@@ -18954,7 +19610,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "145】2026年国省考忠政申论批改班（1-80期）【个别无视频介意勿看 公考类 145】2026年国省考忠政申论批改班（1-80期）【个别无视频介意勿看 链接：https://pan.baidu.com/s/1SXYsoFqXPM6EDhHmBfDNAQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1SXYsoFqXPM6EDhHmBfDNAQ?pwd=bzsd"
+      "searchText": "145】2026年国省考忠政申论批改班（1-80期）【个别无视频介意勿看 公考类 145】2026年国省考忠政申论批改班（1-80期）【个别无视频介意勿看 链接：https://pan.baidu.com/s/1SXYsoFqXPM6EDhHmBfDNAQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1SXYsoFqXPM6EDhHmBfDNAQ?pwd=bzsd 145 2026年国省考忠政申论批改班（1-80期） 个别无视频介意勿看",
+      "sourceTitle": "145】2026年国省考忠政申论批改班（1-80期）【个别无视频介意勿看"
     },
     {
       "id": "r1115",
@@ -19026,7 +19683,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1119",
-      "title": "079】2026年乘风行测全程班",
+      "title": "079 2026年乘风行测全程班",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/11iGB1YjeHV4ms1OosTpcFg?pwd=bzsd",
       "code": "bzsd",
@@ -19039,11 +19696,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "079】2026年乘风行测全程班 公考类 079】2026年乘风行测全程班 链接：https://pan.baidu.com/s/11iGB1YjeHV4ms1OosTpcFg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/11iGB1YjeHV4ms1OosTpcFg?pwd=bzsd"
+      "searchText": "079】2026年乘风行测全程班 公考类 079】2026年乘风行测全程班 链接：https://pan.baidu.com/s/11iGB1YjeHV4ms1OosTpcFg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/11iGB1YjeHV4ms1OosTpcFg?pwd=bzsd 079 2026年乘风行测全程班",
+      "sourceTitle": "079】2026年乘风行测全程班"
     },
     {
       "id": "r1120",
-      "title": "常识】2026超格伯洁常识判断冲刺早自习（3月省考版）",
+      "title": "常识 2026超格伯洁常识判断冲刺早自习（3月省考版）",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1-rSvfHs2z5RgHv0gdbZp0A?pwd=bzsd",
       "code": "bzsd",
@@ -19056,11 +19714,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "常识】2026超格伯洁常识判断冲刺早自习（3月省考版） 公考类 常识】2026超格伯洁常识判断冲刺早自习（3月省考版） 链接：https://pan.baidu.com/s/1-rSvfHs2z5RgHv0gdbZp0A?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1-rSvfHs2z5RgHv0gdbZp0A?pwd=bzsd"
+      "searchText": "常识】2026超格伯洁常识判断冲刺早自习（3月省考版） 公考类 常识】2026超格伯洁常识判断冲刺早自习（3月省考版） 链接：https://pan.baidu.com/s/1-rSvfHs2z5RgHv0gdbZp0A?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1-rSvfHs2z5RgHv0gdbZp0A?pwd=bzsd 常识 2026超格伯洁常识判断冲刺早自习（3月省考版）",
+      "sourceTitle": "常识】2026超格伯洁常识判断冲刺早自习（3月省考版）"
     },
     {
       "id": "r1121",
-      "title": "094】2026年广东省考申论理论课【登科七月",
+      "title": "094 2026年广东省考申论理论课 登科七月",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1cJeQNXSqMcT3eDRFVFl_wQ?pwd=bzsd",
       "code": "bzsd",
@@ -19073,7 +19732,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "094】2026年广东省考申论理论课【登科七月 公考类 094】2026年广东省考申论理论课【登科七月 链接：https://pan.baidu.com/s/1cJeQNXSqMcT3eDRFVFl_wQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1cJeQNXSqMcT3eDRFVFl_wQ?pwd=bzsd"
+      "searchText": "094】2026年广东省考申论理论课【登科七月 公考类 094】2026年广东省考申论理论课【登科七月 链接：https://pan.baidu.com/s/1cJeQNXSqMcT3eDRFVFl_wQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1cJeQNXSqMcT3eDRFVFl_wQ?pwd=bzsd 094 2026年广东省考申论理论课 登科七月",
+      "sourceTitle": "094】2026年广东省考申论理论课【登科七月"
     },
     {
       "id": "r1122",
@@ -19094,7 +19754,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1123",
-      "title": "051】2026年飞扬申论早课分析理解题",
+      "title": "051 2026年飞扬申论早课分析理解题",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1fmcl0H3qBKJtMW5VHexjxA?pwd=bzsd",
       "code": "bzsd",
@@ -19107,11 +19767,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "051】2026年飞扬申论早课分析理解题 公考类 051】2026年飞扬申论早课分析理解题 链接：https://pan.baidu.com/s/1fmcl0H3qBKJtMW5VHexjxA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1fmcl0H3qBKJtMW5VHexjxA?pwd=bzsd"
+      "searchText": "051】2026年飞扬申论早课分析理解题 公考类 051】2026年飞扬申论早课分析理解题 链接：https://pan.baidu.com/s/1fmcl0H3qBKJtMW5VHexjxA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1fmcl0H3qBKJtMW5VHexjxA?pwd=bzsd 051 2026年飞扬申论早课分析理解题",
+      "sourceTitle": "051】2026年飞扬申论早课分析理解题"
     },
     {
       "id": "r1124",
-      "title": "082】2026年CG套卷实战班（10套卷）+冲刺点睛课程",
+      "title": "082 2026年CG套卷实战班（10套卷）+冲刺点睛课程",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1KTOOKySz5FgTn2j2b4AkoQ?pwd=bzsd",
       "code": "bzsd",
@@ -19124,7 +19785,8 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "082】2026年CG套卷实战班（10套卷）+冲刺点睛课程 其他类别考试 082】2026年CG套卷实战班（10套卷）+冲刺点睛课程 链接：https://pan.baidu.com/s/1KTOOKySz5FgTn2j2b4AkoQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1KTOOKySz5FgTn2j2b4AkoQ?pwd=bzsd"
+      "searchText": "082】2026年CG套卷实战班（10套卷）+冲刺点睛课程 其他类别考试 082】2026年CG套卷实战班（10套卷）+冲刺点睛课程 链接：https://pan.baidu.com/s/1KTOOKySz5FgTn2j2b4AkoQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1KTOOKySz5FgTn2j2b4AkoQ?pwd=bzsd 082 2026年CG套卷实战班（10套卷）+冲刺点睛课程",
+      "sourceTitle": "082】2026年CG套卷实战班（10套卷）+冲刺点睛课程"
     },
     {
       "id": "r1125",
@@ -19145,7 +19807,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1126",
-      "title": "107-109】2026王山东分王",
+      "title": "107-109 2026王山东分王",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1Hh7RebGCB0LhrrRNxjyGFA?pwd=bzsd",
       "code": "bzsd",
@@ -19158,7 +19820,8 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "107-109】2026王山东分王 其他类别考试 107-109】2026王山东分王 链接：https://pan.baidu.com/s/1Hh7RebGCB0LhrrRNxjyGFA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1Hh7RebGCB0LhrrRNxjyGFA?pwd=bzsd"
+      "searchText": "107-109】2026王山东分王 其他类别考试 107-109】2026王山东分王 链接：https://pan.baidu.com/s/1Hh7RebGCB0LhrrRNxjyGFA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1Hh7RebGCB0LhrrRNxjyGFA?pwd=bzsd 107-109 2026王山东分王",
+      "sourceTitle": "107-109】2026王山东分王"
     },
     {
       "id": "r1127",
@@ -19179,7 +19842,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1128",
-      "title": "050】2026年宋捏捏数量关系",
+      "title": "050 2026年宋捏捏数量关系",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1Ou-5jVNRg2b8KwmpUNI2PQ?pwd=bzsd",
       "code": "bzsd",
@@ -19192,11 +19855,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "050】2026年宋捏捏数量关系 公考类 050】2026年宋捏捏数量关系 链接：https://pan.baidu.com/s/1Ou-5jVNRg2b8KwmpUNI2PQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1Ou-5jVNRg2b8KwmpUNI2PQ?pwd=bzsd"
+      "searchText": "050】2026年宋捏捏数量关系 公考类 050】2026年宋捏捏数量关系 链接：https://pan.baidu.com/s/1Ou-5jVNRg2b8KwmpUNI2PQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1Ou-5jVNRg2b8KwmpUNI2PQ?pwd=bzsd 050 2026年宋捏捏数量关系",
+      "sourceTitle": "050】2026年宋捏捏数量关系"
     },
     {
       "id": "r1129",
-      "title": "国考一拖五】系统课精讲",
+      "title": "国考一拖五 系统课精讲",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1QezSIJY099IFJkHofVIQCA?pwd=bzsd",
       "code": "bzsd",
@@ -19209,11 +19873,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "国考一拖五】系统课精讲 公考类 国考一拖五】系统课精讲 链接：https://pan.baidu.com/s/1QezSIJY099IFJkHofVIQCA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1QezSIJY099IFJkHofVIQCA?pwd=bzsd"
+      "searchText": "国考一拖五】系统课精讲 公考类 国考一拖五】系统课精讲 链接：https://pan.baidu.com/s/1QezSIJY099IFJkHofVIQCA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1QezSIJY099IFJkHofVIQCA?pwd=bzsd 国考一拖五 系统课精讲",
+      "sourceTitle": "国考一拖五】系统课精讲"
     },
     {
       "id": "r1130",
-      "title": "政治理论】2026年省联考忧郁牛牛政治理论押题",
+      "title": "政治理论 2026年省联考忧郁牛牛政治理论押题",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1ljK7KwKs7gRIEosggIduNQ?pwd=bzsd",
       "code": "bzsd",
@@ -19226,11 +19891,12 @@ window.PAN_SEARCH_DATA = {
           "section": "事业单位"
         }
       ],
-      "searchText": "政治理论】2026年省联考忧郁牛牛政治理论押题 事业单位 政治理论】2026年省联考忧郁牛牛政治理论押题 链接：https://pan.baidu.com/s/1ljK7KwKs7gRIEosggIduNQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1ljK7KwKs7gRIEosggIduNQ?pwd=bzsd"
+      "searchText": "政治理论】2026年省联考忧郁牛牛政治理论押题 事业单位 政治理论】2026年省联考忧郁牛牛政治理论押题 链接：https://pan.baidu.com/s/1ljK7KwKs7gRIEosggIduNQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1ljK7KwKs7gRIEosggIduNQ?pwd=bzsd 政治理论 2026年省联考忧郁牛牛政治理论押题",
+      "sourceTitle": "政治理论】2026年省联考忧郁牛牛政治理论押题"
     },
     {
       "id": "r1131",
-      "title": "0002】2026相丽君合集",
+      "title": "0002 2026相丽君合集",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1KYjQHkn3sZT9mq1Q871PNA?pwd=bzsd",
       "code": "bzsd",
@@ -19243,11 +19909,12 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "0002】2026相丽君合集 其他类别考试 0002】2026相丽君合集 链接：https://pan.baidu.com/s/1KYjQHkn3sZT9mq1Q871PNA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1KYjQHkn3sZT9mq1Q871PNA?pwd=bzsd"
+      "searchText": "0002】2026相丽君合集 其他类别考试 0002】2026相丽君合集 链接：https://pan.baidu.com/s/1KYjQHkn3sZT9mq1Q871PNA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1KYjQHkn3sZT9mq1Q871PNA?pwd=bzsd 0002 2026相丽君合集",
+      "sourceTitle": "0002】2026相丽君合集"
     },
     {
       "id": "r1132",
-      "title": "147】2026年省考暖冬、严谨行测申论全程班",
+      "title": "147 2026年省考暖冬、严谨行测申论全程班",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1Z-JLBMfPPOvS9kgQOnGQQw?pwd=bzsd",
       "code": "bzsd",
@@ -19260,11 +19927,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "147】2026年省考暖冬、严谨行测申论全程班 公考类 147】2026年省考暖冬、严谨行测申论全程班 链接：https://pan.baidu.com/s/1Z-JLBMfPPOvS9kgQOnGQQw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1Z-JLBMfPPOvS9kgQOnGQQw?pwd=bzsd"
+      "searchText": "147】2026年省考暖冬、严谨行测申论全程班 公考类 147】2026年省考暖冬、严谨行测申论全程班 链接：https://pan.baidu.com/s/1Z-JLBMfPPOvS9kgQOnGQQw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1Z-JLBMfPPOvS9kgQOnGQQw?pwd=bzsd 147 2026年省考暖冬、严谨行测申论全程班",
+      "sourceTitle": "147】2026年省考暖冬、严谨行测申论全程班"
     },
     {
       "id": "r1133",
-      "title": "028】2026李卜常识政治理论开天斧",
+      "title": "028 2026李卜常识政治理论开天斧",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1KZ0CClQc1zMh0P7CrKTyYQ?pwd=bzsd",
       "code": "bzsd",
@@ -19277,11 +19945,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "028】2026李卜常识政治理论开天斧 公考类 028】2026李卜常识政治理论开天斧 链接：https://pan.baidu.com/s/1KZ0CClQc1zMh0P7CrKTyYQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1KZ0CClQc1zMh0P7CrKTyYQ?pwd=bzsd"
+      "searchText": "028】2026李卜常识政治理论开天斧 公考类 028】2026李卜常识政治理论开天斧 链接：https://pan.baidu.com/s/1KZ0CClQc1zMh0P7CrKTyYQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1KZ0CClQc1zMh0P7CrKTyYQ?pwd=bzsd 028 2026李卜常识政治理论开天斧",
+      "sourceTitle": "028】2026李卜常识政治理论开天斧"
     },
     {
       "id": "r1134",
-      "title": "009】26青菜白玉汤判断推理体系课",
+      "title": "009 26青菜白玉汤判断推理体系课",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1aRQwmDGUKaZghL860Z_m2w?pwd=bzsd",
       "code": "bzsd",
@@ -19294,11 +19963,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "009】26青菜白玉汤判断推理体系课 公考类 009】26青菜白玉汤判断推理体系课 链接：https://pan.baidu.com/s/1aRQwmDGUKaZghL860Z_m2w?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1aRQwmDGUKaZghL860Z_m2w?pwd=bzsd"
+      "searchText": "009】26青菜白玉汤判断推理体系课 公考类 009】26青菜白玉汤判断推理体系课 链接：https://pan.baidu.com/s/1aRQwmDGUKaZghL860Z_m2w?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1aRQwmDGUKaZghL860Z_m2w?pwd=bzsd 009 26青菜白玉汤判断推理体系课",
+      "sourceTitle": "009】26青菜白玉汤判断推理体系课"
     },
     {
       "id": "r1135",
-      "title": "004】2026站长申论",
+      "title": "004 2026站长申论",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1fCeicSI4bI0ANuTnqj2-EA?pwd=bzsd",
       "code": "bzsd",
@@ -19311,7 +19981,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "004】2026站长申论 公考类 004】2026站长申论 链接：https://pan.baidu.com/s/1fCeicSI4bI0ANuTnqj2-EA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1fCeicSI4bI0ANuTnqj2-EA?pwd=bzsd"
+      "searchText": "004】2026站长申论 公考类 004】2026站长申论 链接：https://pan.baidu.com/s/1fCeicSI4bI0ANuTnqj2-EA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1fCeicSI4bI0ANuTnqj2-EA?pwd=bzsd 004 2026站长申论",
+      "sourceTitle": "004】2026站长申论"
     },
     {
       "id": "r1136",
@@ -19349,7 +20020,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1138",
-      "title": "128】2026年小黑国省考政治理论考前必刷50题",
+      "title": "128 2026年小黑国省考政治理论考前必刷50题",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1akMwXaRHkvcqzC1_i0Mz-Q?pwd=bzsd",
       "code": "bzsd",
@@ -19362,7 +20033,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "128】2026年小黑国省考政治理论考前必刷50题 公考类 128】2026年小黑国省考政治理论考前必刷50题 链接：https://pan.baidu.com/s/1akMwXaRHkvcqzC1_i0Mz-Q?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1akMwXaRHkvcqzC1_i0Mz-Q?pwd=bzsd"
+      "searchText": "128】2026年小黑国省考政治理论考前必刷50题 公考类 128】2026年小黑国省考政治理论考前必刷50题 链接：https://pan.baidu.com/s/1akMwXaRHkvcqzC1_i0Mz-Q?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1akMwXaRHkvcqzC1_i0Mz-Q?pwd=bzsd 128 2026年小黑国省考政治理论考前必刷50题",
+      "sourceTitle": "128】2026年小黑国省考政治理论考前必刷50题"
     },
     {
       "id": "r1139",
@@ -19383,7 +20055,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1140",
-      "title": "070】2026上岸智路白天行测3900元强化课",
+      "title": "070 2026上岸智路白天行测3900元强化课",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1oulh2NjDlroDxFKYsjzQqw?pwd=bzsd",
       "code": "bzsd",
@@ -19396,11 +20068,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "070】2026上岸智路白天行测3900元强化课 公考类 070】2026上岸智路白天行测3900元强化课 链接：https://pan.baidu.com/s/1oulh2NjDlroDxFKYsjzQqw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1oulh2NjDlroDxFKYsjzQqw?pwd=bzsd"
+      "searchText": "070】2026上岸智路白天行测3900元强化课 公考类 070】2026上岸智路白天行测3900元强化课 链接：https://pan.baidu.com/s/1oulh2NjDlroDxFKYsjzQqw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1oulh2NjDlroDxFKYsjzQqw?pwd=bzsd 070 2026上岸智路白天行测3900元强化课",
+      "sourceTitle": "070】2026上岸智路白天行测3900元强化课"
     },
     {
       "id": "r1141",
-      "title": "142】2026年国省考马克政治理论冲刺",
+      "title": "142 2026年国省考马克政治理论冲刺",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1nQpMVkquaekjV7CaQvXkOg?pwd=bzsd",
       "code": "bzsd",
@@ -19413,11 +20086,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "142】2026年国省考马克政治理论冲刺 公考类 142】2026年国省考马克政治理论冲刺 链接：https://pan.baidu.com/s/1nQpMVkquaekjV7CaQvXkOg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1nQpMVkquaekjV7CaQvXkOg?pwd=bzsd"
+      "searchText": "142】2026年国省考马克政治理论冲刺 公考类 142】2026年国省考马克政治理论冲刺 链接：https://pan.baidu.com/s/1nQpMVkquaekjV7CaQvXkOg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1nQpMVkquaekjV7CaQvXkOg?pwd=bzsd 142 2026年国省考马克政治理论冲刺",
+      "sourceTitle": "142】2026年国省考马克政治理论冲刺"
     },
     {
       "id": "r1142",
-      "title": "096】2026年李梦娇常识速记口诀88条【11.0版",
+      "title": "096 2026年李梦娇常识速记口诀88条 11.0版",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1587XP0N3dZqyD9QlkrjZkw?pwd=bzsd",
       "code": "bzsd",
@@ -19430,11 +20104,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "096】2026年李梦娇常识速记口诀88条【11.0版 公考类 096】2026年李梦娇常识速记口诀88条【11.0版 链接：https://pan.baidu.com/s/1587XP0N3dZqyD9QlkrjZkw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1587XP0N3dZqyD9QlkrjZkw?pwd=bzsd"
+      "searchText": "096】2026年李梦娇常识速记口诀88条【11.0版 公考类 096】2026年李梦娇常识速记口诀88条【11.0版 链接：https://pan.baidu.com/s/1587XP0N3dZqyD9QlkrjZkw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1587XP0N3dZqyD9QlkrjZkw?pwd=bzsd 096 2026年李梦娇常识速记口诀88条 11.0版",
+      "sourceTitle": "096】2026年李梦娇常识速记口诀88条【11.0版"
     },
     {
       "id": "r1143",
-      "title": "013】2026年千寻申论系统课",
+      "title": "013 2026年千寻申论系统课",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1Mw0YcU7ZbR_zYldxtA41Kw?pwd=bzsd",
       "code": "bzsd",
@@ -19447,11 +20122,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "013】2026年千寻申论系统课 公考类 013】2026年千寻申论系统课 链接：https://pan.baidu.com/s/1Mw0YcU7ZbR_zYldxtA41Kw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1Mw0YcU7ZbR_zYldxtA41Kw?pwd=bzsd"
+      "searchText": "013】2026年千寻申论系统课 公考类 013】2026年千寻申论系统课 链接：https://pan.baidu.com/s/1Mw0YcU7ZbR_zYldxtA41Kw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1Mw0YcU7ZbR_zYldxtA41Kw?pwd=bzsd 013 2026年千寻申论系统课",
+      "sourceTitle": "013】2026年千寻申论系统课"
     },
     {
       "id": "r1144",
-      "title": "022】2026国考李小北申论系统班（包含基础+专项阶段）",
+      "title": "022 2026国考李小北申论系统班（包含基础+专项阶段）",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/113TITo5094nnXcJwcjOAhA?pwd=bzsd",
       "code": "bzsd",
@@ -19464,7 +20140,8 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "022】2026国考李小北申论系统班（包含基础+专项阶段） 公考类 022】2026国考李小北申论系统班（包含基础+专项阶段） 链接：https://pan.baidu.com/s/113TITo5094nnXcJwcjOAhA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/113TITo5094nnXcJwcjOAhA?pwd=bzsd"
+      "searchText": "022】2026国考李小北申论系统班（包含基础+专项阶段） 公考类 022】2026国考李小北申论系统班（包含基础+专项阶段） 链接：https://pan.baidu.com/s/113TITo5094nnXcJwcjOAhA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/113TITo5094nnXcJwcjOAhA?pwd=bzsd 022 2026国考李小北申论系统班（包含基础+专项阶段）",
+      "sourceTitle": "022】2026国考李小北申论系统班（包含基础+专项阶段）"
     },
     {
       "id": "r1145",
@@ -19604,7 +20281,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1153",
-      "title": "04】2026事业单位",
+      "title": "04 2026事业单位",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1rWMxBzMkIS-TpgEKkCBlDw?pwd=ryaw",
       "code": "ryaw",
@@ -19617,7 +20294,8 @@ window.PAN_SEARCH_DATA = {
           "section": "事业单位"
         }
       ],
-      "searchText": "04】2026事业单位 事业单位 04】2026事业单位 链接：https://pan.baidu.com/s/1rWMxBzMkIS-TpgEKkCBlDw?pwd=ryaw 提取码：ryaw ryaw 百度 网盘 百度网盘链接.txt"
+      "searchText": "04】2026事业单位 事业单位 04】2026事业单位 链接：https://pan.baidu.com/s/1rWMxBzMkIS-TpgEKkCBlDw?pwd=ryaw 提取码：ryaw ryaw 百度 网盘 百度网盘链接.txt 04 2026事业单位",
+      "sourceTitle": "04】2026事业单位"
     },
     {
       "id": "r1154",
@@ -19655,7 +20333,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1156",
-      "title": "政治常识】2026上岸村小黑政治理论&常识判断全家桶",
+      "title": "政治常识 2026上岸村小黑政治理论&常识判断全家桶",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1W_HONUyHu_N78zFf9Cx8AA?pwd=ryaw",
       "code": "ryaw",
@@ -19668,11 +20346,12 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "政治常识】2026上岸村小黑政治理论&常识判断全家桶 公考类 政治常识】2026上岸村小黑政治理论&常识判断全家桶 链接：https://pan.baidu.com/s/1W_HONUyHu_N78zFf9Cx8AA?pwd=ryaw 提取码：ryaw ryaw 百度 网盘 百度网盘链接.txt"
+      "searchText": "政治常识】2026上岸村小黑政治理论&常识判断全家桶 公考类 政治常识】2026上岸村小黑政治理论&常识判断全家桶 链接：https://pan.baidu.com/s/1W_HONUyHu_N78zFf9Cx8AA?pwd=ryaw 提取码：ryaw ryaw 百度 网盘 百度网盘链接.txt 政治常识 2026上岸村小黑政治理论&常识判断全家桶",
+      "sourceTitle": "政治常识】2026上岸村小黑政治理论&常识判断全家桶"
     },
     {
       "id": "r1157",
-      "title": "综应A】2026袁东事业单位综应A考前急救包",
+      "title": "综应A 2026袁东事业单位综应A考前急救包",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1aX1wsodnH-9CKUCpSSwWUw?pwd=ryaw",
       "code": "ryaw",
@@ -19685,7 +20364,8 @@ window.PAN_SEARCH_DATA = {
           "section": "事业单位"
         }
       ],
-      "searchText": "综应A】2026袁东事业单位综应A考前急救包 事业单位 综应A】2026袁东事业单位综应A考前急救包 链接：https://pan.baidu.com/s/1aX1wsodnH-9CKUCpSSwWUw?pwd=ryaw 提取码：ryaw ryaw 百度 网盘 百度网盘链接.txt"
+      "searchText": "综应A】2026袁东事业单位综应A考前急救包 事业单位 综应A】2026袁东事业单位综应A考前急救包 链接：https://pan.baidu.com/s/1aX1wsodnH-9CKUCpSSwWUw?pwd=ryaw 提取码：ryaw ryaw 百度 网盘 百度网盘链接.txt 综应A 2026袁东事业单位综应A考前急救包",
+      "sourceTitle": "综应A】2026袁东事业单位综应A考前急救包"
     },
     {
       "id": "r1158",
@@ -19706,7 +20386,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1159",
-      "title": "❤️联考真题",
+      "title": "联考真题",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1ywfW9nejPDSgawE2J8UanA?pwd=ryaw",
       "code": "ryaw",
@@ -19719,11 +20399,12 @@ window.PAN_SEARCH_DATA = {
           "section": "事业单位"
         }
       ],
-      "searchText": "❤️联考真题 事业单位 ❤️联考真题 链接：https://pan.baidu.com/s/1ywfW9nejPDSgawE2J8UanA?pwd=ryaw 提取码：ryaw ryaw 百度 网盘 百度网盘链接.txt"
+      "searchText": "❤️联考真题 事业单位 ❤️联考真题 链接：https://pan.baidu.com/s/1ywfW9nejPDSgawE2J8UanA?pwd=ryaw 提取码：ryaw ryaw 百度 网盘 百度网盘链接.txt 联考真题",
+      "sourceTitle": "❤️联考真题"
     },
     {
       "id": "r1160",
-      "title": "综应A】2026袁东事业单位综应A类三合一【方法&刷题&冲刺",
+      "title": "综应A 2026袁东事业单位综应A类三合一 方法&刷题&冲刺",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1Ez4xcurjKalYHrGF9fBBjQ?pwd=ryaw",
       "code": "ryaw",
@@ -19736,7 +20417,8 @@ window.PAN_SEARCH_DATA = {
           "section": "事业单位"
         }
       ],
-      "searchText": "综应A】2026袁东事业单位综应A类三合一【方法&刷题&冲刺 事业单位 综应A】2026袁东事业单位综应A类三合一【方法&刷题&冲刺 链接：https://pan.baidu.com/s/1Ez4xcurjKalYHrGF9fBBjQ?pwd=ryaw 提取码：ryaw ryaw 百度 网盘 百度网盘链接.txt"
+      "searchText": "综应A】2026袁东事业单位综应A类三合一【方法&刷题&冲刺 事业单位 综应A】2026袁东事业单位综应A类三合一【方法&刷题&冲刺 链接：https://pan.baidu.com/s/1Ez4xcurjKalYHrGF9fBBjQ?pwd=ryaw 提取码：ryaw ryaw 百度 网盘 百度网盘链接.txt 综应A 2026袁东事业单位综应A类三合一 方法&刷题&冲刺",
+      "sourceTitle": "综应A】2026袁东事业单位综应A类三合一【方法&刷题&冲刺"
     },
     {
       "id": "r1161",
@@ -19757,7 +20439,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1162",
-      "title": "教资面试】25下教资",
+      "title": "教资面试 25下教资",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1DtUKEYhhME-bXDFX59cstA?pwd=vgf6",
       "code": "vgf6",
@@ -19770,7 +20452,8 @@ window.PAN_SEARCH_DATA = {
           "section": "教招教资"
         }
       ],
-      "searchText": "教资面试】25下教资 教招教资 教资面试】25下教资 链接：https://pan.baidu.com/s/1DtUKEYhhME-bXDFX59cstA?pwd=vgf6 提取码：vgf6 vgf6 百度 网盘 百度网盘链接.txt"
+      "searchText": "教资面试】25下教资 教招教资 教资面试】25下教资 链接：https://pan.baidu.com/s/1DtUKEYhhME-bXDFX59cstA?pwd=vgf6 提取码：vgf6 vgf6 百度 网盘 百度网盘链接.txt 教资面试 25下教资",
+      "sourceTitle": "教资面试】25下教资"
     },
     {
       "id": "r1163",
@@ -19791,7 +20474,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1164",
-      "title": "教资面试】26上教资",
+      "title": "教资面试 26上教资",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/18GoR9dzhDWOtdztApHv4TQ?pwd=vgf6",
       "code": "vgf6",
@@ -19804,7 +20487,8 @@ window.PAN_SEARCH_DATA = {
           "section": "教招教资"
         }
       ],
-      "searchText": "教资面试】26上教资 教招教资 教资面试】26上教资 链接：https://pan.baidu.com/s/18GoR9dzhDWOtdztApHv4TQ?pwd=vgf6 提取码：vgf6 vgf6 百度 网盘 百度网盘链接.txt"
+      "searchText": "教资面试】26上教资 教招教资 教资面试】26上教资 链接：https://pan.baidu.com/s/18GoR9dzhDWOtdztApHv4TQ?pwd=vgf6 提取码：vgf6 vgf6 百度 网盘 百度网盘链接.txt 教资面试 26上教资",
+      "sourceTitle": "教资面试】26上教资"
     },
     {
       "id": "r1165",
@@ -20029,7 +20713,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1180",
-      "title": "【行测申论】2027超格行测+申论（五合一）夸夸刷刷题营",
+      "title": "行测申论 2027超格行测+申论（五合一）夸夸刷刷题营",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/c0c7ff964bd8",
       "code": "",
@@ -20042,11 +20726,12 @@ window.PAN_SEARCH_DATA = {
           "section": "行测"
         }
       ],
-      "searchText": "【行测申论】2027超格行测+申论（五合一）夸夸刷刷题营 行测 夸克网盘批量导入：【行测申论】2027超格行测+申论（五合一）夸夸刷刷题营 quark https://pan.quark.cn/s/c0c7ff964bd8"
+      "searchText": "【行测申论】2027超格行测+申论（五合一）夸夸刷刷题营 行测 夸克网盘批量导入：【行测申论】2027超格行测+申论（五合一）夸夸刷刷题营 quark https://pan.quark.cn/s/c0c7ff964bd8 行测申论 2027超格行测+申论（五合一）夸夸刷刷题营",
+      "sourceTitle": "【行测申论】2027超格行测+申论（五合一）夸夸刷刷题营"
     },
     {
       "id": "r1181",
-      "title": "【数量】2027上岸村王炎数量关系·讲练大满贯",
+      "title": "数量 2027上岸村王炎数量关系·讲练大满贯",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/fc726363f9b8",
       "code": "",
@@ -20059,7 +20744,8 @@ window.PAN_SEARCH_DATA = {
           "section": "行测"
         }
       ],
-      "searchText": "【数量】2027上岸村王炎数量关系·讲练大满贯 行测 【数量】2027上岸村王炎数量关系·讲练大满贯 quark https://pan.quark.cn/s/fc726363f9b8"
+      "searchText": "【数量】2027上岸村王炎数量关系·讲练大满贯 行测 【数量】2027上岸村王炎数量关系·讲练大满贯 quark https://pan.quark.cn/s/fc726363f9b8 数量 2027上岸村王炎数量关系·讲练大满贯",
+      "sourceTitle": "【数量】2027上岸村王炎数量关系·讲练大满贯"
     },
     {
       "id": "r1182",
@@ -20097,7 +20783,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1184",
-      "title": "时政】2027超哥事业编三支考前时政最后50题",
+      "title": "时政 2027超哥事业编三支考前时政最后50题",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/e070aa8beb50",
       "code": "",
@@ -20110,7 +20796,8 @@ window.PAN_SEARCH_DATA = {
           "section": "事业编"
         }
       ],
-      "searchText": "时政】2027超哥事业编三支考前时政最后50题 事业编 夸克网盘批量导入：时政】2027超哥事业编三支考前时政最后50题 quark https://pan.quark.cn/s/e070aa8beb50"
+      "searchText": "时政】2027超哥事业编三支考前时政最后50题 事业编 夸克网盘批量导入：时政】2027超哥事业编三支考前时政最后50题 quark https://pan.quark.cn/s/e070aa8beb50 时政 2027超哥事业编三支考前时政最后50题",
+      "sourceTitle": "时政】2027超哥事业编三支考前时政最后50题"
     },
     {
       "id": "r1185",
@@ -20284,7 +20971,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1195",
-      "title": "【言语】2027雨菲言语图文带背800词",
+      "title": "言语 2027雨菲言语图文带背800词",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/263319c9f2ca",
       "code": "",
@@ -20297,7 +20984,8 @@ window.PAN_SEARCH_DATA = {
           "section": "言语"
         }
       ],
-      "searchText": "【言语】2027雨菲言语图文带背800词 言语 【言语】2027雨菲言语图文带背800词 quark https://pan.quark.cn/s/263319c9f2ca"
+      "searchText": "【言语】2027雨菲言语图文带背800词 言语 【言语】2027雨菲言语图文带背800词 quark https://pan.quark.cn/s/263319c9f2ca 言语 2027雨菲言语图文带背800词",
+      "sourceTitle": "【言语】2027雨菲言语图文带背800词"
     },
     {
       "id": "r1196",
@@ -20352,7 +21040,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1199",
-      "title": "行测申论】2027超格行测+申论（五合一）酷酷刷刷题营",
+      "title": "行测申论 2027超格行测+申论（五合一）酷酷刷刷题营",
       "platform": "baidu",
       "code": "bssm",
       "section": "百度批量新增",
@@ -20364,12 +21052,13 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "行测申论】2027超格行测+申论（五合一）酷酷刷刷题营 百度批量新增 百度网盘批量导入：行测申论】2027超格行测+申论（五合一）酷酷刷刷题营 bssm baidu https://pan.baidu.com/s/1g0lTNkgKlyu1UrhU8CgWyg?pwd=bssm",
-      "url": "https://pan.baidu.com/s/1g0lTNkgKlyu1UrhU8CgWyg?pwd=bssm"
+      "searchText": "行测申论】2027超格行测+申论（五合一）酷酷刷刷题营 百度批量新增 百度网盘批量导入：行测申论】2027超格行测+申论（五合一）酷酷刷刷题营 bssm baidu https://pan.baidu.com/s/1g0lTNkgKlyu1UrhU8CgWyg?pwd=bssm 行测申论 2027超格行测+申论（五合一）酷酷刷刷题营",
+      "url": "https://pan.baidu.com/s/1g0lTNkgKlyu1UrhU8CgWyg?pwd=bssm",
+      "sourceTitle": "行测申论】2027超格行测+申论（五合一）酷酷刷刷题营"
     },
     {
       "id": "r1200",
-      "title": "003】2026年小黑全年时政",
+      "title": "003 2026年小黑全年时政",
       "platform": "baidu",
       "code": "y5cu",
       "section": "百度批量新增",
@@ -20381,12 +21070,13 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "003】2026年小黑全年时政 百度批量新增 百度网盘批量导入：003】2026年小黑全年时政 y5cu baidu https://pan.baidu.com/s/18ErknQoIcgjCcynJHEvARA?pwd=y5cu",
-      "url": "https://pan.baidu.com/s/18ErknQoIcgjCcynJHEvARA?pwd=y5cu"
+      "searchText": "003】2026年小黑全年时政 百度批量新增 百度网盘批量导入：003】2026年小黑全年时政 y5cu baidu https://pan.baidu.com/s/18ErknQoIcgjCcynJHEvARA?pwd=y5cu 003 2026年小黑全年时政",
+      "url": "https://pan.baidu.com/s/18ErknQoIcgjCcynJHEvARA?pwd=y5cu",
+      "sourceTitle": "003】2026年小黑全年时政"
     },
     {
       "id": "r1201",
-      "title": "007】2026年李铁每月时政",
+      "title": "007 2026年李铁每月时政",
       "platform": "baidu",
       "code": "y5cu",
       "section": "百度批量新增",
@@ -20398,8 +21088,9 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "007】2026年李铁每月时政 百度批量新增 百度网盘批量导入：007】2026年李铁每月时政 y5cu baidu https://pan.baidu.com/s/1LXA_fDGX4TCcQs60rTlR-Q?pwd=y5cu",
-      "url": "https://pan.baidu.com/s/1LXA_fDGX4TCcQs60rTlR-Q?pwd=y5cu"
+      "searchText": "007】2026年李铁每月时政 百度批量新增 百度网盘批量导入：007】2026年李铁每月时政 y5cu baidu https://pan.baidu.com/s/1LXA_fDGX4TCcQs60rTlR-Q?pwd=y5cu 007 2026年李铁每月时政",
+      "url": "https://pan.baidu.com/s/1LXA_fDGX4TCcQs60rTlR-Q?pwd=y5cu",
+      "sourceTitle": "007】2026年李铁每月时政"
     },
     {
       "id": "r1202",
@@ -20420,7 +21111,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1203",
-      "title": "002】2026年秦明时政热点专项课",
+      "title": "002 2026年秦明时政热点专项课",
       "platform": "baidu",
       "code": "y5cu",
       "section": "百度批量新增",
@@ -20432,12 +21123,13 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "002】2026年秦明时政热点专项课 百度批量新增 百度网盘批量导入：002】2026年秦明时政热点专项课 y5cu baidu https://pan.baidu.com/s/16ay4ufpoYkVtRJ2-eG_jZQ?pwd=y5cu",
-      "url": "https://pan.baidu.com/s/16ay4ufpoYkVtRJ2-eG_jZQ?pwd=y5cu"
+      "searchText": "002】2026年秦明时政热点专项课 百度批量新增 百度网盘批量导入：002】2026年秦明时政热点专项课 y5cu baidu https://pan.baidu.com/s/16ay4ufpoYkVtRJ2-eG_jZQ?pwd=y5cu 002 2026年秦明时政热点专项课",
+      "url": "https://pan.baidu.com/s/16ay4ufpoYkVtRJ2-eG_jZQ?pwd=y5cu",
+      "sourceTitle": "002】2026年秦明时政热点专项课"
     },
     {
       "id": "r1204",
-      "title": "2026年每月时政热点【HT",
+      "title": "2026年每月时政热点 HT",
       "platform": "baidu",
       "code": "y5cu",
       "section": "百度批量新增",
@@ -20449,12 +21141,13 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2026年每月时政热点【HT 百度批量新增 百度网盘批量导入：2026年每月时政热点【HT y5cu baidu https://pan.baidu.com/s/1zhvOoz7oLaLkmOTuE0T-UA?pwd=y5cu",
-      "url": "https://pan.baidu.com/s/1zhvOoz7oLaLkmOTuE0T-UA?pwd=y5cu"
+      "searchText": "2026年每月时政热点【HT 百度批量新增 百度网盘批量导入：2026年每月时政热点【HT y5cu baidu https://pan.baidu.com/s/1zhvOoz7oLaLkmOTuE0T-UA?pwd=y5cu 2026年每月时政热点 HT",
+      "url": "https://pan.baidu.com/s/1zhvOoz7oLaLkmOTuE0T-UA?pwd=y5cu",
+      "sourceTitle": "2026年每月时政热点【HT"
     },
     {
       "id": "r1205",
-      "title": "005】2026年马克时政梳理",
+      "title": "005 2026年马克时政梳理",
       "platform": "baidu",
       "code": "m5nm",
       "section": "百度批量新增",
@@ -20466,8 +21159,9 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "005】2026年马克时政梳理 百度批量新增 百度网盘批量导入：005】2026年马克时政梳理 m5nm baidu https://pan.baidu.com/s/1c2ZBBLm--JjOVdTLCNjoPw?pwd=m5nm",
-      "url": "https://pan.baidu.com/s/1c2ZBBLm--JjOVdTLCNjoPw?pwd=m5nm"
+      "searchText": "005】2026年马克时政梳理 百度批量新增 百度网盘批量导入：005】2026年马克时政梳理 m5nm baidu https://pan.baidu.com/s/1c2ZBBLm--JjOVdTLCNjoPw?pwd=m5nm 005 2026年马克时政梳理",
+      "url": "https://pan.baidu.com/s/1c2ZBBLm--JjOVdTLCNjoPw?pwd=m5nm",
+      "sourceTitle": "005】2026年马克时政梳理"
     },
     {
       "id": "r1206",
@@ -20488,7 +21182,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1207",
-      "title": "001】2026年时政讲练班【CG",
+      "title": "001 2026年时政讲练班 CG",
       "platform": "baidu",
       "code": "y5cu",
       "section": "百度批量新增",
@@ -20500,8 +21194,9 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "001】2026年时政讲练班【CG 百度批量新增 百度网盘批量导入：001】2026年时政讲练班【CG y5cu baidu https://pan.baidu.com/s/1sMAFCF5es_9W9j0yL3e6ig?pwd=y5cu",
-      "url": "https://pan.baidu.com/s/1sMAFCF5es_9W9j0yL3e6ig?pwd=y5cu"
+      "searchText": "001】2026年时政讲练班【CG 百度批量新增 百度网盘批量导入：001】2026年时政讲练班【CG y5cu baidu https://pan.baidu.com/s/1sMAFCF5es_9W9j0yL3e6ig?pwd=y5cu 001 2026年时政讲练班 CG",
+      "url": "https://pan.baidu.com/s/1sMAFCF5es_9W9j0yL3e6ig?pwd=y5cu",
+      "sourceTitle": "001】2026年时政讲练班【CG"
     },
     {
       "id": "r1208",
@@ -20522,7 +21217,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1209",
-      "title": "006】2026年四海公考冯泽全年时政",
+      "title": "006 2026年四海公考冯泽全年时政",
       "platform": "baidu",
       "code": "y5cu",
       "section": "百度批量新增",
@@ -20534,8 +21229,9 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "006】2026年四海公考冯泽全年时政 百度批量新增 百度网盘批量导入：006】2026年四海公考冯泽全年时政 y5cu baidu https://pan.baidu.com/s/1pnE3KADopxZf9kkB3K-2yA?pwd=y5cu",
-      "url": "https://pan.baidu.com/s/1pnE3KADopxZf9kkB3K-2yA?pwd=y5cu"
+      "searchText": "006】2026年四海公考冯泽全年时政 百度批量新增 百度网盘批量导入：006】2026年四海公考冯泽全年时政 y5cu baidu https://pan.baidu.com/s/1pnE3KADopxZf9kkB3K-2yA?pwd=y5cu 006 2026年四海公考冯泽全年时政",
+      "url": "https://pan.baidu.com/s/1pnE3KADopxZf9kkB3K-2yA?pwd=y5cu",
+      "sourceTitle": "006】2026年四海公考冯泽全年时政"
     },
     {
       "id": "r1210",
@@ -20607,7 +21303,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1214",
-      "title": "2026年四海拾伊15天速算训练营【61&62&63期",
+      "title": "2026年四海拾伊15天速算训练营 61&62&63期",
       "platform": "baidu",
       "code": "f6q1",
       "section": "百度批量新增",
@@ -20619,12 +21315,13 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2026年四海拾伊15天速算训练营【61&62&63期 百度批量新增 百度网盘批量导入：2026年四海拾伊15天速算训练营【61&62&63期 f6q1 baidu https://pan.baidu.com/s/1FkgKwMaxHxWzui0sVpybYg?pwd=f6q1",
-      "url": "https://pan.baidu.com/s/1FkgKwMaxHxWzui0sVpybYg?pwd=f6q1"
+      "searchText": "2026年四海拾伊15天速算训练营【61&62&63期 百度批量新增 百度网盘批量导入：2026年四海拾伊15天速算训练营【61&62&63期 f6q1 baidu https://pan.baidu.com/s/1FkgKwMaxHxWzui0sVpybYg?pwd=f6q1 2026年四海拾伊15天速算训练营 61&62&63期",
+      "url": "https://pan.baidu.com/s/1FkgKwMaxHxWzui0sVpybYg?pwd=f6q1",
+      "sourceTitle": "2026年四海拾伊15天速算训练营【61&62&63期"
     },
     {
       "id": "r1215",
-      "title": "刷题】花生十三刷题合集",
+      "title": "刷题 花生十三刷题合集",
       "platform": "baidu",
       "code": "f6q1",
       "section": "百度批量新增",
@@ -20636,12 +21333,13 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "刷题】花生十三刷题合集 百度批量新增 百度网盘批量导入：刷题】花生十三刷题合集 f6q1 baidu https://pan.baidu.com/s/1Zpvu770lpVEzx3Jtn4oysA?pwd=f6q1",
-      "url": "https://pan.baidu.com/s/1Zpvu770lpVEzx3Jtn4oysA?pwd=f6q1"
+      "searchText": "刷题】花生十三刷题合集 百度批量新增 百度网盘批量导入：刷题】花生十三刷题合集 f6q1 baidu https://pan.baidu.com/s/1Zpvu770lpVEzx3Jtn4oysA?pwd=f6q1 刷题 花生十三刷题合集",
+      "url": "https://pan.baidu.com/s/1Zpvu770lpVEzx3Jtn4oysA?pwd=f6q1",
+      "sourceTitle": "刷题】花生十三刷题合集"
     },
     {
       "id": "r1216",
-      "title": "时政】2025小黑全年时政【zg+上岸村",
+      "title": "时政 2025小黑全年时政 zg+上岸村",
       "platform": "baidu",
       "code": "ne8c",
       "section": "百度批量新增",
@@ -20653,12 +21351,13 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "时政】2025小黑全年时政【zg+上岸村 百度批量新增 百度网盘批量导入：时政】2025小黑全年时政【zg+上岸村 ne8c baidu https://pan.baidu.com/s/14HHIlldyB7eWUxtT6-2CRA?pwd=ne8c",
-      "url": "https://pan.baidu.com/s/14HHIlldyB7eWUxtT6-2CRA?pwd=ne8c"
+      "searchText": "时政】2025小黑全年时政【zg+上岸村 百度批量新增 百度网盘批量导入：时政】2025小黑全年时政【zg+上岸村 ne8c baidu https://pan.baidu.com/s/14HHIlldyB7eWUxtT6-2CRA?pwd=ne8c 时政 2025小黑全年时政 zg+上岸村",
+      "url": "https://pan.baidu.com/s/14HHIlldyB7eWUxtT6-2CRA?pwd=ne8c",
+      "sourceTitle": "时政】2025小黑全年时政【zg+上岸村"
     },
     {
       "id": "r1217",
-      "title": "时政】2026小黑全年时政",
+      "title": "时政 2026小黑全年时政",
       "platform": "baidu",
       "code": "ne8c",
       "section": "百度批量新增",
@@ -20670,8 +21369,9 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "时政】2026小黑全年时政 百度批量新增 百度网盘批量导入：时政】2026小黑全年时政 ne8c baidu https://pan.baidu.com/s/1ZG0dE7npRbUCey-zEkkeIg?pwd=ne8c",
-      "url": "https://pan.baidu.com/s/1ZG0dE7npRbUCey-zEkkeIg?pwd=ne8c"
+      "searchText": "时政】2026小黑全年时政 百度批量新增 百度网盘批量导入：时政】2026小黑全年时政 ne8c baidu https://pan.baidu.com/s/1ZG0dE7npRbUCey-zEkkeIg?pwd=ne8c 时政 2026小黑全年时政",
+      "url": "https://pan.baidu.com/s/1ZG0dE7npRbUCey-zEkkeIg?pwd=ne8c",
+      "sourceTitle": "时政】2026小黑全年时政"
     },
     {
       "id": "r1218",
@@ -20811,7 +21511,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1226",
-      "title": "310.2025程意类比推理带练40题",
+      "title": "2025程意类比推理带练40题",
       "platform": "baidu",
       "code": "ea8s",
       "section": "百度批量新增",
@@ -20823,12 +21523,13 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "310.2025程意类比推理带练40题 百度批量新增 百度网盘批量导入：310.2025程意类比推理带练40题 ea8s baidu https://pan.baidu.com/s/1W2-y9RstXZd8Ic0lCYkzGA?pwd=ea8s",
-      "url": "https://pan.baidu.com/s/1W2-y9RstXZd8Ic0lCYkzGA?pwd=ea8s"
+      "searchText": "310.2025程意类比推理带练40题 百度批量新增 百度网盘批量导入：310.2025程意类比推理带练40题 ea8s baidu https://pan.baidu.com/s/1W2-y9RstXZd8Ic0lCYkzGA?pwd=ea8s 2025程意类比推理带练40题",
+      "url": "https://pan.baidu.com/s/1W2-y9RstXZd8Ic0lCYkzGA?pwd=ea8s",
+      "sourceTitle": "310.2025程意类比推理带练40题"
     },
     {
       "id": "r1227",
-      "title": "016】2024-25时政热点汇总",
+      "title": "016 2024-25时政热点汇总",
       "platform": "baidu",
       "code": "8ub2",
       "section": "百度批量新增",
@@ -20840,8 +21541,9 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "016】2024-25时政热点汇总 百度批量新增 百度网盘批量导入：016】2024-25时政热点汇总 8ub2 baidu https://pan.baidu.com/s/1wC7bIJBFpDIISmd9ktUiMA?pwd=8ub2",
-      "url": "https://pan.baidu.com/s/1wC7bIJBFpDIISmd9ktUiMA?pwd=8ub2"
+      "searchText": "016】2024-25时政热点汇总 百度批量新增 百度网盘批量导入：016】2024-25时政热点汇总 8ub2 baidu https://pan.baidu.com/s/1wC7bIJBFpDIISmd9ktUiMA?pwd=8ub2 016 2024-25时政热点汇总",
+      "url": "https://pan.baidu.com/s/1wC7bIJBFpDIISmd9ktUiMA?pwd=8ub2",
+      "sourceTitle": "016】2024-25时政热点汇总"
     },
     {
       "id": "r1228",
@@ -21406,7 +22108,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1261",
-      "title": "综应A】2027年事考超格综A夸夸刷刷题营",
+      "title": "综应A 2027年事考超格综A夸夸刷刷题营",
       "platform": "quark",
       "code": "",
       "section": "夸克批量新增",
@@ -21418,12 +22120,13 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "综应A】2027年事考超格综A夸夸刷刷题营 夸克批量新增 夸克网盘批量导入：综应A】2027年事考超格综A夸夸刷刷题营 quark https://pan.quark.cn/s/7eb690231664",
-      "url": "https://pan.quark.cn/s/7eb690231664"
+      "searchText": "综应A】2027年事考超格综A夸夸刷刷题营 夸克批量新增 夸克网盘批量导入：综应A】2027年事考超格综A夸夸刷刷题营 quark https://pan.quark.cn/s/7eb690231664 综应A 2027年事考超格综A夸夸刷刷题营",
+      "url": "https://pan.quark.cn/s/7eb690231664",
+      "sourceTitle": "综应A】2027年事考超格综A夸夸刷刷题营"
     },
     {
       "id": "r1262",
-      "title": "行测申论】2027超格行测+申论（五合一）酷酷刷刷题营",
+      "title": "行测申论 2027超格行测+申论（五合一）酷酷刷刷题营",
       "platform": "quark",
       "code": "",
       "section": "夸克批量新增",
@@ -21435,12 +22138,13 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "行测申论】2027超格行测+申论（五合一）酷酷刷刷题营 夸克批量新增 夸克网盘批量导入：行测申论】2027超格行测+申论（五合一）酷酷刷刷题营 quark https://pan.quark.cn/s/0babf49b9cf8",
-      "url": "https://pan.quark.cn/s/0babf49b9cf8"
+      "searchText": "行测申论】2027超格行测+申论（五合一）酷酷刷刷题营 夸克批量新增 夸克网盘批量导入：行测申论】2027超格行测+申论（五合一）酷酷刷刷题营 quark https://pan.quark.cn/s/0babf49b9cf8 行测申论 2027超格行测+申论（五合一）酷酷刷刷题营",
+      "url": "https://pan.quark.cn/s/0babf49b9cf8",
+      "sourceTitle": "行测申论】2027超格行测+申论（五合一）酷酷刷刷题营"
     },
     {
       "id": "r1263",
-      "title": "图推】2027刘义恒图推大拖把",
+      "title": "图推 2027刘义恒图推大拖把",
       "platform": "quark",
       "code": "",
       "section": "夸克批量新增",
@@ -21452,8 +22156,9 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "图推】2027刘义恒图推大拖把 夸克批量新增 夸克网盘批量导入：图推】2027刘义恒图推大拖把 quark https://pan.quark.cn/s/a490a9a350ae",
-      "url": "https://pan.quark.cn/s/a490a9a350ae"
+      "searchText": "图推】2027刘义恒图推大拖把 夸克批量新增 夸克网盘批量导入：图推】2027刘义恒图推大拖把 quark https://pan.quark.cn/s/a490a9a350ae 图推 2027刘义恒图推大拖把",
+      "url": "https://pan.quark.cn/s/a490a9a350ae",
+      "sourceTitle": "图推】2027刘义恒图推大拖把"
     },
     {
       "id": "r1264",
@@ -21508,7 +22213,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1267",
-      "title": "【行测申论】2027超格行测+申论（五合一）夸夸刷刷题营",
+      "title": "行测申论 2027超格行测+申论（五合一）夸夸刷刷题营",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/c0c7ff964bd8",
       "code": "",
@@ -21521,11 +22226,12 @@ window.PAN_SEARCH_DATA = {
           "section": "行测"
         }
       ],
-      "searchText": "【行测申论】2027超格行测+申论（五合一）夸夸刷刷题营 行测 夸克网盘批量导入：【行测申论】2027超格行测+申论（五合一）夸夸刷刷题营 quark https://pan.quark.cn/s/c0c7ff964bd8"
+      "searchText": "【行测申论】2027超格行测+申论（五合一）夸夸刷刷题营 行测 夸克网盘批量导入：【行测申论】2027超格行测+申论（五合一）夸夸刷刷题营 quark https://pan.quark.cn/s/c0c7ff964bd8 行测申论 2027超格行测+申论（五合一）夸夸刷刷题营",
+      "sourceTitle": "【行测申论】2027超格行测+申论（五合一）夸夸刷刷题营"
     },
     {
       "id": "r1268",
-      "title": "时政】2027超哥事业编三支考前时政最后50题",
+      "title": "时政 2027超哥事业编三支考前时政最后50题",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/e070aa8beb50",
       "code": "",
@@ -21538,11 +22244,12 @@ window.PAN_SEARCH_DATA = {
           "section": "事业编"
         }
       ],
-      "searchText": "时政】2027超哥事业编三支考前时政最后50题 事业编 夸克网盘批量导入：时政】2027超哥事业编三支考前时政最后50题 quark https://pan.quark.cn/s/e070aa8beb50"
+      "searchText": "时政】2027超哥事业编三支考前时政最后50题 事业编 夸克网盘批量导入：时政】2027超哥事业编三支考前时政最后50题 quark https://pan.quark.cn/s/e070aa8beb50 时政 2027超哥事业编三支考前时政最后50题",
+      "sourceTitle": "时政】2027超哥事业编三支考前时政最后50题"
     },
     {
       "id": "r1269",
-      "title": "【行测申论】2027超格行测+申论（五合一）夸夸刷刷题营",
+      "title": "行测申论 2027超格行测+申论（五合一）夸夸刷刷题营",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/c0c7ff964bd8",
       "code": "",
@@ -21555,11 +22262,12 @@ window.PAN_SEARCH_DATA = {
           "section": "行测"
         }
       ],
-      "searchText": "【行测申论】2027超格行测+申论（五合一）夸夸刷刷题营 行测 【行测申论】2027超格行测+申论（五合一）夸夸刷刷题营 quark https://pan.quark.cn/s/c0c7ff964bd8"
+      "searchText": "【行测申论】2027超格行测+申论（五合一）夸夸刷刷题营 行测 【行测申论】2027超格行测+申论（五合一）夸夸刷刷题营 quark https://pan.quark.cn/s/c0c7ff964bd8 行测申论 2027超格行测+申论（五合一）夸夸刷刷题营",
+      "sourceTitle": "【行测申论】2027超格行测+申论（五合一）夸夸刷刷题营"
     },
     {
       "id": "r1270",
-      "title": "时政】2027超哥事业编三支考前时政最后50题",
+      "title": "时政 2027超哥事业编三支考前时政最后50题",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/e070aa8beb50",
       "code": "",
@@ -21572,11 +22280,12 @@ window.PAN_SEARCH_DATA = {
           "section": "事业编"
         }
       ],
-      "searchText": "时政】2027超哥事业编三支考前时政最后50题 事业编 时政】2027超哥事业编三支考前时政最后50题 quark https://pan.quark.cn/s/e070aa8beb50"
+      "searchText": "时政】2027超哥事业编三支考前时政最后50题 事业编 时政】2027超哥事业编三支考前时政最后50题 quark https://pan.quark.cn/s/e070aa8beb50 时政 2027超哥事业编三支考前时政最后50题",
+      "sourceTitle": "时政】2027超哥事业编三支考前时政最后50题"
     },
     {
       "id": "r1271",
-      "title": "2024+2023】花生十三（飞扬）合集",
+      "title": "2024+2023 花生十三（飞扬）合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/4f6599eb98f8",
       "code": "",
@@ -21589,11 +22298,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "2024+2023】花生十三（飞扬）合集 夸克批量新增 夸克网盘批量导入：2024+2023】花生十三（飞扬）合集 quark https://pan.quark.cn/s/4f6599eb98f8"
+      "searchText": "2024+2023】花生十三（飞扬）合集 夸克批量新增 夸克网盘批量导入：2024+2023】花生十三（飞扬）合集 quark https://pan.quark.cn/s/4f6599eb98f8 2024+2023 花生十三（飞扬）合集",
+      "sourceTitle": "2024+2023】花生十三（飞扬）合集"
     },
     {
       "id": "r1272",
-      "title": "2025】花生十三（飞扬）合集",
+      "title": "2025 花生十三（飞扬）合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/960774c687ce",
       "code": "",
@@ -21606,11 +22316,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "2025】花生十三（飞扬）合集 夸克批量新增 夸克网盘批量导入：2025】花生十三（飞扬）合集 quark https://pan.quark.cn/s/960774c687ce"
+      "searchText": "2025】花生十三（飞扬）合集 夸克批量新增 夸克网盘批量导入：2025】花生十三（飞扬）合集 quark https://pan.quark.cn/s/960774c687ce 2025 花生十三（飞扬）合集",
+      "sourceTitle": "2025】花生十三（飞扬）合集"
     },
     {
       "id": "r1273",
-      "title": "2026】花生十三（飞扬）合集",
+      "title": "2026 花生十三（飞扬）合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/7342f12c352e",
       "code": "",
@@ -21623,11 +22334,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "2026】花生十三（飞扬）合集 夸克批量新增 夸克网盘批量导入：2026】花生十三（飞扬）合集 quark https://pan.quark.cn/s/7342f12c352e"
+      "searchText": "2026】花生十三（飞扬）合集 夸克批量新增 夸克网盘批量导入：2026】花生十三（飞扬）合集 quark https://pan.quark.cn/s/7342f12c352e 2026 花生十三（飞扬）合集",
+      "sourceTitle": "2026】花生十三（飞扬）合集"
     },
     {
       "id": "r1274",
-      "title": "速算】花生十三速算",
+      "title": "速算 花生十三速算",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/74ea19f4c65b",
       "code": "",
@@ -21640,7 +22352,8 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "速算】花生十三速算 夸克批量新增 夸克网盘批量导入：速算】花生十三速算 quark https://pan.quark.cn/s/74ea19f4c65b"
+      "searchText": "速算】花生十三速算 夸克批量新增 夸克网盘批量导入：速算】花生十三速算 quark https://pan.quark.cn/s/74ea19f4c65b 速算 花生十三速算",
+      "sourceTitle": "速算】花生十三速算"
     },
     {
       "id": "r1275",
@@ -21661,7 +22374,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1276",
-      "title": "刷题】2026四海逻辑判断600题刷题精讲班",
+      "title": "刷题 2026四海逻辑判断600题刷题精讲班",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/1e9f11f85815",
       "code": "",
@@ -21674,11 +22387,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "刷题】2026四海逻辑判断600题刷题精讲班 夸克批量新增 夸克网盘批量导入：刷题】2026四海逻辑判断600题刷题精讲班 quark https://pan.quark.cn/s/1e9f11f85815"
+      "searchText": "刷题】2026四海逻辑判断600题刷题精讲班 夸克批量新增 夸克网盘批量导入：刷题】2026四海逻辑判断600题刷题精讲班 quark https://pan.quark.cn/s/1e9f11f85815 刷题 2026四海逻辑判断600题刷题精讲班",
+      "sourceTitle": "刷题】2026四海逻辑判断600题刷题精讲班"
     },
     {
       "id": "r1277",
-      "title": "成语】2025花生十三高频成语700词（含解析+磨耳朵）",
+      "title": "成语 2025花生十三高频成语700词（含解析+磨耳朵）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/f82133454e60",
       "code": "",
@@ -21691,11 +22405,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "成语】2025花生十三高频成语700词（含解析+磨耳朵） 夸克批量新增 夸克网盘批量导入：成语】2025花生十三高频成语700词（含解析+磨耳朵） quark https://pan.quark.cn/s/f82133454e60"
+      "searchText": "成语】2025花生十三高频成语700词（含解析+磨耳朵） 夸克批量新增 夸克网盘批量导入：成语】2025花生十三高频成语700词（含解析+磨耳朵） quark https://pan.quark.cn/s/f82133454e60 成语 2025花生十三高频成语700词（含解析+磨耳朵）",
+      "sourceTitle": "成语】2025花生十三高频成语700词（含解析+磨耳朵）"
     },
     {
       "id": "r1278",
-      "title": "成语】2026花生十三高频成语+高频实词800词（含解析）",
+      "title": "成语 2026花生十三高频成语+高频实词800词（含解析）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/52cc2d0358b7",
       "code": "",
@@ -21708,11 +22423,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "成语】2026花生十三高频成语+高频实词800词（含解析） 夸克批量新增 夸克网盘批量导入：成语】2026花生十三高频成语+高频实词800词（含解析） quark https://pan.quark.cn/s/52cc2d0358b7"
+      "searchText": "成语】2026花生十三高频成语+高频实词800词（含解析） 夸克批量新增 夸克网盘批量导入：成语】2026花生十三高频成语+高频实词800词（含解析） quark https://pan.quark.cn/s/52cc2d0358b7 成语 2026花生十三高频成语+高频实词800词（含解析）",
+      "sourceTitle": "成语】2026花生十三高频成语+高频实词800词（含解析）"
     },
     {
       "id": "r1279",
-      "title": "成语】国考近五年成语汇总（2020-2024）—花生十三",
+      "title": "成语 国考近五年成语汇总（2020-2024）—花生十三",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/d4c0726fdedf",
       "code": "",
@@ -21725,11 +22441,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "成语】国考近五年成语汇总（2020-2024）—花生十三 夸克批量新增 夸克网盘批量导入：成语】国考近五年成语汇总（2020-2024）—花生十三 quark https://pan.quark.cn/s/d4c0726fdedf"
+      "searchText": "成语】国考近五年成语汇总（2020-2024）—花生十三 夸克批量新增 夸克网盘批量导入：成语】国考近五年成语汇总（2020-2024）—花生十三 quark https://pan.quark.cn/s/d4c0726fdedf 成语 国考近五年成语汇总（2020-2024）—花生十三",
+      "sourceTitle": "成语】国考近五年成语汇总（2020-2024）—花生十三"
     },
     {
       "id": "r1280",
-      "title": "实词】2025国省考言语热词考前积累",
+      "title": "实词 2025国省考言语热词考前积累",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/e4c2c434b6ff",
       "code": "",
@@ -21742,11 +22459,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "实词】2025国省考言语热词考前积累 夸克批量新增 夸克网盘批量导入：实词】2025国省考言语热词考前积累 quark https://pan.quark.cn/s/e4c2c434b6ff"
+      "searchText": "实词】2025国省考言语热词考前积累 夸克批量新增 夸克网盘批量导入：实词】2025国省考言语热词考前积累 quark https://pan.quark.cn/s/e4c2c434b6ff 实词 2025国省考言语热词考前积累",
+      "sourceTitle": "实词】2025国省考言语热词考前积累"
     },
     {
       "id": "r1281",
-      "title": "刷题】2024省考花生套题冲刺无水印",
+      "title": "刷题 2024省考花生套题冲刺无水印",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/8fe20185fb42",
       "code": "",
@@ -21759,11 +22477,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "刷题】2024省考花生套题冲刺无水印 夸克批量新增 夸克网盘批量导入：刷题】2024省考花生套题冲刺无水印 quark https://pan.quark.cn/s/8fe20185fb42"
+      "searchText": "刷题】2024省考花生套题冲刺无水印 夸克批量新增 夸克网盘批量导入：刷题】2024省考花生套题冲刺无水印 quark https://pan.quark.cn/s/8fe20185fb42 刷题 2024省考花生套题冲刺无水印",
+      "sourceTitle": "刷题】2024省考花生套题冲刺无水印"
     },
     {
       "id": "r1282",
-      "title": "事业单位】2024花生飞扬事业单位综应A考前套题冲刺",
+      "title": "事业单位 2024花生飞扬事业单位综应A考前套题冲刺",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/dec1638c3068",
       "code": "",
@@ -21776,11 +22495,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "事业单位】2024花生飞扬事业单位综应A考前套题冲刺 夸克批量新增 夸克网盘批量导入：事业单位】2024花生飞扬事业单位综应A考前套题冲刺 quark https://pan.quark.cn/s/dec1638c3068"
+      "searchText": "事业单位】2024花生飞扬事业单位综应A考前套题冲刺 夸克批量新增 夸克网盘批量导入：事业单位】2024花生飞扬事业单位综应A考前套题冲刺 quark https://pan.quark.cn/s/dec1638c3068 事业单位 2024花生飞扬事业单位综应A考前套题冲刺",
+      "sourceTitle": "事业单位】2024花生飞扬事业单位综应A考前套题冲刺"
     },
     {
       "id": "r1283",
-      "title": "事业单位】2024花生十三事业单位职测能力套题冲刺",
+      "title": "事业单位 2024花生十三事业单位职测能力套题冲刺",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/6b7ba5e6203c",
       "code": "",
@@ -21793,11 +22513,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "事业单位】2024花生十三事业单位职测能力套题冲刺 夸克批量新增 夸克网盘批量导入：事业单位】2024花生十三事业单位职测能力套题冲刺 quark https://pan.quark.cn/s/6b7ba5e6203c"
+      "searchText": "事业单位】2024花生十三事业单位职测能力套题冲刺 夸克批量新增 夸克网盘批量导入：事业单位】2024花生十三事业单位职测能力套题冲刺 quark https://pan.quark.cn/s/6b7ba5e6203c 事业单位 2024花生十三事业单位职测能力套题冲刺",
+      "sourceTitle": "事业单位】2024花生十三事业单位职测能力套题冲刺"
     },
     {
       "id": "r1284",
-      "title": "事业单位】2024花生十三事业单位职测套题预测（无水印版本）",
+      "title": "事业单位 2024花生十三事业单位职测套题预测（无水印版本）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/c0e46eb67622",
       "code": "",
@@ -21810,11 +22531,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "事业单位】2024花生十三事业单位职测套题预测（无水印版本） 夸克批量新增 夸克网盘批量导入：事业单位】2024花生十三事业单位职测套题预测（无水印版本） quark https://pan.quark.cn/s/c0e46eb67622"
+      "searchText": "事业单位】2024花生十三事业单位职测套题预测（无水印版本） 夸克批量新增 夸克网盘批量导入：事业单位】2024花生十三事业单位职测套题预测（无水印版本） quark https://pan.quark.cn/s/c0e46eb67622 事业单位 2024花生十三事业单位职测套题预测（无水印版本）",
+      "sourceTitle": "事业单位】2024花生十三事业单位职测套题预测（无水印版本）"
     },
     {
       "id": "r1285",
-      "title": "套题班】2023下半年花生十三套题班",
+      "title": "套题班 2023下半年花生十三套题班",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/5aba8b849f43",
       "code": "",
@@ -21827,11 +22549,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "套题班】2023下半年花生十三套题班 夸克批量新增 夸克网盘批量导入：套题班】2023下半年花生十三套题班 quark https://pan.quark.cn/s/5aba8b849f43"
+      "searchText": "套题班】2023下半年花生十三套题班 夸克批量新增 夸克网盘批量导入：套题班】2023下半年花生十三套题班 quark https://pan.quark.cn/s/5aba8b849f43 套题班 2023下半年花生十三套题班",
+      "sourceTitle": "套题班】2023下半年花生十三套题班"
     },
     {
       "id": "r1286",
-      "title": "套题班】2024花生三省套题冲刺班（江苏、浙江、山东）",
+      "title": "套题班 2024花生三省套题冲刺班（江苏、浙江、山东）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/ba1c09b6d0b4",
       "code": "",
@@ -21844,11 +22567,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "套题班】2024花生三省套题冲刺班（江苏、浙江、山东） 夸克批量新增 夸克网盘批量导入：套题班】2024花生三省套题冲刺班（江苏、浙江、山东） quark https://pan.quark.cn/s/ba1c09b6d0b4"
+      "searchText": "套题班】2024花生三省套题冲刺班（江苏、浙江、山东） 夸克批量新增 夸克网盘批量导入：套题班】2024花生三省套题冲刺班（江苏、浙江、山东） quark https://pan.quark.cn/s/ba1c09b6d0b4 套题班 2024花生三省套题冲刺班（江苏、浙江、山东）",
+      "sourceTitle": "套题班】2024花生三省套题冲刺班（江苏、浙江、山东）"
     },
     {
       "id": "r1287",
-      "title": "套题班】2024花生、飞扬套题班1期",
+      "title": "套题班 2024花生、飞扬套题班1期",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/4434f99adf02",
       "code": "",
@@ -21861,11 +22585,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "套题班】2024花生、飞扬套题班1期 夸克批量新增 夸克网盘批量导入：套题班】2024花生、飞扬套题班1期 quark https://pan.quark.cn/s/4434f99adf02"
+      "searchText": "套题班】2024花生、飞扬套题班1期 夸克批量新增 夸克网盘批量导入：套题班】2024花生、飞扬套题班1期 quark https://pan.quark.cn/s/4434f99adf02 套题班 2024花生、飞扬套题班1期",
+      "sourceTitle": "套题班】2024花生、飞扬套题班1期"
     },
     {
       "id": "r1288",
-      "title": "套题班】2024花生、飞扬套题班2期",
+      "title": "套题班 2024花生、飞扬套题班2期",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/7d11950e5eec",
       "code": "",
@@ -21878,11 +22603,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "套题班】2024花生、飞扬套题班2期 夸克批量新增 夸克网盘批量导入：套题班】2024花生、飞扬套题班2期 quark https://pan.quark.cn/s/7d11950e5eec"
+      "searchText": "套题班】2024花生、飞扬套题班2期 夸克批量新增 夸克网盘批量导入：套题班】2024花生、飞扬套题班2期 quark https://pan.quark.cn/s/7d11950e5eec 套题班 2024花生、飞扬套题班2期",
+      "sourceTitle": "套题班】2024花生、飞扬套题班2期"
     },
     {
       "id": "r1289",
-      "title": "套题班】2024上半年花生飞扬省考套题冲刺班",
+      "title": "套题班 2024上半年花生飞扬省考套题冲刺班",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/81888f214e23",
       "code": "",
@@ -21895,11 +22621,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "套题班】2024上半年花生飞扬省考套题冲刺班 夸克批量新增 夸克网盘批量导入：套题班】2024上半年花生飞扬省考套题冲刺班 quark https://pan.quark.cn/s/81888f214e23"
+      "searchText": "套题班】2024上半年花生飞扬省考套题冲刺班 夸克批量新增 夸克网盘批量导入：套题班】2024上半年花生飞扬省考套题冲刺班 quark https://pan.quark.cn/s/81888f214e23 套题班 2024上半年花生飞扬省考套题冲刺班",
+      "sourceTitle": "套题班】2024上半年花生飞扬省考套题冲刺班"
     },
     {
       "id": "r1290",
-      "title": "系统班】2023上半年省考花生十三行测系统班100讲",
+      "title": "系统班 2023上半年省考花生十三行测系统班100讲",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/632b79bbb0ed",
       "code": "",
@@ -21912,11 +22639,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "系统班】2023上半年省考花生十三行测系统班100讲 夸克批量新增 夸克网盘批量导入：系统班】2023上半年省考花生十三行测系统班100讲 quark https://pan.quark.cn/s/632b79bbb0ed"
+      "searchText": "系统班】2023上半年省考花生十三行测系统班100讲 夸克批量新增 夸克网盘批量导入：系统班】2023上半年省考花生十三行测系统班100讲 quark https://pan.quark.cn/s/632b79bbb0ed 系统班 2023上半年省考花生十三行测系统班100讲",
+      "sourceTitle": "系统班】2023上半年省考花生十三行测系统班100讲"
     },
     {
       "id": "r1291",
-      "title": "系统班】2024上半年四海花生公考笔试系统班（含速算训练营）",
+      "title": "系统班 2024上半年四海花生公考笔试系统班（含速算训练营）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/135af1b07357",
       "code": "",
@@ -21929,7 +22657,8 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "系统班】2024上半年四海花生公考笔试系统班（含速算训练营） 夸克批量新增 夸克网盘批量导入：系统班】2024上半年四海花生公考笔试系统班（含速算训练营） quark https://pan.quark.cn/s/135af1b07357"
+      "searchText": "系统班】2024上半年四海花生公考笔试系统班（含速算训练营） 夸克批量新增 夸克网盘批量导入：系统班】2024上半年四海花生公考笔试系统班（含速算训练营） quark https://pan.quark.cn/s/135af1b07357 系统班 2024上半年四海花生公考笔试系统班（含速算训练营）",
+      "sourceTitle": "系统班】2024上半年四海花生公考笔试系统班（含速算训练营）"
     },
     {
       "id": "r1292",
@@ -21967,7 +22696,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1294",
-      "title": "速算】高照抖音速算直播课",
+      "title": "速算 高照抖音速算直播课",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/b67ab4c5899c",
       "code": "",
@@ -21980,11 +22709,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "速算】高照抖音速算直播课 夸克批量新增 夸克网盘批量导入：速算】高照抖音速算直播课 quark https://pan.quark.cn/s/b67ab4c5899c"
+      "searchText": "速算】高照抖音速算直播课 夸克批量新增 夸克网盘批量导入：速算】高照抖音速算直播课 quark https://pan.quark.cn/s/b67ab4c5899c 速算 高照抖音速算直播课",
+      "sourceTitle": "速算】高照抖音速算直播课"
     },
     {
       "id": "r1295",
-      "title": "资料分析】高照合集⭐⭐⭐",
+      "title": "资料分析 高照合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/86f8e13a7003",
       "code": "",
@@ -21997,11 +22727,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "资料分析】高照合集⭐⭐⭐ 夸克批量新增 夸克网盘批量导入：资料分析】高照合集⭐⭐⭐ quark https://pan.quark.cn/s/86f8e13a7003"
+      "searchText": "资料分析】高照合集⭐⭐⭐ 夸克批量新增 夸克网盘批量导入：资料分析】高照合集⭐⭐⭐ quark https://pan.quark.cn/s/86f8e13a7003 资料分析 高照合集",
+      "sourceTitle": "资料分析】高照合集⭐⭐⭐"
     },
     {
       "id": "r1296",
-      "title": "冲刺课】省考+事业单位数资冲刺",
+      "title": "冲刺课 省考+事业单位数资冲刺",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/ed4fc5c7a9d9",
       "code": "",
@@ -22014,11 +22745,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "冲刺课】省考+事业单位数资冲刺 夸克批量新增 夸克网盘批量导入：冲刺课】省考+事业单位数资冲刺 quark https://pan.quark.cn/s/ed4fc5c7a9d9"
+      "searchText": "冲刺课】省考+事业单位数资冲刺 夸克批量新增 夸克网盘批量导入：冲刺课】省考+事业单位数资冲刺 quark https://pan.quark.cn/s/ed4fc5c7a9d9 冲刺课 省考+事业单位数资冲刺",
+      "sourceTitle": "冲刺课】省考+事业单位数资冲刺"
     },
     {
       "id": "r1297",
-      "title": "数量关系】高照合集⭐⭐⭐",
+      "title": "数量关系 高照合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/5d0d851f7ea2",
       "code": "",
@@ -22031,11 +22763,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "数量关系】高照合集⭐⭐⭐ 夸克批量新增 夸克网盘批量导入：数量关系】高照合集⭐⭐⭐ quark https://pan.quark.cn/s/5d0d851f7ea2"
+      "searchText": "数量关系】高照合集⭐⭐⭐ 夸克批量新增 夸克网盘批量导入：数量关系】高照合集⭐⭐⭐ quark https://pan.quark.cn/s/5d0d851f7ea2 数量关系 高照合集",
+      "sourceTitle": "数量关系】高照合集⭐⭐⭐"
     },
     {
       "id": "r1298",
-      "title": "速算】高照资料分析速算大练兵",
+      "title": "速算 高照资料分析速算大练兵",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/5eae373ed12a",
       "code": "",
@@ -22048,11 +22781,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "速算】高照资料分析速算大练兵 夸克批量新增 夸克网盘批量导入：速算】高照资料分析速算大练兵 quark https://pan.quark.cn/s/5eae373ed12a"
+      "searchText": "速算】高照资料分析速算大练兵 夸克批量新增 夸克网盘批量导入：速算】高照资料分析速算大练兵 quark https://pan.quark.cn/s/5eae373ed12a 速算 高照资料分析速算大练兵",
+      "sourceTitle": "速算】高照资料分析速算大练兵"
     },
     {
       "id": "r1299",
-      "title": "刷题讲义合集】高照数量资料刷题讲义",
+      "title": "刷题讲义合集 高照数量资料刷题讲义",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/0039d99dc2e3",
       "code": "",
@@ -22065,11 +22799,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "刷题讲义合集】高照数量资料刷题讲义 夸克批量新增 夸克网盘批量导入：刷题讲义合集】高照数量资料刷题讲义 quark https://pan.quark.cn/s/0039d99dc2e3"
+      "searchText": "刷题讲义合集】高照数量资料刷题讲义 夸克批量新增 夸克网盘批量导入：刷题讲义合集】高照数量资料刷题讲义 quark https://pan.quark.cn/s/0039d99dc2e3 刷题讲义合集 高照数量资料刷题讲义",
+      "sourceTitle": "刷题讲义合集】高照数量资料刷题讲义"
     },
     {
       "id": "r1300",
-      "title": "申论】2027站长申论基础班",
+      "title": "申论 2027站长申论基础班",
       "platform": "baidu",
       "code": "mfb8",
       "section": "百度批量新增",
@@ -22081,8 +22816,9 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "申论】2027站长申论基础班 百度批量新增 百度网盘批量导入：申论】2027站长申论基础班 mfb8 baidu https://pan.baidu.com/s/1Oq3kgBy2MDRm5_5DBxgxvA?pwd=mfb8",
-      "url": "https://pan.baidu.com/s/1Oq3kgBy2MDRm5_5DBxgxvA?pwd=mfb8"
+      "searchText": "申论】2027站长申论基础班 百度批量新增 百度网盘批量导入：申论】2027站长申论基础班 mfb8 baidu https://pan.baidu.com/s/1Oq3kgBy2MDRm5_5DBxgxvA?pwd=mfb8 申论 2027站长申论基础班",
+      "url": "https://pan.baidu.com/s/1Oq3kgBy2MDRm5_5DBxgxvA?pwd=mfb8",
+      "sourceTitle": "申论】2027站长申论基础班"
     },
     {
       "id": "r1301",
@@ -22154,7 +22890,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1305",
-      "title": "综应A】2027年事考超格综A夸夸刷刷题营",
+      "title": "综应A 2027年事考超格综A夸夸刷刷题营",
       "platform": "baidu",
       "code": "f6q1",
       "section": "百度批量新增",
@@ -22166,8 +22902,9 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "综应A】2027年事考超格综A夸夸刷刷题营 百度批量新增 百度网盘批量导入：综应A】2027年事考超格综A夸夸刷刷题营 f6q1 baidu https://pan.baidu.com/s/1126IddydFg4FeXQfdR9YrA?pwd=f6q1",
-      "url": "https://pan.baidu.com/s/1126IddydFg4FeXQfdR9YrA?pwd=f6q1"
+      "searchText": "综应A】2027年事考超格综A夸夸刷刷题营 百度批量新增 百度网盘批量导入：综应A】2027年事考超格综A夸夸刷刷题营 f6q1 baidu https://pan.baidu.com/s/1126IddydFg4FeXQfdR9YrA?pwd=f6q1 综应A 2027年事考超格综A夸夸刷刷题营",
+      "url": "https://pan.baidu.com/s/1126IddydFg4FeXQfdR9YrA?pwd=f6q1",
+      "sourceTitle": "综应A】2027年事考超格综A夸夸刷刷题营"
     },
     {
       "id": "r1306",
@@ -22188,7 +22925,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1307",
-      "title": "2027】袁东合集",
+      "title": "2027 袁东合集",
       "platform": "baidu",
       "code": "mfb8",
       "section": "百度批量新增",
@@ -22200,8 +22937,9 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027】袁东合集 百度批量新增 百度网盘批量导入：2027】袁东合集 mfb8 baidu https://pan.baidu.com/s/1--A1MYgdvP-NX1dIe6GP5A?pwd=mfb8",
-      "url": "https://pan.baidu.com/s/1--A1MYgdvP-NX1dIe6GP5A?pwd=mfb8"
+      "searchText": "2027】袁东合集 百度批量新增 百度网盘批量导入：2027】袁东合集 mfb8 baidu https://pan.baidu.com/s/1--A1MYgdvP-NX1dIe6GP5A?pwd=mfb8 2027 袁东合集",
+      "url": "https://pan.baidu.com/s/1--A1MYgdvP-NX1dIe6GP5A?pwd=mfb8",
+      "sourceTitle": "2027】袁东合集"
     },
     {
       "id": "r1308",
@@ -22256,7 +22994,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1311",
-      "title": "速算】高照抖音速算直播课",
+      "title": "速算 高照抖音速算直播课",
       "platform": "baidu",
       "code": "ixpg",
       "section": "百度批量新增",
@@ -22268,8 +23006,9 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "速算】高照抖音速算直播课 百度批量新增 百度网盘批量导入：速算】高照抖音速算直播课 ixpg baidu https://pan.baidu.com/s/1Z4yQQmmZCiXR_42QFJzrrg?pwd=ixpg",
-      "url": "https://pan.baidu.com/s/1Z4yQQmmZCiXR_42QFJzrrg?pwd=ixpg"
+      "searchText": "速算】高照抖音速算直播课 百度批量新增 百度网盘批量导入：速算】高照抖音速算直播课 ixpg baidu https://pan.baidu.com/s/1Z4yQQmmZCiXR_42QFJzrrg?pwd=ixpg 速算 高照抖音速算直播课",
+      "url": "https://pan.baidu.com/s/1Z4yQQmmZCiXR_42QFJzrrg?pwd=ixpg",
+      "sourceTitle": "速算】高照抖音速算直播课"
     },
     {
       "id": "r1312",
@@ -22494,7 +23233,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1325",
-      "title": "【行测申论】2027超格行测+申论（五合一）夸夸刷刷题营",
+      "title": "行测申论 2027超格行测+申论（五合一）夸夸刷刷题营",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/c0c7ff964bd8",
       "code": "",
@@ -22507,11 +23246,12 @@ window.PAN_SEARCH_DATA = {
           "section": "行测"
         }
       ],
-      "searchText": "【行测申论】2027超格行测+申论（五合一）夸夸刷刷题营 行测 【行测申论】2027超格行测+申论（五合一）夸夸刷刷题营 quark https://pan.quark.cn/s/c0c7ff964bd8"
+      "searchText": "【行测申论】2027超格行测+申论（五合一）夸夸刷刷题营 行测 【行测申论】2027超格行测+申论（五合一）夸夸刷刷题营 quark https://pan.quark.cn/s/c0c7ff964bd8 行测申论 2027超格行测+申论（五合一）夸夸刷刷题营",
+      "sourceTitle": "【行测申论】2027超格行测+申论（五合一）夸夸刷刷题营"
     },
     {
       "id": "r1326",
-      "title": "【数量】2027上岸村王炎数量关系·讲练大满贯",
+      "title": "数量 2027上岸村王炎数量关系·讲练大满贯",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/fc726363f9b8",
       "code": "",
@@ -22524,11 +23264,12 @@ window.PAN_SEARCH_DATA = {
           "section": "行测"
         }
       ],
-      "searchText": "【数量】2027上岸村王炎数量关系·讲练大满贯 行测 【数量】2027上岸村王炎数量关系·讲练大满贯 quark https://pan.quark.cn/s/fc726363f9b8"
+      "searchText": "【数量】2027上岸村王炎数量关系·讲练大满贯 行测 【数量】2027上岸村王炎数量关系·讲练大满贯 quark https://pan.quark.cn/s/fc726363f9b8 数量 2027上岸村王炎数量关系·讲练大满贯",
+      "sourceTitle": "【数量】2027上岸村王炎数量关系·讲练大满贯"
     },
     {
       "id": "r1327",
-      "title": "时政】2027超哥事业编三支考前时政最后50题",
+      "title": "时政 2027超哥事业编三支考前时政最后50题",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/e070aa8beb50",
       "code": "",
@@ -22541,7 +23282,8 @@ window.PAN_SEARCH_DATA = {
           "section": "事业编"
         }
       ],
-      "searchText": "时政】2027超哥事业编三支考前时政最后50题 事业编 时政】2027超哥事业编三支考前时政最后50题 quark https://pan.quark.cn/s/e070aa8beb50"
+      "searchText": "时政】2027超哥事业编三支考前时政最后50题 事业编 时政】2027超哥事业编三支考前时政最后50题 quark https://pan.quark.cn/s/e070aa8beb50 时政 2027超哥事业编三支考前时政最后50题",
+      "sourceTitle": "时政】2027超哥事业编三支考前时政最后50题"
     },
     {
       "id": "r1328",
@@ -22562,7 +23304,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1329",
-      "title": "时政】2026小黑全年时政(1)",
+      "title": "时政 2026小黑全年时政(1)",
       "platform": "baidu",
       "code": "x8qh",
       "section": "百度批量新增",
@@ -22574,8 +23316,9 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "时政】2026小黑全年时政(1) 百度批量新增 百度网盘批量导入：时政】2026小黑全年时政(1) x8qh baidu https://pan.baidu.com/s/15aLl_YqSmgICxe2BoVNYkQ?pwd=x8qh",
-      "url": "https://pan.baidu.com/s/15aLl_YqSmgICxe2BoVNYkQ?pwd=x8qh"
+      "searchText": "时政】2026小黑全年时政(1) 百度批量新增 百度网盘批量导入：时政】2026小黑全年时政(1) x8qh baidu https://pan.baidu.com/s/15aLl_YqSmgICxe2BoVNYkQ?pwd=x8qh 时政 2026小黑全年时政(1)",
+      "url": "https://pan.baidu.com/s/15aLl_YqSmgICxe2BoVNYkQ?pwd=x8qh",
+      "sourceTitle": "时政】2026小黑全年时政(1)"
     },
     {
       "id": "r1330",
@@ -22647,7 +23390,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1334",
-      "title": "2026年时政讲练班【CG",
+      "title": "2026年时政讲练班 CG",
       "platform": "baidu",
       "code": "m5nm",
       "section": "百度批量新增",
@@ -22659,8 +23402,9 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2026年时政讲练班【CG 百度批量新增 百度网盘批量导入：2026年时政讲练班【CG m5nm baidu https://pan.baidu.com/s/1D9ka2RsGOTI8flc-ItLvDg?pwd=m5nm",
-      "url": "https://pan.baidu.com/s/1D9ka2RsGOTI8flc-ItLvDg?pwd=m5nm"
+      "searchText": "2026年时政讲练班【CG 百度批量新增 百度网盘批量导入：2026年时政讲练班【CG m5nm baidu https://pan.baidu.com/s/1D9ka2RsGOTI8flc-ItLvDg?pwd=m5nm 2026年时政讲练班 CG",
+      "url": "https://pan.baidu.com/s/1D9ka2RsGOTI8flc-ItLvDg?pwd=m5nm",
+      "sourceTitle": "2026年时政讲练班【CG"
     },
     {
       "id": "r1335",
@@ -22715,7 +23459,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1338",
-      "title": "2026年政治理论&全年时政【JS",
+      "title": "2026年政治理论&全年时政 JS",
       "platform": "baidu",
       "code": "m5nm",
       "section": "百度批量新增",
@@ -22727,12 +23471,13 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2026年政治理论&全年时政【JS 百度批量新增 百度网盘批量导入：2026年政治理论&全年时政【JS m5nm baidu https://pan.baidu.com/s/1Y1N7693KyRhjm7j_bFYASg?pwd=m5nm",
-      "url": "https://pan.baidu.com/s/1Y1N7693KyRhjm7j_bFYASg?pwd=m5nm"
+      "searchText": "2026年政治理论&全年时政【JS 百度批量新增 百度网盘批量导入：2026年政治理论&全年时政【JS m5nm baidu https://pan.baidu.com/s/1Y1N7693KyRhjm7j_bFYASg?pwd=m5nm 2026年政治理论&全年时政 JS",
+      "url": "https://pan.baidu.com/s/1Y1N7693KyRhjm7j_bFYASg?pwd=m5nm",
+      "sourceTitle": "2026年政治理论&全年时政【JS"
     },
     {
       "id": "r1339",
-      "title": "时政】2025小黑全年时政【zg+上岸村】(1)",
+      "title": "时政 2025小黑全年时政 zg+上岸村 (1)",
       "platform": "baidu",
       "code": "x8qh",
       "section": "百度批量新增",
@@ -22744,12 +23489,13 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "时政】2025小黑全年时政【zg+上岸村】(1) 百度批量新增 百度网盘批量导入：时政】2025小黑全年时政【zg+上岸村】(1) x8qh baidu https://pan.baidu.com/s/1LmRSjb23RuF363AWfMK3TA?pwd=x8qh",
-      "url": "https://pan.baidu.com/s/1LmRSjb23RuF363AWfMK3TA?pwd=x8qh"
+      "searchText": "时政】2025小黑全年时政【zg+上岸村】(1) 百度批量新增 百度网盘批量导入：时政】2025小黑全年时政【zg+上岸村】(1) x8qh baidu https://pan.baidu.com/s/1LmRSjb23RuF363AWfMK3TA?pwd=x8qh 时政 2025小黑全年时政 zg+上岸村 (1)",
+      "url": "https://pan.baidu.com/s/1LmRSjb23RuF363AWfMK3TA?pwd=x8qh",
+      "sourceTitle": "时政】2025小黑全年时政【zg+上岸村】(1)"
     },
     {
       "id": "r1340",
-      "title": "2025年时政讲练班【CG",
+      "title": "2025年时政讲练班 CG",
       "platform": "baidu",
       "code": "m5nm",
       "section": "百度批量新增",
@@ -22761,12 +23507,13 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2025年时政讲练班【CG 百度批量新增 百度网盘批量导入：2025年时政讲练班【CG m5nm baidu https://pan.baidu.com/s/1LCYdpb0B_7RqDHmYC8y0lg?pwd=m5nm",
-      "url": "https://pan.baidu.com/s/1LCYdpb0B_7RqDHmYC8y0lg?pwd=m5nm"
+      "searchText": "2025年时政讲练班【CG 百度批量新增 百度网盘批量导入：2025年时政讲练班【CG m5nm baidu https://pan.baidu.com/s/1LCYdpb0B_7RqDHmYC8y0lg?pwd=m5nm 2025年时政讲练班 CG",
+      "url": "https://pan.baidu.com/s/1LCYdpb0B_7RqDHmYC8y0lg?pwd=m5nm",
+      "sourceTitle": "2025年时政讲练班【CG"
     },
     {
       "id": "r1341",
-      "title": "07】2026年上岸村张薇公安时政点兵营",
+      "title": "07 2026年上岸村张薇公安时政点兵营",
       "platform": "baidu",
       "code": "m5nm",
       "section": "百度批量新增",
@@ -22778,8 +23525,9 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "07】2026年上岸村张薇公安时政点兵营 百度批量新增 百度网盘批量导入：07】2026年上岸村张薇公安时政点兵营 m5nm baidu https://pan.baidu.com/s/1RKvRgrVnw-OaLz9IlyjVQg?pwd=m5nm",
-      "url": "https://pan.baidu.com/s/1RKvRgrVnw-OaLz9IlyjVQg?pwd=m5nm"
+      "searchText": "07】2026年上岸村张薇公安时政点兵营 百度批量新增 百度网盘批量导入：07】2026年上岸村张薇公安时政点兵营 m5nm baidu https://pan.baidu.com/s/1RKvRgrVnw-OaLz9IlyjVQg?pwd=m5nm 07 2026年上岸村张薇公安时政点兵营",
+      "url": "https://pan.baidu.com/s/1RKvRgrVnw-OaLz9IlyjVQg?pwd=m5nm",
+      "sourceTitle": "07】2026年上岸村张薇公安时政点兵营"
     },
     {
       "id": "r1342",
@@ -24126,7 +24874,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1435",
-      "title": "【行测申论】2027超格行测+申论（五合一）夸夸刷刷题营",
+      "title": "行测申论 2027超格行测+申论（五合一）夸夸刷刷题营",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/c0c7ff964bd8",
       "code": "",
@@ -24139,11 +24887,12 @@ window.PAN_SEARCH_DATA = {
           "section": "行测"
         }
       ],
-      "searchText": "【行测申论】2027超格行测+申论（五合一）夸夸刷刷题营 行测 【行测申论】2027超格行测+申论（五合一）夸夸刷刷题营 quark https://pan.quark.cn/s/c0c7ff964bd8"
+      "searchText": "【行测申论】2027超格行测+申论（五合一）夸夸刷刷题营 行测 【行测申论】2027超格行测+申论（五合一）夸夸刷刷题营 quark https://pan.quark.cn/s/c0c7ff964bd8 行测申论 2027超格行测+申论（五合一）夸夸刷刷题营",
+      "sourceTitle": "【行测申论】2027超格行测+申论（五合一）夸夸刷刷题营"
     },
     {
       "id": "r1436",
-      "title": "时政】2027超哥事业编三支考前时政最后50题",
+      "title": "时政 2027超哥事业编三支考前时政最后50题",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/e070aa8beb50",
       "code": "",
@@ -24156,11 +24905,12 @@ window.PAN_SEARCH_DATA = {
           "section": "事业编"
         }
       ],
-      "searchText": "时政】2027超哥事业编三支考前时政最后50题 事业编 时政】2027超哥事业编三支考前时政最后50题 quark https://pan.quark.cn/s/e070aa8beb50"
+      "searchText": "时政】2027超哥事业编三支考前时政最后50题 事业编 时政】2027超哥事业编三支考前时政最后50题 quark https://pan.quark.cn/s/e070aa8beb50 时政 2027超哥事业编三支考前时政最后50题",
+      "sourceTitle": "时政】2027超哥事业编三支考前时政最后50题"
     },
     {
       "id": "r1437",
-      "title": "超格】2026上教资笔试全程班（中小幼）",
+      "title": "超格 2026上教资笔试全程班（中小幼）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/84a6285f118d",
       "code": "",
@@ -24173,11 +24923,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "超格】2026上教资笔试全程班（中小幼） 夸克批量新增 夸克网盘批量导入：超格】2026上教资笔试全程班（中小幼） quark https://pan.quark.cn/s/84a6285f118d"
+      "searchText": "超格】2026上教资笔试全程班（中小幼） 夸克批量新增 夸克网盘批量导入：超格】2026上教资笔试全程班（中小幼） quark https://pan.quark.cn/s/84a6285f118d 超格 2026上教资笔试全程班（中小幼）",
+      "sourceTitle": "超格】2026上教资笔试全程班（中小幼）"
     },
     {
       "id": "r1438",
-      "title": "Coco】26上教资笔试（小学）- CoCo最新备考资料",
+      "title": "Coco 26上教资笔试（小学）- CoCo最新备考资料",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/37bfaea50695",
       "code": "",
@@ -24190,11 +24941,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "Coco】26上教资笔试（小学）- CoCo最新备考资料 夸克批量新增 夸克网盘批量导入：Coco】26上教资笔试（小学）- CoCo最新备考资料 quark https://pan.quark.cn/s/37bfaea50695"
+      "searchText": "Coco】26上教资笔试（小学）- CoCo最新备考资料 夸克批量新增 夸克网盘批量导入：Coco】26上教资笔试（小学）- CoCo最新备考资料 quark https://pan.quark.cn/s/37bfaea50695 Coco 26上教资笔试（小学）- CoCo最新备考资料",
+      "sourceTitle": "Coco】26上教资笔试（小学）- CoCo最新备考资料"
     },
     {
       "id": "r1439",
-      "title": "Coco】26上教资笔试（中学）- CoCo最新备考资料",
+      "title": "Coco 26上教资笔试（中学）- CoCo最新备考资料",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/b87d2fb5daf3",
       "code": "",
@@ -24207,11 +24959,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "Coco】26上教资笔试（中学）- CoCo最新备考资料 夸克批量新增 夸克网盘批量导入：Coco】26上教资笔试（中学）- CoCo最新备考资料 quark https://pan.quark.cn/s/b87d2fb5daf3"
+      "searchText": "Coco】26上教资笔试（中学）- CoCo最新备考资料 夸克批量新增 夸克网盘批量导入：Coco】26上教资笔试（中学）- CoCo最新备考资料 quark https://pan.quark.cn/s/b87d2fb5daf3 Coco 26上教资笔试（中学）- CoCo最新备考资料",
+      "sourceTitle": "Coco】26上教资笔试（中学）- CoCo最新备考资料"
     },
     {
       "id": "r1440",
-      "title": "多机构】小学科二简答题重合",
+      "title": "多机构 小学科二简答题重合",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/b68b3a733531",
       "code": "",
@@ -24224,11 +24977,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "多机构】小学科二简答题重合 夸克批量新增 夸克网盘批量导入：多机构】小学科二简答题重合 quark https://pan.quark.cn/s/b68b3a733531"
+      "searchText": "多机构】小学科二简答题重合 夸克批量新增 夸克网盘批量导入：多机构】小学科二简答题重合 quark https://pan.quark.cn/s/b68b3a733531 多机构 小学科二简答题重合",
+      "sourceTitle": "多机构】小学科二简答题重合"
     },
     {
       "id": "r1441",
-      "title": "大圣】26上蒙题技巧通用网课（中小幼）",
+      "title": "大圣 26上蒙题技巧通用网课（中小幼）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/d63d643f6590",
       "code": "",
@@ -24241,11 +24995,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "大圣】26上蒙题技巧通用网课（中小幼） 夸克批量新增 夸克网盘批量导入：大圣】26上蒙题技巧通用网课（中小幼） quark https://pan.quark.cn/s/d63d643f6590"
+      "searchText": "大圣】26上蒙题技巧通用网课（中小幼） 夸克批量新增 夸克网盘批量导入：大圣】26上蒙题技巧通用网课（中小幼） quark https://pan.quark.cn/s/d63d643f6590 大圣 26上蒙题技巧通用网课（中小幼）",
+      "sourceTitle": "大圣】26上蒙题技巧通用网课（中小幼）"
     },
     {
       "id": "r1442",
-      "title": "大圣】26中学考前密押卷科一科二",
+      "title": "大圣 26中学考前密押卷科一科二",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/4252ad4c0cfe",
       "code": "",
@@ -24258,11 +25013,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "大圣】26中学考前密押卷科一科二 夸克批量新增 夸克网盘批量导入：大圣】26中学考前密押卷科一科二 quark https://pan.quark.cn/s/4252ad4c0cfe"
+      "searchText": "大圣】26中学考前密押卷科一科二 夸克批量新增 夸克网盘批量导入：大圣】26中学考前密押卷科一科二 quark https://pan.quark.cn/s/4252ad4c0cfe 大圣 26中学考前密押卷科一科二",
+      "sourceTitle": "大圣】26中学考前密押卷科一科二"
     },
     {
       "id": "r1443",
-      "title": "答题卡】教资笔试超高清答题卡",
+      "title": "答题卡 教资笔试超高清答题卡",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/5541107c3cbb",
       "code": "",
@@ -24275,11 +25031,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "答题卡】教资笔试超高清答题卡 夸克批量新增 夸克网盘批量导入：答题卡】教资笔试超高清答题卡 quark https://pan.quark.cn/s/5541107c3cbb"
+      "searchText": "答题卡】教资笔试超高清答题卡 夸克批量新增 夸克网盘批量导入：答题卡】教资笔试超高清答题卡 quark https://pan.quark.cn/s/5541107c3cbb 答题卡 教资笔试超高清答题卡",
+      "sourceTitle": "答题卡】教资笔试超高清答题卡"
     },
     {
       "id": "r1444",
-      "title": "答题模板】26上中小幼教资笔试各题型",
+      "title": "答题模板 26上中小幼教资笔试各题型",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/f04c4f58a14c",
       "code": "",
@@ -24292,11 +25049,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "答题模板】26上中小幼教资笔试各题型 夸克批量新增 夸克网盘批量导入：答题模板】26上中小幼教资笔试各题型 quark https://pan.quark.cn/s/f04c4f58a14c"
+      "searchText": "答题模板】26上中小幼教资笔试各题型 夸克批量新增 夸克网盘批量导入：答题模板】26上中小幼教资笔试各题型 quark https://pan.quark.cn/s/f04c4f58a14c 答题模板 26上中小幼教资笔试各题型",
+      "sourceTitle": "答题模板】26上中小幼教资笔试各题型"
     },
     {
       "id": "r1445",
-      "title": "姜姜】科目二单选题秒题25技",
+      "title": "姜姜 科目二单选题秒题25技",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/58f5eeb33fb9",
       "code": "",
@@ -24309,11 +25067,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "姜姜】科目二单选题秒题25技 夸克批量新增 夸克网盘批量导入：姜姜】科目二单选题秒题25技 quark https://pan.quark.cn/s/58f5eeb33fb9"
+      "searchText": "姜姜】科目二单选题秒题25技 夸克批量新增 夸克网盘批量导入：姜姜】科目二单选题秒题25技 quark https://pan.quark.cn/s/58f5eeb33fb9 姜姜 科目二单选题秒题25技",
+      "sourceTitle": "姜姜】科目二单选题秒题25技"
     },
     {
       "id": "r1446",
-      "title": "姜姜】模拟3套卷【中小幼】（完结）",
+      "title": "姜姜 模拟3套卷 中小幼 （完结）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/299481a1101f",
       "code": "",
@@ -24326,11 +25085,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "姜姜】模拟3套卷【中小幼】（完结） 夸克批量新增 夸克网盘批量导入：姜姜】模拟3套卷【中小幼】（完结） quark https://pan.quark.cn/s/299481a1101f"
+      "searchText": "姜姜】模拟3套卷【中小幼】（完结） 夸克批量新增 夸克网盘批量导入：姜姜】模拟3套卷【中小幼】（完结） quark https://pan.quark.cn/s/299481a1101f 姜姜 模拟3套卷 中小幼 （完结）",
+      "sourceTitle": "姜姜】模拟3套卷【中小幼】（完结）"
     },
     {
       "id": "r1447",
-      "title": "考点】2026上教资笔试核心考点精编（中小幼）",
+      "title": "考点 2026上教资笔试核心考点精编（中小幼）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/64e1d716761e",
       "code": "",
@@ -24343,11 +25103,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "考点】2026上教资笔试核心考点精编（中小幼） 夸克批量新增 夸克网盘批量导入：考点】2026上教资笔试核心考点精编（中小幼） quark https://pan.quark.cn/s/64e1d716761e"
+      "searchText": "考点】2026上教资笔试核心考点精编（中小幼） 夸克批量新增 夸克网盘批量导入：考点】2026上教资笔试核心考点精编（中小幼） quark https://pan.quark.cn/s/64e1d716761e 考点 2026上教资笔试核心考点精编（中小幼）",
+      "sourceTitle": "考点】2026上教资笔试核心考点精编（中小幼）"
     },
     {
       "id": "r1448",
-      "title": "卢姨】26教资笔试考前预测报",
+      "title": "卢姨 26教资笔试考前预测报",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/a9d53df9f634",
       "code": "",
@@ -24360,11 +25121,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "卢姨】26教资笔试考前预测报 夸克批量新增 夸克网盘批量导入：卢姨】26教资笔试考前预测报 quark https://pan.quark.cn/s/a9d53df9f634"
+      "searchText": "卢姨】26教资笔试考前预测报 夸克批量新增 夸克网盘批量导入：卢姨】26教资笔试考前预测报 quark https://pan.quark.cn/s/a9d53df9f634 卢姨 26教资笔试考前预测报",
+      "sourceTitle": "卢姨】26教资笔试考前预测报"
     },
     {
       "id": "r1449",
-      "title": "卢姨】26教资黄金6套卷",
+      "title": "卢姨 26教资黄金6套卷",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/022b2d8150da",
       "code": "",
@@ -24377,11 +25139,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "卢姨】26教资黄金6套卷 夸克批量新增 夸克网盘批量导入：卢姨】26教资黄金6套卷 quark https://pan.quark.cn/s/022b2d8150da"
+      "searchText": "卢姨】26教资黄金6套卷 夸克批量新增 夸克网盘批量导入：卢姨】26教资黄金6套卷 quark https://pan.quark.cn/s/022b2d8150da 卢姨 26教资黄金6套卷",
+      "sourceTitle": "卢姨】26教资黄金6套卷"
     },
     {
       "id": "r1450",
-      "title": "卢姨】26教资上岸冲刺套卷",
+      "title": "卢姨 26教资上岸冲刺套卷",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/f730e92c19ac",
       "code": "",
@@ -24394,11 +25157,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "卢姨】26教资上岸冲刺套卷 夸克批量新增 夸克网盘批量导入：卢姨】26教资上岸冲刺套卷 quark https://pan.quark.cn/s/f730e92c19ac"
+      "searchText": "卢姨】26教资上岸冲刺套卷 夸克批量新增 夸克网盘批量导入：卢姨】26教资上岸冲刺套卷 quark https://pan.quark.cn/s/f730e92c19ac 卢姨 26教资上岸冲刺套卷",
+      "sourceTitle": "卢姨】26教资上岸冲刺套卷"
     },
     {
       "id": "r1451",
-      "title": "卢姨】26教资直播回放",
+      "title": "卢姨 26教资直播回放",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/7a0b5696fb32",
       "code": "",
@@ -24411,11 +25175,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "卢姨】26教资直播回放 夸克批量新增 夸克网盘批量导入：卢姨】26教资直播回放 quark https://pan.quark.cn/s/7a0b5696fb32"
+      "searchText": "卢姨】26教资直播回放 夸克批量新增 夸克网盘批量导入：卢姨】26教资直播回放 quark https://pan.quark.cn/s/7a0b5696fb32 卢姨 26教资直播回放",
+      "sourceTitle": "卢姨】26教资直播回放"
     },
     {
       "id": "r1452",
-      "title": "卢姨】26上教资笔试科一科二核心考点500题",
+      "title": "卢姨 26上教资笔试科一科二核心考点500题",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/a49a05a9b7e3",
       "code": "",
@@ -24428,11 +25193,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "卢姨】26上教资笔试科一科二核心考点500题 夸克批量新增 夸克网盘批量导入：卢姨】26上教资笔试科一科二核心考点500题 quark https://pan.quark.cn/s/a49a05a9b7e3"
+      "searchText": "卢姨】26上教资笔试科一科二核心考点500题 夸克批量新增 夸克网盘批量导入：卢姨】26上教资笔试科一科二核心考点500题 quark https://pan.quark.cn/s/a49a05a9b7e3 卢姨 26上教资笔试科一科二核心考点500题",
+      "sourceTitle": "卢姨】26上教资笔试科一科二核心考点500题"
     },
     {
       "id": "r1453",
-      "title": "卢姨】26上考前L姨考前十小时冲刺急救【中小学",
+      "title": "卢姨 26上考前L姨考前十小时冲刺急救 中小学",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/847e71684972",
       "code": "",
@@ -24445,11 +25211,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "卢姨】26上考前L姨考前十小时冲刺急救【中小学 夸克批量新增 夸克网盘批量导入：卢姨】26上考前L姨考前十小时冲刺急救【中小学 quark https://pan.quark.cn/s/847e71684972"
+      "searchText": "卢姨】26上考前L姨考前十小时冲刺急救【中小学 夸克批量新增 夸克网盘批量导入：卢姨】26上考前L姨考前十小时冲刺急救【中小学 quark https://pan.quark.cn/s/847e71684972 卢姨 26上考前L姨考前十小时冲刺急救 中小学",
+      "sourceTitle": "卢姨】26上考前L姨考前十小时冲刺急救【中小学"
     },
     {
       "id": "r1454",
-      "title": "卢姨】26上《卢姨最后3套卷》(更新中)",
+      "title": "卢姨 26上《卢姨最后3套卷》(更新中)",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/77f502902e4b",
       "code": "",
@@ -24462,11 +25229,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "卢姨】26上《卢姨最后3套卷》(更新中) 夸克批量新增 夸克网盘批量导入：卢姨】26上《卢姨最后3套卷》(更新中) quark https://pan.quark.cn/s/77f502902e4b"
+      "searchText": "卢姨】26上《卢姨最后3套卷》(更新中) 夸克批量新增 夸克网盘批量导入：卢姨】26上《卢姨最后3套卷》(更新中) quark https://pan.quark.cn/s/77f502902e4b 卢姨 26上《卢姨最后3套卷》(更新中)",
+      "sourceTitle": "卢姨】26上《卢姨最后3套卷》(更新中)"
     },
     {
       "id": "r1455",
-      "title": "卢姨】26上《卢姨作文预测18篇》",
+      "title": "卢姨 26上《卢姨作文预测18篇》",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/9122f0a288ba",
       "code": "",
@@ -24479,11 +25247,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "卢姨】26上《卢姨作文预测18篇》 夸克批量新增 夸克网盘批量导入：卢姨】26上《卢姨作文预测18篇》 quark https://pan.quark.cn/s/9122f0a288ba"
+      "searchText": "卢姨】26上《卢姨作文预测18篇》 夸克批量新增 夸克网盘批量导入：卢姨】26上《卢姨作文预测18篇》 quark https://pan.quark.cn/s/9122f0a288ba 卢姨 26上《卢姨作文预测18篇》",
+      "sourceTitle": "卢姨】26上《卢姨作文预测18篇》"
     },
     {
       "id": "r1456",
-      "title": "卢姨】教资【科目三】考前3套卷（初高中）",
+      "title": "卢姨 教资 科目三 考前3套卷（初高中）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/3b87b8476007",
       "code": "",
@@ -24496,11 +25265,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "卢姨】教资【科目三】考前3套卷（初高中） 夸克批量新增 夸克网盘批量导入：卢姨】教资【科目三】考前3套卷（初高中） quark https://pan.quark.cn/s/3b87b8476007"
+      "searchText": "卢姨】教资【科目三】考前3套卷（初高中） 夸克批量新增 夸克网盘批量导入：卢姨】教资【科目三】考前3套卷（初高中） quark https://pan.quark.cn/s/3b87b8476007 卢姨 教资 科目三 考前3套卷（初高中）",
+      "sourceTitle": "卢姨】教资【科目三】考前3套卷（初高中）"
     },
     {
       "id": "r1457",
-      "title": "卢姨】科一法律必考200题",
+      "title": "卢姨 科一法律必考200题",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/54117f863bf1",
       "code": "",
@@ -24513,11 +25283,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "卢姨】科一法律必考200题 夸克批量新增 夸克网盘批量导入：卢姨】科一法律必考200题 quark https://pan.quark.cn/s/54117f863bf1"
+      "searchText": "卢姨】科一法律必考200题 夸克批量新增 夸克网盘批量导入：卢姨】科一法律必考200题 quark https://pan.quark.cn/s/54117f863bf1 卢姨 科一法律必考200题",
+      "sourceTitle": "卢姨】科一法律必考200题"
     },
     {
       "id": "r1458",
-      "title": "卢姨】科一重难点+默写本",
+      "title": "卢姨 科一重难点+默写本",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/4999caa2d8a8",
       "code": "",
@@ -24530,11 +25301,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "卢姨】科一重难点+默写本 夸克批量新增 夸克网盘批量导入：卢姨】科一重难点+默写本 quark https://pan.quark.cn/s/4999caa2d8a8"
+      "searchText": "卢姨】科一重难点+默写本 夸克批量新增 夸克网盘批量导入：卢姨】科一重难点+默写本 quark https://pan.quark.cn/s/4999caa2d8a8 卢姨 科一重难点+默写本",
+      "sourceTitle": "卢姨】科一重难点+默写本"
     },
     {
       "id": "r1459",
-      "title": "卢姨】文化素养高频考点",
+      "title": "卢姨 文化素养高频考点",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/0cb233dd563d",
       "code": "",
@@ -24547,11 +25319,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "卢姨】文化素养高频考点 夸克批量新增 夸克网盘批量导入：卢姨】文化素养高频考点 quark https://pan.quark.cn/s/0cb233dd563d"
+      "searchText": "卢姨】文化素养高频考点 夸克批量新增 夸克网盘批量导入：卢姨】文化素养高频考点 quark https://pan.quark.cn/s/0cb233dd563d 卢姨 文化素养高频考点",
+      "sourceTitle": "卢姨】文化素养高频考点"
     },
     {
       "id": "r1460",
-      "title": "卢姨】作文百变开头和万能结尾",
+      "title": "卢姨 作文百变开头和万能结尾",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/f5cd290d1b3b",
       "code": "",
@@ -24564,11 +25337,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "卢姨】作文百变开头和万能结尾 夸克批量新增 夸克网盘批量导入：卢姨】作文百变开头和万能结尾 quark https://pan.quark.cn/s/f5cd290d1b3b"
+      "searchText": "卢姨】作文百变开头和万能结尾 夸克批量新增 夸克网盘批量导入：卢姨】作文百变开头和万能结尾 quark https://pan.quark.cn/s/f5cd290d1b3b 卢姨 作文百变开头和万能结尾",
+      "sourceTitle": "卢姨】作文百变开头和万能结尾"
     },
     {
       "id": "r1461",
-      "title": "卢姨】作文审题+真题范文带写",
+      "title": "卢姨 作文审题+真题范文带写",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/54efde55c2d4",
       "code": "",
@@ -24581,11 +25355,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "卢姨】作文审题+真题范文带写 夸克批量新增 夸克网盘批量导入：卢姨】作文审题+真题范文带写 quark https://pan.quark.cn/s/54efde55c2d4"
+      "searchText": "卢姨】作文审题+真题范文带写 夸克批量新增 夸克网盘批量导入：卢姨】作文审题+真题范文带写 quark https://pan.quark.cn/s/54efde55c2d4 卢姨 作文审题+真题范文带写",
+      "sourceTitle": "卢姨】作文审题+真题范文带写"
     },
     {
       "id": "r1462",
-      "title": "卢姨】作文万能素材",
+      "title": "卢姨 作文万能素材",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/1535a8bb4ef2",
       "code": "",
@@ -24598,11 +25373,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "卢姨】作文万能素材 夸克批量新增 夸克网盘批量导入：卢姨】作文万能素材 quark https://pan.quark.cn/s/1535a8bb4ef2"
+      "searchText": "卢姨】作文万能素材 夸克批量新增 夸克网盘批量导入：卢姨】作文万能素材 quark https://pan.quark.cn/s/1535a8bb4ef2 卢姨 作文万能素材",
+      "sourceTitle": "卢姨】作文万能素材"
     },
     {
       "id": "r1463",
-      "title": "卢姨】中小幼科二必背简答",
+      "title": "卢姨 中小幼科二必背简答",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/8bc9c3c562d5",
       "code": "",
@@ -24615,11 +25391,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "卢姨】中小幼科二必背简答 夸克批量新增 夸克网盘批量导入：卢姨】中小幼科二必背简答 quark https://pan.quark.cn/s/8bc9c3c562d5"
+      "searchText": "卢姨】中小幼科二必背简答 夸克批量新增 夸克网盘批量导入：卢姨】中小幼科二必背简答 quark https://pan.quark.cn/s/8bc9c3c562d5 卢姨 中小幼科二必背简答",
+      "sourceTitle": "卢姨】中小幼科二必背简答"
     },
     {
       "id": "r1464",
-      "title": "卢姨】中小幼科二秒题技巧",
+      "title": "卢姨 中小幼科二秒题技巧",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/33781dfb130a",
       "code": "",
@@ -24632,11 +25409,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "卢姨】中小幼科二秒题技巧 夸克批量新增 夸克网盘批量导入：卢姨】中小幼科二秒题技巧 quark https://pan.quark.cn/s/33781dfb130a"
+      "searchText": "卢姨】中小幼科二秒题技巧 夸克批量新增 夸克网盘批量导入：卢姨】中小幼科二秒题技巧 quark https://pan.quark.cn/s/33781dfb130a 卢姨 中小幼科二秒题技巧",
+      "sourceTitle": "卢姨】中小幼科二秒题技巧"
     },
     {
       "id": "r1465",
-      "title": "卢姨】中小幼科二学霸笔记",
+      "title": "卢姨 中小幼科二学霸笔记",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/81d496b5633a",
       "code": "",
@@ -24649,11 +25427,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "卢姨】中小幼科二学霸笔记 夸克批量新增 夸克网盘批量导入：卢姨】中小幼科二学霸笔记 quark https://pan.quark.cn/s/81d496b5633a"
+      "searchText": "卢姨】中小幼科二学霸笔记 夸克批量新增 夸克网盘批量导入：卢姨】中小幼科二学霸笔记 quark https://pan.quark.cn/s/81d496b5633a 卢姨 中小幼科二学霸笔记",
+      "sourceTitle": "卢姨】中小幼科二学霸笔记"
     },
     {
       "id": "r1466",
-      "title": "上岸熊】26教资笔试科一科二新版笔记",
+      "title": "上岸熊 26教资笔试科一科二新版笔记",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/a5c00f849381",
       "code": "",
@@ -24666,11 +25445,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "上岸熊】26教资笔试科一科二新版笔记 夸克批量新增 夸克网盘批量导入：上岸熊】26教资笔试科一科二新版笔记 quark https://pan.quark.cn/s/a5c00f849381"
+      "searchText": "上岸熊】26教资笔试科一科二新版笔记 夸克批量新增 夸克网盘批量导入：上岸熊】26教资笔试科一科二新版笔记 quark https://pan.quark.cn/s/a5c00f849381 上岸熊 26教资笔试科一科二新版笔记",
+      "sourceTitle": "上岸熊】26教资笔试科一科二新版笔记"
     },
     {
       "id": "r1467",
-      "title": "上岸熊】26教资笔试科一科二新版笔记全网最全【完整版",
+      "title": "上岸熊 26教资笔试科一科二新版笔记全网最全 完整版",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/979dc8d66169",
       "code": "",
@@ -24683,11 +25463,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "上岸熊】26教资笔试科一科二新版笔记全网最全【完整版 夸克批量新增 夸克网盘批量导入：上岸熊】26教资笔试科一科二新版笔记全网最全【完整版 quark https://pan.quark.cn/s/979dc8d66169"
+      "searchText": "上岸熊】26教资笔试科一科二新版笔记全网最全【完整版 夸克批量新增 夸克网盘批量导入：上岸熊】26教资笔试科一科二新版笔记全网最全【完整版 quark https://pan.quark.cn/s/979dc8d66169 上岸熊 26教资笔试科一科二新版笔记全网最全 完整版",
+      "sourceTitle": "上岸熊】26教资笔试科一科二新版笔记全网最全【完整版"
     },
     {
       "id": "r1468",
-      "title": "上岸熊】26上教资笔试科目三学霸笔记",
+      "title": "上岸熊 26上教资笔试科目三学霸笔记",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/5ce9b5349e65",
       "code": "",
@@ -24700,11 +25481,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "上岸熊】26上教资笔试科目三学霸笔记 夸克批量新增 夸克网盘批量导入：上岸熊】26上教资笔试科目三学霸笔记 quark https://pan.quark.cn/s/5ce9b5349e65"
+      "searchText": "上岸熊】26上教资笔试科目三学霸笔记 夸克批量新增 夸克网盘批量导入：上岸熊】26上教资笔试科目三学霸笔记 quark https://pan.quark.cn/s/5ce9b5349e65 上岸熊 26上教资笔试科目三学霸笔记",
+      "sourceTitle": "上岸熊】26上教资笔试科目三学霸笔记"
     },
     {
       "id": "r1469",
-      "title": "上岸熊】26上教资笔试：考前5页纸",
+      "title": "上岸熊 26上教资笔试：考前5页纸",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/184c215e4e63",
       "code": "",
@@ -24717,11 +25499,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "上岸熊】26上教资笔试：考前5页纸 夸克批量新增 夸克网盘批量导入：上岸熊】26上教资笔试：考前5页纸 quark https://pan.quark.cn/s/184c215e4e63"
+      "searchText": "上岸熊】26上教资笔试：考前5页纸 夸克批量新增 夸克网盘批量导入：上岸熊】26上教资笔试：考前5页纸 quark https://pan.quark.cn/s/184c215e4e63 上岸熊 26上教资笔试：考前5页纸",
+      "sourceTitle": "上岸熊】26上教资笔试：考前5页纸"
     },
     {
       "id": "r1470",
-      "title": "上岸熊】26上教资科二简答题必备110道（中小幼）",
+      "title": "上岸熊 26上教资科二简答题必备110道（中小幼）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/0a87b2d5af91",
       "code": "",
@@ -24734,11 +25517,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "上岸熊】26上教资科二简答题必备110道（中小幼） 夸克批量新增 夸克网盘批量导入：上岸熊】26上教资科二简答题必备110道（中小幼） quark https://pan.quark.cn/s/0a87b2d5af91"
+      "searchText": "上岸熊】26上教资科二简答题必备110道（中小幼） 夸克批量新增 夸克网盘批量导入：上岸熊】26上教资科二简答题必备110道（中小幼） quark https://pan.quark.cn/s/0a87b2d5af91 上岸熊 26上教资科二简答题必备110道（中小幼）",
+      "sourceTitle": "上岸熊】26上教资科二简答题必备110道（中小幼）"
     },
     {
       "id": "r1471",
-      "title": "上岸熊】26上教资中小学~作文【分类万能模板",
+      "title": "上岸熊 26上教资中小学~作文 分类万能模板",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/54f3d86b8d7b",
       "code": "",
@@ -24751,11 +25535,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "上岸熊】26上教资中小学~作文【分类万能模板 夸克批量新增 夸克网盘批量导入：上岸熊】26上教资中小学~作文【分类万能模板 quark https://pan.quark.cn/s/54f3d86b8d7b"
+      "searchText": "上岸熊】26上教资中小学~作文【分类万能模板 夸克批量新增 夸克网盘批量导入：上岸熊】26上教资中小学~作文【分类万能模板 quark https://pan.quark.cn/s/54f3d86b8d7b 上岸熊 26上教资中小学~作文 分类万能模板",
+      "sourceTitle": "上岸熊】26上教资中小学~作文【分类万能模板"
     },
     {
       "id": "r1472",
-      "title": "上岸熊】简答题 40 道",
+      "title": "上岸熊 简答题 40 道",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/6a80d6a6a020",
       "code": "",
@@ -24768,11 +25553,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "上岸熊】简答题 40 道 夸克批量新增 夸克网盘批量导入：上岸熊】简答题 40 道 quark https://pan.quark.cn/s/6a80d6a6a020"
+      "searchText": "上岸熊】简答题 40 道 夸克批量新增 夸克网盘批量导入：上岸熊】简答题 40 道 quark https://pan.quark.cn/s/6a80d6a6a020 上岸熊 简答题 40 道",
+      "sourceTitle": "上岸熊】简答题 40 道"
     },
     {
       "id": "r1473",
-      "title": "上岸熊】选择题秒杀技巧",
+      "title": "上岸熊 选择题秒杀技巧",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/608ddd9ca4ce",
       "code": "",
@@ -24785,11 +25571,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "上岸熊】选择题秒杀技巧 夸克批量新增 夸克网盘批量导入：上岸熊】选择题秒杀技巧 quark https://pan.quark.cn/s/608ddd9ca4ce"
+      "searchText": "上岸熊】选择题秒杀技巧 夸克批量新增 夸克网盘批量导入：上岸熊】选择题秒杀技巧 quark https://pan.quark.cn/s/608ddd9ca4ce 上岸熊 选择题秒杀技巧",
+      "sourceTitle": "上岸熊】选择题秒杀技巧"
     },
     {
       "id": "r1474",
-      "title": "上岸熊】作文素材合集（持续更新到考前）",
+      "title": "上岸熊 作文素材合集（持续更新到考前）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/8939bab533e5",
       "code": "",
@@ -24802,11 +25589,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "上岸熊】作文素材合集（持续更新到考前） 夸克批量新增 夸克网盘批量导入：上岸熊】作文素材合集（持续更新到考前） quark https://pan.quark.cn/s/8939bab533e5"
+      "searchText": "上岸熊】作文素材合集（持续更新到考前） 夸克批量新增 夸克网盘批量导入：上岸熊】作文素材合集（持续更新到考前） quark https://pan.quark.cn/s/8939bab533e5 上岸熊 作文素材合集（持续更新到考前）",
+      "sourceTitle": "上岸熊】作文素材合集（持续更新到考前）"
     },
     {
       "id": "r1475",
-      "title": "西米学府】10年教资真题汇编（中小幼齐）【含纯选择题版",
+      "title": "西米学府 10年教资真题汇编（中小幼齐） 含纯选择题版",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/32525c63f7e3",
       "code": "",
@@ -24819,11 +25607,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "西米学府】10年教资真题汇编（中小幼齐）【含纯选择题版 夸克批量新增 夸克网盘批量导入：西米学府】10年教资真题汇编（中小幼齐）【含纯选择题版 quark https://pan.quark.cn/s/32525c63f7e3"
+      "searchText": "西米学府】10年教资真题汇编（中小幼齐）【含纯选择题版 夸克批量新增 夸克网盘批量导入：西米学府】10年教资真题汇编（中小幼齐）【含纯选择题版 quark https://pan.quark.cn/s/32525c63f7e3 西米学府 10年教资真题汇编（中小幼齐） 含纯选择题版",
+      "sourceTitle": "西米学府】10年教资真题汇编（中小幼齐）【含纯选择题版"
     },
     {
       "id": "r1476",
-      "title": "西米学府】26上教资二轮重点笔记",
+      "title": "西米学府 26上教资二轮重点笔记",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/2f6364306f0e",
       "code": "",
@@ -24836,11 +25625,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "西米学府】26上教资二轮重点笔记 夸克批量新增 夸克网盘批量导入：西米学府】26上教资二轮重点笔记 quark https://pan.quark.cn/s/2f6364306f0e"
+      "searchText": "西米学府】26上教资二轮重点笔记 夸克批量新增 夸克网盘批量导入：西米学府】26上教资二轮重点笔记 quark https://pan.quark.cn/s/2f6364306f0e 西米学府 26上教资二轮重点笔记",
+      "sourceTitle": "西米学府】26上教资二轮重点笔记"
     },
     {
       "id": "r1477",
-      "title": "西米学府】26上教资一轮重点笔记",
+      "title": "西米学府 26上教资一轮重点笔记",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/5246270114a2",
       "code": "",
@@ -24853,11 +25643,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "西米学府】26上教资一轮重点笔记 夸克批量新增 夸克网盘批量导入：西米学府】26上教资一轮重点笔记 quark https://pan.quark.cn/s/5246270114a2"
+      "searchText": "西米学府】26上教资一轮重点笔记 夸克批量新增 夸克网盘批量导入：西米学府】26上教资一轮重点笔记 quark https://pan.quark.cn/s/5246270114a2 西米学府 26上教资一轮重点笔记",
+      "sourceTitle": "西米学府】26上教资一轮重点笔记"
     },
     {
       "id": "r1478",
-      "title": "西米学府】26上西米学府考前十页纸（中小幼）",
+      "title": "西米学府 26上西米学府考前十页纸（中小幼）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/96ed1ffd23a2",
       "code": "",
@@ -24870,11 +25661,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "西米学府】26上西米学府考前十页纸（中小幼） 夸克批量新增 夸克网盘批量导入：西米学府】26上西米学府考前十页纸（中小幼） quark https://pan.quark.cn/s/96ed1ffd23a2"
+      "searchText": "西米学府】26上西米学府考前十页纸（中小幼） 夸克批量新增 夸克网盘批量导入：西米学府】26上西米学府考前十页纸（中小幼） quark https://pan.quark.cn/s/96ed1ffd23a2 西米学府 26上西米学府考前十页纸（中小幼）",
+      "sourceTitle": "西米学府】26上西米学府考前十页纸（中小幼）"
     },
     {
       "id": "r1479",
-      "title": "肖一点烦】26上教资笔试肖一点烦升级版讲义（科一+科二）",
+      "title": "肖一点烦 26上教资笔试肖一点烦升级版讲义（科一+科二）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/9c47c28d7bf4",
       "code": "",
@@ -24887,11 +25679,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "肖一点烦】26上教资笔试肖一点烦升级版讲义（科一+科二） 夸克批量新增 夸克网盘批量导入：肖一点烦】26上教资笔试肖一点烦升级版讲义（科一+科二） quark https://pan.quark.cn/s/9c47c28d7bf4"
+      "searchText": "肖一点烦】26上教资笔试肖一点烦升级版讲义（科一+科二） 夸克批量新增 夸克网盘批量导入：肖一点烦】26上教资笔试肖一点烦升级版讲义（科一+科二） quark https://pan.quark.cn/s/9c47c28d7bf4 肖一点烦 26上教资笔试肖一点烦升级版讲义（科一+科二）",
+      "sourceTitle": "肖一点烦】26上教资笔试肖一点烦升级版讲义（科一+科二）"
     },
     {
       "id": "r1480",
-      "title": "押题】26上教资笔试各机构押题卷汇总",
+      "title": "押题 26上教资笔试各机构押题卷汇总",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/b7e94bbc1884",
       "code": "",
@@ -24904,11 +25697,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "押题】26上教资笔试各机构押题卷汇总 夸克批量新增 夸克网盘批量导入：押题】26上教资笔试各机构押题卷汇总 quark https://pan.quark.cn/s/b7e94bbc1884"
+      "searchText": "押题】26上教资笔试各机构押题卷汇总 夸克批量新增 夸克网盘批量导入：押题】26上教资笔试各机构押题卷汇总 quark https://pan.quark.cn/s/b7e94bbc1884 押题 26上教资笔试各机构押题卷汇总",
+      "sourceTitle": "押题】26上教资笔试各机构押题卷汇总"
     },
     {
       "id": "r1481",
-      "title": "ZG】26年上教资笔试科一作文（老王）",
+      "title": "ZG 26年上教资笔试科一作文（老王）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/5a011d79fcb9",
       "code": "",
@@ -24921,11 +25715,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "ZG】26年上教资笔试科一作文（老王） 夸克批量新增 夸克网盘批量导入：ZG】26年上教资笔试科一作文（老王） quark https://pan.quark.cn/s/5a011d79fcb9"
+      "searchText": "ZG】26年上教资笔试科一作文（老王） 夸克批量新增 夸克网盘批量导入：ZG】26年上教资笔试科一作文（老王） quark https://pan.quark.cn/s/5a011d79fcb9 ZG 26年上教资笔试科一作文（老王）",
+      "sourceTitle": "ZG】26年上教资笔试科一作文（老王）"
     },
     {
       "id": "r1482",
-      "title": "01】10年教资真题汇编（中小幼齐）【含纯选择题版】（16-26年）",
+      "title": "01 10年教资真题汇编（中小幼齐） 含纯选择题版 （16-26年）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/8104b9c55dee",
       "code": "",
@@ -24938,11 +25733,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "01】10年教资真题汇编（中小幼齐）【含纯选择题版】（16-26年） 夸克批量新增 夸克网盘批量导入：01】10年教资真题汇编（中小幼齐）【含纯选择题版】（16-26年） quark https://pan.quark.cn/s/8104b9c55dee"
+      "searchText": "01】10年教资真题汇编（中小幼齐）【含纯选择题版】（16-26年） 夸克批量新增 夸克网盘批量导入：01】10年教资真题汇编（中小幼齐）【含纯选择题版】（16-26年） quark https://pan.quark.cn/s/8104b9c55dee 01 10年教资真题汇编（中小幼齐） 含纯选择题版 （16-26年）",
+      "sourceTitle": "01】10年教资真题汇编（中小幼齐）【含纯选择题版】（16-26年）"
     },
     {
       "id": "r1483",
-      "title": "02】2026下CG教资笔试全程班（中小幼）",
+      "title": "02 2026下CG教资笔试全程班（中小幼）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/3da1ca2f26e8",
       "code": "",
@@ -24955,11 +25751,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "02】2026下CG教资笔试全程班（中小幼） 夸克批量新增 夸克网盘批量导入：02】2026下CG教资笔试全程班（中小幼） quark https://pan.quark.cn/s/3da1ca2f26e8"
+      "searchText": "02】2026下CG教资笔试全程班（中小幼） 夸克批量新增 夸克网盘批量导入：02】2026下CG教资笔试全程班（中小幼） quark https://pan.quark.cn/s/3da1ca2f26e8 02 2026下CG教资笔试全程班（中小幼）",
+      "sourceTitle": "02】2026下CG教资笔试全程班（中小幼）"
     },
     {
       "id": "r1484",
-      "title": "03】2026下Coco教资",
+      "title": "03 2026下Coco教资",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/f52589e907ae",
       "code": "",
@@ -24972,11 +25769,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "03】2026下Coco教资 夸克批量新增 夸克网盘批量导入：03】2026下Coco教资 quark https://pan.quark.cn/s/f52589e907ae"
+      "searchText": "03】2026下Coco教资 夸克批量新增 夸克网盘批量导入：03】2026下Coco教资 quark https://pan.quark.cn/s/f52589e907ae 03 2026下Coco教资",
+      "sourceTitle": "03】2026下Coco教资"
     },
     {
       "id": "r1485",
-      "title": "04】2026下肖一点烦教资",
+      "title": "04 2026下肖一点烦教资",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/49185361e979",
       "code": "",
@@ -24989,11 +25787,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "04】2026下肖一点烦教资 夸克批量新增 夸克网盘批量导入：04】2026下肖一点烦教资 quark https://pan.quark.cn/s/49185361e979"
+      "searchText": "04】2026下肖一点烦教资 夸克批量新增 夸克网盘批量导入：04】2026下肖一点烦教资 quark https://pan.quark.cn/s/49185361e979 04 2026下肖一点烦教资",
+      "sourceTitle": "04】2026下肖一点烦教资"
     },
     {
       "id": "r1486",
-      "title": "05】2026下西米学府教资",
+      "title": "05 2026下西米学府教资",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/08e98a7a1d7b",
       "code": "",
@@ -25006,11 +25805,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "05】2026下西米学府教资 夸克批量新增 夸克网盘批量导入：05】2026下西米学府教资 quark https://pan.quark.cn/s/08e98a7a1d7b"
+      "searchText": "05】2026下西米学府教资 夸克批量新增 夸克网盘批量导入：05】2026下西米学府教资 quark https://pan.quark.cn/s/08e98a7a1d7b 05 2026下西米学府教资",
+      "sourceTitle": "05】2026下西米学府教资"
     },
     {
       "id": "r1487",
-      "title": "06】2026下卢姨教资",
+      "title": "06 2026下卢姨教资",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/fe45ead86b24",
       "code": "",
@@ -25023,11 +25823,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "06】2026下卢姨教资 夸克批量新增 夸克网盘批量导入：06】2026下卢姨教资 quark https://pan.quark.cn/s/fe45ead86b24"
+      "searchText": "06】2026下卢姨教资 夸克批量新增 夸克网盘批量导入：06】2026下卢姨教资 quark https://pan.quark.cn/s/fe45ead86b24 06 2026下卢姨教资",
+      "sourceTitle": "06】2026下卢姨教资"
     },
     {
       "id": "r1488",
-      "title": "07】2026下上岸熊教资",
+      "title": "07 2026下上岸熊教资",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/7b5ac2ef73cd",
       "code": "",
@@ -25040,11 +25841,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "07】2026下上岸熊教资 夸克批量新增 夸克网盘批量导入：07】2026下上岸熊教资 quark https://pan.quark.cn/s/7b5ac2ef73cd"
+      "searchText": "07】2026下上岸熊教资 夸克批量新增 夸克网盘批量导入：07】2026下上岸熊教资 quark https://pan.quark.cn/s/7b5ac2ef73cd 07 2026下上岸熊教资",
+      "sourceTitle": "07】2026下上岸熊教资"
     },
     {
       "id": "r1489",
-      "title": "08】2026下姜姜教资",
+      "title": "08 2026下姜姜教资",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/b71492dc79c5",
       "code": "",
@@ -25057,11 +25859,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "08】2026下姜姜教资 夸克批量新增 夸克网盘批量导入：08】2026下姜姜教资 quark https://pan.quark.cn/s/b71492dc79c5"
+      "searchText": "08】2026下姜姜教资 夸克批量新增 夸克网盘批量导入：08】2026下姜姜教资 quark https://pan.quark.cn/s/b71492dc79c5 08 2026下姜姜教资",
+      "sourceTitle": "08】2026下姜姜教资"
     },
     {
       "id": "r1490",
-      "title": "09】2026下奇怪耶耶语文",
+      "title": "09 2026下奇怪耶耶语文",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/8a517bef770c",
       "code": "",
@@ -25074,11 +25877,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "09】2026下奇怪耶耶语文 夸克批量新增 夸克网盘批量导入：09】2026下奇怪耶耶语文 quark https://pan.quark.cn/s/8a517bef770c"
+      "searchText": "09】2026下奇怪耶耶语文 夸克批量新增 夸克网盘批量导入：09】2026下奇怪耶耶语文 quark https://pan.quark.cn/s/8a517bef770c 09 2026下奇怪耶耶语文",
+      "sourceTitle": "09】2026下奇怪耶耶语文"
     },
     {
       "id": "r1491",
-      "title": "10】2026下李墨尧数学",
+      "title": "10 2026下李墨尧数学",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/213fce50f9ad",
       "code": "",
@@ -25091,11 +25895,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "10】2026下李墨尧数学 夸克批量新增 夸克网盘批量导入：10】2026下李墨尧数学 quark https://pan.quark.cn/s/213fce50f9ad"
+      "searchText": "10】2026下李墨尧数学 夸克批量新增 夸克网盘批量导入：10】2026下李墨尧数学 quark https://pan.quark.cn/s/213fce50f9ad 10 2026下李墨尧数学",
+      "sourceTitle": "10】2026下李墨尧数学"
     },
     {
       "id": "r1492",
-      "title": "11】2026下杨二水美术",
+      "title": "11 2026下杨二水美术",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/c83067360a94",
       "code": "",
@@ -25108,11 +25913,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "11】2026下杨二水美术 夸克批量新增 夸克网盘批量导入：11】2026下杨二水美术 quark https://pan.quark.cn/s/c83067360a94"
+      "searchText": "11】2026下杨二水美术 夸克批量新增 夸克网盘批量导入：11】2026下杨二水美术 quark https://pan.quark.cn/s/c83067360a94 11 2026下杨二水美术",
+      "sourceTitle": "11】2026下杨二水美术"
     },
     {
       "id": "r1493",
-      "title": "26下教资新增考点：AI 融入形式预测【必看",
+      "title": "26下教资新增考点：AI 融入形式预测 必看",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/a47207186b37",
       "code": "",
@@ -25125,7 +25931,8 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "26下教资新增考点：AI 融入形式预测【必看 夸克批量新增 夸克网盘批量导入：26下教资新增考点：AI 融入形式预测【必看 quark https://pan.quark.cn/s/a47207186b37"
+      "searchText": "26下教资新增考点：AI 融入形式预测【必看 夸克批量新增 夸克网盘批量导入：26下教资新增考点：AI 融入形式预测【必看 quark https://pan.quark.cn/s/a47207186b37 26下教资新增考点：AI 融入形式预测 必看",
+      "sourceTitle": "26下教资新增考点：AI 融入形式预测【必看"
     },
     {
       "id": "r1494",
@@ -25265,7 +26072,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1502",
-      "title": "001】2027超格系列（夸夸刷超大杯等）",
+      "title": "001 2027超格系列（夸夸刷超大杯等）",
       "platform": "baidu",
       "code": "jhf6",
       "section": "百度批量新增",
@@ -25277,8 +26084,9 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "001】2027超格系列（夸夸刷超大杯等） 百度批量新增 百度网盘批量导入：001】2027超格系列（夸夸刷超大杯等） jhf6 baidu https://pan.baidu.com/s/1KzniT_ZCSqNtoIsJdFcOVw?pwd=jhf6",
-      "url": "https://pan.baidu.com/s/1KzniT_ZCSqNtoIsJdFcOVw?pwd=jhf6"
+      "searchText": "001】2027超格系列（夸夸刷超大杯等） 百度批量新增 百度网盘批量导入：001】2027超格系列（夸夸刷超大杯等） jhf6 baidu https://pan.baidu.com/s/1KzniT_ZCSqNtoIsJdFcOVw?pwd=jhf6 001 2027超格系列（夸夸刷超大杯等）",
+      "url": "https://pan.baidu.com/s/1KzniT_ZCSqNtoIsJdFcOVw?pwd=jhf6",
+      "sourceTitle": "001】2027超格系列（夸夸刷超大杯等）"
     },
     {
       "id": "r1503",
@@ -25468,7 +26276,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1514",
-      "title": "行测申论】2027超格行测+申论（五合一）超大杯刷题营",
+      "title": "行测申论 2027超格行测+申论（五合一）超大杯刷题营",
       "platform": "baidu",
       "code": "bssm",
       "section": "百度批量新增",
@@ -25480,12 +26288,13 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "行测申论】2027超格行测+申论（五合一）超大杯刷题营 百度批量新增 百度网盘批量导入：行测申论】2027超格行测+申论（五合一）超大杯刷题营 bssm baidu https://pan.baidu.com/s/1VLY7n4sLQElKhoMs3mnetQ?pwd=bssm",
-      "url": "https://pan.baidu.com/s/1VLY7n4sLQElKhoMs3mnetQ?pwd=bssm"
+      "searchText": "行测申论】2027超格行测+申论（五合一）超大杯刷题营 百度批量新增 百度网盘批量导入：行测申论】2027超格行测+申论（五合一）超大杯刷题营 bssm baidu https://pan.baidu.com/s/1VLY7n4sLQElKhoMs3mnetQ?pwd=bssm 行测申论 2027超格行测+申论（五合一）超大杯刷题营",
+      "url": "https://pan.baidu.com/s/1VLY7n4sLQElKhoMs3mnetQ?pwd=bssm",
+      "sourceTitle": "行测申论】2027超格行测+申论（五合一）超大杯刷题营"
     },
     {
       "id": "r1515",
-      "title": "政治理论】2027超格璐璐马原带背刷题",
+      "title": "政治理论 2027超格璐璐马原带背刷题",
       "platform": "baidu",
       "code": "jhf6",
       "section": "百度批量新增",
@@ -25497,8 +26306,9 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "政治理论】2027超格璐璐马原带背刷题 百度批量新增 百度网盘批量导入：政治理论】2027超格璐璐马原带背刷题 jhf6 baidu https://pan.baidu.com/s/1ydjmGdDcY33quyJPU6te4A?pwd=jhf6",
-      "url": "https://pan.baidu.com/s/1ydjmGdDcY33quyJPU6te4A?pwd=jhf6"
+      "searchText": "政治理论】2027超格璐璐马原带背刷题 百度批量新增 百度网盘批量导入：政治理论】2027超格璐璐马原带背刷题 jhf6 baidu https://pan.baidu.com/s/1ydjmGdDcY33quyJPU6te4A?pwd=jhf6 政治理论 2027超格璐璐马原带背刷题",
+      "url": "https://pan.baidu.com/s/1ydjmGdDcY33quyJPU6te4A?pwd=jhf6",
+      "sourceTitle": "政治理论】2027超格璐璐马原带背刷题"
     },
     {
       "id": "r1516",
@@ -25536,7 +26346,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1518",
-      "title": "行测申论】2027超格行测+申论（六合一）实战公考疯狂刷2500题",
+      "title": "行测申论 2027超格行测+申论（六合一）实战公考疯狂刷2500题",
       "platform": "baidu",
       "code": "bssm",
       "section": "百度批量新增",
@@ -25548,8 +26358,9 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "行测申论】2027超格行测+申论（六合一）实战公考疯狂刷2500题 百度批量新增 百度网盘批量导入：行测申论】2027超格行测+申论（六合一）实战公考疯狂刷2500题 bssm baidu https://pan.baidu.com/s/1x_xGha285-sEZOcjYVTRNA?pwd=bssm",
-      "url": "https://pan.baidu.com/s/1x_xGha285-sEZOcjYVTRNA?pwd=bssm"
+      "searchText": "行测申论】2027超格行测+申论（六合一）实战公考疯狂刷2500题 百度批量新增 百度网盘批量导入：行测申论】2027超格行测+申论（六合一）实战公考疯狂刷2500题 bssm baidu https://pan.baidu.com/s/1x_xGha285-sEZOcjYVTRNA?pwd=bssm 行测申论 2027超格行测+申论（六合一）实战公考疯狂刷2500题",
+      "url": "https://pan.baidu.com/s/1x_xGha285-sEZOcjYVTRNA?pwd=bssm",
+      "sourceTitle": "行测申论】2027超格行测+申论（六合一）实战公考疯狂刷2500题"
     },
     {
       "id": "r1519",
@@ -25757,7 +26568,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1531",
-      "title": "言语】2027四海柳岩逻辑填空12天带练领读计划",
+      "title": "言语 2027四海柳岩逻辑填空12天带练领读计划",
       "platform": "baidu",
       "code": "jhf6",
       "section": "百度批量新增",
@@ -25769,12 +26580,13 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "言语】2027四海柳岩逻辑填空12天带练领读计划 百度批量新增 百度网盘批量导入：言语】2027四海柳岩逻辑填空12天带练领读计划 jhf6 baidu https://pan.baidu.com/s/1JmPsiOKIyQpYoG5W0aPXHQ?pwd=jhf6",
-      "url": "https://pan.baidu.com/s/1JmPsiOKIyQpYoG5W0aPXHQ?pwd=jhf6"
+      "searchText": "言语】2027四海柳岩逻辑填空12天带练领读计划 百度批量新增 百度网盘批量导入：言语】2027四海柳岩逻辑填空12天带练领读计划 jhf6 baidu https://pan.baidu.com/s/1JmPsiOKIyQpYoG5W0aPXHQ?pwd=jhf6 言语 2027四海柳岩逻辑填空12天带练领读计划",
+      "url": "https://pan.baidu.com/s/1JmPsiOKIyQpYoG5W0aPXHQ?pwd=jhf6",
+      "sourceTitle": "言语】2027四海柳岩逻辑填空12天带练领读计划"
     },
     {
       "id": "r1532",
-      "title": "政治理论】2027超哥政治理论时政热点小锦囊",
+      "title": "政治理论 2027超哥政治理论时政热点小锦囊",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1EnhgkZYqLa5RYu2uYjMyHA?pwd=jhf6",
       "code": "jhf6",
@@ -25787,11 +26599,12 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "政治理论】2027超哥政治理论时政热点小锦囊 百度批量新增 百度网盘批量导入：政治理论】2027超哥政治理论时政热点小锦囊 jhf6 baidu https://pan.baidu.com/s/1EnhgkZYqLa5RYu2uYjMyHA?pwd=jhf6"
+      "searchText": "政治理论】2027超哥政治理论时政热点小锦囊 百度批量新增 百度网盘批量导入：政治理论】2027超哥政治理论时政热点小锦囊 jhf6 baidu https://pan.baidu.com/s/1EnhgkZYqLa5RYu2uYjMyHA?pwd=jhf6 政治理论 2027超哥政治理论时政热点小锦囊",
+      "sourceTitle": "政治理论】2027超哥政治理论时政热点小锦囊"
     },
     {
       "id": "r1533",
-      "title": "政治理论】2027超哥政治理论时政热点小锦囊",
+      "title": "政治理论 2027超哥政治理论时政热点小锦囊",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1g2MSdxLJW7Hd5dB1seMThA?pwd=f6q1",
       "code": "f6q1",
@@ -25804,7 +26617,8 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "政治理论】2027超哥政治理论时政热点小锦囊 百度批量新增 百度网盘批量导入：政治理论】2027超哥政治理论时政热点小锦囊 f6q1 baidu https://pan.baidu.com/s/1g2MSdxLJW7Hd5dB1seMThA?pwd=f6q1"
+      "searchText": "政治理论】2027超哥政治理论时政热点小锦囊 百度批量新增 百度网盘批量导入：政治理论】2027超哥政治理论时政热点小锦囊 f6q1 baidu https://pan.baidu.com/s/1g2MSdxLJW7Hd5dB1seMThA?pwd=f6q1 政治理论 2027超哥政治理论时政热点小锦囊",
+      "sourceTitle": "政治理论】2027超哥政治理论时政热点小锦囊"
     },
     {
       "id": "r1534",
@@ -25825,7 +26639,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1535",
-      "title": "政治理论】2027超格璐璐马原带背刷题",
+      "title": "政治理论 2027超格璐璐马原带背刷题",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1jh-7p7Jio5j9IG02Pt-TIw?pwd=f6q1",
       "code": "f6q1",
@@ -25838,11 +26652,12 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "政治理论】2027超格璐璐马原带背刷题 百度批量新增 百度网盘批量导入：政治理论】2027超格璐璐马原带背刷题 f6q1 baidu https://pan.baidu.com/s/1jh-7p7Jio5j9IG02Pt-TIw?pwd=f6q1"
+      "searchText": "政治理论】2027超格璐璐马原带背刷题 百度批量新增 百度网盘批量导入：政治理论】2027超格璐璐马原带背刷题 f6q1 baidu https://pan.baidu.com/s/1jh-7p7Jio5j9IG02Pt-TIw?pwd=f6q1 政治理论 2027超格璐璐马原带背刷题",
+      "sourceTitle": "政治理论】2027超格璐璐马原带背刷题"
     },
     {
       "id": "r1536",
-      "title": "时政】2026小黑全年时政",
+      "title": "时政 2026小黑全年时政",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1kivFX5W2pioNHVIqaivdlg?pwd=vsd2",
       "code": "vsd2",
@@ -25855,7 +26670,8 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "时政】2026小黑全年时政 百度批量新增 百度网盘批量导入：时政】2026小黑全年时政 vsd2 baidu https://pan.baidu.com/s/1kivFX5W2pioNHVIqaivdlg?pwd=vsd2"
+      "searchText": "时政】2026小黑全年时政 百度批量新增 百度网盘批量导入：时政】2026小黑全年时政 vsd2 baidu https://pan.baidu.com/s/1kivFX5W2pioNHVIqaivdlg?pwd=vsd2 时政 2026小黑全年时政",
+      "sourceTitle": "时政】2026小黑全年时政"
     },
     {
       "id": "r1537",
@@ -26012,7 +26828,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1546",
-      "title": "政治常识】2027国省事考小黑政治理论常识全家桶",
+      "title": "政治常识 2027国省事考小黑政治理论常识全家桶",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1SEcnf7We0_b64JWviFkFIw?pwd=vsd2",
       "code": "vsd2",
@@ -26025,11 +26841,12 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "政治常识】2027国省事考小黑政治理论常识全家桶 百度批量新增 百度网盘批量导入：政治常识】2027国省事考小黑政治理论常识全家桶 vsd2 baidu https://pan.baidu.com/s/1SEcnf7We0_b64JWviFkFIw?pwd=vsd2"
+      "searchText": "政治常识】2027国省事考小黑政治理论常识全家桶 百度批量新增 百度网盘批量导入：政治常识】2027国省事考小黑政治理论常识全家桶 vsd2 baidu https://pan.baidu.com/s/1SEcnf7We0_b64JWviFkFIw?pwd=vsd2 政治常识 2027国省事考小黑政治理论常识全家桶",
+      "sourceTitle": "政治常识】2027国省事考小黑政治理论常识全家桶"
     },
     {
       "id": "r1547",
-      "title": "政治理论】2027超哥国省考政治理论刷题课",
+      "title": "政治理论 2027超哥国省考政治理论刷题课",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/17OOl8ejycfjl5hAKsjrJzQ?pwd=f6q1",
       "code": "f6q1",
@@ -26042,11 +26859,12 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "政治理论】2027超哥国省考政治理论刷题课 百度批量新增 百度网盘批量导入：政治理论】2027超哥国省考政治理论刷题课 f6q1 baidu https://pan.baidu.com/s/17OOl8ejycfjl5hAKsjrJzQ?pwd=f6q1"
+      "searchText": "政治理论】2027超哥国省考政治理论刷题课 百度批量新增 百度网盘批量导入：政治理论】2027超哥国省考政治理论刷题课 f6q1 baidu https://pan.baidu.com/s/17OOl8ejycfjl5hAKsjrJzQ?pwd=f6q1 政治理论 2027超哥国省考政治理论刷题课",
+      "sourceTitle": "政治理论】2027超哥国省考政治理论刷题课"
     },
     {
       "id": "r1548",
-      "title": "政治理论】2027超哥国省考政治理论刷题课",
+      "title": "政治理论 2027超哥国省考政治理论刷题课",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1k8o_kynoMm-K1j_L-skv_w?pwd=vsd2",
       "code": "vsd2",
@@ -26059,7 +26877,8 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "政治理论】2027超哥国省考政治理论刷题课 百度批量新增 百度网盘批量导入：政治理论】2027超哥国省考政治理论刷题课 vsd2 baidu https://pan.baidu.com/s/1k8o_kynoMm-K1j_L-skv_w?pwd=vsd2"
+      "searchText": "政治理论】2027超哥国省考政治理论刷题课 百度批量新增 百度网盘批量导入：政治理论】2027超哥国省考政治理论刷题课 vsd2 baidu https://pan.baidu.com/s/1k8o_kynoMm-K1j_L-skv_w?pwd=vsd2 政治理论 2027超哥国省考政治理论刷题课",
+      "sourceTitle": "政治理论】2027超哥国省考政治理论刷题课"
     },
     {
       "id": "r1549",
@@ -26097,7 +26916,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1551",
-      "title": "时政】2025小黑全年时政【zg+上岸村",
+      "title": "时政 2025小黑全年时政 zg+上岸村",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/12wIqm3aQV8ys9PZt_uGIRw?pwd=vsd2",
       "code": "vsd2",
@@ -26110,11 +26929,12 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "时政】2025小黑全年时政【zg+上岸村 百度批量新增 百度网盘批量导入：时政】2025小黑全年时政【zg+上岸村 vsd2 baidu https://pan.baidu.com/s/12wIqm3aQV8ys9PZt_uGIRw?pwd=vsd2"
+      "searchText": "时政】2025小黑全年时政【zg+上岸村 百度批量新增 百度网盘批量导入：时政】2025小黑全年时政【zg+上岸村 vsd2 baidu https://pan.baidu.com/s/12wIqm3aQV8ys9PZt_uGIRw?pwd=vsd2 时政 2025小黑全年时政 zg+上岸村",
+      "sourceTitle": "时政】2025小黑全年时政【zg+上岸村"
     },
     {
       "id": "r1552",
-      "title": "言语】2027雨菲言语图文带背800词",
+      "title": "言语 2027雨菲言语图文带背800词",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1ln3OJR4AAxWGd52GR5bD_Q?pwd=vfih",
       "code": "vfih",
@@ -26127,7 +26947,8 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "言语】2027雨菲言语图文带背800词 百度批量新增 百度网盘批量导入：言语】2027雨菲言语图文带背800词 vfih baidu https://pan.baidu.com/s/1ln3OJR4AAxWGd52GR5bD_Q?pwd=vfih"
+      "searchText": "言语】2027雨菲言语图文带背800词 百度批量新增 百度网盘批量导入：言语】2027雨菲言语图文带背800词 vfih baidu https://pan.baidu.com/s/1ln3OJR4AAxWGd52GR5bD_Q?pwd=vfih 言语 2027雨菲言语图文带背800词",
+      "sourceTitle": "言语】2027雨菲言语图文带背800词"
     },
     {
       "id": "r1553",
@@ -26352,7 +27173,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1566",
-      "title": "数资】2027牟立志数资夜生活",
+      "title": "数资 2027牟立志数资夜生活",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/112c1CS9jRnNhdpuuwt1NCQ?pwd=vfih",
       "code": "vfih",
@@ -26365,7 +27186,8 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "数资】2027牟立志数资夜生活 百度批量新增 百度网盘批量导入：数资】2027牟立志数资夜生活 vfih baidu https://pan.baidu.com/s/112c1CS9jRnNhdpuuwt1NCQ?pwd=vfih"
+      "searchText": "数资】2027牟立志数资夜生活 百度批量新增 百度网盘批量导入：数资】2027牟立志数资夜生活 vfih baidu https://pan.baidu.com/s/112c1CS9jRnNhdpuuwt1NCQ?pwd=vfih 数资 2027牟立志数资夜生活",
+      "sourceTitle": "数资】2027牟立志数资夜生活"
     },
     {
       "id": "r1567",
@@ -26386,7 +27208,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1568",
-      "title": "言语】2027雨菲言语选词填空大满贯",
+      "title": "言语 2027雨菲言语选词填空大满贯",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1qY3P_72I3LL3VeaoIBpweg?pwd=jhf6",
       "code": "jhf6",
@@ -26399,7 +27221,8 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "言语】2027雨菲言语选词填空大满贯 百度批量新增 百度网盘批量导入：言语】2027雨菲言语选词填空大满贯 jhf6 baidu https://pan.baidu.com/s/1qY3P_72I3LL3VeaoIBpweg?pwd=jhf6"
+      "searchText": "言语】2027雨菲言语选词填空大满贯 百度批量新增 百度网盘批量导入：言语】2027雨菲言语选词填空大满贯 jhf6 baidu https://pan.baidu.com/s/1qY3P_72I3LL3VeaoIBpweg?pwd=jhf6 言语 2027雨菲言语选词填空大满贯",
+      "sourceTitle": "言语】2027雨菲言语选词填空大满贯"
     },
     {
       "id": "r1569",
@@ -26505,7 +27328,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1575",
-      "title": "申论】2027站长申论基础班",
+      "title": "申论 2027站长申论基础班",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1axZM9CacrVelDuF7NOzDfQ?pwd=jhf6",
       "code": "jhf6",
@@ -26518,7 +27341,8 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "申论】2027站长申论基础班 百度批量新增 百度网盘批量导入：申论】2027站长申论基础班 jhf6 baidu https://pan.baidu.com/s/1axZM9CacrVelDuF7NOzDfQ?pwd=jhf6"
+      "searchText": "申论】2027站长申论基础班 百度批量新增 百度网盘批量导入：申论】2027站长申论基础班 jhf6 baidu https://pan.baidu.com/s/1axZM9CacrVelDuF7NOzDfQ?pwd=jhf6 申论 2027站长申论基础班",
+      "sourceTitle": "申论】2027站长申论基础班"
     },
     {
       "id": "r1576",
@@ -26573,7 +27397,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1579",
-      "title": "行测申论】2027超格行测+申论（六合一）实战公考疯狂刷2500题",
+      "title": "行测申论 2027超格行测+申论（六合一）实战公考疯狂刷2500题",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/916341de018b",
       "code": "",
@@ -26586,11 +27410,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "行测申论】2027超格行测+申论（六合一）实战公考疯狂刷2500题 夸克批量新增 夸克网盘批量导入：行测申论】2027超格行测+申论（六合一）实战公考疯狂刷2500题 quark https://pan.quark.cn/s/916341de018b"
+      "searchText": "行测申论】2027超格行测+申论（六合一）实战公考疯狂刷2500题 夸克批量新增 夸克网盘批量导入：行测申论】2027超格行测+申论（六合一）实战公考疯狂刷2500题 quark https://pan.quark.cn/s/916341de018b 行测申论 2027超格行测+申论（六合一）实战公考疯狂刷2500题",
+      "sourceTitle": "行测申论】2027超格行测+申论（六合一）实战公考疯狂刷2500题"
     },
     {
       "id": "r1580",
-      "title": "政治理论】2027超格璐璐马原带背刷题",
+      "title": "政治理论 2027超格璐璐马原带背刷题",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/48e115c758d2",
       "code": "",
@@ -26603,11 +27428,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "政治理论】2027超格璐璐马原带背刷题 夸克批量新增 夸克网盘批量导入：政治理论】2027超格璐璐马原带背刷题 quark https://pan.quark.cn/s/48e115c758d2"
+      "searchText": "政治理论】2027超格璐璐马原带背刷题 夸克批量新增 夸克网盘批量导入：政治理论】2027超格璐璐马原带背刷题 quark https://pan.quark.cn/s/48e115c758d2 政治理论 2027超格璐璐马原带背刷题",
+      "sourceTitle": "政治理论】2027超格璐璐马原带背刷题"
     },
     {
       "id": "r1581",
-      "title": "申论】2027超格文聪申论素材积累课",
+      "title": "申论 2027超格文聪申论素材积累课",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/83e5a45cbf3e",
       "code": "",
@@ -26620,7 +27446,8 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "申论】2027超格文聪申论素材积累课 夸克批量新增 夸克网盘批量导入：申论】2027超格文聪申论素材积累课 quark https://pan.quark.cn/s/83e5a45cbf3e"
+      "searchText": "申论】2027超格文聪申论素材积累课 夸克批量新增 夸克网盘批量导入：申论】2027超格文聪申论素材积累课 quark https://pan.quark.cn/s/83e5a45cbf3e 申论 2027超格文聪申论素材积累课",
+      "sourceTitle": "申论】2027超格文聪申论素材积累课"
     },
     {
       "id": "r1582",
@@ -26641,7 +27468,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1583",
-      "title": "行测申论】2027超格行测+申论（五合一）超大杯刷题营（精讲桶）",
+      "title": "行测申论 2027超格行测+申论（五合一）超大杯刷题营（精讲桶）",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1QnwwfF2-S7NaxEtWYZZPsA?pwd=f6q1",
       "code": "f6q1",
@@ -26654,11 +27481,12 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "行测申论】2027超格行测+申论（五合一）超大杯刷题营（精讲桶） 百度批量新增 百度网盘批量导入：行测申论】2027超格行测+申论（五合一）超大杯刷题营（精讲桶） f6q1 baidu https://pan.baidu.com/s/1QnwwfF2-S7NaxEtWYZZPsA?pwd=f6q1"
+      "searchText": "行测申论】2027超格行测+申论（五合一）超大杯刷题营（精讲桶） 百度批量新增 百度网盘批量导入：行测申论】2027超格行测+申论（五合一）超大杯刷题营（精讲桶） f6q1 baidu https://pan.baidu.com/s/1QnwwfF2-S7NaxEtWYZZPsA?pwd=f6q1 行测申论 2027超格行测+申论（五合一）超大杯刷题营（精讲桶）",
+      "sourceTitle": "行测申论】2027超格行测+申论（五合一）超大杯刷题营（精讲桶）"
     },
     {
       "id": "r1584",
-      "title": "行测申论】2027超格行测+申论（六合一）实战公考疯狂刷2500题（实战桶）",
+      "title": "行测申论 2027超格行测+申论（六合一）实战公考疯狂刷2500题（实战桶）",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1ho-XT0HTUB30MRJvV1YEzQ?pwd=f6q1",
       "code": "f6q1",
@@ -26671,11 +27499,12 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "行测申论】2027超格行测+申论（六合一）实战公考疯狂刷2500题（实战桶） 百度批量新增 百度网盘批量导入：行测申论】2027超格行测+申论（六合一）实战公考疯狂刷2500题（实战桶） f6q1 baidu https://pan.baidu.com/s/1ho-XT0HTUB30MRJvV1YEzQ?pwd=f6q1"
+      "searchText": "行测申论】2027超格行测+申论（六合一）实战公考疯狂刷2500题（实战桶） 百度批量新增 百度网盘批量导入：行测申论】2027超格行测+申论（六合一）实战公考疯狂刷2500题（实战桶） f6q1 baidu https://pan.baidu.com/s/1ho-XT0HTUB30MRJvV1YEzQ?pwd=f6q1 行测申论 2027超格行测+申论（六合一）实战公考疯狂刷2500题（实战桶）",
+      "sourceTitle": "行测申论】2027超格行测+申论（六合一）实战公考疯狂刷2500题（实战桶）"
     },
     {
       "id": "r1585",
-      "title": "行政执法】2027超格阿萌省考行政执法专业课",
+      "title": "行政执法 2027超格阿萌省考行政执法专业课",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1sXZVPp8rw1jSIOXiri4flw?pwd=jhf6",
       "code": "jhf6",
@@ -26688,11 +27517,12 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "行政执法】2027超格阿萌省考行政执法专业课 百度批量新增 百度网盘批量导入：行政执法】2027超格阿萌省考行政执法专业课 jhf6 baidu https://pan.baidu.com/s/1sXZVPp8rw1jSIOXiri4flw?pwd=jhf6"
+      "searchText": "行政执法】2027超格阿萌省考行政执法专业课 百度批量新增 百度网盘批量导入：行政执法】2027超格阿萌省考行政执法专业课 jhf6 baidu https://pan.baidu.com/s/1sXZVPp8rw1jSIOXiri4flw?pwd=jhf6 行政执法 2027超格阿萌省考行政执法专业课",
+      "sourceTitle": "行政执法】2027超格阿萌省考行政执法专业课"
     },
     {
       "id": "r1586",
-      "title": "行政执法】2027超格阿萌省考行政执法专业课",
+      "title": "行政执法 2027超格阿萌省考行政执法专业课",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1hn7dhX29XZOPtDeaxEdIqA?pwd=f6q1",
       "code": "f6q1",
@@ -26705,11 +27535,12 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "行政执法】2027超格阿萌省考行政执法专业课 百度批量新增 百度网盘批量导入：行政执法】2027超格阿萌省考行政执法专业课 f6q1 baidu https://pan.baidu.com/s/1hn7dhX29XZOPtDeaxEdIqA?pwd=f6q1"
+      "searchText": "行政执法】2027超格阿萌省考行政执法专业课 百度批量新增 百度网盘批量导入：行政执法】2027超格阿萌省考行政执法专业课 f6q1 baidu https://pan.baidu.com/s/1hn7dhX29XZOPtDeaxEdIqA?pwd=f6q1 行政执法 2027超格阿萌省考行政执法专业课",
+      "sourceTitle": "行政执法】2027超格阿萌省考行政执法专业课"
     },
     {
       "id": "r1587",
-      "title": "行测申论】2027超格行测+申论（五合一）酷酷刷刷题营（实战桶）",
+      "title": "行测申论 2027超格行测+申论（五合一）酷酷刷刷题营（实战桶）",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1g2lBLS2I5Hk6SLa_Q8zgng?pwd=f6q1",
       "code": "f6q1",
@@ -26722,11 +27553,12 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "行测申论】2027超格行测+申论（五合一）酷酷刷刷题营（实战桶） 百度批量新增 百度网盘批量导入：行测申论】2027超格行测+申论（五合一）酷酷刷刷题营（实战桶） f6q1 baidu https://pan.baidu.com/s/1g2lBLS2I5Hk6SLa_Q8zgng?pwd=f6q1"
+      "searchText": "行测申论】2027超格行测+申论（五合一）酷酷刷刷题营（实战桶） 百度批量新增 百度网盘批量导入：行测申论】2027超格行测+申论（五合一）酷酷刷刷题营（实战桶） f6q1 baidu https://pan.baidu.com/s/1g2lBLS2I5Hk6SLa_Q8zgng?pwd=f6q1 行测申论 2027超格行测+申论（五合一）酷酷刷刷题营（实战桶）",
+      "sourceTitle": "行测申论】2027超格行测+申论（五合一）酷酷刷刷题营（实战桶）"
     },
     {
       "id": "r1588",
-      "title": "行测申论】2027超格行测+申论（六合一）实战公考理论速讲（实战桶）",
+      "title": "行测申论 2027超格行测+申论（六合一）实战公考理论速讲（实战桶）",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1UPbkfqAo7TeoELiOWpSPkg?pwd=f6q1",
       "code": "f6q1",
@@ -26739,11 +27571,12 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "行测申论】2027超格行测+申论（六合一）实战公考理论速讲（实战桶） 百度批量新增 百度网盘批量导入：行测申论】2027超格行测+申论（六合一）实战公考理论速讲（实战桶） f6q1 baidu https://pan.baidu.com/s/1UPbkfqAo7TeoELiOWpSPkg?pwd=f6q1"
+      "searchText": "行测申论】2027超格行测+申论（六合一）实战公考理论速讲（实战桶） 百度批量新增 百度网盘批量导入：行测申论】2027超格行测+申论（六合一）实战公考理论速讲（实战桶） f6q1 baidu https://pan.baidu.com/s/1UPbkfqAo7TeoELiOWpSPkg?pwd=f6q1 行测申论 2027超格行测+申论（六合一）实战公考理论速讲（实战桶）",
+      "sourceTitle": "行测申论】2027超格行测+申论（六合一）实战公考理论速讲（实战桶）"
     },
     {
       "id": "r1589",
-      "title": "行测申论】2027超格行测+申论（六合一）理论实战班（精讲桶）",
+      "title": "行测申论 2027超格行测+申论（六合一）理论实战班（精讲桶）",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1iuXOBBRj_tcHtg65b26zOw?pwd=f6q1",
       "code": "f6q1",
@@ -26756,11 +27589,12 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "行测申论】2027超格行测+申论（六合一）理论实战班（精讲桶） 百度批量新增 百度网盘批量导入：行测申论】2027超格行测+申论（六合一）理论实战班（精讲桶） f6q1 baidu https://pan.baidu.com/s/1iuXOBBRj_tcHtg65b26zOw?pwd=f6q1"
+      "searchText": "行测申论】2027超格行测+申论（六合一）理论实战班（精讲桶） 百度批量新增 百度网盘批量导入：行测申论】2027超格行测+申论（六合一）理论实战班（精讲桶） f6q1 baidu https://pan.baidu.com/s/1iuXOBBRj_tcHtg65b26zOw?pwd=f6q1 行测申论 2027超格行测+申论（六合一）理论实战班（精讲桶）",
+      "sourceTitle": "行测申论】2027超格行测+申论（六合一）理论实战班（精讲桶）"
     },
     {
       "id": "r1590",
-      "title": "行测申论】2027超格行测+申论（五合一）夸夸刷刷题营（精讲桶）",
+      "title": "行测申论 2027超格行测+申论（五合一）夸夸刷刷题营（精讲桶）",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1W5s1h1qalnE5qFJqX0VZ2A?pwd=f6q1",
       "code": "f6q1",
@@ -26773,11 +27607,12 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "行测申论】2027超格行测+申论（五合一）夸夸刷刷题营（精讲桶） 百度批量新增 百度网盘批量导入：行测申论】2027超格行测+申论（五合一）夸夸刷刷题营（精讲桶） f6q1 baidu https://pan.baidu.com/s/1W5s1h1qalnE5qFJqX0VZ2A?pwd=f6q1"
+      "searchText": "行测申论】2027超格行测+申论（五合一）夸夸刷刷题营（精讲桶） 百度批量新增 百度网盘批量导入：行测申论】2027超格行测+申论（五合一）夸夸刷刷题营（精讲桶） f6q1 baidu https://pan.baidu.com/s/1W5s1h1qalnE5qFJqX0VZ2A?pwd=f6q1 行测申论 2027超格行测+申论（五合一）夸夸刷刷题营（精讲桶）",
+      "sourceTitle": "行测申论】2027超格行测+申论（五合一）夸夸刷刷题营（精讲桶）"
     },
     {
       "id": "r1591",
-      "title": "综应D】2027超格全国事业单位全程班D类（职测+综应）",
+      "title": "综应D 2027超格全国事业单位全程班D类（职测+综应）",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1mz1jxHmK0eGF49yHqPDXRg?pwd=f6q1",
       "code": "f6q1",
@@ -26790,7 +27625,8 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "综应D】2027超格全国事业单位全程班D类（职测+综应） 百度批量新增 百度网盘批量导入：综应D】2027超格全国事业单位全程班D类（职测+综应） f6q1 baidu https://pan.baidu.com/s/1mz1jxHmK0eGF49yHqPDXRg?pwd=f6q1"
+      "searchText": "综应D】2027超格全国事业单位全程班D类（职测+综应） 百度批量新增 百度网盘批量导入：综应D】2027超格全国事业单位全程班D类（职测+综应） f6q1 baidu https://pan.baidu.com/s/1mz1jxHmK0eGF49yHqPDXRg?pwd=f6q1 综应D 2027超格全国事业单位全程班D类（职测+综应）",
+      "sourceTitle": "综应D】2027超格全国事业单位全程班D类（职测+综应）"
     },
     {
       "id": "r1592",
@@ -26896,7 +27732,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1598",
-      "title": "速算】2026牟立志 老牟深算-速算大练兵",
+      "title": "速算 2026牟立志 老牟深算-速算大练兵",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1y4l2kpHK_KtgUDkhk7Nxug?pwd=vfih",
       "code": "vfih",
@@ -26909,7 +27745,8 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "速算】2026牟立志 老牟深算-速算大练兵 百度批量新增 百度网盘批量导入：速算】2026牟立志 老牟深算-速算大练兵 vfih baidu https://pan.baidu.com/s/1y4l2kpHK_KtgUDkhk7Nxug?pwd=vfih"
+      "searchText": "速算】2026牟立志 老牟深算-速算大练兵 百度批量新增 百度网盘批量导入：速算】2026牟立志 老牟深算-速算大练兵 vfih baidu https://pan.baidu.com/s/1y4l2kpHK_KtgUDkhk7Nxug?pwd=vfih 速算 2026牟立志 老牟深算-速算大练兵",
+      "sourceTitle": "速算】2026牟立志 老牟深算-速算大练兵"
     },
     {
       "id": "r1599",
@@ -26930,7 +27767,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1600",
-      "title": "速算】2027牟立志 老牟深算-速算大练兵2.0",
+      "title": "速算 2027牟立志 老牟深算-速算大练兵2.0",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1GZwsFkoZFwAbgOB8snL2tQ?pwd=v2ir",
       "code": "v2ir",
@@ -26943,7 +27780,8 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "速算】2027牟立志 老牟深算-速算大练兵2.0 百度批量新增 百度网盘批量导入：速算】2027牟立志 老牟深算-速算大练兵2.0 v2ir baidu https://pan.baidu.com/s/1GZwsFkoZFwAbgOB8snL2tQ?pwd=v2ir"
+      "searchText": "速算】2027牟立志 老牟深算-速算大练兵2.0 百度批量新增 百度网盘批量导入：速算】2027牟立志 老牟深算-速算大练兵2.0 v2ir baidu https://pan.baidu.com/s/1GZwsFkoZFwAbgOB8snL2tQ?pwd=v2ir 速算 2027牟立志 老牟深算-速算大练兵2.0",
+      "sourceTitle": "速算】2027牟立志 老牟深算-速算大练兵2.0"
     },
     {
       "id": "r1601",
@@ -27236,7 +28074,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1618",
-      "title": "行测申论】超格合集(笔试+面试)",
+      "title": "行测申论 超格合集(笔试+面试)",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/afa0f6d6aa25",
       "code": "",
@@ -27249,11 +28087,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "行测申论】超格合集(笔试+面试) 夸克批量新增 夸克网盘批量导入：行测申论】超格合集(笔试+面试) quark https://pan.quark.cn/s/afa0f6d6aa25"
+      "searchText": "行测申论】超格合集(笔试+面试) 夸克批量新增 夸克网盘批量导入：行测申论】超格合集(笔试+面试) quark https://pan.quark.cn/s/afa0f6d6aa25 行测申论 超格合集(笔试+面试)",
+      "sourceTitle": "行测申论】超格合集(笔试+面试)"
     },
     {
       "id": "r1619",
-      "title": "速算】2027牟立志 老牟深算-速算大练兵2.0",
+      "title": "速算 2027牟立志 老牟深算-速算大练兵2.0",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/b3799616a5bf",
       "code": "",
@@ -27266,11 +28105,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "速算】2027牟立志 老牟深算-速算大练兵2.0 夸克批量新增 夸克网盘批量导入：速算】2027牟立志 老牟深算-速算大练兵2.0 quark https://pan.quark.cn/s/b3799616a5bf"
+      "searchText": "速算】2027牟立志 老牟深算-速算大练兵2.0 夸克批量新增 夸克网盘批量导入：速算】2027牟立志 老牟深算-速算大练兵2.0 quark https://pan.quark.cn/s/b3799616a5bf 速算 2027牟立志 老牟深算-速算大练兵2.0",
+      "sourceTitle": "速算】2027牟立志 老牟深算-速算大练兵2.0"
     },
     {
       "id": "r1620",
-      "title": "行测申论】2027超格行测+申论（六合一）理论实战班（精讲桶）",
+      "title": "行测申论 2027超格行测+申论（六合一）理论实战班（精讲桶）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/349d48141d0d",
       "code": "",
@@ -27283,11 +28123,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "行测申论】2027超格行测+申论（六合一）理论实战班（精讲桶） 夸克批量新增 夸克网盘批量导入：行测申论】2027超格行测+申论（六合一）理论实战班（精讲桶） quark https://pan.quark.cn/s/349d48141d0d"
+      "searchText": "行测申论】2027超格行测+申论（六合一）理论实战班（精讲桶） 夸克批量新增 夸克网盘批量导入：行测申论】2027超格行测+申论（六合一）理论实战班（精讲桶） quark https://pan.quark.cn/s/349d48141d0d 行测申论 2027超格行测+申论（六合一）理论实战班（精讲桶）",
+      "sourceTitle": "行测申论】2027超格行测+申论（六合一）理论实战班（精讲桶）"
     },
     {
       "id": "r1621",
-      "title": "行测申论】2027超格行测+申论（六合一）实战公考疯狂刷2500题（实战桶）",
+      "title": "行测申论 2027超格行测+申论（六合一）实战公考疯狂刷2500题（实战桶）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/eb19cf4cb1fe",
       "code": "",
@@ -27300,11 +28141,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "行测申论】2027超格行测+申论（六合一）实战公考疯狂刷2500题（实战桶） 夸克批量新增 夸克网盘批量导入：行测申论】2027超格行测+申论（六合一）实战公考疯狂刷2500题（实战桶） quark https://pan.quark.cn/s/eb19cf4cb1fe"
+      "searchText": "行测申论】2027超格行测+申论（六合一）实战公考疯狂刷2500题（实战桶） 夸克批量新增 夸克网盘批量导入：行测申论】2027超格行测+申论（六合一）实战公考疯狂刷2500题（实战桶） quark https://pan.quark.cn/s/eb19cf4cb1fe 行测申论 2027超格行测+申论（六合一）实战公考疯狂刷2500题（实战桶）",
+      "sourceTitle": "行测申论】2027超格行测+申论（六合一）实战公考疯狂刷2500题（实战桶）"
     },
     {
       "id": "r1622",
-      "title": "行测申论】2027超格行测+申论（六合一）实战公考理论速讲（实战桶）",
+      "title": "行测申论 2027超格行测+申论（六合一）实战公考理论速讲（实战桶）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/0b913c336854",
       "code": "",
@@ -27317,11 +28159,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "行测申论】2027超格行测+申论（六合一）实战公考理论速讲（实战桶） 夸克批量新增 夸克网盘批量导入：行测申论】2027超格行测+申论（六合一）实战公考理论速讲（实战桶） quark https://pan.quark.cn/s/0b913c336854"
+      "searchText": "行测申论】2027超格行测+申论（六合一）实战公考理论速讲（实战桶） 夸克批量新增 夸克网盘批量导入：行测申论】2027超格行测+申论（六合一）实战公考理论速讲（实战桶） quark https://pan.quark.cn/s/0b913c336854 行测申论 2027超格行测+申论（六合一）实战公考理论速讲（实战桶）",
+      "sourceTitle": "行测申论】2027超格行测+申论（六合一）实战公考理论速讲（实战桶）"
     },
     {
       "id": "r1623",
-      "title": "行测申论】2027超格行测+申论（五合一）超大杯刷题营（精讲桶）",
+      "title": "行测申论 2027超格行测+申论（五合一）超大杯刷题营（精讲桶）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/12375cf813b0",
       "code": "",
@@ -27334,11 +28177,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "行测申论】2027超格行测+申论（五合一）超大杯刷题营（精讲桶） 夸克批量新增 夸克网盘批量导入：行测申论】2027超格行测+申论（五合一）超大杯刷题营（精讲桶） quark https://pan.quark.cn/s/12375cf813b0"
+      "searchText": "行测申论】2027超格行测+申论（五合一）超大杯刷题营（精讲桶） 夸克批量新增 夸克网盘批量导入：行测申论】2027超格行测+申论（五合一）超大杯刷题营（精讲桶） quark https://pan.quark.cn/s/12375cf813b0 行测申论 2027超格行测+申论（五合一）超大杯刷题营（精讲桶）",
+      "sourceTitle": "行测申论】2027超格行测+申论（五合一）超大杯刷题营（精讲桶）"
     },
     {
       "id": "r1624",
-      "title": "行测申论】2027超格行测+申论（五合一）夸夸刷刷题营（精讲桶）",
+      "title": "行测申论 2027超格行测+申论（五合一）夸夸刷刷题营（精讲桶）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/b470bc6cb8ea",
       "code": "",
@@ -27351,11 +28195,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "行测申论】2027超格行测+申论（五合一）夸夸刷刷题营（精讲桶） 夸克批量新增 夸克网盘批量导入：行测申论】2027超格行测+申论（五合一）夸夸刷刷题营（精讲桶） quark https://pan.quark.cn/s/b470bc6cb8ea"
+      "searchText": "行测申论】2027超格行测+申论（五合一）夸夸刷刷题营（精讲桶） 夸克批量新增 夸克网盘批量导入：行测申论】2027超格行测+申论（五合一）夸夸刷刷题营（精讲桶） quark https://pan.quark.cn/s/b470bc6cb8ea 行测申论 2027超格行测+申论（五合一）夸夸刷刷题营（精讲桶）",
+      "sourceTitle": "行测申论】2027超格行测+申论（五合一）夸夸刷刷题营（精讲桶）"
     },
     {
       "id": "r1625",
-      "title": "行测申论】2027超格行测+申论（五合一）酷酷刷刷题营（实战桶）",
+      "title": "行测申论 2027超格行测+申论（五合一）酷酷刷刷题营（实战桶）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/56b4ccbf0d27",
       "code": "",
@@ -27368,11 +28213,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "行测申论】2027超格行测+申论（五合一）酷酷刷刷题营（实战桶） 夸克批量新增 夸克网盘批量导入：行测申论】2027超格行测+申论（五合一）酷酷刷刷题营（实战桶） quark https://pan.quark.cn/s/56b4ccbf0d27"
+      "searchText": "行测申论】2027超格行测+申论（五合一）酷酷刷刷题营（实战桶） 夸克批量新增 夸克网盘批量导入：行测申论】2027超格行测+申论（五合一）酷酷刷刷题营（实战桶） quark https://pan.quark.cn/s/56b4ccbf0d27 行测申论 2027超格行测+申论（五合一）酷酷刷刷题营（实战桶）",
+      "sourceTitle": "行测申论】2027超格行测+申论（五合一）酷酷刷刷题营（实战桶）"
     },
     {
       "id": "r1626",
-      "title": "行政执法】2027超格阿萌省考行政执法专业课",
+      "title": "行政执法 2027超格阿萌省考行政执法专业课",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/e4d369227e99",
       "code": "",
@@ -27385,11 +28231,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "行政执法】2027超格阿萌省考行政执法专业课 夸克批量新增 夸克网盘批量导入：行政执法】2027超格阿萌省考行政执法专业课 quark https://pan.quark.cn/s/e4d369227e99"
+      "searchText": "行政执法】2027超格阿萌省考行政执法专业课 夸克批量新增 夸克网盘批量导入：行政执法】2027超格阿萌省考行政执法专业课 quark https://pan.quark.cn/s/e4d369227e99 行政执法 2027超格阿萌省考行政执法专业课",
+      "sourceTitle": "行政执法】2027超格阿萌省考行政执法专业课"
     },
     {
       "id": "r1627",
-      "title": "言语】2027超格四诗风雅颂言语百题带刷",
+      "title": "言语 2027超格四诗风雅颂言语百题带刷",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/d862f25345db",
       "code": "",
@@ -27402,11 +28249,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "言语】2027超格四诗风雅颂言语百题带刷 夸克批量新增 夸克网盘批量导入：言语】2027超格四诗风雅颂言语百题带刷 quark https://pan.quark.cn/s/d862f25345db"
+      "searchText": "言语】2027超格四诗风雅颂言语百题带刷 夸克批量新增 夸克网盘批量导入：言语】2027超格四诗风雅颂言语百题带刷 quark https://pan.quark.cn/s/d862f25345db 言语 2027超格四诗风雅颂言语百题带刷",
+      "sourceTitle": "言语】2027超格四诗风雅颂言语百题带刷"
     },
     {
       "id": "r1628",
-      "title": "综应A】2027年事考超格综A超大杯刷题营",
+      "title": "综应A 2027年事考超格综A超大杯刷题营",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/c859aff769e3",
       "code": "",
@@ -27419,11 +28267,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "综应A】2027年事考超格综A超大杯刷题营 夸克批量新增 夸克网盘批量导入：综应A】2027年事考超格综A超大杯刷题营 quark https://pan.quark.cn/s/c859aff769e3"
+      "searchText": "综应A】2027年事考超格综A超大杯刷题营 夸克批量新增 夸克网盘批量导入：综应A】2027年事考超格综A超大杯刷题营 quark https://pan.quark.cn/s/c859aff769e3 综应A 2027年事考超格综A超大杯刷题营",
+      "sourceTitle": "综应A】2027年事考超格综A超大杯刷题营"
     },
     {
       "id": "r1629",
-      "title": "综应B】2027年事考超格综B超大杯刷题营",
+      "title": "综应B 2027年事考超格综B超大杯刷题营",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/3fb626a958bb",
       "code": "",
@@ -27436,11 +28285,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "综应B】2027年事考超格综B超大杯刷题营 夸克批量新增 夸克网盘批量导入：综应B】2027年事考超格综B超大杯刷题营 quark https://pan.quark.cn/s/3fb626a958bb"
+      "searchText": "综应B】2027年事考超格综B超大杯刷题营 夸克批量新增 夸克网盘批量导入：综应B】2027年事考超格综B超大杯刷题营 quark https://pan.quark.cn/s/3fb626a958bb 综应B 2027年事考超格综B超大杯刷题营",
+      "sourceTitle": "综应B】2027年事考超格综B超大杯刷题营"
     },
     {
       "id": "r1630",
-      "title": "综应C】2027年事考超格综C超大杯刷题营",
+      "title": "综应C 2027年事考超格综C超大杯刷题营",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/f918ae575708",
       "code": "",
@@ -27453,11 +28303,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "综应C】2027年事考超格综C超大杯刷题营 夸克批量新增 夸克网盘批量导入：综应C】2027年事考超格综C超大杯刷题营 quark https://pan.quark.cn/s/f918ae575708"
+      "searchText": "综应C】2027年事考超格综C超大杯刷题营 夸克批量新增 夸克网盘批量导入：综应C】2027年事考超格综C超大杯刷题营 quark https://pan.quark.cn/s/f918ae575708 综应C 2027年事考超格综C超大杯刷题营",
+      "sourceTitle": "综应C】2027年事考超格综C超大杯刷题营"
     },
     {
       "id": "r1631",
-      "title": "综应D】2027超格全国事业单位全程班D类（职测+综应）",
+      "title": "综应D 2027超格全国事业单位全程班D类（职测+综应）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/1c75b46e5370",
       "code": "",
@@ -27470,11 +28321,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "综应D】2027超格全国事业单位全程班D类（职测+综应） 夸克批量新增 夸克网盘批量导入：综应D】2027超格全国事业单位全程班D类（职测+综应） quark https://pan.quark.cn/s/1c75b46e5370"
+      "searchText": "综应D】2027超格全国事业单位全程班D类（职测+综应） 夸克批量新增 夸克网盘批量导入：综应D】2027超格全国事业单位全程班D类（职测+综应） quark https://pan.quark.cn/s/1c75b46e5370 综应D 2027超格全国事业单位全程班D类（职测+综应）",
+      "sourceTitle": "综应D】2027超格全国事业单位全程班D类（职测+综应）"
     },
     {
       "id": "r1632",
-      "title": "速算】2026牟立志 老牟深算-速算大练兵",
+      "title": "速算 2026牟立志 老牟深算-速算大练兵",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/caa1de416028",
       "code": "",
@@ -27487,7 +28339,8 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "速算】2026牟立志 老牟深算-速算大练兵 夸克批量新增 夸克网盘批量导入：速算】2026牟立志 老牟深算-速算大练兵 quark https://pan.quark.cn/s/caa1de416028"
+      "searchText": "速算】2026牟立志 老牟深算-速算大练兵 夸克批量新增 夸克网盘批量导入：速算】2026牟立志 老牟深算-速算大练兵 quark https://pan.quark.cn/s/caa1de416028 速算 2026牟立志 老牟深算-速算大练兵",
+      "sourceTitle": "速算】2026牟立志 老牟深算-速算大练兵"
     },
     {
       "id": "r1633",
@@ -27593,7 +28446,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1639",
-      "title": "基础课】2025国考省考笔试全程班（阿里木江&刘文超&李威猛）",
+      "title": "基础课 2025国考省考笔试全程班（阿里木江&刘文超&李威猛）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/4ac64b7c4a26",
       "code": "",
@@ -27606,11 +28459,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "基础课】2025国考省考笔试全程班（阿里木江&刘文超&李威猛） 夸克批量新增 夸克网盘批量导入：基础课】2025国考省考笔试全程班（阿里木江&刘文超&李威猛） quark https://pan.quark.cn/s/4ac64b7c4a26"
+      "searchText": "基础课】2025国考省考笔试全程班（阿里木江&刘文超&李威猛） 夸克批量新增 夸克网盘批量导入：基础课】2025国考省考笔试全程班（阿里木江&刘文超&李威猛） quark https://pan.quark.cn/s/4ac64b7c4a26 基础课 2025国考省考笔试全程班（阿里木江&刘文超&李威猛）",
+      "sourceTitle": "基础课】2025国考省考笔试全程班（阿里木江&刘文超&李威猛）"
     },
     {
       "id": "r1640",
-      "title": "全程班】2025多省联考299全程班（含广东）—文超教育&威猛公考⭐⭐⭐",
+      "title": "全程班 2025多省联考299全程班（含广东）—文超教育&威猛公考",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/858ac949d180",
       "code": "",
@@ -27623,11 +28477,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "全程班】2025多省联考299全程班（含广东）—文超教育&威猛公考⭐⭐⭐ 夸克批量新增 夸克网盘批量导入：全程班】2025多省联考299全程班（含广东）—文超教育&威猛公考⭐⭐⭐ quark https://pan.quark.cn/s/858ac949d180"
+      "searchText": "全程班】2025多省联考299全程班（含广东）—文超教育&威猛公考⭐⭐⭐ 夸克批量新增 夸克网盘批量导入：全程班】2025多省联考299全程班（含广东）—文超教育&威猛公考⭐⭐⭐ quark https://pan.quark.cn/s/858ac949d180 全程班 2025多省联考299全程班（含广东）—文超教育&威猛公考",
+      "sourceTitle": "全程班】2025多省联考299全程班（含广东）—文超教育&威猛公考⭐⭐⭐"
     },
     {
       "id": "r1641",
-      "title": "刷题课】2025国考省考笔试全程班（阿里木江&刘文超&李威猛）",
+      "title": "刷题课 2025国考省考笔试全程班（阿里木江&刘文超&李威猛）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/7fe430e8b263",
       "code": "",
@@ -27640,11 +28495,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "刷题课】2025国考省考笔试全程班（阿里木江&刘文超&李威猛） 夸克批量新增 夸克网盘批量导入：刷题课】2025国考省考笔试全程班（阿里木江&刘文超&李威猛） quark https://pan.quark.cn/s/7fe430e8b263"
+      "searchText": "刷题课】2025国考省考笔试全程班（阿里木江&刘文超&李威猛） 夸克批量新增 夸克网盘批量导入：刷题课】2025国考省考笔试全程班（阿里木江&刘文超&李威猛） quark https://pan.quark.cn/s/7fe430e8b263 刷题课 2025国考省考笔试全程班（阿里木江&刘文超&李威猛）",
+      "sourceTitle": "刷题课】2025国考省考笔试全程班（阿里木江&刘文超&李威猛）"
     },
     {
       "id": "r1642",
-      "title": "刷题课】2025年国考疯魔班【刘文超&威猛公考】⭐⭐⭐",
+      "title": "刷题课 2025年国考疯魔班 刘文超&威猛公考",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/f99cd209321a",
       "code": "",
@@ -27657,11 +28513,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "刷题课】2025年国考疯魔班【刘文超&威猛公考】⭐⭐⭐ 夸克批量新增 夸克网盘批量导入：刷题课】2025年国考疯魔班【刘文超&威猛公考】⭐⭐⭐ quark https://pan.quark.cn/s/f99cd209321a"
+      "searchText": "刷题课】2025年国考疯魔班【刘文超&威猛公考】⭐⭐⭐ 夸克批量新增 夸克网盘批量导入：刷题课】2025年国考疯魔班【刘文超&威猛公考】⭐⭐⭐ quark https://pan.quark.cn/s/f99cd209321a 刷题课 2025年国考疯魔班 刘文超&威猛公考",
+      "sourceTitle": "刷题课】2025年国考疯魔班【刘文超&威猛公考】⭐⭐⭐"
     },
     {
       "id": "r1643",
-      "title": "数资】刘文超资料分析+数量关系刷题课",
+      "title": "数资 刘文超资料分析+数量关系刷题课",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/93ef83ce5128",
       "code": "",
@@ -27674,11 +28531,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "数资】刘文超资料分析+数量关系刷题课 夸克批量新增 夸克网盘批量导入：数资】刘文超资料分析+数量关系刷题课 quark https://pan.quark.cn/s/93ef83ce5128"
+      "searchText": "数资】刘文超资料分析+数量关系刷题课 夸克批量新增 夸克网盘批量导入：数资】刘文超资料分析+数量关系刷题课 quark https://pan.quark.cn/s/93ef83ce5128 数资 刘文超资料分析+数量关系刷题课",
+      "sourceTitle": "数资】刘文超资料分析+数量关系刷题课"
     },
     {
       "id": "r1644",
-      "title": "言语】2026阿里木江言语系统班",
+      "title": "言语 2026阿里木江言语系统班",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/6f1fc2502a9c",
       "code": "",
@@ -27691,7 +28549,8 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "言语】2026阿里木江言语系统班 夸克批量新增 夸克网盘批量导入：言语】2026阿里木江言语系统班 quark https://pan.quark.cn/s/6f1fc2502a9c"
+      "searchText": "言语】2026阿里木江言语系统班 夸克批量新增 夸克网盘批量导入：言语】2026阿里木江言语系统班 quark https://pan.quark.cn/s/6f1fc2502a9c 言语 2026阿里木江言语系统班",
+      "sourceTitle": "言语】2026阿里木江言语系统班"
     },
     {
       "id": "r1645",
@@ -27712,7 +28571,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1646",
-      "title": "2027】小黑合集",
+      "title": "2027 小黑合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/3de1266acf7f",
       "code": "",
@@ -27725,11 +28584,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "2027】小黑合集 夸克批量新增 夸克网盘批量导入：2027】小黑合集 quark https://pan.quark.cn/s/3de1266acf7f"
+      "searchText": "2027】小黑合集 夸克批量新增 夸克网盘批量导入：2027】小黑合集 quark https://pan.quark.cn/s/3de1266acf7f 2027 小黑合集",
+      "sourceTitle": "2027】小黑合集"
     },
     {
       "id": "r1647",
-      "title": "时政】小黑合集",
+      "title": "时政 小黑合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/bcf7f4ba53d3",
       "code": "",
@@ -27742,11 +28602,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "时政】小黑合集 夸克批量新增 夸克网盘批量导入：时政】小黑合集 quark https://pan.quark.cn/s/bcf7f4ba53d3"
+      "searchText": "时政】小黑合集 夸克批量新增 夸克网盘批量导入：时政】小黑合集 quark https://pan.quark.cn/s/bcf7f4ba53d3 时政 小黑合集",
+      "sourceTitle": "时政】小黑合集"
     },
     {
       "id": "r1648",
-      "title": "2024】小黑合集",
+      "title": "2024 小黑合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/fdc2a9418a5b",
       "code": "",
@@ -27759,11 +28620,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "2024】小黑合集 夸克批量新增 夸克网盘批量导入：2024】小黑合集 quark https://pan.quark.cn/s/fdc2a9418a5b"
+      "searchText": "2024】小黑合集 夸克批量新增 夸克网盘批量导入：2024】小黑合集 quark https://pan.quark.cn/s/fdc2a9418a5b 2024 小黑合集",
+      "sourceTitle": "2024】小黑合集"
     },
     {
       "id": "r1649",
-      "title": "2025】小黑合集",
+      "title": "2025 小黑合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/43dc370ea085",
       "code": "",
@@ -27776,11 +28638,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "2025】小黑合集 夸克批量新增 夸克网盘批量导入：2025】小黑合集 quark https://pan.quark.cn/s/43dc370ea085"
+      "searchText": "2025】小黑合集 夸克批量新增 夸克网盘批量导入：2025】小黑合集 quark https://pan.quark.cn/s/43dc370ea085 2025 小黑合集",
+      "sourceTitle": "2025】小黑合集"
     },
     {
       "id": "r1650",
-      "title": "2026】小黑合集",
+      "title": "2026 小黑合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/df322f84fbd3",
       "code": "",
@@ -27793,11 +28656,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "2026】小黑合集 夸克批量新增 夸克网盘批量导入：2026】小黑合集 quark https://pan.quark.cn/s/df322f84fbd3"
+      "searchText": "2026】小黑合集 夸克批量新增 夸克网盘批量导入：2026】小黑合集 quark https://pan.quark.cn/s/df322f84fbd3 2026 小黑合集",
+      "sourceTitle": "2026】小黑合集"
     },
     {
       "id": "r1651",
-      "title": "政治常识】2027国省事考小黑政治理论常识全家桶",
+      "title": "政治常识 2027国省事考小黑政治理论常识全家桶",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/3a62337d4c3a",
       "code": "",
@@ -27810,11 +28674,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "政治常识】2027国省事考小黑政治理论常识全家桶 夸克批量新增 夸克网盘批量导入：政治常识】2027国省事考小黑政治理论常识全家桶 quark https://pan.quark.cn/s/3a62337d4c3a"
+      "searchText": "政治常识】2027国省事考小黑政治理论常识全家桶 夸克批量新增 夸克网盘批量导入：政治常识】2027国省事考小黑政治理论常识全家桶 quark https://pan.quark.cn/s/3a62337d4c3a 政治常识 2027国省事考小黑政治理论常识全家桶",
+      "sourceTitle": "政治常识】2027国省事考小黑政治理论常识全家桶"
     },
     {
       "id": "r1652",
-      "title": "公基】2026事业编三支小黑公基考前冲刺班",
+      "title": "公基 2026事业编三支小黑公基考前冲刺班",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/be67b73e4784",
       "code": "",
@@ -27827,11 +28692,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "公基】2026事业编三支小黑公基考前冲刺班 夸克批量新增 夸克网盘批量导入：公基】2026事业编三支小黑公基考前冲刺班 quark https://pan.quark.cn/s/be67b73e4784"
+      "searchText": "公基】2026事业编三支小黑公基考前冲刺班 夸克批量新增 夸克网盘批量导入：公基】2026事业编三支小黑公基考前冲刺班 quark https://pan.quark.cn/s/be67b73e4784 公基 2026事业编三支小黑公基考前冲刺班",
+      "sourceTitle": "公基】2026事业编三支小黑公基考前冲刺班"
     },
     {
       "id": "r1653",
-      "title": "时政】2026小黑事业编三支考前必刷50题",
+      "title": "时政 2026小黑事业编三支考前必刷50题",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/97a5d8624eaf",
       "code": "",
@@ -27844,11 +28710,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "时政】2026小黑事业编三支考前必刷50题 夸克批量新增 夸克网盘批量导入：时政】2026小黑事业编三支考前必刷50题 quark https://pan.quark.cn/s/97a5d8624eaf"
+      "searchText": "时政】2026小黑事业编三支考前必刷50题 夸克批量新增 夸克网盘批量导入：时政】2026小黑事业编三支考前必刷50题 quark https://pan.quark.cn/s/97a5d8624eaf 时政 2026小黑事业编三支考前必刷50题",
+      "sourceTitle": "时政】2026小黑事业编三支考前必刷50题"
     },
     {
       "id": "r1654",
-      "title": "时政】2026小黑全年时政⭐⭐⭐",
+      "title": "时政 2026小黑全年时政",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/c06346ba9aaa",
       "code": "",
@@ -27861,11 +28728,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "时政】2026小黑全年时政⭐⭐⭐ 夸克批量新增 夸克网盘批量导入：时政】2026小黑全年时政⭐⭐⭐ quark https://pan.quark.cn/s/c06346ba9aaa"
+      "searchText": "时政】2026小黑全年时政⭐⭐⭐ 夸克批量新增 夸克网盘批量导入：时政】2026小黑全年时政⭐⭐⭐ quark https://pan.quark.cn/s/c06346ba9aaa 时政 2026小黑全年时政",
+      "sourceTitle": "时政】2026小黑全年时政⭐⭐⭐"
     },
     {
       "id": "r1655",
-      "title": "时政】2025小黑全年时政【zg+上岸村】⭐⭐⭐",
+      "title": "时政 2025小黑全年时政 zg+上岸村",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/1ea1a726f6b1",
       "code": "",
@@ -27878,7 +28746,8 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "时政】2025小黑全年时政【zg+上岸村】⭐⭐⭐ 夸克批量新增 夸克网盘批量导入：时政】2025小黑全年时政【zg+上岸村】⭐⭐⭐ quark https://pan.quark.cn/s/1ea1a726f6b1"
+      "searchText": "时政】2025小黑全年时政【zg+上岸村】⭐⭐⭐ 夸克批量新增 夸克网盘批量导入：时政】2025小黑全年时政【zg+上岸村】⭐⭐⭐ quark https://pan.quark.cn/s/1ea1a726f6b1 时政 2025小黑全年时政 zg+上岸村",
+      "sourceTitle": "时政】2025小黑全年时政【zg+上岸村】⭐⭐⭐"
     },
     {
       "id": "r1656",
@@ -28086,7 +28955,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1668",
-      "title": "申论】2027站长申论基础班",
+      "title": "申论 2027站长申论基础班",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/ff2150c57ec8",
       "code": "",
@@ -28099,7 +28968,8 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "申论】2027站长申论基础班 夸克批量新增 夸克网盘批量导入：申论】2027站长申论基础班 quark https://pan.quark.cn/s/ff2150c57ec8"
+      "searchText": "申论】2027站长申论基础班 夸克批量新增 夸克网盘批量导入：申论】2027站长申论基础班 quark https://pan.quark.cn/s/ff2150c57ec8 申论 2027站长申论基础班",
+      "sourceTitle": "申论】2027站长申论基础班"
     },
     {
       "id": "r1669",
@@ -28205,7 +29075,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1675",
-      "title": "判断】2027苏金朋判断推理系统课（图推逻辑类比定义）",
+      "title": "判断 2027苏金朋判断推理系统课（图推逻辑类比定义）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/80e5fab22eac",
       "code": "",
@@ -28218,7 +29088,8 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "判断】2027苏金朋判断推理系统课（图推逻辑类比定义） 夸克批量新增 夸克网盘批量导入：判断】2027苏金朋判断推理系统课（图推逻辑类比定义） quark https://pan.quark.cn/s/80e5fab22eac"
+      "searchText": "判断】2027苏金朋判断推理系统课（图推逻辑类比定义） 夸克批量新增 夸克网盘批量导入：判断】2027苏金朋判断推理系统课（图推逻辑类比定义） quark https://pan.quark.cn/s/80e5fab22eac 判断 2027苏金朋判断推理系统课（图推逻辑类比定义）",
+      "sourceTitle": "判断】2027苏金朋判断推理系统课（图推逻辑类比定义）"
     },
     {
       "id": "r1676",
@@ -28256,7 +29127,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1678",
-      "title": "行测申论】2027超格行测+申论（五合一）酷酷刷刷题营（实战桶）(1)",
+      "title": "行测申论 2027超格行测+申论（五合一）酷酷刷刷题营（实战桶）(1)",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1nGZceGOq-WvQp8iBuftRHQ?pwd=cw4d",
       "code": "",
@@ -28269,7 +29140,8 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "行测申论】2027超格行测+申论（五合一）酷酷刷刷题营（实战桶）(1) 百度批量新增 百度网盘批量导入：行测申论】2027超格行测+申论（五合一）酷酷刷刷题营（实战桶）(1) baidu https://pan.baidu.com/s/1nGZceGOq-WvQp8iBuftRHQ?pwd=cw4d"
+      "searchText": "行测申论】2027超格行测+申论（五合一）酷酷刷刷题营（实战桶）(1) 百度批量新增 百度网盘批量导入：行测申论】2027超格行测+申论（五合一）酷酷刷刷题营（实战桶）(1) baidu https://pan.baidu.com/s/1nGZceGOq-WvQp8iBuftRHQ?pwd=cw4d 行测申论 2027超格行测+申论（五合一）酷酷刷刷题营（实战桶）(1)",
+      "sourceTitle": "行测申论】2027超格行测+申论（五合一）酷酷刷刷题营（实战桶）(1)"
     },
     {
       "id": "r1679",
@@ -28426,7 +29298,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1688",
-      "title": "图推】2027刘义恒图形推理700题",
+      "title": "图推 2027刘义恒图形推理700题",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1_4ww-M6jJChOa8hX4qjvYA?pwd=jhf6",
       "code": "jhf6",
@@ -28439,11 +29311,12 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "图推】2027刘义恒图形推理700题 百度批量新增 百度网盘批量导入：图推】2027刘义恒图形推理700题 jhf6 baidu https://pan.baidu.com/s/1_4ww-M6jJChOa8hX4qjvYA?pwd=jhf6"
+      "searchText": "图推】2027刘义恒图形推理700题 百度批量新增 百度网盘批量导入：图推】2027刘义恒图形推理700题 jhf6 baidu https://pan.baidu.com/s/1_4ww-M6jJChOa8hX4qjvYA?pwd=jhf6 图推 2027刘义恒图形推理700题",
+      "sourceTitle": "图推】2027刘义恒图形推理700题"
     },
     {
       "id": "r1689",
-      "title": "科推】2027超格科学推理（适用于广东、北京、上海地区）",
+      "title": "科推 2027超格科学推理（适用于广东、北京、上海地区）",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1-gahlm6O-7NwXzSQiywfIg?pwd=f6q1",
       "code": "f6q1",
@@ -28456,7 +29329,8 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "科推】2027超格科学推理（适用于广东、北京、上海地区） 百度批量新增 百度网盘批量导入：科推】2027超格科学推理（适用于广东、北京、上海地区） f6q1 baidu https://pan.baidu.com/s/1-gahlm6O-7NwXzSQiywfIg?pwd=f6q1"
+      "searchText": "科推】2027超格科学推理（适用于广东、北京、上海地区） 百度批量新增 百度网盘批量导入：科推】2027超格科学推理（适用于广东、北京、上海地区） f6q1 baidu https://pan.baidu.com/s/1-gahlm6O-7NwXzSQiywfIg?pwd=f6q1 科推 2027超格科学推理（适用于广东、北京、上海地区）",
+      "sourceTitle": "科推】2027超格科学推理（适用于广东、北京、上海地区）"
     },
     {
       "id": "r1690",
@@ -28545,7 +29419,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1695",
-      "title": "数资】2027牟立志 志哥数资晚自习",
+      "title": "数资 2027牟立志 志哥数资晚自习",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1nf5Ur7LxEzTBk5BM7JMXmQ?pwd=vfih",
       "code": "vfih",
@@ -28558,7 +29432,8 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "数资】2027牟立志 志哥数资晚自习 百度批量新增 百度网盘批量导入：数资】2027牟立志 志哥数资晚自习 vfih baidu https://pan.baidu.com/s/1nf5Ur7LxEzTBk5BM7JMXmQ?pwd=vfih"
+      "searchText": "数资】2027牟立志 志哥数资晚自习 百度批量新增 百度网盘批量导入：数资】2027牟立志 志哥数资晚自习 vfih baidu https://pan.baidu.com/s/1nf5Ur7LxEzTBk5BM7JMXmQ?pwd=vfih 数资 2027牟立志 志哥数资晚自习",
+      "sourceTitle": "数资】2027牟立志 志哥数资晚自习"
     },
     {
       "id": "r1696",
@@ -28596,7 +29471,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1698",
-      "title": "言语】2027雨菲言语选词填空600题",
+      "title": "言语 2027雨菲言语选词填空600题",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/18wXHoMfT5q7YxBzMefP8GA?pwd=jhf6",
       "code": "jhf6",
@@ -28609,7 +29484,8 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "言语】2027雨菲言语选词填空600题 百度批量新增 百度网盘批量导入：言语】2027雨菲言语选词填空600题 jhf6 baidu https://pan.baidu.com/s/18wXHoMfT5q7YxBzMefP8GA?pwd=jhf6"
+      "searchText": "言语】2027雨菲言语选词填空600题 百度批量新增 百度网盘批量导入：言语】2027雨菲言语选词填空600题 jhf6 baidu https://pan.baidu.com/s/18wXHoMfT5q7YxBzMefP8GA?pwd=jhf6 言语 2027雨菲言语选词填空600题",
+      "sourceTitle": "言语】2027雨菲言语选词填空600题"
     },
     {
       "id": "r1699",
@@ -28647,7 +29523,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1701",
-      "title": "政治理论】2027超哥政治理论背诵手册（早自习）",
+      "title": "政治理论 2027超哥政治理论背诵手册（早自习）",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1M0m-zjzRsUMOKFvUTNZSpA?pwd=jhf6",
       "code": "jhf6",
@@ -28660,11 +29536,12 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "政治理论】2027超哥政治理论背诵手册（早自习） 百度批量新增 百度网盘批量导入：政治理论】2027超哥政治理论背诵手册（早自习） jhf6 baidu https://pan.baidu.com/s/1M0m-zjzRsUMOKFvUTNZSpA?pwd=jhf6"
+      "searchText": "政治理论】2027超哥政治理论背诵手册（早自习） 百度批量新增 百度网盘批量导入：政治理论】2027超哥政治理论背诵手册（早自习） jhf6 baidu https://pan.baidu.com/s/1M0m-zjzRsUMOKFvUTNZSpA?pwd=jhf6 政治理论 2027超哥政治理论背诵手册（早自习）",
+      "sourceTitle": "政治理论】2027超哥政治理论背诵手册（早自习）"
     },
     {
       "id": "r1702",
-      "title": "2027小张申论系统课【第24期",
+      "title": "2027小张申论系统课 第24期",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1zZlpb8A2opGZFooYkyC4kw?pwd=mfb8",
       "code": "mfb8",
@@ -28677,7 +29554,8 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027小张申论系统课【第24期 百度批量新增 百度网盘批量导入：2027小张申论系统课【第24期 mfb8 baidu https://pan.baidu.com/s/1zZlpb8A2opGZFooYkyC4kw?pwd=mfb8"
+      "searchText": "2027小张申论系统课【第24期 百度批量新增 百度网盘批量导入：2027小张申论系统课【第24期 mfb8 baidu https://pan.baidu.com/s/1zZlpb8A2opGZFooYkyC4kw?pwd=mfb8 2027小张申论系统课 第24期",
+      "sourceTitle": "2027小张申论系统课【第24期"
     },
     {
       "id": "r1703",
@@ -28902,7 +29780,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1716",
-      "title": "2027小张申论系统课【第24期",
+      "title": "2027小张申论系统课 第24期",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1NS1rHaH7TQHkTXx7G54Q6w?pwd=jhf6",
       "code": "jhf6",
@@ -28915,7 +29793,8 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027小张申论系统课【第24期 百度批量新增 百度网盘批量导入：2027小张申论系统课【第24期 jhf6 baidu https://pan.baidu.com/s/1NS1rHaH7TQHkTXx7G54Q6w?pwd=jhf6"
+      "searchText": "2027小张申论系统课【第24期 百度批量新增 百度网盘批量导入：2027小张申论系统课【第24期 jhf6 baidu https://pan.baidu.com/s/1NS1rHaH7TQHkTXx7G54Q6w?pwd=jhf6 2027小张申论系统课 第24期",
+      "sourceTitle": "2027小张申论系统课【第24期"
     },
     {
       "id": "r1717",
@@ -28953,7 +29832,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1719",
-      "title": "11】2027年小黑政治理论强化500题系列",
+      "title": "11 2027年小黑政治理论强化500题系列",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1M0EmePfNNrwaNlIOXOH8Aw?pwd=jhf6",
       "code": "jhf6",
@@ -28966,11 +29845,12 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "11】2027年小黑政治理论强化500题系列 百度批量新增 百度网盘批量导入：11】2027年小黑政治理论强化500题系列 jhf6 baidu https://pan.baidu.com/s/1M0EmePfNNrwaNlIOXOH8Aw?pwd=jhf6"
+      "searchText": "11】2027年小黑政治理论强化500题系列 百度批量新增 百度网盘批量导入：11】2027年小黑政治理论强化500题系列 jhf6 baidu https://pan.baidu.com/s/1M0EmePfNNrwaNlIOXOH8Aw?pwd=jhf6 11 2027年小黑政治理论强化500题系列",
+      "sourceTitle": "11】2027年小黑政治理论强化500题系列"
     },
     {
       "id": "r1720",
-      "title": "图推】2027刘义恒图形推理700题",
+      "title": "图推 2027刘义恒图形推理700题",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/96bc61ac8934",
       "code": "",
@@ -28983,11 +29863,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "图推】2027刘义恒图形推理700题 夸克批量新增 夸克网盘批量导入：图推】2027刘义恒图形推理700题 quark https://pan.quark.cn/s/96bc61ac8934"
+      "searchText": "图推】2027刘义恒图形推理700题 夸克批量新增 夸克网盘批量导入：图推】2027刘义恒图形推理700题 quark https://pan.quark.cn/s/96bc61ac8934 图推 2027刘义恒图形推理700题",
+      "sourceTitle": "图推】2027刘义恒图形推理700题"
     },
     {
       "id": "r1721",
-      "title": "政治理论】2027超哥政治理论背诵手册（早自习）",
+      "title": "政治理论 2027超哥政治理论背诵手册（早自习）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/e7ea97e043ef",
       "code": "",
@@ -29000,11 +29881,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "政治理论】2027超哥政治理论背诵手册（早自习） 夸克批量新增 夸克网盘批量导入：政治理论】2027超哥政治理论背诵手册（早自习） quark https://pan.quark.cn/s/e7ea97e043ef"
+      "searchText": "政治理论】2027超哥政治理论背诵手册（早自习） 夸克批量新增 夸克网盘批量导入：政治理论】2027超哥政治理论背诵手册（早自习） quark https://pan.quark.cn/s/e7ea97e043ef 政治理论 2027超哥政治理论背诵手册（早自习）",
+      "sourceTitle": "政治理论】2027超哥政治理论背诵手册（早自习）"
     },
     {
       "id": "r1722",
-      "title": "数资】2027牟立志 志哥数资晚自习",
+      "title": "数资 2027牟立志 志哥数资晚自习",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/77a1ac9059ca",
       "code": "",
@@ -29017,11 +29899,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "数资】2027牟立志 志哥数资晚自习 夸克批量新增 夸克网盘批量导入：数资】2027牟立志 志哥数资晚自习 quark https://pan.quark.cn/s/77a1ac9059ca"
+      "searchText": "数资】2027牟立志 志哥数资晚自习 夸克批量新增 夸克网盘批量导入：数资】2027牟立志 志哥数资晚自习 quark https://pan.quark.cn/s/77a1ac9059ca 数资 2027牟立志 志哥数资晚自习",
+      "sourceTitle": "数资】2027牟立志 志哥数资晚自习"
     },
     {
       "id": "r1723",
-      "title": "政治理论】2026下事业单位联考超哥政治理论考前最后50题",
+      "title": "政治理论 2026下事业单位联考超哥政治理论考前最后50题",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/2133a7086344",
       "code": "",
@@ -29034,11 +29917,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "政治理论】2026下事业单位联考超哥政治理论考前最后50题 夸克批量新增 夸克网盘批量导入：政治理论】2026下事业单位联考超哥政治理论考前最后50题 quark https://pan.quark.cn/s/2133a7086344"
+      "searchText": "政治理论】2026下事业单位联考超哥政治理论考前最后50题 夸克批量新增 夸克网盘批量导入：政治理论】2026下事业单位联考超哥政治理论考前最后50题 quark https://pan.quark.cn/s/2133a7086344 政治理论 2026下事业单位联考超哥政治理论考前最后50题",
+      "sourceTitle": "政治理论】2026下事业单位联考超哥政治理论考前最后50题"
     },
     {
       "id": "r1724",
-      "title": "图推】2026下事业单位联考刘义恒图推考前点睛",
+      "title": "图推 2026下事业单位联考刘义恒图推考前点睛",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/432f595f1160",
       "code": "",
@@ -29051,11 +29935,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "图推】2026下事业单位联考刘义恒图推考前点睛 夸克批量新增 夸克网盘批量导入：图推】2026下事业单位联考刘义恒图推考前点睛 quark https://pan.quark.cn/s/432f595f1160"
+      "searchText": "图推】2026下事业单位联考刘义恒图推考前点睛 夸克批量新增 夸克网盘批量导入：图推】2026下事业单位联考刘义恒图推考前点睛 quark https://pan.quark.cn/s/432f595f1160 图推 2026下事业单位联考刘义恒图推考前点睛",
+      "sourceTitle": "图推】2026下事业单位联考刘义恒图推考前点睛"
     },
     {
       "id": "r1725",
-      "title": "数推】2027仲春之阳数字推理讲练集（理论+刷题）",
+      "title": "数推 2027仲春之阳数字推理讲练集（理论+刷题）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/4c90bd759de9",
       "code": "",
@@ -29068,11 +29953,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "数推】2027仲春之阳数字推理讲练集（理论+刷题） 夸克批量新增 夸克网盘批量导入：数推】2027仲春之阳数字推理讲练集（理论+刷题） quark https://pan.quark.cn/s/4c90bd759de9"
+      "searchText": "数推】2027仲春之阳数字推理讲练集（理论+刷题） 夸克批量新增 夸克网盘批量导入：数推】2027仲春之阳数字推理讲练集（理论+刷题） quark https://pan.quark.cn/s/4c90bd759de9 数推 2027仲春之阳数字推理讲练集（理论+刷题）",
+      "sourceTitle": "数推】2027仲春之阳数字推理讲练集（理论+刷题）"
     },
     {
       "id": "r1726",
-      "title": "科推】2027超格科学推理（适用于广东、北京、上海地区）",
+      "title": "科推 2027超格科学推理（适用于广东、北京、上海地区）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/41e42e0a5d55",
       "code": "",
@@ -29085,11 +29971,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "科推】2027超格科学推理（适用于广东、北京、上海地区） 夸克批量新增 夸克网盘批量导入：科推】2027超格科学推理（适用于广东、北京、上海地区） quark https://pan.quark.cn/s/41e42e0a5d55"
+      "searchText": "科推】2027超格科学推理（适用于广东、北京、上海地区） 夸克批量新增 夸克网盘批量导入：科推】2027超格科学推理（适用于广东、北京、上海地区） quark https://pan.quark.cn/s/41e42e0a5d55 科推 2027超格科学推理（适用于广东、北京、上海地区）",
+      "sourceTitle": "科推】2027超格科学推理（适用于广东、北京、上海地区）"
     },
     {
       "id": "r1727",
-      "title": "政治理论】2027国省考小黑政治理论强化刷题500题",
+      "title": "政治理论 2027国省考小黑政治理论强化刷题500题",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/0a5192882507",
       "code": "",
@@ -29102,11 +29989,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "政治理论】2027国省考小黑政治理论强化刷题500题 夸克批量新增 夸克网盘批量导入：政治理论】2027国省考小黑政治理论强化刷题500题 quark https://pan.quark.cn/s/0a5192882507"
+      "searchText": "政治理论】2027国省考小黑政治理论强化刷题500题 夸克批量新增 夸克网盘批量导入：政治理论】2027国省考小黑政治理论强化刷题500题 quark https://pan.quark.cn/s/0a5192882507 政治理论 2027国省考小黑政治理论强化刷题500题",
+      "sourceTitle": "政治理论】2027国省考小黑政治理论强化刷题500题"
     },
     {
       "id": "r1728",
-      "title": "政治理论】2027国省考小黑新思想马原要点100题",
+      "title": "政治理论 2027国省考小黑新思想马原要点100题",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/9a11f7e5da26",
       "code": "",
@@ -29119,11 +30007,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "政治理论】2027国省考小黑新思想马原要点100题 夸克批量新增 夸克网盘批量导入：政治理论】2027国省考小黑新思想马原要点100题 quark https://pan.quark.cn/s/9a11f7e5da26"
+      "searchText": "政治理论】2027国省考小黑新思想马原要点100题 夸克批量新增 夸克网盘批量导入：政治理论】2027国省考小黑新思想马原要点100题 quark https://pan.quark.cn/s/9a11f7e5da26 政治理论 2027国省考小黑新思想马原要点100题",
+      "sourceTitle": "政治理论】2027国省考小黑新思想马原要点100题"
     },
     {
       "id": "r1729",
-      "title": "政治理论】2027国省事考小黑《求是》杂志必刷100题",
+      "title": "政治理论 2027国省事考小黑《求是》杂志必刷100题",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/f1f69e9cde30",
       "code": "",
@@ -29136,11 +30025,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "政治理论】2027国省事考小黑《求是》杂志必刷100题 夸克批量新增 夸克网盘批量导入：政治理论】2027国省事考小黑《求是》杂志必刷100题 quark https://pan.quark.cn/s/f1f69e9cde30"
+      "searchText": "政治理论】2027国省事考小黑《求是》杂志必刷100题 夸克批量新增 夸克网盘批量导入：政治理论】2027国省事考小黑《求是》杂志必刷100题 quark https://pan.quark.cn/s/f1f69e9cde30 政治理论 2027国省事考小黑《求是》杂志必刷100题",
+      "sourceTitle": "政治理论】2027国省事考小黑《求是》杂志必刷100题"
     },
     {
       "id": "r1730",
-      "title": "政治理论】2027国省考小黑政治理论历年真题精选100题",
+      "title": "政治理论 2027国省考小黑政治理论历年真题精选100题",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/3765ce1e0dc0",
       "code": "",
@@ -29153,7 +30043,8 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "政治理论】2027国省考小黑政治理论历年真题精选100题 夸克批量新增 夸克网盘批量导入：政治理论】2027国省考小黑政治理论历年真题精选100题 quark https://pan.quark.cn/s/3765ce1e0dc0"
+      "searchText": "政治理论】2027国省考小黑政治理论历年真题精选100题 夸克批量新增 夸克网盘批量导入：政治理论】2027国省考小黑政治理论历年真题精选100题 quark https://pan.quark.cn/s/3765ce1e0dc0 政治理论 2027国省考小黑政治理论历年真题精选100题",
+      "sourceTitle": "政治理论】2027国省考小黑政治理论历年真题精选100题"
     },
     {
       "id": "r1731",
@@ -29225,7 +30116,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1735",
-      "title": "2027小张申论系统课【第24期】(1)",
+      "title": "2027小张申论系统课 第24期 (1)",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1d_0CreCJAeB6hk45Vpx28w?pwd=mfb8",
       "code": "mfb8",
@@ -29238,7 +30129,8 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027小张申论系统课【第24期】(1) 百度批量新增 百度网盘批量导入：2027小张申论系统课【第24期】(1) mfb8 baidu https://pan.baidu.com/s/1d_0CreCJAeB6hk45Vpx28w?pwd=mfb8"
+      "searchText": "2027小张申论系统课【第24期】(1) 百度批量新增 百度网盘批量导入：2027小张申论系统课【第24期】(1) mfb8 baidu https://pan.baidu.com/s/1d_0CreCJAeB6hk45Vpx28w?pwd=mfb8 2027小张申论系统课 第24期 (1)",
+      "sourceTitle": "2027小张申论系统课【第24期】(1)"
     },
     {
       "id": "r1736",
@@ -29412,7 +30304,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1746",
-      "title": "2027超哥政治理论背诵手册【早自习",
+      "title": "2027超哥政治理论背诵手册 早自习",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1m8bB8BLcl1T4UV5LimLZEg?pwd=jhf6",
       "code": "jhf6",
@@ -29425,7 +30317,8 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027超哥政治理论背诵手册【早自习 百度批量新增 百度网盘批量导入：2027超哥政治理论背诵手册【早自习 jhf6 baidu https://pan.baidu.com/s/1m8bB8BLcl1T4UV5LimLZEg?pwd=jhf6"
+      "searchText": "2027超哥政治理论背诵手册【早自习 百度批量新增 百度网盘批量导入：2027超哥政治理论背诵手册【早自习 jhf6 baidu https://pan.baidu.com/s/1m8bB8BLcl1T4UV5LimLZEg?pwd=jhf6 2027超哥政治理论背诵手册 早自习",
+      "sourceTitle": "2027超哥政治理论背诵手册【早自习"
     },
     {
       "id": "r1747",
@@ -29480,7 +30373,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1750",
-      "title": "107】2027邓健资料分析200题",
+      "title": "107 2027邓健资料分析200题",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1-FF8PYXbuyKq9gjWJ1-R2w?pwd=jhf6",
       "code": "jhf6",
@@ -29493,7 +30386,8 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "107】2027邓健资料分析200题 百度批量新增 百度网盘批量导入：107】2027邓健资料分析200题 jhf6 baidu https://pan.baidu.com/s/1-FF8PYXbuyKq9gjWJ1-R2w?pwd=jhf6"
+      "searchText": "107】2027邓健资料分析200题 百度批量新增 百度网盘批量导入：107】2027邓健资料分析200题 jhf6 baidu https://pan.baidu.com/s/1-FF8PYXbuyKq9gjWJ1-R2w?pwd=jhf6 107 2027邓健资料分析200题",
+      "sourceTitle": "107】2027邓健资料分析200题"
     },
     {
       "id": "r1751",
@@ -29531,7 +30425,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1753",
-      "title": "数推】2027仲春之阳数字推理讲练集（理论+刷题）",
+      "title": "数推 2027仲春之阳数字推理讲练集（理论+刷题）",
       "platform": "baidu",
       "url": "https://pan.baidu.com/s/1ujHo6gYa3ldvOr9sWRvSLA?pwd=jhf6",
       "code": "jhf6",
@@ -29544,11 +30438,12 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "数推】2027仲春之阳数字推理讲练集（理论+刷题） 百度批量新增 百度网盘批量导入：数推】2027仲春之阳数字推理讲练集（理论+刷题） jhf6 baidu https://pan.baidu.com/s/1ujHo6gYa3ldvOr9sWRvSLA?pwd=jhf6"
+      "searchText": "数推】2027仲春之阳数字推理讲练集（理论+刷题） 百度批量新增 百度网盘批量导入：数推】2027仲春之阳数字推理讲练集（理论+刷题） jhf6 baidu https://pan.baidu.com/s/1ujHo6gYa3ldvOr9sWRvSLA?pwd=jhf6 数推 2027仲春之阳数字推理讲练集（理论+刷题）",
+      "sourceTitle": "数推】2027仲春之阳数字推理讲练集（理论+刷题）"
     },
     {
       "id": "r1754",
-      "title": "A、🍉2026国省考合集🧨（仅供学习交流不做商业用途）",
+      "title": "A、2026国省考合集（仅供学习交流不做商业用途）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/9051cec536b9",
       "code": "",
@@ -29561,11 +30456,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "A、🍉2026国省考合集🧨（仅供学习交流不做商业用途） 夸克批量新增 夸克网盘批量导入：A、🍉2026国省考合集🧨（仅供学习交流不做商业用途） quark https://pan.quark.cn/s/9051cec536b9"
+      "searchText": "A、🍉2026国省考合集🧨（仅供学习交流不做商业用途） 夸克批量新增 夸克网盘批量导入：A、🍉2026国省考合集🧨（仅供学习交流不做商业用途） quark https://pan.quark.cn/s/9051cec536b9 A、2026国省考合集（仅供学习交流不做商业用途）",
+      "sourceTitle": "A、🍉2026国省考合集🧨（仅供学习交流不做商业用途）"
     },
     {
       "id": "r1755",
-      "title": "A、✏️2027国省考合集🧨（仅供学习交流不做商业用途）",
+      "title": "A、2027国省考合集（仅供学习交流不做商业用途）",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/50ce80797e8e",
       "code": "",
@@ -29578,11 +30474,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "A、✏️2027国省考合集🧨（仅供学习交流不做商业用途） 夸克批量新增 夸克网盘批量导入：A、✏️2027国省考合集🧨（仅供学习交流不做商业用途） quark https://pan.quark.cn/s/50ce80797e8e"
+      "searchText": "A、✏️2027国省考合集🧨（仅供学习交流不做商业用途） 夸克批量新增 夸克网盘批量导入：A、✏️2027国省考合集🧨（仅供学习交流不做商业用途） quark https://pan.quark.cn/s/50ce80797e8e A、2027国省考合集（仅供学习交流不做商业用途）",
+      "sourceTitle": "A、✏️2027国省考合集🧨（仅供学习交流不做商业用途）"
     },
     {
       "id": "r1756",
-      "title": "A、真题合集✏️",
+      "title": "A、真题合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/36ab8e28c409",
       "code": "",
@@ -29595,7 +30492,8 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "A、真题合集✏️ 夸克批量新增 夸克网盘批量导入：A、真题合集✏️ quark https://pan.quark.cn/s/36ab8e28c409"
+      "searchText": "A、真题合集✏️ 夸克批量新增 夸克网盘批量导入：A、真题合集✏️ quark https://pan.quark.cn/s/36ab8e28c409 A、真题合集",
+      "sourceTitle": "A、真题合集✏️"
     },
     {
       "id": "r1757",
@@ -29650,7 +30548,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1760",
-      "title": "申论】张小龙",
+      "title": "申论 张小龙",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/7d78ede7c75c",
       "code": "",
@@ -29663,7 +30561,8 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "申论】张小龙 夸克批量新增 夸克网盘批量导入：申论】张小龙 quark https://pan.quark.cn/s/7d78ede7c75c"
+      "searchText": "申论】张小龙 夸克批量新增 夸克网盘批量导入：申论】张小龙 quark https://pan.quark.cn/s/7d78ede7c75c 申论 张小龙",
+      "sourceTitle": "申论】张小龙"
     },
     {
       "id": "r1761",
@@ -29684,7 +30583,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1762",
-      "title": "时政】2026年多省联考公安时政【警考通",
+      "title": "时政 2026年多省联考公安时政 警考通",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/d1a40b8872ff",
       "code": "",
@@ -29697,11 +30596,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "时政】2026年多省联考公安时政【警考通 夸克批量新增 夸克网盘批量导入：时政】2026年多省联考公安时政【警考通 quark https://pan.quark.cn/s/d1a40b8872ff"
+      "searchText": "时政】2026年多省联考公安时政【警考通 夸克批量新增 夸克网盘批量导入：时政】2026年多省联考公安时政【警考通 quark https://pan.quark.cn/s/d1a40b8872ff 时政 2026年多省联考公安时政 警考通",
+      "sourceTitle": "时政】2026年多省联考公安时政【警考通"
     },
     {
       "id": "r1763",
-      "title": "08】2027年超格启霖公安专业知识笔试系统班",
+      "title": "08 2027年超格启霖公安专业知识笔试系统班",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/c0dbec764249",
       "code": "",
@@ -29714,11 +30614,12 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "08】2027年超格启霖公安专业知识笔试系统班 夸克批量新增 夸克网盘批量导入：08】2027年超格启霖公安专业知识笔试系统班 quark https://pan.quark.cn/s/c0dbec764249"
+      "searchText": "08】2027年超格启霖公安专业知识笔试系统班 夸克批量新增 夸克网盘批量导入：08】2027年超格启霖公安专业知识笔试系统班 quark https://pan.quark.cn/s/c0dbec764249 08 2027年超格启霖公安专业知识笔试系统班",
+      "sourceTitle": "08】2027年超格启霖公安专业知识笔试系统班"
     },
     {
       "id": "r1355",
-      "title": "2024】袁东申论+面试合集",
+      "title": "2024 袁东申论+面试合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/5da688ac2bab",
       "code": "",
@@ -29731,13 +30632,14 @@ window.PAN_SEARCH_DATA = {
           "section": "申论+面试"
         }
       ],
-      "searchText": "2024】袁东申论+面试合集 申论+面试 2024】袁东申论+面试合集 链接：https://pan.quark.cn/s/5da688ac2bab quark https://pan.quark.cn/s/5da688ac2bab",
+      "searchText": "2024】袁东申论+面试合集 申论+面试 2024】袁东申论+面试合集 链接：https://pan.quark.cn/s/5da688ac2bab quark https://pan.quark.cn/s/5da688ac2bab 2024 袁东申论+面试合集",
       "createdAt": "2026-11-06T01:56:30.753Z",
-      "updatedAt": "2026-11-06T01:56:30.753Z"
+      "updatedAt": "2026-11-06T01:56:30.753Z",
+      "sourceTitle": "2024】袁东申论+面试合集"
     },
     {
       "id": "r1356",
-      "title": "2025】袁东申论+面试合集",
+      "title": "2025 袁东申论+面试合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/9f3d26d80220",
       "code": "",
@@ -29750,13 +30652,14 @@ window.PAN_SEARCH_DATA = {
           "section": "申论+面试"
         }
       ],
-      "searchText": "2025】袁东申论+面试合集 申论+面试 2025】袁东申论+面试合集 链接：https://pan.quark.cn/s/9f3d26d80220 quark https://pan.quark.cn/s/9f3d26d80220",
+      "searchText": "2025】袁东申论+面试合集 申论+面试 2025】袁东申论+面试合集 链接：https://pan.quark.cn/s/9f3d26d80220 quark https://pan.quark.cn/s/9f3d26d80220 2025 袁东申论+面试合集",
       "createdAt": "2026-11-06T01:56:30.753Z",
-      "updatedAt": "2026-11-06T01:56:30.753Z"
+      "updatedAt": "2026-11-06T01:56:30.753Z",
+      "sourceTitle": "2025】袁东申论+面试合集"
     },
     {
       "id": "r1357",
-      "title": "2026】袁东申论+面试合集",
+      "title": "2026 袁东申论+面试合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/78df0af44a8c",
       "code": "",
@@ -29769,13 +30672,14 @@ window.PAN_SEARCH_DATA = {
           "section": "申论+面试"
         }
       ],
-      "searchText": "2026】袁东申论+面试合集 申论+面试 2026】袁东申论+面试合集 链接：https://pan.quark.cn/s/78df0af44a8c quark https://pan.quark.cn/s/78df0af44a8c",
+      "searchText": "2026】袁东申论+面试合集 申论+面试 2026】袁东申论+面试合集 链接：https://pan.quark.cn/s/78df0af44a8c quark https://pan.quark.cn/s/78df0af44a8c 2026 袁东申论+面试合集",
       "createdAt": "2026-11-06T01:56:30.753Z",
-      "updatedAt": "2026-11-06T01:56:30.753Z"
+      "updatedAt": "2026-11-06T01:56:30.753Z",
+      "sourceTitle": "2026】袁东申论+面试合集"
     },
     {
       "id": "r1358",
-      "title": "2027】袁东申论+面试合集",
+      "title": "2027 袁东申论+面试合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/817563569f0d",
       "code": "",
@@ -29788,9 +30692,10 @@ window.PAN_SEARCH_DATA = {
           "section": "申论+面试"
         }
       ],
-      "searchText": "2027】袁东申论+面试合集 申论+面试 2027】袁东申论+面试合集 链接：https://pan.quark.cn/s/817563569f0d quark https://pan.quark.cn/s/817563569f0d",
+      "searchText": "2027】袁东申论+面试合集 申论+面试 2027】袁东申论+面试合集 链接：https://pan.quark.cn/s/817563569f0d quark https://pan.quark.cn/s/817563569f0d 2027 袁东申论+面试合集",
       "createdAt": "2026-11-06T01:56:30.753Z",
-      "updatedAt": "2026-11-06T01:56:30.753Z"
+      "updatedAt": "2026-11-06T01:56:30.753Z",
+      "sourceTitle": "2027】袁东申论+面试合集"
     },
     {
       "id": "r1359",
@@ -29813,7 +30718,7 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1360",
-      "title": "人民日报】袁东改写200篇人民日报优秀范文",
+      "title": "人民日报 袁东改写200篇人民日报优秀范文",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/d7be9f0e2062",
       "code": "",
@@ -29826,13 +30731,14 @@ window.PAN_SEARCH_DATA = {
           "section": "申论"
         }
       ],
-      "searchText": "人民日报】袁东改写200篇人民日报优秀范文 申论 人民日报】袁东改写200篇人民日报优秀范文 链接：https://pan.quark.cn/s/d7be9f0e2062 quark https://pan.quark.cn/s/d7be9f0e2062",
+      "searchText": "人民日报】袁东改写200篇人民日报优秀范文 申论 人民日报】袁东改写200篇人民日报优秀范文 链接：https://pan.quark.cn/s/d7be9f0e2062 quark https://pan.quark.cn/s/d7be9f0e2062 人民日报 袁东改写200篇人民日报优秀范文",
       "createdAt": "2026-11-06T01:56:30.753Z",
-      "updatedAt": "2026-11-06T01:56:30.753Z"
+      "updatedAt": "2026-11-06T01:56:30.753Z",
+      "sourceTitle": "人民日报】袁东改写200篇人民日报优秀范文"
     },
     {
       "id": "r1361",
-      "title": "事业单位】袁东合集",
+      "title": "事业单位 袁东合集",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/37f2e6dc5db5",
       "code": "",
@@ -29845,13 +30751,14 @@ window.PAN_SEARCH_DATA = {
           "section": "事业单位"
         }
       ],
-      "searchText": "事业单位】袁东合集 事业单位 事业单位】袁东合集 链接：https://pan.quark.cn/s/37f2e6dc5db5 quark https://pan.quark.cn/s/37f2e6dc5db5",
+      "searchText": "事业单位】袁东合集 事业单位 事业单位】袁东合集 链接：https://pan.quark.cn/s/37f2e6dc5db5 quark https://pan.quark.cn/s/37f2e6dc5db5 事业单位 袁东合集",
       "createdAt": "2026-11-06T01:56:30.753Z",
-      "updatedAt": "2026-11-06T01:56:30.753Z"
+      "updatedAt": "2026-11-06T01:56:30.753Z",
+      "sourceTitle": "事业单位】袁东合集"
     },
     {
       "id": "r1362",
-      "title": "申论】2027年国省考季袁东申论方法实战班",
+      "title": "申论 2027年国省考季袁东申论方法实战班",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/dcfb21ef145c",
       "code": "",
@@ -29864,13 +30771,14 @@ window.PAN_SEARCH_DATA = {
           "section": "申论"
         }
       ],
-      "searchText": "申论】2027年国省考季袁东申论方法实战班 申论 申论】2027年国省考季袁东申论方法实战班 链接：https://pan.quark.cn/s/dcfb21ef145c quark https://pan.quark.cn/s/dcfb21ef145c",
+      "searchText": "申论】2027年国省考季袁东申论方法实战班 申论 申论】2027年国省考季袁东申论方法实战班 链接：https://pan.quark.cn/s/dcfb21ef145c quark https://pan.quark.cn/s/dcfb21ef145c 申论 2027年国省考季袁东申论方法实战班",
       "createdAt": "2026-11-06T01:56:30.753Z",
-      "updatedAt": "2026-11-06T01:56:30.753Z"
+      "updatedAt": "2026-11-06T01:56:30.753Z",
+      "sourceTitle": "申论】2027年国省考季袁东申论方法实战班"
     },
     {
       "id": "r1363",
-      "title": "申论】2027年国省考袁东申论大作文领跑营",
+      "title": "申论 2027年国省考袁东申论大作文领跑营",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/e6db341e7bb5",
       "code": "",
@@ -29883,13 +30791,14 @@ window.PAN_SEARCH_DATA = {
           "section": "申论"
         }
       ],
-      "searchText": "申论】2027年国省考袁东申论大作文领跑营 申论 申论】2027年国省考袁东申论大作文领跑营 链接：https://pan.quark.cn/s/e6db341e7bb5 quark https://pan.quark.cn/s/e6db341e7bb5",
+      "searchText": "申论】2027年国省考袁东申论大作文领跑营 申论 申论】2027年国省考袁东申论大作文领跑营 链接：https://pan.quark.cn/s/e6db341e7bb5 quark https://pan.quark.cn/s/e6db341e7bb5 申论 2027年国省考袁东申论大作文领跑营",
       "createdAt": "2026-11-06T01:56:30.753Z",
-      "updatedAt": "2026-11-06T01:56:30.753Z"
+      "updatedAt": "2026-11-06T01:56:30.753Z",
+      "sourceTitle": "申论】2027年国省考袁东申论大作文领跑营"
     },
     {
       "id": "r1364",
-      "title": "申论】2027年袁东申论超大杯刷题提升班",
+      "title": "申论 2027年袁东申论超大杯刷题提升班",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/9b463fb7ad10",
       "code": "",
@@ -29902,13 +30811,14 @@ window.PAN_SEARCH_DATA = {
           "section": "申论"
         }
       ],
-      "searchText": "申论】2027年袁东申论超大杯刷题提升班 申论 申论】2027年袁东申论超大杯刷题提升班 链接：https://pan.quark.cn/s/9b463fb7ad10 quark https://pan.quark.cn/s/9b463fb7ad10",
+      "searchText": "申论】2027年袁东申论超大杯刷题提升班 申论 申论】2027年袁东申论超大杯刷题提升班 链接：https://pan.quark.cn/s/9b463fb7ad10 quark https://pan.quark.cn/s/9b463fb7ad10 申论 2027年袁东申论超大杯刷题提升班",
       "createdAt": "2026-11-06T01:56:30.753Z",
-      "updatedAt": "2026-11-06T01:56:30.753Z"
+      "updatedAt": "2026-11-06T01:56:30.753Z",
+      "sourceTitle": "申论】2027年袁东申论超大杯刷题提升班"
     },
     {
       "id": "r1365",
-      "title": "申论】2027年袁东申论套题实战班",
+      "title": "申论 2027年袁东申论套题实战班",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/282880353c3b",
       "code": "",
@@ -29921,13 +30831,14 @@ window.PAN_SEARCH_DATA = {
           "section": "申论"
         }
       ],
-      "searchText": "申论】2027年袁东申论套题实战班 申论 申论】2027年袁东申论套题实战班 链接：https://pan.quark.cn/s/282880353c3b quark https://pan.quark.cn/s/282880353c3b",
+      "searchText": "申论】2027年袁东申论套题实战班 申论 申论】2027年袁东申论套题实战班 链接：https://pan.quark.cn/s/282880353c3b quark https://pan.quark.cn/s/282880353c3b 申论 2027年袁东申论套题实战班",
       "createdAt": "2026-11-06T01:56:30.753Z",
-      "updatedAt": "2026-11-06T01:56:30.753Z"
+      "updatedAt": "2026-11-06T01:56:30.753Z",
+      "sourceTitle": "申论】2027年袁东申论套题实战班"
     },
     {
       "id": "r1764",
-      "title": "申论】2027袁东申论领跑营冲刺预测班",
+      "title": "申论 2027袁东申论领跑营冲刺预测班",
       "url": "https://pan.quark.cn/s/c49d5b7f01eb",
       "code": "",
       "platform": "quark",
@@ -29942,11 +30853,12 @@ window.PAN_SEARCH_DATA = {
       ],
       "createdAt": "2026-11-06T01:56:30.753Z",
       "updatedAt": "2026-11-06T01:56:30.753Z",
-      "searchText": "申论】2027袁东申论领跑营冲刺预测班 申论 申论】2027袁东申论领跑营冲刺预测班 链接：https://pan.quark.cn/s/c49d5b7f01eb quark https://pan.quark.cn/s/c49d5b7f01eb"
+      "searchText": "申论】2027袁东申论领跑营冲刺预测班 申论 申论】2027袁东申论领跑营冲刺预测班 链接：https://pan.quark.cn/s/c49d5b7f01eb quark https://pan.quark.cn/s/c49d5b7f01eb 申论 2027袁东申论领跑营冲刺预测班",
+      "sourceTitle": "申论】2027袁东申论领跑营冲刺预测班"
     },
     {
       "id": "r605",
-      "title": "面试】2026袁东面试领跑营方法精讲班",
+      "title": "面试 2026袁东面试领跑营方法精讲班",
       "platform": "quark",
       "url": "https://pan.quark.cn/s/16888260a441",
       "code": "",
@@ -29959,13 +30871,14 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "面试】2026袁东面试领跑营方法精讲班 面试 面试】2026袁东面试领跑营方法精讲班 链接：https://pan.quark.cn/s/16888260a441 quark https://pan.quark.cn/s/16888260a441",
+      "searchText": "面试】2026袁东面试领跑营方法精讲班 面试 面试】2026袁东面试领跑营方法精讲班 链接：https://pan.quark.cn/s/16888260a441 quark https://pan.quark.cn/s/16888260a441 面试 2026袁东面试领跑营方法精讲班",
       "createdAt": "2026-11-06T01:56:30.753Z",
-      "updatedAt": "2026-11-06T01:56:30.753Z"
+      "updatedAt": "2026-11-06T01:56:30.753Z",
+      "sourceTitle": "面试】2026袁东面试领跑营方法精讲班"
     },
     {
       "id": "r1765",
-      "title": "申论】2026年省考袁东十大话题押题预测范文",
+      "title": "申论 2026年省考袁东十大话题押题预测范文",
       "url": "https://pan.quark.cn/s/dfad725984d0",
       "code": "",
       "platform": "quark",
@@ -29980,11 +30893,12 @@ window.PAN_SEARCH_DATA = {
       ],
       "createdAt": "2026-11-06T01:56:30.753Z",
       "updatedAt": "2026-11-06T01:56:30.753Z",
-      "searchText": "申论】2026年省考袁东十大话题押题预测范文 申论 申论】2026年省考袁东十大话题押题预测范文 链接：https://pan.quark.cn/s/dfad725984d0 quark https://pan.quark.cn/s/dfad725984d0"
+      "searchText": "申论】2026年省考袁东十大话题押题预测范文 申论 申论】2026年省考袁东十大话题押题预测范文 链接：https://pan.quark.cn/s/dfad725984d0 quark https://pan.quark.cn/s/dfad725984d0 申论 2026年省考袁东十大话题押题预测范文",
+      "sourceTitle": "申论】2026年省考袁东十大话题押题预测范文"
     },
     {
       "id": "r1766",
-      "title": "申论】2026年省考袁东申论套题实战班",
+      "title": "申论 2026年省考袁东申论套题实战班",
       "url": "https://pan.quark.cn/s/e60d17d8ad4d",
       "code": "",
       "platform": "quark",
@@ -29999,11 +30913,12 @@ window.PAN_SEARCH_DATA = {
       ],
       "createdAt": "2026-11-06T01:56:30.753Z",
       "updatedAt": "2026-11-06T01:56:30.753Z",
-      "searchText": "申论】2026年省考袁东申论套题实战班 申论 申论】2026年省考袁东申论套题实战班 链接：https://pan.quark.cn/s/e60d17d8ad4d quark https://pan.quark.cn/s/e60d17d8ad4d"
+      "searchText": "申论】2026年省考袁东申论套题实战班 申论 申论】2026年省考袁东申论套题实战班 链接：https://pan.quark.cn/s/e60d17d8ad4d quark https://pan.quark.cn/s/e60d17d8ad4d 申论 2026年省考袁东申论套题实战班",
+      "sourceTitle": "申论】2026年省考袁东申论套题实战班"
     },
     {
       "id": "r1767",
-      "title": "申论】2026省考袁东申论大作文专项冲刺班",
+      "title": "申论 2026省考袁东申论大作文专项冲刺班",
       "url": "https://pan.quark.cn/s/cfe785b856f5",
       "code": "",
       "platform": "quark",
@@ -30018,11 +30933,12 @@ window.PAN_SEARCH_DATA = {
       ],
       "createdAt": "2026-11-06T01:56:30.753Z",
       "updatedAt": "2026-11-06T01:56:30.753Z",
-      "searchText": "申论】2026省考袁东申论大作文专项冲刺班 申论 申论】2026省考袁东申论大作文专项冲刺班 链接：https://pan.quark.cn/s/cfe785b856f5 quark https://pan.quark.cn/s/cfe785b856f5"
+      "searchText": "申论】2026省考袁东申论大作文专项冲刺班 申论 申论】2026省考袁东申论大作文专项冲刺班 链接：https://pan.quark.cn/s/cfe785b856f5 quark https://pan.quark.cn/s/cfe785b856f5 申论 2026省考袁东申论大作文专项冲刺班",
+      "sourceTitle": "申论】2026省考袁东申论大作文专项冲刺班"
     },
     {
       "id": "r1768",
-      "title": "申论】2026省考袁东申论领跑营理论刷题班",
+      "title": "申论 2026省考袁东申论领跑营理论刷题班",
       "url": "https://pan.quark.cn/s/344bdf7b3bfc",
       "code": "",
       "platform": "quark",
@@ -30037,11 +30953,12 @@ window.PAN_SEARCH_DATA = {
       ],
       "createdAt": "2026-11-06T01:56:30.753Z",
       "updatedAt": "2026-11-06T01:56:30.753Z",
-      "searchText": "申论】2026省考袁东申论领跑营理论刷题班 申论 申论】2026省考袁东申论领跑营理论刷题班 链接：https://pan.quark.cn/s/344bdf7b3bfc quark https://pan.quark.cn/s/344bdf7b3bfc"
+      "searchText": "申论】2026省考袁东申论领跑营理论刷题班 申论 申论】2026省考袁东申论领跑营理论刷题班 链接：https://pan.quark.cn/s/344bdf7b3bfc quark https://pan.quark.cn/s/344bdf7b3bfc 申论 2026省考袁东申论领跑营理论刷题班",
+      "sourceTitle": "申论】2026省考袁东申论领跑营理论刷题班"
     },
     {
       "id": "r1769",
-      "title": "申论】2026袁东大作文专项班",
+      "title": "申论 2026袁东大作文专项班",
       "url": "https://pan.quark.cn/s/f9a168070a62",
       "code": "",
       "platform": "quark",
@@ -30056,11 +30973,12 @@ window.PAN_SEARCH_DATA = {
       ],
       "createdAt": "2026-11-06T01:56:30.753Z",
       "updatedAt": "2026-11-06T01:56:30.753Z",
-      "searchText": "申论】2026袁东大作文专项班 申论 申论】2026袁东大作文专项班 链接：https://pan.quark.cn/s/f9a168070a62 quark https://pan.quark.cn/s/f9a168070a62"
+      "searchText": "申论】2026袁东大作文专项班 申论 申论】2026袁东大作文专项班 链接：https://pan.quark.cn/s/f9a168070a62 quark https://pan.quark.cn/s/f9a168070a62 申论 2026袁东大作文专项班",
+      "sourceTitle": "申论】2026袁东大作文专项班"
     },
     {
       "id": "r1770",
-      "title": "申论】2026袁东申论超大杯刷题班",
+      "title": "申论 2026袁东申论超大杯刷题班",
       "url": "https://pan.quark.cn/s/35293fcd5361",
       "code": "",
       "platform": "quark",
@@ -30075,11 +30993,12 @@ window.PAN_SEARCH_DATA = {
       ],
       "createdAt": "2026-11-06T01:56:30.753Z",
       "updatedAt": "2026-11-06T01:56:30.753Z",
-      "searchText": "申论】2026袁东申论超大杯刷题班 申论 申论】2026袁东申论超大杯刷题班 链接：https://pan.quark.cn/s/35293fcd5361 quark https://pan.quark.cn/s/35293fcd5361"
+      "searchText": "申论】2026袁东申论超大杯刷题班 申论 申论】2026袁东申论超大杯刷题班 链接：https://pan.quark.cn/s/35293fcd5361 quark https://pan.quark.cn/s/35293fcd5361 申论 2026袁东申论超大杯刷题班",
+      "sourceTitle": "申论】2026袁东申论超大杯刷题班"
     },
     {
       "id": "r1771",
-      "title": "申论】2026袁东申论方法实战班",
+      "title": "申论 2026袁东申论方法实战班",
       "url": "https://pan.quark.cn/s/e4f458cb1905",
       "code": "",
       "platform": "quark",
@@ -30094,11 +31013,12 @@ window.PAN_SEARCH_DATA = {
       ],
       "createdAt": "2026-11-06T01:56:30.753Z",
       "updatedAt": "2026-11-06T01:56:30.753Z",
-      "searchText": "申论】2026袁东申论方法实战班 申论 申论】2026袁东申论方法实战班 链接：https://pan.quark.cn/s/e4f458cb1905 quark https://pan.quark.cn/s/e4f458cb1905"
+      "searchText": "申论】2026袁东申论方法实战班 申论 申论】2026袁东申论方法实战班 链接：https://pan.quark.cn/s/e4f458cb1905 quark https://pan.quark.cn/s/e4f458cb1905 申论 2026袁东申论方法实战班",
+      "sourceTitle": "申论】2026袁东申论方法实战班"
     },
     {
       "id": "r1772",
-      "title": "申论】2026袁东申论规范词+高分范文",
+      "title": "申论 2026袁东申论规范词+高分范文",
       "url": "https://pan.quark.cn/s/97eb24d17a90",
       "code": "",
       "platform": "quark",
@@ -30113,11 +31033,12 @@ window.PAN_SEARCH_DATA = {
       ],
       "createdAt": "2026-11-06T01:56:30.753Z",
       "updatedAt": "2026-11-06T01:56:30.753Z",
-      "searchText": "申论】2026袁东申论规范词+高分范文 申论 申论】2026袁东申论规范词+高分范文 链接：https://pan.quark.cn/s/97eb24d17a90 quark https://pan.quark.cn/s/97eb24d17a90"
+      "searchText": "申论】2026袁东申论规范词+高分范文 申论 申论】2026袁东申论规范词+高分范文 链接：https://pan.quark.cn/s/97eb24d17a90 quark https://pan.quark.cn/s/97eb24d17a90 申论 2026袁东申论规范词+高分范文",
+      "sourceTitle": "申论】2026袁东申论规范词+高分范文"
     },
     {
       "id": "r1773",
-      "title": "申论】2026袁东申论领跑营考前冲刺班（含行政执法大作文）",
+      "title": "申论 2026袁东申论领跑营考前冲刺班（含行政执法大作文）",
       "url": "https://pan.quark.cn/s/b3539f33e409",
       "code": "",
       "platform": "quark",
@@ -30132,11 +31053,12 @@ window.PAN_SEARCH_DATA = {
       ],
       "createdAt": "2026-11-06T01:56:30.753Z",
       "updatedAt": "2026-11-06T01:56:30.753Z",
-      "searchText": "申论】2026袁东申论领跑营考前冲刺班（含行政执法大作文） 申论 申论】2026袁东申论领跑营考前冲刺班（含行政执法大作文） 链接：https://pan.quark.cn/s/b3539f33e409 quark https://pan.quark.cn/s/b3539f33e409"
+      "searchText": "申论】2026袁东申论领跑营考前冲刺班（含行政执法大作文） 申论 申论】2026袁东申论领跑营考前冲刺班（含行政执法大作文） 链接：https://pan.quark.cn/s/b3539f33e409 quark https://pan.quark.cn/s/b3539f33e409 申论 2026袁东申论领跑营考前冲刺班（含行政执法大作文）",
+      "sourceTitle": "申论】2026袁东申论领跑营考前冲刺班（含行政执法大作文）"
     },
     {
       "id": "r1774",
-      "title": "申论】2026袁东申论领跑营套题实战班",
+      "title": "申论 2026袁东申论领跑营套题实战班",
       "url": "https://pan.quark.cn/s/66944a3b11da",
       "code": "",
       "platform": "quark",
@@ -30151,11 +31073,12 @@ window.PAN_SEARCH_DATA = {
       ],
       "createdAt": "2026-11-06T01:56:30.753Z",
       "updatedAt": "2026-11-06T01:56:30.753Z",
-      "searchText": "申论】2026袁东申论领跑营套题实战班 申论 申论】2026袁东申论领跑营套题实战班 链接：https://pan.quark.cn/s/66944a3b11da quark https://pan.quark.cn/s/66944a3b11da"
+      "searchText": "申论】2026袁东申论领跑营套题实战班 申论 申论】2026袁东申论领跑营套题实战班 链接：https://pan.quark.cn/s/66944a3b11da quark https://pan.quark.cn/s/66944a3b11da 申论 2026袁东申论领跑营套题实战班",
+      "sourceTitle": "申论】2026袁东申论领跑营套题实战班"
     },
     {
       "id": "r1775",
-      "title": "申论】2026袁东申论十大热点话题素材（万能对策）",
+      "title": "申论 2026袁东申论十大热点话题素材（万能对策）",
       "url": "https://pan.quark.cn/s/db83856060c0",
       "code": "",
       "platform": "quark",
@@ -30170,11 +31093,12 @@ window.PAN_SEARCH_DATA = {
       ],
       "createdAt": "2026-11-06T01:56:30.753Z",
       "updatedAt": "2026-11-06T01:56:30.753Z",
-      "searchText": "申论】2026袁东申论十大热点话题素材（万能对策） 申论 申论】2026袁东申论十大热点话题素材（万能对策） 链接：https://pan.quark.cn/s/db83856060c0 quark https://pan.quark.cn/s/db83856060c0"
+      "searchText": "申论】2026袁东申论十大热点话题素材（万能对策） 申论 申论】2026袁东申论十大热点话题素材（万能对策） 链接：https://pan.quark.cn/s/db83856060c0 quark https://pan.quark.cn/s/db83856060c0 申论 2026袁东申论十大热点话题素材（万能对策）",
+      "sourceTitle": "申论】2026袁东申论十大热点话题素材（万能对策）"
     },
     {
       "id": "r1776",
-      "title": "申论】2026袁东行政执法终极专项素材",
+      "title": "申论 2026袁东行政执法终极专项素材",
       "url": "https://pan.quark.cn/s/0dbaf42f01c6",
       "code": "",
       "platform": "quark",
@@ -30189,7 +31113,8 @@ window.PAN_SEARCH_DATA = {
       ],
       "createdAt": "2026-11-06T01:56:30.753Z",
       "updatedAt": "2026-11-06T01:56:30.753Z",
-      "searchText": "申论】2026袁东行政执法终极专项素材 申论 申论】2026袁东行政执法终极专项素材 链接：https://pan.quark.cn/s/0dbaf42f01c6 quark https://pan.quark.cn/s/0dbaf42f01c6"
+      "searchText": "申论】2026袁东行政执法终极专项素材 申论 申论】2026袁东行政执法终极专项素材 链接：https://pan.quark.cn/s/0dbaf42f01c6 quark https://pan.quark.cn/s/0dbaf42f01c6 申论 2026袁东行政执法终极专项素材",
+      "sourceTitle": "申论】2026袁东行政执法终极专项素材"
     }
   ],
   "updateBatches": [
@@ -32421,5 +33346,6 @@ window.PAN_SEARCH_DATA = {
         }
       ]
     }
-  ]
+  ],
+  "titleCleanedAt": "2026-11-29"
 };

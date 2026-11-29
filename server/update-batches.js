@@ -1,3 +1,4 @@
+const { cleanTitle } = require("./resource-title");
 const crypto = require('node:crypto');
 
 const platforms = { baidu: '百度网盘', quark: '夸克网盘' };
@@ -6,7 +7,7 @@ function normalizeEntry(raw, platform) {
     const url = new URL(raw.url || raw.newUrl);
     const hostname = platform === 'baidu' ? 'pan.baidu.com' : 'pan.quark.cn';
     if (!platforms[platform] || !['https:', 'http:'].includes(url.protocol) || url.hostname !== hostname || url.username || url.password || !/^\/s\/[\w-]+\/?$/.test(url.pathname)) return null;
-    const title = String(raw.title || '').trim().slice(0, 300);
+    const title = cleanTitle(raw.title).slice(0, 300);
     if (!title) return null;
     const code = String(raw.code || raw.newCode || url.searchParams.get('pwd') || '').trim().slice(0, 32);
     return { title, url: url.href, code };

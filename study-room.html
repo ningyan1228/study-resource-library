@@ -7,7 +7,8 @@
   <title>上岸自习室｜学习资源库</title>
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.css" />
-  <link rel="stylesheet" href="study-room.css?v=20260912-room-actions-v2" />
+  <link rel="stylesheet" href="study-room.css?v=20260817-white-noise-v1" />
+<link rel="stylesheet" href="study-room-fixes.css?v=20261129" />
 </head>
 <body>
   <main class="room-shell">
@@ -22,7 +23,7 @@
       <div class="scene-lamp"><i></i><b></b></div>
       <div class="scene-shelf"><span>申论</span><span>行测</span><span>面试</span><span>真题</span></div>
       <div class="scene-copy"><p>ANONYMOUS STUDY SPACE</p><h2>坐下，专心做完眼前这一件事。</h2><span id="roomConnection" role="status">正在连接自习室…</span></div>
-      <div class="online-badge"><i></i><strong id="studyRoomOnline">--</strong><span>位同学正在自习</span></div>
+      <div class="online-badge"><i></i><strong id="studyRoomOnline">0</strong><span>位同学正在自习</span></div>
     </section>
 
     <section class="classroom-layout" aria-label="可选座位的线上教室">
@@ -39,7 +40,7 @@
           <div class="card-heading"><div><small>STUDY BUDDIES</small><h2 id="partnerTitle">同频搭子</h2></div><span>匿名匹配</span></div>
           <p class="partner-lead">只展示与你同考类、同省份或同阶段的在线人数。</p>
           <div class="profile-fields"><label>考试类型<select id="examType"><option>公务员</option><option>事业单位</option><option>教招教资</option><option>其他</option></select></label><label>备考阶段<select id="studyStage"><option>起步</option><option selected>基础</option><option>强化</option><option>冲刺</option><option>面试</option></select></label><label class="wide">所在省份（可不选）<select id="studyRegion"><option>未选择</option><option>北京</option><option>天津</option><option>河北</option><option>山西</option><option>内蒙古</option><option>辽宁</option><option>吉林</option><option>黑龙江</option><option>上海</option><option>江苏</option><option>浙江</option><option>安徽</option><option>福建</option><option>江西</option><option>山东</option><option>河南</option><option>湖北</option><option>湖南</option><option>广东</option><option>广西</option><option>海南</option><option>重庆</option><option>四川</option><option>贵州</option><option>云南</option><option>西藏</option><option>陕西</option><option>甘肃</option><option>青海</option><option>宁夏</option><option>新疆</option></select></label></div>
-          <div class="match-grid" aria-live="polite"><article><strong id="matchExam">--</strong><span>同考类</span></article><article><strong id="matchStage">--</strong><span>同阶段</span></article><article><strong id="matchRegion">--</strong><span>同省份</span></article></div><p class="match-note" id="matchNote">选好信息后，系统将匿名寻找同频同学。</p>
+          <div class="match-grid" aria-live="polite"><article><strong id="matchExam">0</strong><span>同考类</span></article><article><strong id="matchStage">0</strong><span>同阶段</span></article><article><strong id="matchRegion">0</strong><span>同省份</span></article></div><p class="match-note" id="matchNote">选好信息后，系统将匿名寻找同频同学。</p>
         </section>
         <section class="room-card noise-card" aria-labelledby="noiseTitle">
           <div class="card-heading"><div><small>FOCUS AMBIENCE</small><h2 id="noiseTitle">专注氛围</h2></div><span id="noiseStatus" aria-live="polite">已关闭</span></div>
@@ -50,19 +51,18 @@
         </section>
       </aside>
       <section class="classroom-hall" aria-labelledby="classroomTitle">
-        <header class="classroom-board"><span>SHORE CLASSROOM · LIVE</span><h2 id="classroomTitle">安静自习，请选择一张空座位</h2><p><i></i><strong id="classroomOnline">--</strong> 位同学正在教室内</p></header><div class="reference-board-live reference-board-online-only" aria-live="polite"><span><b></b>当前 <strong id="boardOnlineCount">--</strong> 人在线</span></div>
+        <header class="classroom-board"><span>SHORE CLASSROOM · LIVE</span><h2 id="classroomTitle">安静自习，请选择一张空座位</h2><p><i></i><strong id="classroomOnline">0</strong> 位同学正在教室内</p></header>
         <div class="classroom-legend"><span><i class="empty"></i>空座可选</span><span><i class="mine"></i>我的座位</span><span><i class="busy"></i>同学正在专注</span></div>
         <div id="classroomSeats" class="classroom-seats" aria-live="polite"></div>
         <p id="seatSelectionNote" class="seat-selection-note">请选择一个空座入座；离开页面 2 分钟后座位会自动释放。</p>
       </section>
     </section>
-    <button id="toolsToggle" class="tools-launcher" type="button"><span>学习工具</span><small>番茄钟 · 同频搭子</small></button>
-    <div class="reference-wall-clock" aria-label="当前时间"><i class="n12">12</i><i class="n1">1</i><i class="n2">2</i><i class="n3">3</i><i class="n4">4</i><i class="n5">5</i><i class="n6">6</i><i class="n7">7</i><i class="n8">8</i><i class="n9">9</i><i class="n10">10</i><i class="n11">11</i><span class="clock-hour"></span><span class="clock-minute"></span><span class="clock-second"></span><b></b></div>
-    <aside class="reference-sidebar-surface" aria-label="自习室功能栏"></aside>
+    <div class="reference-wall-clock" aria-label="当前时间"><i class="n12">12</i><i class="n1">1</i><i class="n2">2</i><i class="n3">3</i><i class="n4">4</i><i class="n5">5</i><i class="n6">6</i><i class="n7">7</i><i class="n8">8</i><i class="n9">9</i><i class="n10">10</i><i class="n11">11</i><span class="clock-hour"></span><span class="clock-minute"></span><b></b></div>
+    <div class="reference-board-live" aria-live="polite"><span>▣ 此刻 <strong id="boardBrushCount">0</strong> 人在刷题</span><i>/</i><span>▣ <strong id="boardEssayCount">0</strong> 人在看申论</span></div>    <aside class="reference-sidebar-surface" aria-label="自习室功能栏"></aside>
     <section class="reference-live-seat-summary" aria-live="polite" aria-label="实时专注统计">
       <header><strong>今日专注席</strong><span>实时</span></header>
-      <div class="reference-live-stats"><article><b id="liveBrushCount">--</b><small>人在刷题</small></article><article><b id="liveEssayCount">--</b><small>人在看申论</small></article></div>
-      <p><i></i>当前 <strong id="referenceOnline">--</strong> 人在线 · 每 45 秒刷新</p>
+      <div class="reference-live-stats"><article><b id="liveBrushCount">0</b><small>人在刷题</small></article><article><b id="liveEssayCount">0</b><small>人在看申论</small></article></div>
+      <p><i></i>当前 <strong id="referenceOnline">0</strong> 人在线 · 每 45 秒刷新</p>
     </section>
     <button id="matchToggle" class="reference-match-toggle" type="button">匿名搭子匹配 <span>去匹配 ›</span></button>
     <button id="focusToggle" class="reference-focus-toggle" type="button">番茄钟 <strong id="referenceTimerMini">25:00</strong></button>
@@ -74,6 +74,25 @@
     </section>    <footer class="room-footer">上岸自习室不提供私聊，不保存个人身份信息。保持专注，也保持安全。</footer>
   </main>
   <script>window.STUDY_RESOURCE_API_BASE = "https://study-resource-api.gjsx.uno";</script>
-  <script src="study-room.js?v=20260912-room-actions-v2"></script>
+  <script src="study-room.js?v=20261129-seats"></script>
 </body>
 </html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

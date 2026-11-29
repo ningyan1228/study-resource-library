@@ -1,0 +1,19 @@
+html body .classroom-layout { display:grid!important;grid-template-columns:minmax(0,1fr) 320px!important;gap:24px!important;max-width:1160px!important;margin:auto!important;position:static!important; }
+html body .classroom-hall { grid-column:1!important;grid-row:1!important;position:relative!important;inset:auto!important;width:auto!important;height:auto!important;min-height:0!important;padding:24px!important;background:#fdfcf7!important;border:1px solid #e2dccb!important;border-radius:14px!important; }
+html body .classroom-hall::before,html body .classroom-hall::after { display:none!important; }
+html body .classroom-board,html body .classroom-legend,html body .seat-selection-note { position:static!important;transform:none!important;width:auto!important; }
+html body #classroomSeats { display:grid!important;grid-template-columns:repeat(6,minmax(0,1fr))!important;gap:12px!important;position:static!important;inset:auto!important;width:100%!important;height:auto!important;min-height:0!important;perspective:none!important;transform:none!important;padding:24px 0!important;visibility:visible!important;opacity:1!important; }
+html body #classroomSeats::before,html body #classroomSeats::after { display:none!important; }
+html body #classroomSeats .classroom-seat { display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:6px!important;position:static!important;inset:auto!important;width:100%!important;height:64px!important;transform:none!important;opacity:1!important;visibility:visible!important;border:1px solid #cfc7ae!important;border-radius:6px!important;background:#fdfcf7!important;box-shadow:none!important;padding:4px!important; }
+html body #classroomSeats .classroom-seat::before,html body #classroomSeats .classroom-seat::after,html body #classroomSeats .seat-person { display:none!important; }
+html body #classroomSeats .classroom-seat :is(.seat-number,.seat-task) { position:static!important;inset:auto!important;transform:none!important;background:none!important;color:#1c2420!important;padding:0!important;font-size:13px!important;line-height:1.3!important; }
+html body #classroomSeats .classroom-seat .seat-task { font-size:10px!important; }
+html body #classroomSeats .is-occupied { background:#eaf1e9!important; }
+html body #classroomSeats .is-mine { background:#1e5c3f!important; }
+html body #classroomSeats .is-mine :is(.seat-number,.seat-task) { color:white!important; }
+html body .classroom-side { grid-column:2!important;grid-row:1!important;position:static!important;display:flex!important;flex-direction:column!important;gap:16px!important;width:auto!important; }
+html body .classroom-side > *,html body .classroom-side .noise-card { position:static!important;inset:auto!important;width:auto!important;transform:none!important; }
+@media(max-width:800px) { html body .classroom-layout { display:flex!important;flex-direction:column!important;padding:0 16px!important; } html body .classroom-hall { padding:16px!important; } html body #classroomSeats { gap:6px!important; } }
+
+html body .orientation-prompt { display:none!important; }
+@media(max-width:800px){html body .room-scene{height:220px!important;min-height:220px!important}html body .window-note,html body .scene-shelf{display:none!important}html body .scene-copy{top:24px!important;left:20px!important;right:20px!important}html body .scene-copy h2{font-size:24px!important}html body .online-badge{bottom:16px!important}html body .classroom-board{padding:16px!important}html body .classroom-board h2{font-size:20px!important}}

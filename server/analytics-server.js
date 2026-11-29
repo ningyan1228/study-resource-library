@@ -1,3 +1,4 @@
+const { cleanTitle } = require("./resource-title");
 const http = require("http");
 const fs = require("fs");
 const path = require("path");
@@ -516,12 +517,12 @@ function normalizePlatform(value) {
 }
 
 function normalizeExtraLink(raw) {
-  const title = String(raw.title || "").trim().slice(0, 160);
+  const title = cleanTitle(raw.title).slice(0, 160);
   const url = String(raw.url || "").trim().slice(0, 800);
   if (!title || !/^https?:\/\//i.test(url)) return null;
   const platform = normalizePlatform(raw.platform || url);
   const section = String(raw.section || "后台新增").trim().slice(0, 80) || "后台新增";
-  const code = String(raw.code || "").trim().slice(0, 40);
+  const code = String(raw.code || new URL(url).searchParams.get("pwd") || "").trim().slice(0, 40);
   const context = String(raw.context || raw.description || title).trim().slice(0, 400) || title;
   return {
     id: raw.id || `${Date.now()}-${Math.random().toString(16).slice(2)}`,
@@ -540,6 +541,7 @@ function normalizeExtraLink(raw) {
 function addExtraLink(raw) {
   const item = normalizeExtraLink(raw);
   if (!item) return { ok: false, error: "标题或链接不正确" };
+  if (item.platform === "baidu" && !item.code && raw.confirmNoCode !== "1") return { ok: false, error: "百度链接未提供提取码。请补码，或确认该链接不需要提取码后勾选确认。" };
   const items = readExtraLinks();
   if (items.some((old) => old.url === item.url)) {
     return { ok: false, error: "这个链接已经存在" };
@@ -691,7 +693,7 @@ function getMaxPanResourceId(items) {
 
 function makeGitHubPanItem(link, nextId) {
   const platform = link.platform === "baidu" ? "baidu" : "quark";
-  const title = String(link.title || "未命名资料").trim();
+  const title = cleanTitle(link.title || "未命名资料");
   const section = String(link.section || "后台新增").trim() || "后台新增";
   const context = String(link.context || `${title} 链接：${link.url}`).trim();
   const code = String(link.code || "").trim();
@@ -1089,7 +1091,7 @@ function parseBulkBaiduText(rawText) {
       const before = line.slice(0, match.index)
         .replace(/(?:百度网盘)?\s*(?:链接|地址|url)\s*[:：=]?\s*$/i, "")
         .trim();
-      const title = before || findPreviousBulkTitle(lines, lineIndex);
+      const title = cleanTitle(before || findPreviousBulkTitle(lines, lineIndex));
       const lookahead = [line.slice(match.index), lines[lineIndex + 1] || "", lines[lineIndex + 2] || ""].join(" ");
       const codeFromText = extractBaiduPwdFromText(lookahead);
 
@@ -1125,7 +1127,7 @@ async function readGitHubPanSearchDataFile() {
 }
 
 function createBulkBaiduNewItem(record, nextId, defaultSection) {
-  const title = String(record.title || "未命名百度资料").trim();
+  const title = cleanTitle(record.title || "未命名百度资料");
   const section = String(defaultSection || "百度批量新增").trim() || "百度批量新增";
   const context = `百度网盘批量导入：${title}`;
   const code = String(record.newCode || record.code || "").trim();
@@ -1166,6 +1168,7 @@ function createBaiduBulkPlan(rawText, panData, defaultSection = "百度批量新
 
   const plan = {
     ok: true,
+    missingCodes: parsed.records.filter(row => !row.code),
     rawCount: parsed.records.length,
     defaultSection: String(defaultSection || "百度批量新增").trim() || "百度批量新增",
     replace: [],
@@ -1450,7 +1453,7 @@ function parseBulkQuarkText(rawText) {
       const before = line.slice(0, match.index)
         .replace(/(?:夸克网盘)?\s*(?:链接|地址|url)\s*[:：=]?\s*$/i, "")
         .trim();
-      const title = before || findPreviousQuarkBulkTitle(lines, lineIndex);
+      const title = cleanTitle(before || findPreviousQuarkBulkTitle(lines, lineIndex));
 
       try {
         const normalizedUrl = normalizeQuarkUrl(rawUrl);
@@ -1470,7 +1473,7 @@ function parseBulkQuarkText(rawText) {
 }
 
 function createBulkQuarkNewItem(record, nextId, defaultSection, now = new Date().toISOString()) {
-  const title = String(record.title || "未命名夸克资料").trim();
+  const title = cleanTitle(record.title || "未命名夸克资料");
   const section = String(defaultSection || "夸克批量新增").trim() || "夸克批量新增";
   const context = `夸克网盘批量导入：${title}`;
   const url = String(record.newUrl || record.url || "").trim();
@@ -2145,6 +2148,7 @@ function summarizePanSearchData(panData) {
     ok: true,
     fetchedAt: new Date().toISOString(),
     total: items.length,
+    missingCodes: items.filter(item=>item.platform === "baidu" && item.url && !item.code && !/[?&]pwd=/.test(item.url)).map(item=>({title:item.title,url:item.url})),
     platform,
     categories: {
       total: categories.size,
@@ -2259,6 +2263,7 @@ function renderBulkBaiduResult(notice = {}) {
   const failed = status === "error";
   const summary = plan.summary || { raw: 0, uniqueTitles: 0, replace: 0, add: 0, unchanged: 0, inputDuplicate: 0, targetDuplicate: 0, unmatchedTarget: 0, ignored: 0 };
   const executableChanges = Number(summary.replace || 0) + Number(summary.add || 0);
+  const missingCodeNotice = plan.missingCodes?.length ? `<p class="hint" style="color:#b45309">警告：${plan.missingCodes.length} 条百度链接未提供提取码，请逐条确认能否直接访问后再提交。</p>` : "";
   const confirmation = status === "preview"
     ? executableChanges > 0
       ? `
@@ -2280,6 +2285,7 @@ function renderBulkBaiduResult(notice = {}) {
           ${notice.bulkCommit ? `<a href="${escapeHtml(notice.bulkCommit)}" target="_blank" rel="noopener noreferrer">查看 GitHub 提交</a>` : ""}
         </div>
       </div>
+      ${missingCodeNotice}
       <div class="bulk-counts">
         <div><span>原始链接</span><strong>${summary.raw ?? summary.parsed ?? 0}</strong></div>
         <div><span>不同标题</span><strong>${summary.uniqueTitles ?? summary.parsed ?? 0}</strong></div>
@@ -2562,12 +2568,13 @@ function renderAdminPage(stats, token, notice = {}, resourceSummary = null) {
           <label>网盘链接<input name="url" required placeholder="https://pan.quark.cn/s/..." /></label>
           <label>平台<select name="platform"><option value="quark">夸克</option><option value="baidu">百度</option></select></label>
           <label>分类<input name="section" placeholder="例如：行测 / 申论 / 面试" /></label>
-          <label>提取码<input name="code" placeholder="百度网盘提取码，可不填" /></label>
-          <label class="full">说明<textarea name="context" placeholder="简短说明，搜索时也会匹配这里"></textarea></label>
+          <label>提取码<input name="code" placeholder="优先填写；也可从链接 pwd 参数读取" /></label>
+          <label class="full"><span><input type="checkbox" name="confirmNoCode" value="1" /> 已检查此百度链接，无需提取码也可访问（无码时必选）</span></label><label class="full">说明<textarea name="context" placeholder="简短说明，搜索时也会匹配这里"></textarea></label>
           <div class="full"><button type="submit">保存到搜索库</button></div>
         </form>
         <p class="hint">这里新增的是服务器增量数据，不会改 GitHub 上的大文件 pan-search-data.js。适合日常快速补链接。</p>
       </section>
+      <details class="panel" style="padding:18px"><summary>筛选：百度资源无提取码（静态库＋后台新增）</summary><p>只列缺码候选，不代表链接一定失效。补码前请打开分享页核实。</p>${resourceSummary?.ok ? [...(resourceSummary.missingCodes || []), ...extraLinks.filter(item=>item.platform === 'baidu' && !item.code && !/[?&]pwd=/.test(item.url))].map(item=>`<p><a href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.title)}</a></p>`).join('') || '<p>当前未发现缺码候选。</p>' : '<p>静态库暂未读取成功，请刷新后重试。</p>'}</details>
       ${renderBulkBaiduPanel(notice)}
       ${renderBulkQuarkPanel(notice)}
       <section class="panel manager sync-manager" id="github-sync" style="margin-top:18px">
@@ -2903,7 +2910,8 @@ const server = http.createServer(async (req, res) => {
     const token = getRequestToken(req, url);
     if (!isAdminToken(token)) return sendHtml(res, req, 403, renderAdminLogin("TOKEN 不正确"));
     const body = await readBody(req);
-    addExtraLink(readFormBody(body));
+    const added = addExtraLink(readFormBody(body));
+    if (!added.ok) return sendHtml(res, req, 400, `<main><h1>资料未保存</h1><p>${escapeHtml(added.error)}</p><a href="/admin#supplement">返回补充资料</a></main>`);
     sendAdminRedirect(res, "/admin?link=ok#link-manager", token);
     return;
   }

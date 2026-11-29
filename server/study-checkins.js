@@ -41,7 +41,7 @@ module.exports = function studyCheckins(dataDir, clock = () => Date.now()) {
   function snapshot(at = clock(), items = read()) {
     const today = items.filter(item => item.day === day(at) && item.status === 'visible');
     today.sort((a, b) => Date.parse(b.updatedAt) - Date.parse(a.updatedAt));
-    return { day: day(at), count: today.length, items: today.slice(0, 50).map(publicItem) };
+    return { day: day(at), count: today.length, totalCount: items.filter(item => item.status === 'visible').length, items: today.slice(0, 50).map(publicItem) };
   }
   function mine(key, at = clock()) {
     const ownerHash = keyHash(key);

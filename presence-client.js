@@ -28,8 +28,8 @@
     const site = document.querySelector('#siteGlobalOnline'), peers = document.querySelector('#focusPresence');
     const known = lastSnapshot && Date.now() - receivedAt >= 0 && Date.now() - receivedAt <= snapshotMaxAge;
     const state = fresh && known ? 'fresh' : 'reconnecting';
-    if (site) site.textContent = known ? `${lastSnapshot.onlineCount} 人在线${fresh ? '' : ' · 更新中'}` : '人数正在连接…';
-    if (peers) peers.textContent = known ? fresh ? `此刻 ${lastSnapshot.focusCount} 人一起专注` : `上次 ${lastSnapshot.focusCount} 人专注 · 重连中` : '陪学人数正在连接…';
+    if (site) site.textContent = "";
+    if (peers) peers.textContent = fresh && known && lastSnapshot.focusCount > 0 ? `此刻 ${lastSnapshot.focusCount} 人一起专注` : "按自己的节奏，安心学习";
     for (const element of [site, peers].filter(Boolean)) {
       element.dataset.presenceState = state;
       element.title = known ? `${fresh ? '最近更新' : '正在重连，显示上次结果'}：${new Intl.DateTimeFormat('zh-CN', { timeZone: 'Asia/Shanghai', hour: '2-digit', minute: '2-digit', second: '2-digit', hourCycle: 'h23' }).format(new Date(lastSnapshot.updatedAt))}` : '网络恢复后会自动更新人数';

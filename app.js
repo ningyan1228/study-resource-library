@@ -106,7 +106,7 @@ const resources = [
 ];
 
 const quickNames = ["学习资料使用指南", "资料保存教程演示"];
-const hotSearchTerms = ["超格", "花生十三", "上岸村", "申论", "面试", "事业单位", "教资", "小黑", "袁东"];
+const hotSearchTerms = ["国考面试", "面试", "申论", "行测", "花生十三", "事业单位", "教资", "袁东"];
 const featuredNames = ["飞书总目录", "公考类资料大合集", "2027名师 行测、职测、申论模块分类", "2026名师 行测、职测、申论模块分类", "事业单位", "公考面试", "教师招聘、教师资格 特岗 教师面试", "资料保存教程演示"];
 const quickEntryTitles = ["飞书总目录", "公考类资料大合集", "教师招聘、教师资格 特岗 教师面试", "资料保存教程演示"];
 const quickEntryCopy = {
@@ -676,7 +676,7 @@ function renderResourceOverview() {
           <span class="section-icon">目</span>
           <div>
             <h2>全部分类</h2>
-            <p>按考试类型和资源类型浏览。</p>
+            <p>按考试类型和资源类型浏览。飞书目录含历史考季资料，请以文档正文年份为准；新课可用站内搜索。</p>
           </div>
         </div>
         <div class="section-actions">
@@ -1012,7 +1012,7 @@ function renderPanSearchResults() {
   const container = document.querySelector("#panSearchResults");
   if (!container) return;
 
-  const queryTokens = panSearchTokens(state.query);
+  let queryTokens = panSearchTokens(state.query);
   if (!queryTokens.length) {
     container.hidden = true;
     container.innerHTML = "";
@@ -1381,7 +1381,7 @@ function buildSearchDiscovery(query) {
   const tokens = panSearchTokens(query), escape = panSearchEscapeHtml;
   const matched = tokens.length ? panSearchData.items.filter(item => panSearchItemMatches(item, tokens)) : panSearchData.items;
   const verified = matched.filter(item => getSearchAvailability(item) === 2).length;
-  if (!tokens.length) return '<div class="search-idle"><div class="search-idle-terms"><span>试试</span>' + hotSearchTerms.slice(0,5).map(term=>'<button type="button" data-suggest="'+escape(term)+'">'+escape(term)+'</button>').join('') + '</div><div class="search-idle-meta"><span>'+matched.length.toLocaleString('zh-CN')+' 份资源</span>'+(verified?'<span><i aria-hidden="true"></i>'+verified.toLocaleString('zh-CN')+' 份已验证</span>':'')+'</div></div>';
+  if (!tokens.length) return '<div class="search-idle"><div class="search-idle-terms"><span>试试</span>' + hotSearchTerms.slice(0,5).map(term=>'<button type="button" data-suggest="'+escape(term)+'">'+escape(term)+'</button>').join('') + '</div><div class="search-idle-meta"><span>'+matched.length.toLocaleString('zh-CN')+' 个网盘链接</span>'+'<span>链接持续巡检中</span>'+'</div></div>';
   const categories = new Map();
   matched.forEach(item=>{const name=item.section||'';if(!name||/批量|后台|未分类|server|admin/i.test(name))return;categories.set(name,(categories.get(name)||0)+1);});
   const suggestions=getSearchSuggestionItems(query).slice(0,4);
@@ -1843,8 +1843,8 @@ function getLinkCareStatus(item) {
 
 function renderLinkCareStatus(item) {
   const status = getLinkCareStatus(item);
-  if (status === "pending") return '<span class="link-care-status is-pending">待补链</span>';
-  if (status === "recovered") return '<span class="link-care-status is-recovered">已恢复</span>';
+  if (status === "pending") return '<span class="link-care-status is-pending" title="收到失效反馈，等待核实或补充链接">待核实 / 补链</span>';
+  if (status === "recovered") return '<span class="link-care-status is-recovered" title="曾收到失效反馈，维护者已补充链接；不代表文件完整性保证">已恢复</span>';
   return '';
 }
 
@@ -1963,13 +1963,24 @@ function bindSearchExperienceControls(container) {
 function renderPanSearchResults() {
   const container = document.querySelector("#panSearchResults");
   if (!container) return;
-  const queryTokens = panSearchTokens(state.query);
+  let queryTokens = panSearchTokens(state.query);
   if (!queryTokens.length) { container.hidden = true; container.innerHTML = ""; document.body.classList.remove("editorial-search-active"); return; }
 
-  const allMatched = panSearchData.items.filter((item) => panSearchItemMatches(item, queryTokens));
+  let allMatched = panSearchData.items.filter(item => panSearchItemMatches(item, queryTokens));
+  let splitHint = '';
+  if (!allMatched.length) {
+    const split = state.query.replace(/(20\d{2}|国考|省考|行测|申论|面试|教资|考研|事业单位)/g,' $1 ').trim().split(/\s+/).filter(Boolean);
+    if(split.length>queryTokens.length){queryTokens=split;allMatched=panSearchData.items.filter(item=>panSearchItemMatches(item,split));if(allMatched.length)splitHint='已为你拆分关键词：'+split.join(' · ');else { allMatched=panSearchData.items.filter(item=>split.filter(token=>panSearchItemSearchText(item).includes(token)).length>=Math.min(2,split.length)); if(allMatched.length)splitHint='未找到全部关键词同时匹配的资料，以下为至少匹配两个词的相关结果：'+split.join(' · '); }}
+  }
   const controls = renderSearchControls(allMatched);
   const sourceMatched = allMatched.filter((item) => resourceSearchExperience.platform === "all" || item.platform === resourceSearchExperience.platform);
-  const courseMatched = sourceMatched.filter((item) => resourceSearchExperience.course === "all" || String(item.section || "未分类") === resourceSearchExperience.course);
+  const rawCourseMatched = sourceMatched.filter((item) => resourceSearchExperience.course === "all" || String(item.section || "未分类") === resourceSearchExperience.course);
+  const titleGroups = new Map();
+  for(const item of sortSearchItems(rawCourseMatched,queryTokens)) {
+    const key=displayTitle(item.title).replace(/[\s\p{P}\p{S}]/gu,'').toLowerCase();
+    const group=titleGroups.get(key);if(group)group.alternatives.push(item);else titleGroups.set(key,{...item,alternatives:[]});
+  }
+  const courseMatched=[...titleGroups.values()];
   const visible = sortSearchItems(courseMatched, queryTokens).slice(0, resourceSearchExperience.limit);
   const totals = panSearchData.totals?.unique || {};
 
@@ -1979,11 +1990,12 @@ function renderPanSearchResults() {
       <div><span class="panel-label">网盘搜索</span><h2>“${panSearchEscapeHtml(state.query)}” 的资料结果</h2><p>共 ${courseMatched.length} 条 · ${resourceSearchExperience.sort === "available" ? "已验证的排在前面" : "按当前排序展示"}</p></div>
       <button class="pan-clear-button" type="button">清空搜索</button>
     </header>
+    ${splitHint ? `<p class="search-fallback-note">${panSearchEscapeHtml(splitHint)}</p>` : ""}
     ${controls}
 
 
     <div class="pan-result-grid is-unified">
-      <section class="pan-result-column is-wide"><div class="pan-column-heading"><h3>${resourceSearchExperience.sort === "available" ? "最新可用 / 已验证优先" : "筛选结果"}</h3><span>${courseMatched.length}</span></div><div class="pan-result-list">${visible.length ? visible.map((item, index) => renderPanSearchItem(item, queryTokens, index)).join("") : renderSmartSearchEmpty(queryTokens)}</div></section>
+      <section class="pan-result-column is-wide"><div class="pan-column-heading"><h3>${resourceSearchExperience.sort === "available" ? "最新可用 / 已验证优先" : "筛选结果"}</h3><span>${courseMatched.length}</span></div><div class="pan-result-list">${visible.length ? visible.map((item, index) => renderPanSearchItem(item, queryTokens, index) + (item.alternatives?.length ? '<details class="same-title-links"><summary>同名另有 '+item.alternatives.length+' 个网盘入口 ↓</summary>'+item.alternatives.map(alt=>renderPanSearchItem(alt,queryTokens,index)).join('')+'</details>' : '')).join("") : renderSmartSearchEmpty(queryTokens)}</div></section>
     </div>
   `;
 
@@ -1999,16 +2011,27 @@ function renderPanSearchResults() {
     const favorite = card.querySelector('[data-resource-favorite]');
     if (favorite && more) more.before(favorite);
   });
-  container.insertAdjacentHTML('beforeend', '<button type="button" class="editorial-request" data-resource-request>没找到？登记想找的资料 →</button>');
+  container.insertAdjacentHTML('beforeend', '<button type="button" class="editorial-browse">按分类找资料 →</button><button type="button" class="editorial-request" data-resource-request>没找到？登记想找的资料 →</button>');
+  container.querySelector('.editorial-browse').addEventListener('click',()=>{container.querySelector('.pan-clear-button').click();location.hash='overview';});
   document.body.classList.add('editorial-search-active');
   bindSearchExperienceControls(container);
-  container.querySelectorAll("[data-copy-url]").forEach((button) => button.addEventListener("click", async () => { const copied = await copyPanSearchText(button.dataset.copyUrl); sendServerEvent("copy_link", { url: button.dataset.copyUrl, query: state.query.trim() }); button.textContent = copied ? "已复制" : "手动复制"; window.setTimeout(() => { button.textContent = "复制链接"; }, 1300); }));
-  container.querySelectorAll("[data-report-broken]").forEach((button) => button.addEventListener("click", () => { if (!window.confirm("请仅在已打开网盘并确认链接失效后提交。确认后将进入待补链队列。")) return; const payload = { title: button.dataset.reportTitle || "", url: button.dataset.reportBroken || "", platform: button.dataset.reportPlatform || "", query: state.query.trim() }; sendServerEvent("broken_link", payload); trackBaiduEvent("resource_feedback", "broken_link", payload.title || payload.url); resourceSearchExperience.linkCareByUrl.set(canonicalResourceUrl(payload.url), "pending"); resourceSearchExperience.brokenSummary.pending += 1; showSiteToast("已加入待补链队列，维护完成后会显示已恢复"); renderPanSearchResults(); }));
+  container.querySelectorAll("[data-copy-url]").forEach((button) => button.addEventListener("click", async () => { const copied = await copyPanSearchText(button.dataset.copyText || button.dataset.copyUrl); sendServerEvent("copy_link", { url: button.dataset.copyUrl, query: state.query.trim() }); button.textContent = copied ? "已复制" : "手动复制"; window.setTimeout(() => { button.textContent = "复制链接"; }, 1300); }));
+  container.querySelectorAll('[data-report-broken]').forEach(button => button.addEventListener('click', async () => {
+    button.closest('details')?.removeAttribute('open');
+    if (!await askSiteQuestion({title:'反馈链接失效',message:'请先打开网盘核实。确认网盘提示链接失效后，我们会将这条资料加入待核查队列。'})) return;
+    button.disabled=true;
+    const payload={title:button.dataset.reportTitle||'',url:button.dataset.reportBroken||'',platform:button.dataset.reportPlatform||'',query:state.query.trim()};
+    try {
+      if(!serverApiBase)throw Error('服务暂未连接，请稍后重试');
+      const response=await fetch(serverApiBase+'/api/events',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({type:'broken_link',payload,page:location.href,ts:Date.now()})});
+      const data=await response.json();if(!response.ok||!data.ok)throw Error(data.error||'提交失败，请重试');
+      resourceSearchExperience.linkCareByUrl.set(canonicalResourceUrl(payload.url),'pending');
+      showSiteToast('反馈已保存，将核查并补充链接');renderPanSearchResults();
+    }catch(error){showSiteToast(error.message||'提交失败，请稍后重试');}finally{button.disabled=false;}
+  }));
 }
 
-function displayTitle(value) {
-  return String(value || '').replace(/[\p{Extended_Pictographic}\uFE0F\u200D]/gu, '').replace(/^\s*\d{1,2}[、.．]\s*/, '').replace(/[【】\[\]]/g, ' ').replace(/\s+/g, ' ').trim();
-}
+function displayTitle(value) { return window.ResourceTitle.cleanTitle(value); }
 function renderPanSearchItem(item, queryTokens, index = 0) {
   const platformName = item.platform === 'quark' ? '夸克' : '百度';
   const category = String(item.section || '').split(/[·/＞>]/)[0].trim();
@@ -2160,9 +2183,12 @@ const DRIFT_BOTTLE_MESSAGES = [
   "愿所有坚持，都有回信。",
 ];
 const COUNTDOWN_TARGETS = {
-  national: { date: "2026-11-29T00:00:00+08:00", label: "2027 国考公共科目笔试" },
-  province: { date: "2027-03-27T00:00:00+08:00", label: "2027 省考联考（预计）" },
-  teacher: { date: "2027-04-17T00:00:00+08:00", label: "2027 春季教招（预计）" },
+ national: {date:'2026-11-29',label:'2027 国考公共科目笔试',source:'https://legalinfo.moj.gov.cn/zhfxfzzx/fzzxyw/202610/t20261013_540645.html'},
+ graduate: {date:'2026-12-19',label:'2027 考研初试（12月19—20日）',source:'https://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202609/t20260924_1451846.html'},
+ province: {label:'2027 省考',note:'各省公告为准'},
+ teacher: {label:'2027 教师招聘',note:'各地公告为准'},
+ qualification: {label:'2027 教师资格考试',note:'日期待核实'},
+ law: {label:'2027 法考',note:'日期待核实'}
 };
 
 function startOfLocalDay(date = new Date()) {
@@ -2177,14 +2203,13 @@ function renderStudyCompanion() {
   if (sign) sign.textContent = quote;
   if (signMeta) signMeta.textContent = meta;
 
-  Object.entries(COUNTDOWN_TARGETS).forEach(([key, info]) => {
-    const item = document.querySelector(`[data-countdown="${key}"]`);
-    if (!item) return;
-    const target = new Date(info.date);
-    const remaining = Math.max(0, Math.ceil((target.getTime() - startOfLocalDay().getTime()) / 86400000));
-    item.querySelector("span").textContent = info.label;
-    item.querySelector("strong").textContent = String(remaining);
-  });
+  const grid=document.querySelector('[data-countdown]')?.parentElement;
+  const today=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Shanghai',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+  if(grid) grid.innerHTML=Object.entries(COUNTDOWN_TARGETS).map(([key,info])=>{
+    const days=info.date ? Math.ceil((Date.parse(info.date+'T00:00:00+08:00')-Date.parse(today+'T00:00:00+08:00'))/86400000):null;
+    const value=days===null?'待公布':days<0?'已结束':days===0?'今日开考':days;
+    return '<article data-countdown="'+key+'"><span>'+info.label+'</span><strong style="font-size:24px">'+value+'</strong><small>'+(typeof value==='number'?'天':info.note||'')+'</small>'+(info.source?'<a target="_blank" rel="noopener noreferrer" href="'+info.source+'">官方公告 ↗</a>':'')+'</article>';
+  }).join('');
 }
 
 function makeDriftBottle(message, duration = 15) {
@@ -2230,7 +2255,8 @@ function bindDriftBottleBoard() {
   scheduleNonCriticalTask(() => loadApprovedDriftBottles(track), 900);
 
   document.querySelector("#leaveDriftBottle")?.addEventListener("click", async (event) => {
-    const message = window.prompt("留下一句想和同路人说的话（不超过48字）");
+    const button = event.currentTarget;
+    const message = await askSiteQuestion({title:"留一句给同路人",message:"不超过48字，审核通过后公开展示。请勿填写联系方式等隐私信息。",input:true});
     const text = String(message || "").trim().replace(/\s+/g, " ");
     if (!text) return;
     if (text.length > 48) {
@@ -2241,7 +2267,7 @@ function bindDriftBottleBoard() {
       window.alert("留言服务暂未连接，请稍后再试。");
       return;
     }
-    const button = event.currentTarget;
+    
     const originalText = button?.textContent;
     if (button) {
       button.disabled = true;
@@ -2255,9 +2281,9 @@ function bindDriftBottleBoard() {
       });
       const data = await response.json().catch(() => ({}));
       if (!response.ok || !data?.ok) throw new Error(data?.error || "投递失败");
-      window.alert("已寄出，管理员通过公开后才会在首页展示。");
+      showSiteToast("已寄出，审核通过后将在首页展示。");
     } catch (error) {
-      window.alert(error?.message || "投递失败，请稍后再试。");
+      showSiteToast(error?.message || "投递失败，请稍后再试。");
     } finally {
       if (button) {
         button.disabled = false;
