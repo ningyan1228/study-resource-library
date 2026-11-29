@@ -667,6 +667,7 @@ function renderResources() {
 }
 
 function renderResourceOverview() {
+  if (window.renderInkOverview) return window.renderInkOverview(resources);
   const totalItems = resources.reduce((sum, section) => sum + section.items.length, 0);
 
   return `
@@ -2671,3 +2672,4 @@ scheduleNonCriticalTask(loadShoreLetter, 700);
 
 // Initialize after all search state is ready.
 refreshSearchDiscovery();
+
