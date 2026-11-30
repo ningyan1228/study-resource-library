@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f5f1e9" />
+  <meta name="description" content="按分类浏览学习资料，保留飞书原版目录，支持全站搜索。" />
+  <title>分类资料｜学习资源库</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="typography.css?v=20261129-wenkai" />
+  <link rel="stylesheet" href="category.css?v=20261130-category1" />
+  <script defer src="resource-catalog.js?v=20261130-category1"></script>
+  <script defer src="category.js?v=20261130-category1"></script>
+</head>
+<body>
+  <div class="category-shell">
+    <header class="category-topbar"><a class="category-brand" href="index.html"><span>学</span> 学习资源库</a><a class="back-home" href="index.html">← 返回首页</a></header>
+    <main>
+      <header class="category-hero">
+        <div><p class="category-eyebrow">循类寻书 · 静心向学</p><h1 id="categoryTitle">分类资料</h1><p id="categoryDescription"></p></div>
+        <div class="original-entry"><a id="originalDirectory" class="ink-button" href="https://di0occkvoyb.feishu.cn/wiki/MNt9w7LfeiXi5Xkvj0gcOo8Cnfs" target="_blank" rel="noopener noreferrer">飞书原版目录 ↗</a><small id="originalNote"></small></div>
+      </header>
+      <nav id="categoryNav" class="category-nav" aria-label="资料分类"></nav>
+      <section class="category-search" aria-label="查找资料">
+        <form id="categorySearch" action="index.html" method="get"><label for="categoryQuery">搜索资料</label><div class="search-controls"><input id="categoryQuery" type="search" name="q" maxlength="200" placeholder="输入科目、老师或资料名称" autocomplete="off" /><button type="submit" class="ink-button">搜索</button></div></form>
+        <div class="search-help"><span>先查本页目录，没有匹配时自动进入全站搜索。</span><a id="globalSearch" href="index.html#searchInput">去全站搜索 →</a></div>
+      </section>
+      <div class="directory-toolbar"><p id="resultCount" role="status"></p><button id="clearQuery" type="button" hidden>清空搜索</button></div>
+      <nav id="groupNav" class="group-nav" aria-label="本页科目分组"></nav>
+      <div id="categoryEntries"></div>
+      <section id="categoryEmpty" class="category-empty" hidden><h2>本页目录暂无匹配</h2><p>更多老师、课程和网盘资料可以在全站搜索中查找。</p><a id="emptySearch" class="ink-button" href="index.html">带关键词去全站搜索 →</a></section>
+      <details class="category-source"><summary>资料来源与日期说明</summary><p id="sourceNote"></p><p>这里保留原始标题和链接，不补写单条资料简介。现有入口没有可核实的最后编辑日期，因此不显示更新时间；文档标题中的年份沿用原名称。</p><p>飞书原版目录继续保留。需要查找具体老师、课程或网盘链接，可使用全站搜索。</p></details>
+      <noscript><p>请启用 JavaScript 查看分类条目，也可直接打开上方的飞书原版目录。</p></noscript>
+    </main>
+    <footer>少一点翻找，多一点专注。<a href="study-room.html">去上岸自习室 →</a></footer>
+  </div>
+  <p id="copyStatus" class="copy-status" role="status" hidden></p>
+</body>
+</html>
