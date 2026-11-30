@@ -5911,10 +5911,10 @@
     },
     "3751c23d2146439b55e95efd105c003b964429c203faa2dee34b38c40b3faf6b": {
       "category": "civil",
-      "group": "综合资料",
-      "manual": false,
-      "revision": 1,
-      "updatedAt": "2026-11-30T14:31:09.531Z"
+      "group": "专项考试",
+      "manual": true,
+      "revision": 2,
+      "updatedAt": "2026-11-30T15:32:21.404Z"
     },
     "a6961447477f5fa3e76658e5152656c9886e805f786420224662e7ab0fd08ee7": {
       "category": "civil",
@@ -12217,5 +12217,5 @@
       "updatedAt": "2026-11-30T14:31:09.535Z"
     }
   },
-  "updatedAt": "2026-11-30T15:30:44.434Z"
+  "updatedAt": "2026-11-30T15:32:21.404Z"
 }
