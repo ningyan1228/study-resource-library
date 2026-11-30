@@ -1009,7 +1009,7 @@ html body.has-static-wallpaper .site-static-background-transition {
           panel.classList.add("has-site-notice");
           panel.classList.toggle("notice-maintenance", tone === "maintenance");
           panel.classList.toggle("notice-recovered", tone === "recovered");
-          copy.innerHTML = "<span>" + labels[tone] + "</span><strong>" + escapeHtml(notice.title || "资料库公告") + "</strong><small>" + escapeHtml(notice.message || "请留意最新资料说明。") + "</small>";
+          copy.innerHTML = "<span>" + labels[tone] + "</span><strong>" + escapeHtml(notice.title || "资料库公告") + '</strong><span class="notice-reading-actions"><button type="button" class="notice-read-full">查看完整公告 ↗</button></span>';
         };
         fetch(base + "/api/site-notice", { headers: { Accept: "application/json" } })
           .then(function (response) { return response.ok ? response.json() : null; })
@@ -1017,7 +1017,7 @@ html body.has-static-wallpaper .site-static-background-transition {
           .catch(function () {});
       })();
     </script>    <script defer src="pan-search-data.js?v=20261129-guokao-answers"></script>
-    <script defer src="resource-actions.js?v=20261009-2"></script><script defer src="presence-client.js?v=20261129-online-restored"></script><script defer src="app.js?v=20261129-notice-frame"></script><script defer src="resource-requests.js?v=20261009-progress-2"></script><script defer src="focus-study-card.js?v=20261101-speed"></script><script defer src="focus-companion.js?v=20261009-presence-reconnect"></script><script defer src="study-checkins.js?v=20261129-total"></script>
+    <script defer src="resource-actions.js?v=20261009-2"></script><script defer src="presence-client.js?v=20261129-online-restored"></script><script defer src="app.js?v=20261130-notice-compact"></script><script defer src="resource-requests.js?v=20261009-progress-2"></script><script defer src="focus-study-card.js?v=20261101-speed"></script><script defer src="focus-companion.js?v=20261009-presence-reconnect"></script><script defer src="study-checkins.js?v=20261129-total"></script>
     <script defer src="update-history.js?v=20261027-1"></script>
   </body>
 </html>

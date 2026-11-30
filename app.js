@@ -2114,7 +2114,7 @@ function renderSiteNotice(notice) {
   panel.classList.add("has-site-notice");
   panel.classList.toggle("notice-maintenance", tone === "maintenance");
   panel.classList.toggle("notice-recovered", tone === "recovered");
-  copy.innerHTML = `<span>${labels[tone]}</span><strong>${title}</strong><small class="site-notice-message" tabindex="0" role="region" aria-label="公告正文，可滚动阅读">${message}</small><span class="notice-reading-actions"><small class="notice-scroll-hint"></small><button type="button" class="notice-read-full">查看完整公告 ↗</button></span>${time ? `<time class="site-notice-time">${time} 发布</time>` : ""}`;
+  copy.innerHTML = `<span>${labels[tone]}</span><strong>${title}</strong><span class="notice-reading-actions"><button type="button" class="notice-read-full">查看完整公告 ↗</button></span>`;
 }
 
 // Delegation keeps the reader available after notice refreshes.
