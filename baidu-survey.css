@@ -20,5 +20,5 @@
 #baiduSurvey :focus-visible{outline:2px solid #9a4235;outline-offset:3px}
 @media(max-width:480px){#baiduSurvey{padding:16px}#baiduSurvey h2{font-size:19px}#baiduSurvey legend{font-size:16px}}
 /* The site applies important rules to every dialog; scope these overrides to this survey. */
-html body #baiduSurvey{border:3px double #787267!important;border-radius:3px!important;background-color:#faf6ee!important;background-image:url('assets/ink-notice-cloud-corner.svg')!important;background-size:26px!important;background-position:5px 5px!important;background-repeat:no-repeat!important;box-shadow:0 12px 36px #24251f26!important}
+@layer literary-room { html body #baiduSurvey{border:3px double #787267!important;border-radius:3px!important;background-color:#faf6ee!important;background-image:url('assets/ink-notice-cloud-corner.svg')!important;background-size:26px!important;background-position:5px 5px!important;background-repeat:no-repeat!important;box-shadow:0 12px 36px #24251f26!important;color:#292d27!important} }
 #baiduSurvey::after{content:'';position:absolute;right:5px;bottom:5px;width:26px;height:26px;transform:rotate(180deg);background:url('assets/ink-notice-cloud-corner.svg') center/contain no-repeat;pointer-events:none}
