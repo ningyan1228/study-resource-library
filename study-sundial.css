@@ -1,8 +1,8 @@
-.study-sundial{position:absolute;right:145px;top:-12px;width:180px;margin:0;z-index:2;pointer-events:none;color:#484937;text-align:center}
-.sundial-face{position:relative;width:180px;height:180px}
-.sundial-face>img{position:absolute;inset:10px;width:160px;height:160px;object-fit:contain;opacity:.85}
+.study-sundial{position:absolute;right:145px;top:8px;width:180px;margin:0;padding:4px 12px 6px;box-sizing:border-box;z-index:2;pointer-events:none;color:#484937;text-align:center;background:#f5eedfeF;border:1px solid #b6aa8c70;border-radius:7px;box-shadow:0 2px 9px #4e452015}
+.sundial-face{position:relative;width:130px;height:130px;margin:0 auto}
+.sundial-face>img{position:absolute;inset:7px;width:116px;height:116px;object-fit:contain;opacity:1}
 .sundial-labels,.sundial-shadow-layer{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
-.sundial-labels text{font-family:"LXGW WenKai","KaiTi",serif;font-size:17px;fill:currentColor}
+.sundial-labels text{font-family:"LXGW WenKai","KaiTi",serif;font-size:24px;fill:currentColor}
 .sundial-shadow{transform-origin:110px 110px;fill:#343531;opacity:.34;mix-blend-mode:multiply}
 .study-sundial.is-night .sundial-shadow{opacity:.025}
 .study-sundial time{display:block;font-size:13px;line-height:1.4;white-space:nowrap;font-variant-numeric:tabular-nums}
