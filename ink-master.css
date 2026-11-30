@@ -264,3 +264,6 @@
  @media(min-width:1151px){body.ink-master figure.ink-mountain-motto{left:46%;top:155px;width:260px}}
  .ink-mountain-motto figcaption{color:#30352f;text-shadow:0 1px 4px #faf6ee,0 0 6px #faf6ee}
 }
+@layer literary-room {
+ @media(min-width:901px){body.ink-master figure.ink-mountain-motto{top:95px!important;width:240px!important}}
+}
