@@ -8984,10 +8984,10 @@
     },
     "c6537428541df804841f98847d0f64dc2f86afe66eb777966051bea0b15eb9b1": {
       "category": "civil",
-      "group": "综合资料",
-      "manual": false,
-      "revision": 1,
-      "updatedAt": "2026-11-30T14:31:09.533Z"
+      "group": "公基·时政·常识",
+      "manual": true,
+      "revision": 2,
+      "updatedAt": "2026-11-30T15:29:20.419Z"
     },
     "db3bcb1c246a58bce0c1f70c605f27f974c475335b7992e439f4dd27a1272a3a": {
       "category": "civil",
@@ -12217,5 +12217,5 @@
       "updatedAt": "2026-11-30T14:31:09.535Z"
     }
   },
-  "updatedAt": "2026-11-30T15:29:02.494Z"
+  "updatedAt": "2026-11-30T15:29:20.419Z"
 }
