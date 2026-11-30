@@ -1,0 +1,6 @@
+const assert=require('node:assert/strict'),fs=require('fs'),vm=require('vm'),r=require('../civil-resource-rules');
+for(const [title,section,expected] of [['2027申论精讲','百度批量新增','申论'],['行测申论全家桶','行测','综合资料'],['面试技巧','教招教资','面试'],['考研政治真题','公考类',null],['2027数量关系','夸克批量新增','行测·职测'],['资料合集','百度批量新增','综合资料'],['事业单位综应','其他类别考试','事业单位'],['公安专业知识','后台新增','专项考试'],['申论真题','行测','真题·模考复盘']])assert.equal(r.classify({title,section}),expected,title);
+const c={window:{}};vm.runInNewContext(fs.readFileSync('pan-search-data.js','utf8'),c);const raw=c.window.PAN_SEARCH_DATA.items;
+const result=r.collect(raw);for(const item of result.items){assert(raw.some(x=>x.title===item.title&&x.url===item.url));assert(r.groups.includes(item.group));}assert.equal(result.items.length+result.excluded.length,result.validTotal);
+const fixture=[{title:'申论',url:'https://pan.baidu.com/s/test?pwd=abcd'},{title:'行测',url:'https://pan.baidu.com/s/no-code'},{title:'公基',url:'https://pan.quark.cn/s/hidden'}];const merged=r.collect(fixture,[],[fixture[2].url]);assert.equal(merged.items[0].code,'abcd');assert.equal(merged.items[1].code,'');assert.equal(merged.items.length,2);
+console.log('PASS rules, title/URL conservation, no invented code, hidden links');
