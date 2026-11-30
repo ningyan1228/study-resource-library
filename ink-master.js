@@ -6,6 +6,9 @@
  const motto=document.createElement('img');motto.className='ink-mountain-motto-art';motto.src='assets/ink-mountain-motto.webp';motto.alt='世上无难事，只要肯登攀。';motto.width=840;motto.height=310;const inscription=document.createElement('figure');inscription.className='ink-mountain-motto';inscription.append(motto);const attribution=document.createElement('figcaption');attribution.innerHTML='—— 毛主席<br>《水调歌头·重上井冈山》';inscription.append(attribution);stage.append(inscription);
  const hero=$('.hero-copy'), notice=$('.hero-live-panel'), directory=$('#resourceSections'), focus=$('#focusCompanion'), reading=$('.reading-corner');
  stage.append(hero,notice,directory,focus,reading);
+ // Decorative crops use the original painting, anchored to their own content.
+ const attachArt=(parent,name)=>{if(!parent)return;const art=document.createElement('span');art.className='ink-card-art ink-art-'+name;art.setAttribute('aria-hidden','true');parent.append(art)};
+ attachArt(focus,'squirrel');attachArt(reading.querySelector('.daily-learning-sign'),'plum');attachArt(reading.querySelector('.drift-bottle-board'),'boat');
  const h=hero.querySelector('h1');h.textContent='';const image=document.createElement('img');image.src='assets/ink-brush-heading.webp';image.alt='备考资料，一搜即达。';image.width=960;image.height=480;h.append(image);
  const subtitle=hero.querySelector('h1+p');if(subtitle)subtitle.textContent='少一点翻找，多一点专注。';
  const tools=document.createElement('details');tools.className='ink-extra-tools';const summary=document.createElement('summary');summary.textContent='资料工具 · 收藏 / 需求 / 更新';tools.append(summary);for(const e of hero.querySelectorAll('.hero-actions,.hero-support-toolbar'))tools.append(e);hero.append(tools);

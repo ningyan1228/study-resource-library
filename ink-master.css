@@ -306,3 +306,28 @@
  body.ink-master #top a.study-room-entry .study-room-entry-swing{display:block;width:150px;height:100px;object-fit:contain;object-position:left center;mix-blend-mode:multiply;margin:4px 0 0}
  @media(prefers-reduced-motion:reduce){body.ink-master #top a.study-room-entry{transition:none}}
 }
+
+/* Keep decorative figures attached to their content at every viewport size. */
+@layer literary-room {
+ html body.ink-master.theme-light,html body.ink-master:not(.theme-light){background-image:linear-gradient(to bottom,transparent calc(min(100vw,1536px)*.24),var(--scene-paper) calc(min(100vw,1536px)*.36)),url('assets/ink-master-background.webp')!important;background-size:100% 100%,max(1200px,min(100%,1536px)) auto!important;background-position:center top!important;background-repeat:no-repeat!important;--scene-paper:#f5f1e9}
+ html body.ink-master:not(.theme-light){--scene-paper:#343a33;background-blend-mode:normal,multiply!important}
+ @media(min-width:1536px){html body.ink-master #top{padding-left:49.152px!important;padding-right:49.152px!important}.ink-master:not(.ink-filtered) .ink-stage{grid-template-rows:399.36px 399.36px 112px}}
+ html body.ink-master:is(.theme-light,:not(.theme-light)) #top #focusCompanion{background:none!important;isolation:isolate;overflow:visible!important}
+ .ink-card-art{position:absolute!important;display:block!important;pointer-events:none;z-index:-1!important;background-image:url('assets/ink-master-background.webp');background-repeat:no-repeat;mix-blend-mode:multiply;mask-image:linear-gradient(to right,transparent,#000 8%,#000 92%,transparent)}
+ .ink-art-squirrel{right:0;bottom:0;width:min(100%,380px);aspect-ratio:416/410;background-size:369.23077% 249.7561%;background-position:100% 78.1759%}
+ html body.ink-master .reading-corner>.daily-learning-sign,html body.ink-master .reading-corner>.drift-bottle-board{isolation:isolate;padding-left:130px!important}
+ .ink-art-plum{left:-18px;bottom:0;width:155px;aspect-ratio:240/139;background-size:640% 736.69065%;background-position:2.46914% 100%}
+ .ink-art-boat{left:0;bottom:0;width:145px;aspect-ratio:380/134;background-size:404.21053% 764.1791%;background-position:58.82353% 100%}
+ html body.ink-master #resourceSections{position:relative;isolation:isolate}
+ .ink-art-bamboo{left:-78px;bottom:8px;width:150px;aspect-ratio:190/280;background-size:808.42105% 365.71429%;background-position:0 83.33333%}
+ html body.ink-master:not(.theme-light) .ink-card-art{opacity:1;background-color:#343a33;background-blend-mode:multiply;mix-blend-mode:normal;mask-image:linear-gradient(to right,transparent,#000 15%,#000 85%,transparent)}
+ @media(max-width:900px){html body.ink-master #top #focusCompanion{min-height:380px!important}.ink-art-squirrel{width:290px;right:0}.ink-art-bamboo{display:none}html body.ink-master .reading-corner>.daily-learning-sign,html body.ink-master .reading-corner>.drift-bottle-board{padding:14px 18px 35px 110px!important;min-height:130px!important;height:auto!important}.ink-art-plum{width:125px}.ink-art-boat{width:115px}}
+ @media(prefers-reduced-motion:reduce){body.ink-master #top a.study-room-entry:hover{transform:none!important}}
+}
+
+@layer literary-room {
+ html body.ink-master #resourceSections::before{content:'';position:absolute;pointer-events:none;z-index:-1;left:-78px;bottom:8px;width:150px;aspect-ratio:190/280;background:url('assets/ink-master-background.webp') 0 83.33333% / 808.42105% 365.71429% no-repeat;mix-blend-mode:multiply;mask-image:linear-gradient(to right,transparent,#000 12%,#000 70%,transparent)}
+ @media(max-width:900px){html body.ink-master #resourceSections::before{display:none}}
+}
+
+@layer literary-room {html body.ink-master:not(.theme-light) #resourceSections::before{background-color:#343a33;background-blend-mode:multiply;mix-blend-mode:normal}.ink-card-art,html body.ink-master #resourceSections::before{mask-image:linear-gradient(to right,transparent,#000 8%,#000 92%,transparent),linear-gradient(to bottom,transparent,#000 8%,#000 92%,transparent);mask-composite:intersect}}
