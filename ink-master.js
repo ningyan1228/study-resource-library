@@ -3,6 +3,7 @@
  const $=s=>document.querySelector(s); const main=$('#top'); if(!main)return;
  document.body.classList.add('ink-master');
  const stage=document.createElement('div');stage.className='ink-stage';main.prepend(stage);
+ const motto=document.createElement('img');motto.className='ink-mountain-motto-art';motto.src='assets/ink-mountain-motto.webp';motto.alt='世上无难事，只要肯登攀。';motto.width=840;motto.height=310;const inscription=document.createElement('figure');inscription.className='ink-mountain-motto';inscription.append(motto);const attribution=document.createElement('figcaption');attribution.innerHTML='—— 毛主席<br>《水调歌头·重上井冈山》';inscription.append(attribution);stage.append(inscription);
  const hero=$('.hero-copy'), notice=$('.hero-live-panel'), directory=$('#resourceSections'), focus=$('#focusCompanion'), reading=$('.reading-corner');
  stage.append(hero,notice,directory,focus,reading);
  const h=hero.querySelector('h1');h.textContent='';const image=document.createElement('img');image.src='assets/ink-brush-heading.webp';image.alt='备考资料，一搜即达。';image.width=960;image.height=480;h.append(image);

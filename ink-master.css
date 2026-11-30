@@ -249,3 +249,18 @@
  @media(min-width:701px) and (max-width:900px){body.ink-master #top{max-width:760px!important;padding:0 28px 24px!important}body.ink-master .ink-directory .overview-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}body.ink-master .ink-stage>#focusCompanion{background-size:auto 800px!important;min-height:320px!important}body.ink-master .hero-copy h1{height:200px!important}}
  @media(min-width:901px) and (max-width:1150px){body.ink-master .nav-link{font-size:16px!important}body.ink-master .brand{font-size:19px!important}body.ink-master #focusPrimary{background-color:#faf6eee6!important}body.ink-master .theme-toggle{position:static!important}}
 }
+@layer literary-room {
+ body.ink-master .ink-mountain-motto{position:absolute;left:55%;top:105px;width:clamp(210px,20vw,300px);height:auto;opacity:.8;pointer-events:none;z-index:1}
+ @media(max-width:900px){body.ink-master .ink-mountain-motto{position:relative;left:auto;top:auto;align-self:flex-end;width:200px;margin:4px 12px 12px;order:0}body.ink-master .ink-stage>.hero-copy{order:-1}}
+ @media(min-width:901px) and (max-width:1150px){body.ink-master .ink-mountain-motto{left:62%;width:210px;top:150px}}
+}
+@layer literary-room {
+ body.ink-master figure.ink-mountain-motto{margin:0;opacity:.85}
+ .ink-mountain-motto-art{display:block;width:100%;height:auto}
+ .ink-mountain-motto figcaption{text-align:right;font-size:12px;line-height:1.7;color:#41443d;margin-top:8px;letter-spacing:.04em}
+ @media(max-width:900px){body.ink-master figure.ink-mountain-motto{margin:0 12px 14px}}
+}
+@layer literary-room {
+ @media(min-width:1151px){body.ink-master figure.ink-mountain-motto{left:46%;top:155px;width:260px}}
+ .ink-mountain-motto figcaption{color:#30352f;text-shadow:0 1px 4px #faf6ee,0 0 6px #faf6ee}
+}
