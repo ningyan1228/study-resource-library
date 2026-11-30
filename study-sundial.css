@@ -1,4 +1,4 @@
-.study-sundial{position:absolute;right:145px;top:8px;width:180px;margin:0;padding:4px 12px 6px;box-sizing:border-box;z-index:2;pointer-events:none;color:#484937;text-align:center;background:#f5eedfeF;border:1px solid #b6aa8c70;border-radius:7px;box-shadow:0 2px 9px #4e452015}
+.study-sundial{position:absolute;left:480px;right:auto;top:94px;width:180px;margin:0;padding:4px 12px 6px;box-sizing:border-box;z-index:2;pointer-events:none;color:#484937;text-align:center;background:#f5eedfeF;border:1px solid #b6aa8c70;border-radius:7px;box-shadow:0 2px 9px #4e452015}
 .sundial-face{position:relative;width:130px;height:130px;margin:0 auto}
 .sundial-face>img{position:absolute;inset:7px;width:116px;height:116px;object-fit:contain;opacity:1}
 .sundial-labels,.sundial-shadow-layer{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
@@ -6,6 +6,6 @@
 .sundial-shadow{transform-origin:110px 110px;fill:#343531;opacity:.34;mix-blend-mode:multiply}
 .study-sundial.is-night .sundial-shadow{opacity:.025}
 .study-sundial time{display:block;font-size:13px;line-height:1.4;white-space:nowrap;font-variant-numeric:tabular-nums}
-@media(max-width:1299px){.study-sundial{right:105px}}
+@media(min-width:1101px){.room-scene:has(.study-sundial){height:270px;min-height:270px}}
 @media(max-width:1100px){.study-sundial{display:none}}
 @media(prefers-reduced-motion:reduce){.sundial-shadow{transition:none!important}}
