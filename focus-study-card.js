@@ -76,7 +76,7 @@
         const x = 72 + index % 2 * 478, y = 670 + Math.floor(index / 2) * 145;
         box(x, y, 458, 124, 18, '#ffffffb3');
         box(x + 22, y + 27, 5, 69, 3, '#c5a45c');
-        text(item.subject, x + 43, y + 48, 27, '#244535', 650);
+        text([...item.subject].length > 13 ? [...item.subject].slice(0,12).join('') + '…' : item.subject, x + 43, y + 48, 27, '#244535', 650);
         text(fullDuration(item.ms), x + 43, y + 91, 25, '#647c59');
       });
     } else {
@@ -86,7 +86,7 @@
     }
     const time = new Intl.DateTimeFormat('zh-CN', { timeZone: 'Asia/Shanghai', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).format(new Date(summary.generatedAt));
     text(`截至 ${time} · ${summary.active ? '包含本轮已学时长' : '今日学习记录'}`, 82, H - 91, 21, '#647c59');
-    text('不含暂停与休息 · 以北京时间统计', 82, H - 52, 19, '#73846b');
+    text(summary.completionOnly ? '仅计完成轮次 · 按完成日期（北京时间）统计' : '不含暂停与休息 · 以北京时间统计', 82, H - 52, 19, '#73846b');
     text('学习资源库', 832, H - 57, 23, '#547257', 650);
     const blob = await new Promise((resolve, reject) => canvas.toBlob(value => value ? resolve(value) : reject(new Error('PNG unavailable')), 'image/png'));
     ensurePreview();

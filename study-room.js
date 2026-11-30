@@ -74,7 +74,7 @@
     running = false; resting = true; clearInterval(timer);
     const data = storage.get(focusKey, {}); data[todayKey()] = focusCount() + 1; storage.set(focusKey, data);
     remaining = duration; renderFocusCount(); renderTimer(); renderSeats(); reportPresence();
-    window.alert("这一轮专注完成，休息一下，再继续向上岸靠近。");
+    window.studySettlement.complete(duration, profile.task);
   }
   function toggleTimer() {
     running = !running; resting = !running;

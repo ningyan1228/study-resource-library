@@ -1,0 +1,13 @@
+.squirrel-study-card-dialog {width:min(480px,calc(100vw - 28px));max-height:calc(100dvh - 32px);padding:18px;border:1px solid #d4ddc9;border-radius:20px;background:#f5f7ef;color:#244535;overflow:auto;box-sizing:border-box;box-shadow:0 20px 80px #10241966;}
+.squirrel-study-card-dialog::backdrop {background:#10241999;backdrop-filter:blur(5px);}
+.squirrel-study-card-dialog * {box-sizing:border-box;font-family:system-ui,-apple-system,'Microsoft YaHei',sans-serif!important;}
+.squirrel-study-card-dialog .study-card-heading {display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px;}
+.squirrel-study-card-dialog h2 {margin:0;font-size:19px!important;color:inherit!important;line-height:1.5!important;}
+.squirrel-study-card-dialog button {cursor:pointer;border:1px solid #c5d1bc;background:#e8eee0;color:#244535;border-radius:9px;padding:8px 12px;font-size:13px!important;line-height:1.5!important;}
+.squirrel-study-card-dialog button:focus-visible {outline:3px solid #c99b45;outline-offset:2px;}
+.squirrel-study-card-dialog img {display:block;width:100%;height:auto;border-radius:12px;}
+.squirrel-study-card-dialog p {font-size:12px!important;line-height:1.6!important;margin:12px 0;color:inherit!important;}
+.squirrel-study-card-dialog .study-card-save {width:100%;background:#466c50;color:white;border-color:#466c50;font-weight:650;}
+.study-settlement{width:min(440px,calc(100vw - 32px));box-sizing:border-box;max-height:calc(100dvh - 32px);overflow:auto;padding:28px;border:1px solid #a79a73;background:#f4eddd;color:#293019;box-shadow:0 16px 70px #292b1944;border-radius:8px;font-family:inherit}
+.study-settlement::backdrop{background:#24291f77;backdrop-filter:blur(3px)}
+.study-settlement h2{margin:0;font-size:28px}.study-settlement p{font-size:15px;line-height:1.7;overflow-wrap:anywhere}.settlement-stats{display:flex;gap:24px;border-block:1px solid #c9bfa5}.settlement-stats p{flex:1}.settlement-stats strong{display:block;font-size:28px;font-weight:600}.settlement-actions{display:flex;gap:12px}.settlement-actions button{padding:10px 16px;border:1px solid #8a9165;border-radius:5px;font:inherit;cursor:pointer;background:transparent;color:#293019}.settlement-actions button:first-child{background:#6a7446;color:#fff9e9}.settlement-actions button:focus-visible{outline:3px solid #a53f2d;outline-offset:3px}.focus-summary-link{display:block;margin:4px 0 8px auto;border:0;background:transparent;color:#6a5c3c;text-decoration:underline;text-underline-offset:3px;font:inherit;font-size:14px;cursor:pointer}
