@@ -1,3 +1,4 @@
+const studyRooms = require("./study-room-presence")();
 const { cleanTitle } = require("./resource-title");
 const http = require("http");
 const fs = require("fs");
@@ -2776,15 +2777,19 @@ const server = http.createServer(async (req, res) => {
   if (req.method === "POST" && url.pathname === "/api/study-room/presence") {
     try {
       const body = JSON.parse(await readBody(req) || "{}");
-      const snapshot = refreshStudyRoomPresence(body);
-      return send(res, req, 200, { ok: true, ...snapshot });
+      const snapshot = studyRooms.refresh(body);
+      return send(res, req, 200, { ok: true, ...snapshot }, { "Cache-Control": "no-store" });
     } catch (error) {
-      return send(res, req, 400, { ok: false, error: error.message || "自习室连接失败" });
+      return send(res, req, 400, { ok: false, code: error.code, error: error.message || "自习室连接失败" }, { "Cache-Control": "no-store" });
     }
   }
 
   if (req.method === "GET" && url.pathname === "/api/study-room/presence") {
-    return send(res, req, 200, { ok: true, ...getStudyRoomSnapshot() });
+    try {
+      return send(res, req, 200, { ok: true, ...studyRooms.snapshot({ roomId: url.searchParams.get("roomId") || "gk", legacy: !url.searchParams.has("roomId") }) }, { "Cache-Control": "no-store" });
+    } catch (error) {
+      return send(res, req, 400, { ok: false, error: error.message }, { "Cache-Control": "no-store" });
+    }
   }
 
   if (req.method === "POST" && url.pathname === "/api/site-presence") {
@@ -3177,13 +3182,7 @@ server.listen(PORT, () => {
 });
 
 // Anonymous in-memory presence: nothing is written to disk and each seat expires quickly.
-const STUDY_ROOM_PRESENCE_TTL_MS = 2 * 60 * 1000;
 const SITE_PRESENCE_TTL_MS = 150 * 1000;
-const STUDY_ROOM_EXAM_TYPES = new Set(["公务员", "事业单位", "教招教资", "其他"]);
-const STUDY_ROOM_STAGES = new Set(["起步", "基础", "强化", "冲刺", "面试"]);
-const STUDY_ROOM_TASKS = new Set(["刷题", "申论", "资料分析", "面试", "整理资料", "安静自习"]);
-const STUDY_ROOM_REGIONS = new Set(["未选择", "北京", "天津", "河北", "山西", "内蒙古", "辽宁", "吉林", "黑龙江", "上海", "江苏", "浙江", "安徽", "福建", "江西", "山东", "河南", "湖北", "湖南", "广东", "广西", "海南", "重庆", "四川", "贵州", "云南", "西藏", "陕西", "甘肃", "青海", "宁夏", "新疆"]);
-const studyRoomPresence = new Map();
 const sitePresence = new Map();
 
 function normalizeSitePresence(raw) {
@@ -3209,55 +3208,6 @@ function refreshSitePresence(raw) {
   sitePresence.set(visitor.id, { lastSeen: Date.now() });
   return getSitePresenceSnapshot();
 }
-
-function normalizeStudyRoomProfile(raw) {
-  const id = boundedText(raw?.visitorId, 100);
-  if (!/^[a-zA-Z0-9_-]{8,100}$/.test(id)) throw new Error("缺少匿名座位标识");
-  const examType = STUDY_ROOM_EXAM_TYPES.has(raw?.examType) ? raw.examType : "公务员";
-  const stage = STUDY_ROOM_STAGES.has(raw?.stage) ? raw.stage : "基础";
-  const region = STUDY_ROOM_REGIONS.has(raw?.region) ? raw.region : "未选择";
-  const task = STUDY_ROOM_TASKS.has(raw?.task) ? raw.task : "安静自习";
-  const seatId = /^seat-(?:[1-9]|[12]\d|3[0-6])$/.test(String(raw?.seatId || "")) ? String(raw.seatId) : "";
-  return { id, examType, stage, region, task, seatId };
-}
-
-function pruneStudyRoomPresence(now = Date.now()) {
-  for (const [id, presence] of studyRoomPresence.entries()) {
-    if (!presence || now - Number(presence.lastSeen || 0) > STUDY_ROOM_PRESENCE_TTL_MS) studyRoomPresence.delete(id);
-  }
-}
-
-function getStudyRoomSnapshot(profile) {
-  pruneStudyRoomPresence();
-  const people = [...studyRoomPresence.values()];
-  const taskCounts = {};
-  for (const task of STUDY_ROOM_TASKS) taskCounts[task] = 0;
-  people.forEach((person) => { taskCounts[person.task] = Number(taskCounts[person.task] || 0) + 1; });
-  const match = profile ? {
-    sameExam: people.filter((person) => person.id !== profile.id && person.examType === profile.examType).length,
-    sameStage: people.filter((person) => person.id !== profile.id && person.stage === profile.stage).length,
-    sameRegion: profile.region === "未选择" ? 0 : people.filter((person) => person.id !== profile.id && person.region === profile.region).length,
-    hasRegion: profile.region !== "未选择"
-  } : { sameExam: 0, sameStage: 0, sameRegion: 0, hasRegion: false };
-  const seats = people.filter((person) => person.seatId).map((person) => ({ seatId: person.seatId, task: person.task }));
-  return { onlineCount: people.length, taskCounts, match, seats, updatedAt: new Date().toISOString() };
-}
-
-function refreshStudyRoomPresence(raw) {
-  const profile = normalizeStudyRoomProfile(raw);
-  pruneStudyRoomPresence();
-  if (profile.seatId) {
-    const occupied = [...studyRoomPresence.values()].find((person) => person.id !== profile.id && person.seatId === profile.seatId);
-    if (occupied) throw new Error("这个座位刚刚被其他同学选走了，请换一个空座。");
-  }
-  if (!profile.seatId) { studyRoomPresence.delete(profile.id); return getStudyRoomSnapshot(profile); }
-  studyRoomPresence.set(profile.id, { ...profile, lastSeen: Date.now() });
-  return getStudyRoomSnapshot(profile);
-}
-
-
-
-
 
 // Only running focus timers occupy a seat; each browser has one short-lived lease.
 const FOCUS_PRESENCE_TTL_MS = 150 * 1000;

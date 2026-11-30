@@ -1,0 +1,46 @@
+const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),os=require('node:os'),http=require('node:http');
+const {spawn}=require('node:child_process');
+const root=path.resolve(__dirname,'..'),output=path.join(root,'.tmp-multi-hall');fs.mkdirSync(output,{recursive:true});
+const dataDir=fs.mkdtempSync(path.join(os.tmpdir(),'study-halls-test-'));
+let backend,server,browser;
+const freePort=async()=>{const s=http.createServer();await new Promise(r=>s.listen(0,'127.0.0.1',r));const p=s.address().port;await new Promise(r=>s.close(r));return p};
+(async()=>{
+ const port=await freePort(),staticPort=await freePort(),api=`http://127.0.0.1:${port}`,origin=`http://127.0.0.1:${staticPort}`;
+ backend=spawn(process.execPath,[path.join(root,'server/analytics-server.js')],{windowsHide:true,env:{...process.env,PORT:String(port),DATA_DIR:dataDir,GITHUB_TOKEN:'',ADMIN_TOKEN:'isolated-halls-test',LINK_HEALTH_AUTOCHECK:'false',ALLOWED_ORIGINS:origin},stdio:['ignore','pipe','pipe']});
+ await new Promise((resolve,reject)=>{const timeout=setTimeout(()=>reject(Error('backend startup timeout')),10000);backend.once('error',reject);backend.stdout.on('data',b=>{if(String(b).includes('listening')){clearTimeout(timeout);resolve()}})});
+ const post=async body=>{const r=await fetch(api+'/api/study-room/presence',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});assert.equal(r.headers.get('cache-control'),'no-store');return {status:r.status,...await r.json()}};
+ const snapshot=async(roomId='gk')=>(await (await fetch(api+'/api/study-room/presence?roomId='+roomId)).json());
+ for(let i=1;i<=28;i++)assert.equal((await post({visitorId:`ui-gk-person-${i}`,roomId:'gk',seatId:`gk-seat-${i}`,examType:'公务员',stage:'基础',region:'浙江',task:'刷题',activityState:'focus'})).status,200);
+ await post({visitorId:'ui-ky-person-1',roomId:'ky',seatId:'ky-seat-1',examType:'公务员',stage:'基础',region:'浙江'});
+ assert.equal((await snapshot()).rooms.length,3);assert.equal((await snapshot()).totalOnlineCount,29);
+ assert.equal((await post({visitorId:'ui-invalid-person',roomId:'ky',seatId:'gk-seat-1'})).status,400);
+ server=http.createServer((req,res)=>{const url=new URL(req.url,origin);const file=path.resolve(root,'.'+decodeURIComponent(url.pathname));if(!file.startsWith(root+path.sep)){res.writeHead(403);res.end();return}try{let data=fs.readFileSync(file);const ext=path.extname(file);res.setHeader('Content-Type',({'.html':'text/html; charset=utf-8','.js':'text/javascript','.css':'text/css','.svg':'image/svg+xml','.webp':'image/webp','.woff2':'font/woff2'})[ext]||'application/octet-stream');if(ext==='.html')data=data.toString().replaceAll('https://study-resource-api.gjsx.uno',api);res.end(data)}catch{res.writeHead(404);res.end()}});await new Promise(r=>server.listen(staticPort,'127.0.0.1',r));
+ const {chromium}=require(process.env.PLAYWRIGHT_MODULE_PATH||'C:/Users/zhiwu/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright');
+ browser=await chromium.launch({headless:true,executablePath:process.env.TEST_BROWSER_PATH||'C:/Program Files (x86)/Microsoft/EdgeCore/158.0.4370.45/msedge.exe',args:['--disable-gpu','--no-proxy-server']});
+ const p=await browser.newPage({viewport:{width:1536,height:1100}});const errors=[];p.on('pageerror',e=>errors.push(e.message));p.on('dialog',d=>d.dismiss());
+ await p.addInitScript(()=>localStorage.setItem('study-room-profile-v2',JSON.stringify({id:'ui-current-person',examType:'公务员',stage:'基础',region:'浙江',task:'刷题',roomId:'gk',seatId:''})));
+ await p.goto(origin+'/study-room.html');await p.waitForFunction(()=>document.querySelector('#studyRoomOnline').textContent==='28');
+ assert.equal(await p.locator('[data-room]').count(),3);assert.equal(await p.locator('.classroom-seat').count(),36);assert.equal(await p.locator('#matchExam').innerText(),'28');
+ await p.locator('[data-seat="gk-seat-29"]').click();await p.waitForSelector('[data-room="gk-2"]');
+ assert.equal(await p.locator('#studyRoomOnline').innerText(),'29');assert.equal(await p.locator('#allRoomsOnline').innerText(),'30');
+ assert.equal(await p.locator('[data-room="gk-2"] span').innerText(),'公考二馆');
+ await p.locator('#pomodoroStart').click();await p.waitForFunction(()=>document.querySelector('#pomodoroTime').textContent!=='25:00');
+ await p.locator('#pomodoroStart').click();await p.waitForSelector('.is-mine.is-resting');
+ await p.waitForFunction(async api=>(await (await fetch(api+'/api/study-room/presence?roomId=gk')).json()).seats.find(s=>s.seatId==='gk-seat-29')?.activityState==='break',api);
+ const timer=await p.locator('#pomodoroTime').innerText();
+ await p.locator('[data-room="ky"]').click();await p.waitForFunction(()=>document.querySelector('#currentRoomName').textContent==='考研馆');
+ assert.equal(await p.locator('#pomodoroTime').innerText(),timer);assert.equal(await p.locator('#studyRoomOnline').innerText(),'1');assert.equal(await p.locator('#matchExam').innerText(),'1');assert.equal(await p.locator('.is-mine').count(),0);assert.equal(await p.locator('[data-seat="ky-seat-1"]').isDisabled(),true);
+ assert.equal((await snapshot('gk')).onlineCount,28);await p.locator('[data-seat="ky-seat-2"]').click();await p.waitForSelector('.is-mine.is-resting');assert.equal(await p.locator('#studyRoomOnline').innerText(),'2');
+ await p.locator('#pomodoroStart').click();await p.waitForFunction(()=>!document.querySelector('.is-mine').classList.contains('is-resting'));
+ // A slow heartbeat must finish before a hall change, without dragging the user back.
+ let release,entered;const caught=new Promise(r=>entered=r);let held=false;
+ await p.route('**/api/study-room/presence',async route=>{if(!held){held=true;entered();await new Promise(r=>release=r)}await route.continue()});
+ await p.locator('#pomodoroReset').click();await caught;
+ await p.locator('[data-room="zh"]').click();await p.locator('#pomodoroStart').click();release();
+ await p.waitForFunction(()=>document.querySelector('#currentRoomName').textContent==='综合馆'&&document.querySelector('#studyRoomHalls').getAttribute('aria-busy')==='false');
+ assert.equal((await snapshot('ky')).onlineCount,1);assert.equal(await p.locator('#studyRoomOnline').innerText(),'0');assert.equal(await p.locator('#matchExam').innerText(),'0');await p.unroute('**/api/study-room/presence');
+ await p.locator('[data-seat="zh-seat-1"]').click();await p.waitForSelector('.is-mine');
+ await p.locator('#pomodoroReset').click();await p.clock.install();await p.locator('#pomodoroStart').click();await p.clock.runFor(25*60*1000);await p.waitForSelector('.is-mine.is-resting');assert.equal(await p.locator('#pomodoroTime').innerText(),'25:00');assert.equal(await p.locator('#todayFocusCount').innerText(),'今日 1 次');
+ for(const width of [1536,1024,768,390]){await p.setViewportSize({width,height:1100});await p.screenshot({path:path.join(output,`halls-${width}.png`),fullPage:true});assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);assert.equal(await p.locator('.classroom-seat').count(),36)}
+ assert.deepEqual(errors,[]);console.log('PASS UI+HTTP: real backend, threshold 29, three halls, isolated counts/matching, rest/resume/completion, delayed heartbeat switching, four responsive widths');
+})().catch(e=>{console.error(e);process.exitCode=1}).finally(async()=>{if(browser)await browser.close();if(server)await new Promise(r=>server.close(r));if(backend)backend.kill()});
