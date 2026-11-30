@@ -36,6 +36,7 @@ fs.mkdirSync(DATA_DIR, { recursive: true });
 const studyRooms = require("./study-room-presence")({ dataDir: DATA_DIR });
 const resourceRequests = require("./resource-requests")(DATA_DIR);
 const studyCheckins = require("./study-checkins")(DATA_DIR);
+const baiduSurvey = require("./baidu-survey")(DATA_DIR);
 
 function normalizeSiteNotice(raw) {
   const input = raw && typeof raw === "object" ? raw : {};
@@ -2599,6 +2600,7 @@ function renderAdminPage(stats, token, notice = {}, resourceSummary = null) {
     </section>
 
     <section class="admin-section" id="insights" data-section="insights">
+      ${baiduSurvey.render()}
       <div class="section-lead"><div><h2>数据洞察</h2><p>搜索、无结果、点击和复制排行集中放在这里，避免默认页面过长。</p></div></div>
       <div class="summary-grid" style="margin-bottom:16px">
         ${renderSearchPeriodCard(searchPeriod)}
@@ -2675,6 +2677,25 @@ const server = http.createServer(async (req, res) => {
   }
 
   const url = new URL(req.url || "/", `http://${req.headers.host}`);
+
+  if (url.pathname === '/api/baidu-survey' && ['GET', 'POST'].includes(req.method)) {
+    if (req.headers.origin && !ALLOWED_ORIGINS.has(req.headers.origin)) return send(res, req, 403, { ok: false }, { 'Cache-Control': 'no-store' });
+    try {
+      if (req.method === 'GET') return send(res, req, 200, { ok: true, ...baiduSurvey.status() }, { 'Cache-Control': 'no-store' });
+      const result = baiduSurvey.submit(JSON.parse(await readBody(req)));
+      return send(res, req, result.code, result, { 'Cache-Control': 'no-store' });
+    } catch (_) { return send(res, req, 400, { ok: false, error: '提交未完成，请稍后重试' }, { 'Cache-Control': 'no-store' }); }
+  }
+  if (req.method === 'POST' && url.pathname === '/admin/baidu-survey') {
+    const token = getRequestToken(req, url);
+    if (!isAdminToken(token)) return sendHtml(res, req, 403, renderAdminLogin('TOKEN 不正确'));
+    if (req.headers.origin && req.headers.origin !== url.origin && req.headers.origin !== `https://${req.headers.host}` && !ALLOWED_ORIGINS.has(req.headers.origin)) return send(res, req, 403, { ok: false });
+    try {
+      const form = readFormBody(await readBody(req));
+      baiduSurvey.setEnabled(form.enabled === 'on');
+      return sendAdminRedirect(res, '/admin#insights', token);
+    } catch (_) { return send(res, req, 500, { ok: false, error: '开关保存失败' }); }
+  }
 
   if (req.method === "GET" && (url.pathname === "/" || url.pathname === "/health" || url.pathname === "/api/health")) {
     return send(res, req, 200, { ok: true, service: SERVICE_NAME, time: new Date().toISOString() });

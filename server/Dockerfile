@@ -1,6 +1,7 @@
 FROM node:20-alpine
 WORKDIR /app
 COPY analytics-server.js ./server.js
+COPY baidu-survey.js ./baidu-survey.js
 COPY resource-requests.js ./resource-requests.js
 COPY study-checkins.js ./study-checkins.js
 COPY update-batches.js ./update-batches.js
