@@ -1,5 +1,5 @@
 window.PAN_SEARCH_DATA = {
-  "generatedAt": "2026-11-29T09:47:08.801Z",
+  "generatedAt": "2026-11-30T10:16:35.375Z",
   "sourceDir": "F:/DeskTop/网盘链接.txt; C:/Users/zhiwu/.codex/attachments/5fe01c05-d295-45d7-93b9-e083ff9e2f7e/pasted-text.txt; F:/DeskTop/国省考电子资料/百度网盘链接.txt",
   "missingSources": [],
   "totals": {
@@ -10,8 +10,8 @@ window.PAN_SEARCH_DATA = {
     },
     "unique": {
       "quark": 1151,
-      "baidu": 619,
-      "total": 1770
+      "baidu": 627,
+      "total": 1778
     },
     "duplicate": {
       "quark": 0,
@@ -15025,10 +15025,10 @@ window.PAN_SEARCH_DATA = {
       "id": "r852",
       "title": "财会类",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1Ss6BspUZgnc0zRbu_iECVw?pwd=qryk",
-      "code": "qryk",
+      "url": "https://pan.baidu.com/s/1Xb4yHp81qW1jw07IaxIEPg?pwd=kz44",
+      "code": "kz44",
       "section": "其他类别考试",
-      "context": "财会类 链接：https://pan.baidu.com/s/1Ss6BspUZgnc0zRbu_iECVw?pwd=qryk 提取码：qryk",
+      "context": "财会类 链接：https://pan.baidu.com/s/1Xb4yHp81qW1jw07IaxIEPg?pwd=kz44 提取码：kz44",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -15036,16 +15036,16 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "财会类 其他类别考试 财会类 链接：https://pan.baidu.com/s/1Ss6BspUZgnc0zRbu_iECVw?pwd=qryk 提取码：qryk qryk baidu https://pan.baidu.com/s/1Ss6BspUZgnc0zRbu_iECVw?pwd=qryk"
+      "searchText": "财会类 其他类别考试 财会类 链接：https://pan.baidu.com/s/1Xb4yHp81qW1jw07IaxIEPg?pwd=kz44 提取码：kz44 kz44 baidu https://pan.baidu.com/s/1Xb4yHp81qW1jw07IaxIEPg?pwd=kz44"
     },
     {
       "id": "r853",
       "title": "国省考名师、模块分类",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1YSchBLrdhrGXhXRL6pdB3g?pwd=qryk",
-      "code": "qryk",
+      "url": "https://pan.baidu.com/s/1JYjIFhhkm5uGZxceksL1Hg?pwd=kz44",
+      "code": "kz44",
       "section": "公考类",
-      "context": "1、国省考名师、模块分类 链接：https://pan.baidu.com/s/1YSchBLrdhrGXhXRL6pdB3g?pwd=qryk 提取码：qryk",
+      "context": "1、国省考名师、模块分类 链接：https://pan.baidu.com/s/1JYjIFhhkm5uGZxceksL1Hg?pwd=kz44 提取码：kz44",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -15053,17 +15053,17 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "1、国省考名师、模块分类 公考类 1、国省考名师、模块分类 链接：https://pan.baidu.com/s/1YSchBLrdhrGXhXRL6pdB3g?pwd=qryk 提取码：qryk qryk baidu https://pan.baidu.com/s/1YSchBLrdhrGXhXRL6pdB3g?pwd=qryk 国省考名师、模块分类",
+      "searchText": "国省考名师、模块分类 公考类 1、国省考名师、模块分类 链接：https://pan.baidu.com/s/1JYjIFhhkm5uGZxceksL1Hg?pwd=kz44 提取码：kz44 kz44 baidu https://pan.baidu.com/s/1JYjIFhhkm5uGZxceksL1Hg?pwd=kz44",
       "sourceTitle": "1、国省考名师、模块分类"
     },
     {
       "id": "r854",
       "title": "教资教招",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1_OKuqMomgmgP-8IIV8iJGQ?pwd=qryk",
-      "code": "qryk",
+      "url": "https://pan.baidu.com/s/16hv2lQiWEX8VW1BAn4-dbQ?pwd=kz44",
+      "code": "kz44",
       "section": "教招教资",
-      "context": "6、教资教招 链接：https://pan.baidu.com/s/1_OKuqMomgmgP-8IIV8iJGQ?pwd=qryk 提取码：qryk",
+      "context": "6、教资教招 链接：https://pan.baidu.com/s/16hv2lQiWEX8VW1BAn4-dbQ?pwd=kz44 提取码：kz44",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -15071,17 +15071,17 @@ window.PAN_SEARCH_DATA = {
           "section": "教招教资"
         }
       ],
-      "searchText": "6、教资教招 教招教资 6、教资教招 链接：https://pan.baidu.com/s/1_OKuqMomgmgP-8IIV8iJGQ?pwd=qryk 提取码：qryk qryk baidu https://pan.baidu.com/s/1_OKuqMomgmgP-8IIV8iJGQ?pwd=qryk 教资教招",
+      "searchText": "教资教招 教招教资 6、教资教招 链接：https://pan.baidu.com/s/16hv2lQiWEX8VW1BAn4-dbQ?pwd=kz44 提取码：kz44 kz44 baidu https://pan.baidu.com/s/16hv2lQiWEX8VW1BAn4-dbQ?pwd=kz44",
       "sourceTitle": "6、教资教招"
     },
     {
       "id": "r855",
       "title": "事业单位合集",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1BT6Dt0YLcdFKhyE9oclfTQ?pwd=qryk",
-      "code": "qryk",
+      "url": "https://pan.baidu.com/s/1fvl8QR6Y4FYwfPF71Rbyng?pwd=kz44",
+      "code": "kz44",
       "section": "事业单位",
-      "context": "2、事业单位合集 链接：https://pan.baidu.com/s/1BT6Dt0YLcdFKhyE9oclfTQ?pwd=qryk 提取码：qryk",
+      "context": "2、事业单位合集 链接：https://pan.baidu.com/s/1fvl8QR6Y4FYwfPF71Rbyng?pwd=kz44 提取码：kz44",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -15089,17 +15089,17 @@ window.PAN_SEARCH_DATA = {
           "section": "事业单位"
         }
       ],
-      "searchText": "2、事业单位合集 事业单位 2、事业单位合集 链接：https://pan.baidu.com/s/1BT6Dt0YLcdFKhyE9oclfTQ?pwd=qryk 提取码：qryk qryk baidu https://pan.baidu.com/s/1BT6Dt0YLcdFKhyE9oclfTQ?pwd=qryk 事业单位合集",
+      "searchText": "事业单位合集 事业单位 2、事业单位合集 链接：https://pan.baidu.com/s/1fvl8QR6Y4FYwfPF71Rbyng?pwd=kz44 提取码：kz44 kz44 baidu https://pan.baidu.com/s/1fvl8QR6Y4FYwfPF71Rbyng?pwd=kz44",
       "sourceTitle": "2、事业单位合集"
     },
     {
       "id": "r856",
       "title": "公安、公专",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1idDg8IMoxhVIo9eJ1p6f0w?pwd=qryk",
-      "code": "qryk",
+      "url": "https://pan.baidu.com/s/1q4iFIXwF9MzhuIHu--MMTA?pwd=kz44",
+      "code": "kz44",
       "section": "公安、公专",
-      "context": "4、公安、公专 链接：https://pan.baidu.com/s/1idDg8IMoxhVIo9eJ1p6f0w?pwd=qryk 提取码：qryk",
+      "context": "4、公安、公专 链接：https://pan.baidu.com/s/1q4iFIXwF9MzhuIHu--MMTA?pwd=kz44 提取码：kz44",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -15107,17 +15107,17 @@ window.PAN_SEARCH_DATA = {
           "section": "公安、公专"
         }
       ],
-      "searchText": "4、公安、公专 公安、公专 4、公安、公专 链接：https://pan.baidu.com/s/1idDg8IMoxhVIo9eJ1p6f0w?pwd=qryk 提取码：qryk qryk baidu https://pan.baidu.com/s/1idDg8IMoxhVIo9eJ1p6f0w?pwd=qryk 公安、公专",
+      "searchText": "公安、公专 公安、公专 4、公安、公专 链接：https://pan.baidu.com/s/1q4iFIXwF9MzhuIHu--MMTA?pwd=kz44 提取码：kz44 kz44 baidu https://pan.baidu.com/s/1q4iFIXwF9MzhuIHu--MMTA?pwd=kz44",
       "sourceTitle": "4、公安、公专"
     },
     {
       "id": "r857",
       "title": "三扶一支",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1W8272V7hoixIIg3roA3o_A?pwd=qryk",
-      "code": "qryk",
+      "url": "https://pan.baidu.com/s/135T_TnfWqk6JgWGaXuwS4Q?pwd=kz44",
+      "code": "kz44",
       "section": "三支一扶",
-      "context": "3、三扶一支 链接：https://pan.baidu.com/s/1W8272V7hoixIIg3roA3o_A?pwd=qryk 提取码：qryk",
+      "context": "3、三扶一支 链接：https://pan.baidu.com/s/135T_TnfWqk6JgWGaXuwS4Q?pwd=kz44 提取码：kz44",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -15125,17 +15125,17 @@ window.PAN_SEARCH_DATA = {
           "section": "三支一扶"
         }
       ],
-      "searchText": "3、三扶一支 三支一扶 3、三扶一支 链接：https://pan.baidu.com/s/1W8272V7hoixIIg3roA3o_A?pwd=qryk 提取码：qryk qryk baidu https://pan.baidu.com/s/1W8272V7hoixIIg3roA3o_A?pwd=qryk 三扶一支",
+      "searchText": "三扶一支 三支一扶 3、三扶一支 链接：https://pan.baidu.com/s/135T_TnfWqk6JgWGaXuwS4Q?pwd=kz44 提取码：kz44 kz44 baidu https://pan.baidu.com/s/135T_TnfWqk6JgWGaXuwS4Q?pwd=kz44",
       "sourceTitle": "3、三扶一支"
     },
     {
       "id": "r858",
       "title": "面试",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1Tb2b0ns7-j5QnKWn8EgoZQ?pwd=qryk",
-      "code": "qryk",
+      "url": "https://pan.baidu.com/s/1Z_Y8A3JnG9Q2ZJQbgvq78A?pwd=kz44",
+      "code": "kz44",
       "section": "面试",
-      "context": "5、面试 链接：https://pan.baidu.com/s/1Tb2b0ns7-j5QnKWn8EgoZQ?pwd=qryk 提取码：qryk",
+      "context": "5、面试 链接：https://pan.baidu.com/s/1Z_Y8A3JnG9Q2ZJQbgvq78A?pwd=kz44 提取码：kz44",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -15143,17 +15143,17 @@ window.PAN_SEARCH_DATA = {
           "section": "面试"
         }
       ],
-      "searchText": "5、面试 面试 5、面试 链接：https://pan.baidu.com/s/1Tb2b0ns7-j5QnKWn8EgoZQ?pwd=qryk 提取码：qryk qryk baidu https://pan.baidu.com/s/1Tb2b0ns7-j5QnKWn8EgoZQ?pwd=qryk 面试",
+      "searchText": "面试 面试 5、面试 链接：https://pan.baidu.com/s/1Z_Y8A3JnG9Q2ZJQbgvq78A?pwd=kz44 提取码：kz44 kz44 baidu https://pan.baidu.com/s/1Z_Y8A3JnG9Q2ZJQbgvq78A?pwd=kz44",
       "sourceTitle": "5、面试"
     },
     {
       "id": "r859",
       "title": "军队文职",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/10A2vPBmnHDQhqTubthhEeA?pwd=qryk",
-      "code": "qryk",
+      "url": "https://pan.baidu.com/s/1QP7y-IhwDMUAibhgKawlqQ?pwd=kz44",
+      "code": "kz44",
       "section": "其他类别考试",
-      "context": "军队文职 链接：https://pan.baidu.com/s/10A2vPBmnHDQhqTubthhEeA?pwd=qryk 提取码：qryk",
+      "context": "军队文职 链接：https://pan.baidu.com/s/1QP7y-IhwDMUAibhgKawlqQ?pwd=kz44 提取码：kz44",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -15161,16 +15161,16 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "军队文职 其他类别考试 军队文职 链接：https://pan.baidu.com/s/10A2vPBmnHDQhqTubthhEeA?pwd=qryk 提取码：qryk qryk baidu https://pan.baidu.com/s/10A2vPBmnHDQhqTubthhEeA?pwd=qryk"
+      "searchText": "军队文职 其他类别考试 军队文职 链接：https://pan.baidu.com/s/1QP7y-IhwDMUAibhgKawlqQ?pwd=kz44 提取码：kz44 kz44 baidu https://pan.baidu.com/s/1QP7y-IhwDMUAibhgKawlqQ?pwd=kz44"
     },
     {
       "id": "r860",
       "title": "2026社会工作者（初中高级）",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1uAQIHJd_jC1n5Q98YRB90g?pwd=qryk",
-      "code": "qryk",
+      "url": "https://pan.baidu.com/s/1Oh7S0h8Jt_G9iuV6C_A0lA?pwd=kz44",
+      "code": "kz44",
       "section": "其他类别考试",
-      "context": "2026社会工作者（初中高级） 链接：https://pan.baidu.com/s/1uAQIHJd_jC1n5Q98YRB90g?pwd=qryk 提取码：qryk",
+      "context": "2026社会工作者（初中高级） 链接：https://pan.baidu.com/s/1Oh7S0h8Jt_G9iuV6C_A0lA?pwd=kz44 提取码：kz44",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -15178,16 +15178,16 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "2026社会工作者（初中高级） 其他类别考试 2026社会工作者（初中高级） 链接：https://pan.baidu.com/s/1uAQIHJd_jC1n5Q98YRB90g?pwd=qryk 提取码：qryk qryk baidu https://pan.baidu.com/s/1uAQIHJd_jC1n5Q98YRB90g?pwd=qryk"
+      "searchText": "2026社会工作者（初中高级） 其他类别考试 2026社会工作者（初中高级） 链接：https://pan.baidu.com/s/1Oh7S0h8Jt_G9iuV6C_A0lA?pwd=kz44 提取码：kz44 kz44 baidu https://pan.baidu.com/s/1Oh7S0h8Jt_G9iuV6C_A0lA?pwd=kz44"
     },
     {
       "id": "r861",
       "title": "D、成语积累晨读资料",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1_byd-Xa5wAPUIV2HND-8vw?pwd=dqhj",
-      "code": "dqhj",
+      "url": "https://pan.baidu.com/s/19XAXipKOwiHGWgt3Es5m5g?pwd=gvuv",
+      "code": "gvuv",
       "section": "其他类别考试",
-      "context": "D、成语积累晨读资料 链接：https://pan.baidu.com/s/1_byd-Xa5wAPUIV2HND-8vw?pwd=dqhj 提取码：dqhj",
+      "context": "D、成语积累晨读资料 链接：https://pan.baidu.com/s/19XAXipKOwiHGWgt3Es5m5g?pwd=gvuv 提取码：gvuv",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -15195,16 +15195,16 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "D、成语积累晨读资料 其他类别考试 D、成语积累晨读资料 链接：https://pan.baidu.com/s/1_byd-Xa5wAPUIV2HND-8vw?pwd=dqhj 提取码：dqhj dqhj baidu https://pan.baidu.com/s/1_byd-Xa5wAPUIV2HND-8vw?pwd=dqhj"
+      "searchText": "D、成语积累晨读资料 其他类别考试 D、成语积累晨读资料 链接：https://pan.baidu.com/s/19XAXipKOwiHGWgt3Es5m5g?pwd=gvuv 提取码：gvuv gvuv baidu https://pan.baidu.com/s/19XAXipKOwiHGWgt3Es5m5g?pwd=gvuv"
     },
     {
       "id": "r862",
       "title": "A、2027公考合集",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/12fLMwCSbPBOo4XDCrXHDoQ?pwd=dqhj",
-      "code": "dqhj",
+      "url": "https://pan.baidu.com/s/1obZOM32GBaPVLOMBUZR3_A?pwd=gvuv",
+      "code": "gvuv",
       "section": "公考类",
-      "context": "A、2027公考合集 链接：https://pan.baidu.com/s/12fLMwCSbPBOo4XDCrXHDoQ?pwd=dqhj 提取码：dqhj",
+      "context": "A、2027公考合集 链接：https://pan.baidu.com/s/1obZOM32GBaPVLOMBUZR3_A?pwd=gvuv 提取码：gvuv",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -15212,16 +15212,16 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "A、2027公考合集 公考类 A、2027公考合集 链接：https://pan.baidu.com/s/12fLMwCSbPBOo4XDCrXHDoQ?pwd=dqhj 提取码：dqhj dqhj baidu https://pan.baidu.com/s/12fLMwCSbPBOo4XDCrXHDoQ?pwd=dqhj"
+      "searchText": "A、2027公考合集 公考类 A、2027公考合集 链接：https://pan.baidu.com/s/1obZOM32GBaPVLOMBUZR3_A?pwd=gvuv 提取码：gvuv gvuv baidu https://pan.baidu.com/s/1obZOM32GBaPVLOMBUZR3_A?pwd=gvuv"
     },
     {
       "id": "r863",
       "title": "C、考公资料包（笔记题本真题）",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1lqSSjaj8G4yKXyRlbZFktQ?pwd=dqhj",
-      "code": "dqhj",
+      "url": "https://pan.baidu.com/s/1OFpbPkfYU_nitKnKoeU8_Q?pwd=gvuv",
+      "code": "gvuv",
       "section": "公考类",
-      "context": "C、考公资料包（笔记题本真题） 链接：https://pan.baidu.com/s/1lqSSjaj8G4yKXyRlbZFktQ?pwd=dqhj 提取码：dqhj",
+      "context": "C、考公资料包（笔记题本真题） 链接：https://pan.baidu.com/s/1OFpbPkfYU_nitKnKoeU8_Q?pwd=gvuv 提取码：gvuv",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -15229,16 +15229,16 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "C、考公资料包（笔记题本真题） 公考类 C、考公资料包（笔记题本真题） 链接：https://pan.baidu.com/s/1lqSSjaj8G4yKXyRlbZFktQ?pwd=dqhj 提取码：dqhj dqhj baidu https://pan.baidu.com/s/1lqSSjaj8G4yKXyRlbZFktQ?pwd=dqhj"
+      "searchText": "C、考公资料包（笔记题本真题） 公考类 C、考公资料包（笔记题本真题） 链接：https://pan.baidu.com/s/1OFpbPkfYU_nitKnKoeU8_Q?pwd=gvuv 提取码：gvuv gvuv baidu https://pan.baidu.com/s/1OFpbPkfYU_nitKnKoeU8_Q?pwd=gvuv"
     },
     {
       "id": "r864",
       "title": "B、2026公考合集",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1lwuBc7gadSPUa26UQYs74g?pwd=dqhj",
-      "code": "dqhj",
+      "url": "https://pan.baidu.com/s/1NhTanmPxPE9BLdWka1Qihg?pwd=gvuv",
+      "code": "gvuv",
       "section": "公考类",
-      "context": "B、2026公考合集 链接：https://pan.baidu.com/s/1lwuBc7gadSPUa26UQYs74g?pwd=dqhj 提取码：dqhj",
+      "context": "B、2026公考合集 链接：https://pan.baidu.com/s/1NhTanmPxPE9BLdWka1Qihg?pwd=gvuv 提取码：gvuv",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -15246,7 +15246,7 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "B、2026公考合集 公考类 B、2026公考合集 链接：https://pan.baidu.com/s/1lwuBc7gadSPUa26UQYs74g?pwd=dqhj 提取码：dqhj dqhj baidu https://pan.baidu.com/s/1lwuBc7gadSPUa26UQYs74g?pwd=dqhj"
+      "searchText": "B、2026公考合集 公考类 B、2026公考合集 链接：https://pan.baidu.com/s/1NhTanmPxPE9BLdWka1Qihg?pwd=gvuv 提取码：gvuv gvuv baidu https://pan.baidu.com/s/1NhTanmPxPE9BLdWka1Qihg?pwd=gvuv"
     },
     {
       "id": "r865",
@@ -15388,10 +15388,10 @@ window.PAN_SEARCH_DATA = {
       "id": "r873",
       "title": "2027年刘文超小马哥行测申论360全程班",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1W_Ad8QYWISCmVnN_gyNirA?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1SFTh9CvWZztKyIdZfbbPow?pwd=jfyg",
+      "code": "jfyg",
       "section": "公考类",
-      "context": "2027年刘文超小马哥行测申论360全程班 链接：https://pan.baidu.com/s/1W_Ad8QYWISCmVnN_gyNirA?pwd=jhf6 提取码：jhf6",
+      "context": "2027年刘文超小马哥行测申论360全程班 链接：https://pan.baidu.com/s/1SFTh9CvWZztKyIdZfbbPow?pwd=jfyg 提取码：jfyg",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -15399,7 +15399,7 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "2027年刘文超小马哥行测申论360全程班 公考类 2027年刘文超小马哥行测申论360全程班 链接：https://pan.baidu.com/s/1W_Ad8QYWISCmVnN_gyNirA?pwd=jhf6 提取码：jhf6 jhf6 baidu https://pan.baidu.com/s/1W_Ad8QYWISCmVnN_gyNirA?pwd=jhf6"
+      "searchText": "2027年刘文超小马哥行测申论360全程班 公考类 2027年刘文超小马哥行测申论360全程班 链接：https://pan.baidu.com/s/1SFTh9CvWZztKyIdZfbbPow?pwd=jfyg 提取码：jfyg jfyg baidu https://pan.baidu.com/s/1SFTh9CvWZztKyIdZfbbPow?pwd=jfyg"
     },
     {
       "id": "r874",
@@ -15422,10 +15422,10 @@ window.PAN_SEARCH_DATA = {
       "id": "r875",
       "title": "Z 朱曦",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1CvqDNgeQdZKkzWy6NNA8rw?pwd=ixpg",
-      "code": "ixpg",
+      "url": "https://pan.baidu.com/s/1L9eVxmCCzEWFzQYyuyiRMw?pwd=54rr",
+      "code": "54rr",
       "section": "其他类别考试",
-      "context": "Z 朱曦 链接：https://pan.baidu.com/s/1CvqDNgeQdZKkzWy6NNA8rw?pwd=ixpg 提取码：ixpg",
+      "context": "Z 朱曦 链接：https://pan.baidu.com/s/1L9eVxmCCzEWFzQYyuyiRMw?pwd=54rr 提取码：54rr",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -15433,16 +15433,16 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "Z 朱曦 其他类别考试 Z 朱曦 链接：https://pan.baidu.com/s/1CvqDNgeQdZKkzWy6NNA8rw?pwd=ixpg 提取码：ixpg ixpg baidu https://pan.baidu.com/s/1CvqDNgeQdZKkzWy6NNA8rw?pwd=ixpg"
+      "searchText": "Z 朱曦 其他类别考试 Z 朱曦 链接：https://pan.baidu.com/s/1L9eVxmCCzEWFzQYyuyiRMw?pwd=54rr 提取码：54rr 54rr baidu https://pan.baidu.com/s/1L9eVxmCCzEWFzQYyuyiRMw?pwd=54rr"
     },
     {
       "id": "r876",
       "title": "2027小马哥申论理论+刷题全程班",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1JkNO88cnrTUQg1EtmHNslQ?pwd=mfb8",
-      "code": "mfb8",
+      "url": "https://pan.baidu.com/s/1lnxLwa4HShYvsGovRB66ig?pwd=mbhk",
+      "code": "mbhk",
       "section": "公考类",
-      "context": "2027小马哥申论理论+刷题全程班 链接：https://pan.baidu.com/s/1JkNO88cnrTUQg1EtmHNslQ?pwd=mfb8 提取码：mfb8",
+      "context": "2027小马哥申论理论+刷题全程班 链接：https://pan.baidu.com/s/1lnxLwa4HShYvsGovRB66ig?pwd=mbhk 提取码：mbhk",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -15450,7 +15450,7 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "2027小马哥申论理论+刷题全程班 公考类 2027小马哥申论理论+刷题全程班 链接：https://pan.baidu.com/s/1JkNO88cnrTUQg1EtmHNslQ?pwd=mfb8 提取码：mfb8 mfb8 baidu https://pan.baidu.com/s/1JkNO88cnrTUQg1EtmHNslQ?pwd=mfb8"
+      "searchText": "2027小马哥申论理论+刷题全程班 公考类 2027小马哥申论理论+刷题全程班 链接：https://pan.baidu.com/s/1lnxLwa4HShYvsGovRB66ig?pwd=mbhk 提取码：mbhk mbhk baidu https://pan.baidu.com/s/1lnxLwa4HShYvsGovRB66ig?pwd=mbhk"
     },
     {
       "id": "r877",
@@ -15473,10 +15473,10 @@ window.PAN_SEARCH_DATA = {
       "id": "r878",
       "title": "2027国省考季花生十三飞扬系统班",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1Hw3MlB231canBSvCqa2p5w?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1HPlEkcxjPLan_zOkbqG5sA?pwd=jfyg",
+      "code": "jfyg",
       "section": "公考类",
-      "context": "2027国省考季花生十三飞扬系统班 链接：https://pan.baidu.com/s/1Hw3MlB231canBSvCqa2p5w?pwd=jhf6 提取码：jhf6",
+      "context": "2027国省考季花生十三飞扬系统班 链接：https://pan.baidu.com/s/1HPlEkcxjPLan_zOkbqG5sA?pwd=jfyg 提取码：jfyg",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -15484,16 +15484,16 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "2027国省考季花生十三飞扬系统班 公考类 2027国省考季花生十三飞扬系统班 链接：https://pan.baidu.com/s/1Hw3MlB231canBSvCqa2p5w?pwd=jhf6 提取码：jhf6 jhf6 baidu https://pan.baidu.com/s/1Hw3MlB231canBSvCqa2p5w?pwd=jhf6"
+      "searchText": "2027国省考季花生十三飞扬系统班 公考类 2027国省考季花生十三飞扬系统班 链接：https://pan.baidu.com/s/1HPlEkcxjPLan_zOkbqG5sA?pwd=jfyg 提取码：jfyg jfyg baidu https://pan.baidu.com/s/1HPlEkcxjPLan_zOkbqG5sA?pwd=jfyg"
     },
     {
       "id": "r879",
       "title": "27年刘义恒刘义恒理论实战课后思维导图",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1m0Tw5T4P2VSg7pKSvVI35g?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1DB49pxMqu7drq80vx8y8bA?pwd=b5tg",
+      "code": "b5tg",
       "section": "其他类别考试",
-      "context": "27年刘义恒刘义恒理论实战课后思维导图 链接：https://pan.baidu.com/s/1m0Tw5T4P2VSg7pKSvVI35g?pwd=jhf6 提取码：jhf6",
+      "context": "27年刘义恒刘义恒理论实战课后思维导图 链接：https://pan.baidu.com/s/1DB49pxMqu7drq80vx8y8bA?pwd=b5tg 提取码：b5tg",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -15501,16 +15501,16 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "27年刘义恒刘义恒理论实战课后思维导图 其他类别考试 27年刘义恒刘义恒理论实战课后思维导图 链接：https://pan.baidu.com/s/1m0Tw5T4P2VSg7pKSvVI35g?pwd=jhf6 提取码：jhf6 jhf6 baidu https://pan.baidu.com/s/1m0Tw5T4P2VSg7pKSvVI35g?pwd=jhf6"
+      "searchText": "27年刘义恒刘义恒理论实战课后思维导图 其他类别考试 27年刘义恒刘义恒理论实战课后思维导图 链接：https://pan.baidu.com/s/1DB49pxMqu7drq80vx8y8bA?pwd=b5tg 提取码：b5tg b5tg baidu https://pan.baidu.com/s/1DB49pxMqu7drq80vx8y8bA?pwd=b5tg"
     },
     {
       "id": "r880",
       "title": "2027国考齐麟晚自习",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1zCPOMap3ODbh7RI5iA28TA?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1aoOqwEJdhHbRc9ndd4HrFQ?pwd=b5tg",
+      "code": "b5tg",
       "section": "公考类",
-      "context": "2027国考齐麟晚自习 链接：https://pan.baidu.com/s/1zCPOMap3ODbh7RI5iA28TA?pwd=jhf6 提取码：jhf6",
+      "context": "2027国考齐麟晚自习 链接：https://pan.baidu.com/s/1aoOqwEJdhHbRc9ndd4HrFQ?pwd=b5tg 提取码：b5tg",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -15518,7 +15518,7 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "2027国考齐麟晚自习 公考类 2027国考齐麟晚自习 链接：https://pan.baidu.com/s/1zCPOMap3ODbh7RI5iA28TA?pwd=jhf6 提取码：jhf6 jhf6 baidu https://pan.baidu.com/s/1zCPOMap3ODbh7RI5iA28TA?pwd=jhf6"
+      "searchText": "2027国考齐麟晚自习 公考类 2027国考齐麟晚自习 链接：https://pan.baidu.com/s/1aoOqwEJdhHbRc9ndd4HrFQ?pwd=b5tg 提取码：b5tg b5tg baidu https://pan.baidu.com/s/1aoOqwEJdhHbRc9ndd4HrFQ?pwd=b5tg"
     },
     {
       "id": "r881",
@@ -15542,10 +15542,10 @@ window.PAN_SEARCH_DATA = {
       "id": "r882",
       "title": "2027国省考大懒猫言语理论课",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/17G6V3zcV2jEd1Jfdw6dFoA?pwd=ixpg",
-      "code": "ixpg",
+      "url": "https://pan.baidu.com/s/18mOTB91lGr2BleRTmlpyBw?pwd=54rr",
+      "code": "54rr",
       "section": "公考类",
-      "context": "2027国省考大懒猫言语理论课 链接：https://pan.baidu.com/s/17G6V3zcV2jEd1Jfdw6dFoA?pwd=ixpg 提取码：ixpg",
+      "context": "2027国省考大懒猫言语理论课 链接：https://pan.baidu.com/s/18mOTB91lGr2BleRTmlpyBw?pwd=54rr 提取码：54rr",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -15553,16 +15553,16 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "2027国省考大懒猫言语理论课 公考类 2027国省考大懒猫言语理论课 链接：https://pan.baidu.com/s/17G6V3zcV2jEd1Jfdw6dFoA?pwd=ixpg 提取码：ixpg ixpg baidu https://pan.baidu.com/s/17G6V3zcV2jEd1Jfdw6dFoA?pwd=ixpg"
+      "searchText": "2027国省考大懒猫言语理论课 公考类 2027国省考大懒猫言语理论课 链接：https://pan.baidu.com/s/18mOTB91lGr2BleRTmlpyBw?pwd=54rr 提取码：54rr 54rr baidu https://pan.baidu.com/s/18mOTB91lGr2BleRTmlpyBw?pwd=54rr"
     },
     {
       "id": "r883",
       "title": "2027年国省考相丽君申论解题思维趣学营",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1P3cfI4BDlAzRj4Li_XM-6Q?pwd=mfb8",
-      "code": "mfb8",
+      "url": "https://pan.baidu.com/s/12dJ0ZuSUn-V55YzYPhYvTQ?pwd=mbhk",
+      "code": "mbhk",
       "section": "公考类",
-      "context": "2027年国省考相丽君申论解题思维趣学营 链接：https://pan.baidu.com/s/1P3cfI4BDlAzRj4Li_XM-6Q?pwd=mfb8 提取码：mfb8",
+      "context": "2027年国省考相丽君申论解题思维趣学营 链接：https://pan.baidu.com/s/12dJ0ZuSUn-V55YzYPhYvTQ?pwd=mbhk 提取码：mbhk",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -15570,16 +15570,16 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "2027年国省考相丽君申论解题思维趣学营 公考类 2027年国省考相丽君申论解题思维趣学营 链接：https://pan.baidu.com/s/1P3cfI4BDlAzRj4Li_XM-6Q?pwd=mfb8 提取码：mfb8 mfb8 baidu https://pan.baidu.com/s/1P3cfI4BDlAzRj4Li_XM-6Q?pwd=mfb8"
+      "searchText": "2027年国省考相丽君申论解题思维趣学营 公考类 2027年国省考相丽君申论解题思维趣学营 链接：https://pan.baidu.com/s/12dJ0ZuSUn-V55YzYPhYvTQ?pwd=mbhk 提取码：mbhk mbhk baidu https://pan.baidu.com/s/12dJ0ZuSUn-V55YzYPhYvTQ?pwd=mbhk"
     },
     {
       "id": "r884",
       "title": "政治理论 2027超哥国省考政治理论刷题课",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/19EY22hYL71LGQkBr4WVXyA?pwd=m5nm",
-      "code": "m5nm",
+      "url": "https://pan.baidu.com/s/1TtPeAas4vzz_OCE_cEvCDA?pwd=jfyg",
+      "code": "jfyg",
       "section": "公考类",
-      "context": "政治理论】2027超哥国省考政治理论刷题课 链接：https://pan.baidu.com/s/19EY22hYL71LGQkBr4WVXyA?pwd=m5nm 提取码：m5nm",
+      "context": "政治理论】2027超哥国省考政治理论刷题课 链接：https://pan.baidu.com/s/1TtPeAas4vzz_OCE_cEvCDA?pwd=jfyg 提取码：jfyg",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -15587,7 +15587,7 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "政治理论】2027超哥国省考政治理论刷题课 公考类 政治理论】2027超哥国省考政治理论刷题课 链接：https://pan.baidu.com/s/19EY22hYL71LGQkBr4WVXyA?pwd=m5nm 提取码：m5nm m5nm baidu https://pan.baidu.com/s/19EY22hYL71LGQkBr4WVXyA?pwd=m5nm 政治理论 2027超哥国省考政治理论刷题课",
+      "searchText": "政治理论 2027超哥国省考政治理论刷题课 公考类 政治理论】2027超哥国省考政治理论刷题课 链接：https://pan.baidu.com/s/1TtPeAas4vzz_OCE_cEvCDA?pwd=jfyg 提取码：jfyg jfyg baidu https://pan.baidu.com/s/1TtPeAas4vzz_OCE_cEvCDA?pwd=jfyg",
       "sourceTitle": "政治理论】2027超哥国省考政治理论刷题课"
     },
     {
@@ -15629,10 +15629,10 @@ window.PAN_SEARCH_DATA = {
       "id": "r887",
       "title": "半月谈＂四节课＂搞定申论",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1CDmrtj05CJODEyh3k52O0Q?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1MdlKI_MpTcjQczkpTh2uww?pwd=b5tg",
+      "code": "b5tg",
       "section": "公考类",
-      "context": "半月谈＂四节课＂搞定申论 链接：https://pan.baidu.com/s/1CDmrtj05CJODEyh3k52O0Q?pwd=jhf6 提取码：jhf6",
+      "context": "半月谈＂四节课＂搞定申论 链接：https://pan.baidu.com/s/1MdlKI_MpTcjQczkpTh2uww?pwd=b5tg 提取码：b5tg",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -15640,16 +15640,16 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "半月谈＂四节课＂搞定申论 公考类 半月谈＂四节课＂搞定申论 链接：https://pan.baidu.com/s/1CDmrtj05CJODEyh3k52O0Q?pwd=jhf6 提取码：jhf6 jhf6 baidu https://pan.baidu.com/s/1CDmrtj05CJODEyh3k52O0Q?pwd=jhf6"
+      "searchText": "半月谈＂四节课＂搞定申论 公考类 半月谈＂四节课＂搞定申论 链接：https://pan.baidu.com/s/1MdlKI_MpTcjQczkpTh2uww?pwd=b5tg 提取码：b5tg b5tg baidu https://pan.baidu.com/s/1MdlKI_MpTcjQczkpTh2uww?pwd=b5tg"
     },
     {
       "id": "r888",
       "title": "2027年国省考、选调笔试基础通关课 JS",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/15FYOEdoOaf0PajD4THayVQ?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1QEGdHcg_FEJcA4hR4MmT-g?pwd=b5tg",
+      "code": "b5tg",
       "section": "选调遴选",
-      "context": "2027年国省考、选调笔试基础通关课【JS 链接：https://pan.baidu.com/s/15FYOEdoOaf0PajD4THayVQ?pwd=jhf6 提取码：jhf6",
+      "context": "2027年国省考、选调笔试基础通关课【JS 链接：https://pan.baidu.com/s/1QEGdHcg_FEJcA4hR4MmT-g?pwd=b5tg 提取码：b5tg",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -15657,17 +15657,17 @@ window.PAN_SEARCH_DATA = {
           "section": "选调遴选"
         }
       ],
-      "searchText": "2027年国省考、选调笔试基础通关课【JS 选调遴选 2027年国省考、选调笔试基础通关课【JS 链接：https://pan.baidu.com/s/15FYOEdoOaf0PajD4THayVQ?pwd=jhf6 提取码：jhf6 jhf6 baidu https://pan.baidu.com/s/15FYOEdoOaf0PajD4THayVQ?pwd=jhf6 2027年国省考、选调笔试基础通关课 JS",
+      "searchText": "2027年国省考、选调笔试基础通关课 JS 选调遴选 2027年国省考、选调笔试基础通关课【JS 链接：https://pan.baidu.com/s/1QEGdHcg_FEJcA4hR4MmT-g?pwd=b5tg 提取码：b5tg b5tg baidu https://pan.baidu.com/s/1QEGdHcg_FEJcA4hR4MmT-g?pwd=b5tg",
       "sourceTitle": "2027年国省考、选调笔试基础通关课【JS"
     },
     {
       "id": "r889",
       "title": "2026年钩不了沉大作文刷题班",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1o0AvafrojWLtii23mDU0ng?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/158VD81JW27zym-_0gePZkQ?pwd=b5tg",
+      "code": "b5tg",
       "section": "其他类别考试",
-      "context": "2026年钩不了沉大作文刷题班 链接：https://pan.baidu.com/s/1o0AvafrojWLtii23mDU0ng?pwd=jhf6 提取码：jhf6",
+      "context": "2026年钩不了沉大作文刷题班 链接：https://pan.baidu.com/s/158VD81JW27zym-_0gePZkQ?pwd=b5tg 提取码：b5tg",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -15675,16 +15675,16 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "2026年钩不了沉大作文刷题班 其他类别考试 2026年钩不了沉大作文刷题班 链接：https://pan.baidu.com/s/1o0AvafrojWLtii23mDU0ng?pwd=jhf6 提取码：jhf6 jhf6 baidu https://pan.baidu.com/s/1o0AvafrojWLtii23mDU0ng?pwd=jhf6"
+      "searchText": "2026年钩不了沉大作文刷题班 其他类别考试 2026年钩不了沉大作文刷题班 链接：https://pan.baidu.com/s/158VD81JW27zym-_0gePZkQ?pwd=b5tg 提取码：b5tg b5tg baidu https://pan.baidu.com/s/158VD81JW27zym-_0gePZkQ?pwd=b5tg"
     },
     {
       "id": "r890",
       "title": "2027考季大懒猫言语刷刷刷直播课",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1nwtt2_GTNyh64UxkXPL0hw?pwd=ixpg",
-      "code": "ixpg",
+      "url": "https://pan.baidu.com/s/1D7MGZYj2UogI8XC9c4tEPA?pwd=54rr",
+      "code": "54rr",
       "section": "公考类",
-      "context": "2027考季大懒猫言语刷刷刷直播课 链接：https://pan.baidu.com/s/1nwtt2_GTNyh64UxkXPL0hw?pwd=ixpg 提取码：ixpg",
+      "context": "2027考季大懒猫言语刷刷刷直播课 链接：https://pan.baidu.com/s/1D7MGZYj2UogI8XC9c4tEPA?pwd=54rr 提取码：54rr",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -15692,16 +15692,16 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "2027考季大懒猫言语刷刷刷直播课 公考类 2027考季大懒猫言语刷刷刷直播课 链接：https://pan.baidu.com/s/1nwtt2_GTNyh64UxkXPL0hw?pwd=ixpg 提取码：ixpg ixpg baidu https://pan.baidu.com/s/1nwtt2_GTNyh64UxkXPL0hw?pwd=ixpg"
+      "searchText": "2027考季大懒猫言语刷刷刷直播课 公考类 2027考季大懒猫言语刷刷刷直播课 链接：https://pan.baidu.com/s/1D7MGZYj2UogI8XC9c4tEPA?pwd=54rr 提取码：54rr 54rr baidu https://pan.baidu.com/s/1D7MGZYj2UogI8XC9c4tEPA?pwd=54rr"
     },
     {
       "id": "r891",
       "title": "024 2027小P公考国省考数资判系统班",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/15yecNucKeFSAkKMl6PsmyA?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1Nv39iUM9B681iBXHaQbTAg?pwd=b5tg",
+      "code": "b5tg",
       "section": "公考类",
-      "context": "024】2027小P公考国省考数资判系统班 链接：https://pan.baidu.com/s/15yecNucKeFSAkKMl6PsmyA?pwd=jhf6 提取码：jhf6",
+      "context": "024】2027小P公考国省考数资判系统班 链接：https://pan.baidu.com/s/1Nv39iUM9B681iBXHaQbTAg?pwd=b5tg 提取码：b5tg",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -15709,17 +15709,17 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "024】2027小P公考国省考数资判系统班 公考类 024】2027小P公考国省考数资判系统班 链接：https://pan.baidu.com/s/15yecNucKeFSAkKMl6PsmyA?pwd=jhf6 提取码：jhf6 jhf6 baidu https://pan.baidu.com/s/15yecNucKeFSAkKMl6PsmyA?pwd=jhf6 024 2027小P公考国省考数资判系统班",
+      "searchText": "024 2027小P公考国省考数资判系统班 公考类 024】2027小P公考国省考数资判系统班 链接：https://pan.baidu.com/s/1Nv39iUM9B681iBXHaQbTAg?pwd=b5tg 提取码：b5tg b5tg baidu https://pan.baidu.com/s/1Nv39iUM9B681iBXHaQbTAg?pwd=b5tg",
       "sourceTitle": "024】2027小P公考国省考数资判系统班"
     },
     {
       "id": "r892",
       "title": "政治理论 2027超哥政治理论时政热点小锦囊",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1aJP5IDcdKZt24iZ9Xi0vvg?pwd=m5nm",
-      "code": "m5nm",
+      "url": "https://pan.baidu.com/s/15oRJkKsNCjNKQX77aJd9Dg?pwd=jfyg",
+      "code": "jfyg",
       "section": "公考类",
-      "context": "政治理论】2027超哥政治理论时政热点小锦囊 链接：https://pan.baidu.com/s/1aJP5IDcdKZt24iZ9Xi0vvg?pwd=m5nm 提取码：m5nm",
+      "context": "政治理论】2027超哥政治理论时政热点小锦囊 链接：https://pan.baidu.com/s/15oRJkKsNCjNKQX77aJd9Dg?pwd=jfyg 提取码：jfyg",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -15727,17 +15727,17 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "政治理论】2027超哥政治理论时政热点小锦囊 公考类 政治理论】2027超哥政治理论时政热点小锦囊 链接：https://pan.baidu.com/s/1aJP5IDcdKZt24iZ9Xi0vvg?pwd=m5nm 提取码：m5nm m5nm baidu https://pan.baidu.com/s/1aJP5IDcdKZt24iZ9Xi0vvg?pwd=m5nm 政治理论 2027超哥政治理论时政热点小锦囊",
+      "searchText": "政治理论 2027超哥政治理论时政热点小锦囊 公考类 政治理论】2027超哥政治理论时政热点小锦囊 链接：https://pan.baidu.com/s/15oRJkKsNCjNKQX77aJd9Dg?pwd=jfyg 提取码：jfyg jfyg baidu https://pan.baidu.com/s/15oRJkKsNCjNKQX77aJd9Dg?pwd=jfyg",
       "sourceTitle": "政治理论】2027超哥政治理论时政热点小锦囊"
     },
     {
       "id": "r893",
       "title": "2027李焕国省事考逻辑判断系统课",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1gA3mpi9EkD_fqW27-Bo86A?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1S80P28vGmdilVNIV20BuzA?pwd=b5tg",
+      "code": "b5tg",
       "section": "公考类",
-      "context": "2027李焕国省事考逻辑判断系统课 链接：https://pan.baidu.com/s/1gA3mpi9EkD_fqW27-Bo86A?pwd=jhf6 提取码：jhf6",
+      "context": "2027李焕国省事考逻辑判断系统课 链接：https://pan.baidu.com/s/1S80P28vGmdilVNIV20BuzA?pwd=b5tg 提取码：b5tg",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -15745,16 +15745,16 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "2027李焕国省事考逻辑判断系统课 公考类 2027李焕国省事考逻辑判断系统课 链接：https://pan.baidu.com/s/1gA3mpi9EkD_fqW27-Bo86A?pwd=jhf6 提取码：jhf6 jhf6 baidu https://pan.baidu.com/s/1gA3mpi9EkD_fqW27-Bo86A?pwd=jhf6"
+      "searchText": "2027李焕国省事考逻辑判断系统课 公考类 2027李焕国省事考逻辑判断系统课 链接：https://pan.baidu.com/s/1S80P28vGmdilVNIV20BuzA?pwd=b5tg 提取码：b5tg b5tg baidu https://pan.baidu.com/s/1S80P28vGmdilVNIV20BuzA?pwd=b5tg"
     },
     {
       "id": "r894",
       "title": "言语 2027雨菲言语图文带背800词",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1fqpMecX7LlotwGRvg-thqQ?pwd=ixpg",
-      "code": "ixpg",
+      "url": "https://pan.baidu.com/s/1O6CeQL27XyNM5dPeJjwBoA?pwd=54rr",
+      "code": "54rr",
       "section": "公考类",
-      "context": "言语】2027雨菲言语图文带背800词 链接：https://pan.baidu.com/s/1fqpMecX7LlotwGRvg-thqQ?pwd=ixpg 提取码：ixpg",
+      "context": "言语】2027雨菲言语图文带背800词 链接：https://pan.baidu.com/s/1O6CeQL27XyNM5dPeJjwBoA?pwd=54rr 提取码：54rr",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -15762,17 +15762,17 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "言语】2027雨菲言语图文带背800词 公考类 言语】2027雨菲言语图文带背800词 链接：https://pan.baidu.com/s/1fqpMecX7LlotwGRvg-thqQ?pwd=ixpg 提取码：ixpg ixpg baidu https://pan.baidu.com/s/1fqpMecX7LlotwGRvg-thqQ?pwd=ixpg 言语 2027雨菲言语图文带背800词",
+      "searchText": "言语 2027雨菲言语图文带背800词 公考类 言语】2027雨菲言语图文带背800词 链接：https://pan.baidu.com/s/1O6CeQL27XyNM5dPeJjwBoA?pwd=54rr 提取码：54rr 54rr baidu https://pan.baidu.com/s/1O6CeQL27XyNM5dPeJjwBoA?pwd=54rr",
       "sourceTitle": "言语】2027雨菲言语图文带背800词"
     },
     {
       "id": "r895",
       "title": "言语 2027雨菲言语选词填空大满贯",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1EzGxJA9lfH3rVf_fsMkaTw?pwd=ixpg",
-      "code": "ixpg",
+      "url": "https://pan.baidu.com/s/1ytzPWkORefS6-VUjZQM96g?pwd=54rr",
+      "code": "54rr",
       "section": "公考类",
-      "context": "言语】2027雨菲言语选词填空大满贯 链接：https://pan.baidu.com/s/1EzGxJA9lfH3rVf_fsMkaTw?pwd=ixpg 提取码：ixpg",
+      "context": "言语】2027雨菲言语选词填空大满贯 链接：https://pan.baidu.com/s/1ytzPWkORefS6-VUjZQM96g?pwd=54rr 提取码：54rr",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -15780,17 +15780,17 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "言语】2027雨菲言语选词填空大满贯 公考类 言语】2027雨菲言语选词填空大满贯 链接：https://pan.baidu.com/s/1EzGxJA9lfH3rVf_fsMkaTw?pwd=ixpg 提取码：ixpg ixpg baidu https://pan.baidu.com/s/1EzGxJA9lfH3rVf_fsMkaTw?pwd=ixpg 言语 2027雨菲言语选词填空大满贯",
+      "searchText": "言语 2027雨菲言语选词填空大满贯 公考类 言语】2027雨菲言语选词填空大满贯 链接：https://pan.baidu.com/s/1ytzPWkORefS6-VUjZQM96g?pwd=54rr 提取码：54rr 54rr baidu https://pan.baidu.com/s/1ytzPWkORefS6-VUjZQM96g?pwd=54rr",
       "sourceTitle": "言语】2027雨菲言语选词填空大满贯"
     },
     {
       "id": "r896",
       "title": "X 薛睿（MBA大师）",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1b8RjSp2icN7fIwiHK-2Fzg?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1OG_m0xLt7VPu3UiFnnHkSA?pwd=jfyg",
+      "code": "jfyg",
       "section": "其他类别考试",
-      "context": "X 薛睿（MBA大师） 链接：https://pan.baidu.com/s/1b8RjSp2icN7fIwiHK-2Fzg?pwd=jhf6 提取码：jhf6",
+      "context": "X 薛睿（MBA大师） 链接：https://pan.baidu.com/s/1OG_m0xLt7VPu3UiFnnHkSA?pwd=jfyg 提取码：jfyg",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -15798,16 +15798,16 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "X 薛睿（MBA大师） 其他类别考试 X 薛睿（MBA大师） 链接：https://pan.baidu.com/s/1b8RjSp2icN7fIwiHK-2Fzg?pwd=jhf6 提取码：jhf6 jhf6 baidu https://pan.baidu.com/s/1b8RjSp2icN7fIwiHK-2Fzg?pwd=jhf6"
+      "searchText": "X 薛睿（MBA大师） 其他类别考试 X 薛睿（MBA大师） 链接：https://pan.baidu.com/s/1OG_m0xLt7VPu3UiFnnHkSA?pwd=jfyg 提取码：jfyg jfyg baidu https://pan.baidu.com/s/1OG_m0xLt7VPu3UiFnnHkSA?pwd=jfyg"
     },
     {
       "id": "r897",
       "title": "2027郭熙言语高分“十二技",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1lzmU01yAPtGdFvHb7oWHKA?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1VifXhlxoYqnztGdscO4oqw?pwd=b5tg",
+      "code": "b5tg",
       "section": "公考类",
-      "context": "2027郭熙言语高分“十二技 链接：https://pan.baidu.com/s/1lzmU01yAPtGdFvHb7oWHKA?pwd=jhf6 提取码：jhf6",
+      "context": "2027郭熙言语高分“十二技 链接：https://pan.baidu.com/s/1VifXhlxoYqnztGdscO4oqw?pwd=b5tg 提取码：b5tg",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -15815,16 +15815,16 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "2027郭熙言语高分“十二技 公考类 2027郭熙言语高分“十二技 链接：https://pan.baidu.com/s/1lzmU01yAPtGdFvHb7oWHKA?pwd=jhf6 提取码：jhf6 jhf6 baidu https://pan.baidu.com/s/1lzmU01yAPtGdFvHb7oWHKA?pwd=jhf6"
+      "searchText": "2027郭熙言语高分“十二技 公考类 2027郭熙言语高分“十二技 链接：https://pan.baidu.com/s/1VifXhlxoYqnztGdscO4oqw?pwd=b5tg 提取码：b5tg b5tg baidu https://pan.baidu.com/s/1VifXhlxoYqnztGdscO4oqw?pwd=b5tg"
     },
     {
       "id": "r898",
       "title": "2027年国省考季袁东申论方法实战班",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1PlTctuIBhumT0_-VUY5AIg?pwd=mfb8",
-      "code": "mfb8",
+      "url": "https://pan.baidu.com/s/1ANHwrH_SFm5g73Tfej8dMQ?pwd=mbhk",
+      "code": "mbhk",
       "section": "公考类",
-      "context": "2027年国省考季袁东申论方法实战班 链接：https://pan.baidu.com/s/1PlTctuIBhumT0_-VUY5AIg?pwd=mfb8 提取码：mfb8",
+      "context": "2027年国省考季袁东申论方法实战班 链接：https://pan.baidu.com/s/1ANHwrH_SFm5g73Tfej8dMQ?pwd=mbhk 提取码：mbhk",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -15832,16 +15832,16 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "2027年国省考季袁东申论方法实战班 公考类 2027年国省考季袁东申论方法实战班 链接：https://pan.baidu.com/s/1PlTctuIBhumT0_-VUY5AIg?pwd=mfb8 提取码：mfb8 mfb8 baidu https://pan.baidu.com/s/1PlTctuIBhumT0_-VUY5AIg?pwd=mfb8"
+      "searchText": "2027年国省考季袁东申论方法实战班 公考类 2027年国省考季袁东申论方法实战班 链接：https://pan.baidu.com/s/1ANHwrH_SFm5g73Tfej8dMQ?pwd=mbhk 提取码：mbhk mbhk baidu https://pan.baidu.com/s/1ANHwrH_SFm5g73Tfej8dMQ?pwd=mbhk"
     },
     {
       "id": "r899",
       "title": "2027薛睿国省事考图形推理24决",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1a2I3pNrpbyQc9WyHl8yUeA?pwd=ixpg",
-      "code": "ixpg",
+      "url": "https://pan.baidu.com/s/1gVYsBCm7SHW5rfGZxZHHOw?pwd=54rr",
+      "code": "54rr",
       "section": "其他类别考试",
-      "context": "2027薛睿国省事考图形推理24决 链接：https://pan.baidu.com/s/1a2I3pNrpbyQc9WyHl8yUeA?pwd=ixpg 提取码：ixpg",
+      "context": "2027薛睿国省事考图形推理24决 链接：https://pan.baidu.com/s/1gVYsBCm7SHW5rfGZxZHHOw?pwd=54rr 提取码：54rr",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -15849,7 +15849,7 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "2027薛睿国省事考图形推理24决 其他类别考试 2027薛睿国省事考图形推理24决 链接：https://pan.baidu.com/s/1a2I3pNrpbyQc9WyHl8yUeA?pwd=ixpg 提取码：ixpg ixpg baidu https://pan.baidu.com/s/1a2I3pNrpbyQc9WyHl8yUeA?pwd=ixpg"
+      "searchText": "2027薛睿国省事考图形推理24决 其他类别考试 2027薛睿国省事考图形推理24决 链接：https://pan.baidu.com/s/1gVYsBCm7SHW5rfGZxZHHOw?pwd=54rr 提取码：54rr 54rr baidu https://pan.baidu.com/s/1gVYsBCm7SHW5rfGZxZHHOw?pwd=54rr"
     },
     {
       "id": "r900",
@@ -15872,10 +15872,10 @@ window.PAN_SEARCH_DATA = {
       "id": "r901",
       "title": "2027刘义恒行测判断推理-理论实战",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1w67UbAoq7R8brUbXJH4HKQ?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1tGoEghOnXmNkZnEP6gaUaA?pwd=b5tg",
+      "code": "b5tg",
       "section": "公考类",
-      "context": "2027刘义恒行测判断推理-理论实战 链接：https://pan.baidu.com/s/1w67UbAoq7R8brUbXJH4HKQ?pwd=jhf6 提取码：jhf6",
+      "context": "2027刘义恒行测判断推理-理论实战 链接：https://pan.baidu.com/s/1tGoEghOnXmNkZnEP6gaUaA?pwd=b5tg 提取码：b5tg",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -15883,16 +15883,16 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "2027刘义恒行测判断推理-理论实战 公考类 2027刘义恒行测判断推理-理论实战 链接：https://pan.baidu.com/s/1w67UbAoq7R8brUbXJH4HKQ?pwd=jhf6 提取码：jhf6 jhf6 baidu https://pan.baidu.com/s/1w67UbAoq7R8brUbXJH4HKQ?pwd=jhf6"
+      "searchText": "2027刘义恒行测判断推理-理论实战 公考类 2027刘义恒行测判断推理-理论实战 链接：https://pan.baidu.com/s/1tGoEghOnXmNkZnEP6gaUaA?pwd=b5tg 提取码：b5tg b5tg baidu https://pan.baidu.com/s/1tGoEghOnXmNkZnEP6gaUaA?pwd=b5tg"
     },
     {
       "id": "r902",
       "title": "2027上岸村兰亭论道综A理论筑基",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1rOLbG64V40lbBeutla3zTQ?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1nS9UMYt-kiOczon8tytLyw?pwd=jfyg",
+      "code": "jfyg",
       "section": "公考类",
-      "context": "2027上岸村兰亭论道综A理论筑基 链接：https://pan.baidu.com/s/1rOLbG64V40lbBeutla3zTQ?pwd=jhf6 提取码：jhf6",
+      "context": "2027上岸村兰亭论道综A理论筑基 链接：https://pan.baidu.com/s/1nS9UMYt-kiOczon8tytLyw?pwd=jfyg 提取码：jfyg",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -15900,16 +15900,16 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "2027上岸村兰亭论道综A理论筑基 公考类 2027上岸村兰亭论道综A理论筑基 链接：https://pan.baidu.com/s/1rOLbG64V40lbBeutla3zTQ?pwd=jhf6 提取码：jhf6 jhf6 baidu https://pan.baidu.com/s/1rOLbG64V40lbBeutla3zTQ?pwd=jhf6"
+      "searchText": "2027上岸村兰亭论道综A理论筑基 公考类 2027上岸村兰亭论道综A理论筑基 链接：https://pan.baidu.com/s/1nS9UMYt-kiOczon8tytLyw?pwd=jfyg 提取码：jfyg jfyg baidu https://pan.baidu.com/s/1nS9UMYt-kiOczon8tytLyw?pwd=jfyg"
     },
     {
       "id": "r903",
       "title": "2027上岸村王炎数量关系·讲练大满贯",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/13_XtZGI1Lv83mIQUfos5ZQ?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/11_88mTnPO1ZoSNICIBwpRQ?pwd=b5tg",
+      "code": "b5tg",
       "section": "公考类",
-      "context": "2027上岸村王炎数量关系·讲练大满贯 链接：https://pan.baidu.com/s/13_XtZGI1Lv83mIQUfos5ZQ?pwd=jhf6 提取码：jhf6",
+      "context": "2027上岸村王炎数量关系·讲练大满贯 链接：https://pan.baidu.com/s/11_88mTnPO1ZoSNICIBwpRQ?pwd=b5tg 提取码：b5tg",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -15917,16 +15917,16 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "2027上岸村王炎数量关系·讲练大满贯 公考类 2027上岸村王炎数量关系·讲练大满贯 链接：https://pan.baidu.com/s/13_XtZGI1Lv83mIQUfos5ZQ?pwd=jhf6 提取码：jhf6 jhf6 baidu https://pan.baidu.com/s/13_XtZGI1Lv83mIQUfos5ZQ?pwd=jhf6"
+      "searchText": "2027上岸村王炎数量关系·讲练大满贯 公考类 2027上岸村王炎数量关系·讲练大满贯 链接：https://pan.baidu.com/s/11_88mTnPO1ZoSNICIBwpRQ?pwd=b5tg 提取码：b5tg b5tg baidu https://pan.baidu.com/s/11_88mTnPO1ZoSNICIBwpRQ?pwd=b5tg"
     },
     {
       "id": "r904",
       "title": "2027陈怀安行测圣经资料分析系统课",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1uj047Ha30E8Eqr7cROHKew?pwd=ixpg",
-      "code": "ixpg",
+      "url": "https://pan.baidu.com/s/1YFAZeiRM-G7BUvhT5UQWVA?pwd=54rr",
+      "code": "54rr",
       "section": "公考类",
-      "context": "2027陈怀安行测圣经资料分析系统课 链接：https://pan.baidu.com/s/1uj047Ha30E8Eqr7cROHKew?pwd=ixpg 提取码：ixpg",
+      "context": "2027陈怀安行测圣经资料分析系统课 链接：https://pan.baidu.com/s/1YFAZeiRM-G7BUvhT5UQWVA?pwd=54rr 提取码：54rr",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -15934,16 +15934,16 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "2027陈怀安行测圣经资料分析系统课 公考类 2027陈怀安行测圣经资料分析系统课 链接：https://pan.baidu.com/s/1uj047Ha30E8Eqr7cROHKew?pwd=ixpg 提取码：ixpg ixpg baidu https://pan.baidu.com/s/1uj047Ha30E8Eqr7cROHKew?pwd=ixpg"
+      "searchText": "2027陈怀安行测圣经资料分析系统课 公考类 2027陈怀安行测圣经资料分析系统课 链接：https://pan.baidu.com/s/1YFAZeiRM-G7BUvhT5UQWVA?pwd=54rr 提取码：54rr 54rr baidu https://pan.baidu.com/s/1YFAZeiRM-G7BUvhT5UQWVA?pwd=54rr"
     },
     {
       "id": "r905",
       "title": "政治常识 2027国省事考小黑政治理论常识全家桶",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1Bs0vPoCH7oqz4tppwdxryg?pwd=f6q1",
-      "code": "f6q1",
+      "url": "https://pan.baidu.com/s/1QSpDUs_P3_RizW8be5z8ug?pwd=jfyg",
+      "code": "jfyg",
       "section": "公考类",
-      "context": "政治常识】2027国省事考小黑政治理论常识全家桶 链接：https://pan.baidu.com/s/1Bs0vPoCH7oqz4tppwdxryg?pwd=f6q1 提取码：f6q1",
+      "context": "政治常识】2027国省事考小黑政治理论常识全家桶 链接：https://pan.baidu.com/s/1QSpDUs_P3_RizW8be5z8ug?pwd=jfyg 提取码：jfyg",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -15951,17 +15951,17 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "政治常识】2027国省事考小黑政治理论常识全家桶 公考类 政治常识】2027国省事考小黑政治理论常识全家桶 链接：https://pan.baidu.com/s/1Bs0vPoCH7oqz4tppwdxryg?pwd=f6q1 提取码：f6q1 f6q1 baidu https://pan.baidu.com/s/1Bs0vPoCH7oqz4tppwdxryg?pwd=f6q1 政治常识 2027国省事考小黑政治理论常识全家桶",
+      "searchText": "政治常识 2027国省事考小黑政治理论常识全家桶 公考类 政治常识】2027国省事考小黑政治理论常识全家桶 链接：https://pan.baidu.com/s/1QSpDUs_P3_RizW8be5z8ug?pwd=jfyg 提取码：jfyg jfyg baidu https://pan.baidu.com/s/1QSpDUs_P3_RizW8be5z8ug?pwd=jfyg",
       "sourceTitle": "政治常识】2027国省事考小黑政治理论常识全家桶"
     },
     {
       "id": "r906",
       "title": "H 海绵公考",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/148yGUE9_Jb4pxarba7TJ9w?pwd=f6q1",
-      "code": "f6q1",
+      "url": "https://pan.baidu.com/s/13f7GkPohpPnJz4AmFXYVJg?pwd=jfyg",
+      "code": "jfyg",
       "section": "公考类",
-      "context": "H 海绵公考 链接：https://pan.baidu.com/s/148yGUE9_Jb4pxarba7TJ9w?pwd=f6q1 提取码：f6q1",
+      "context": "H 海绵公考 链接：https://pan.baidu.com/s/13f7GkPohpPnJz4AmFXYVJg?pwd=jfyg 提取码：jfyg",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -15969,7 +15969,7 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "H 海绵公考 公考类 H 海绵公考 链接：https://pan.baidu.com/s/148yGUE9_Jb4pxarba7TJ9w?pwd=f6q1 提取码：f6q1 f6q1 baidu https://pan.baidu.com/s/148yGUE9_Jb4pxarba7TJ9w?pwd=f6q1"
+      "searchText": "H 海绵公考 公考类 H 海绵公考 链接：https://pan.baidu.com/s/13f7GkPohpPnJz4AmFXYVJg?pwd=jfyg 提取码：jfyg jfyg baidu https://pan.baidu.com/s/13f7GkPohpPnJz4AmFXYVJg?pwd=jfyg"
     },
     {
       "id": "r907",
@@ -15992,10 +15992,10 @@ window.PAN_SEARCH_DATA = {
       "id": "r908",
       "title": "2027国省考上岸村天琦申论母题爆破班（100题）",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1Fp2_0Zm8pQXXabYhkFUkdg?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1IeUei4xlsBYz-FDbQ67ESg?pwd=b5tg",
+      "code": "b5tg",
       "section": "公考类",
-      "context": "2027国省考上岸村天琦申论母题爆破班（100题） 链接：https://pan.baidu.com/s/1Fp2_0Zm8pQXXabYhkFUkdg?pwd=jhf6 提取码：jhf6",
+      "context": "2027国省考上岸村天琦申论母题爆破班（100题） 链接：https://pan.baidu.com/s/1IeUei4xlsBYz-FDbQ67ESg?pwd=b5tg 提取码：b5tg",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -16003,16 +16003,16 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "2027国省考上岸村天琦申论母题爆破班（100题） 公考类 2027国省考上岸村天琦申论母题爆破班（100题） 链接：https://pan.baidu.com/s/1Fp2_0Zm8pQXXabYhkFUkdg?pwd=jhf6 提取码：jhf6 jhf6 baidu https://pan.baidu.com/s/1Fp2_0Zm8pQXXabYhkFUkdg?pwd=jhf6"
+      "searchText": "2027国省考上岸村天琦申论母题爆破班（100题） 公考类 2027国省考上岸村天琦申论母题爆破班（100题） 链接：https://pan.baidu.com/s/1IeUei4xlsBYz-FDbQ67ESg?pwd=b5tg 提取码：b5tg b5tg baidu https://pan.baidu.com/s/1IeUei4xlsBYz-FDbQ67ESg?pwd=b5tg"
     },
     {
       "id": "r909",
       "title": "2027上岸村林凡资料分析筑基11层",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1i9fnM5LKG4zovKox3qSkug?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1kVsLcungVSvv7WA_BDU_Bg?pwd=b5tg",
+      "code": "b5tg",
       "section": "公考类",
-      "context": "2027上岸村林凡资料分析筑基11层 链接：https://pan.baidu.com/s/1i9fnM5LKG4zovKox3qSkug?pwd=jhf6 提取码：jhf6",
+      "context": "2027上岸村林凡资料分析筑基11层 链接：https://pan.baidu.com/s/1kVsLcungVSvv7WA_BDU_Bg?pwd=b5tg 提取码：b5tg",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -16020,16 +16020,16 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "2027上岸村林凡资料分析筑基11层 公考类 2027上岸村林凡资料分析筑基11层 链接：https://pan.baidu.com/s/1i9fnM5LKG4zovKox3qSkug?pwd=jhf6 提取码：jhf6 jhf6 baidu https://pan.baidu.com/s/1i9fnM5LKG4zovKox3qSkug?pwd=jhf6"
+      "searchText": "2027上岸村林凡资料分析筑基11层 公考类 2027上岸村林凡资料分析筑基11层 链接：https://pan.baidu.com/s/1kVsLcungVSvv7WA_BDU_Bg?pwd=b5tg 提取码：b5tg b5tg baidu https://pan.baidu.com/s/1kVsLcungVSvv7WA_BDU_Bg?pwd=b5tg"
     },
     {
       "id": "r910",
       "title": "2027四海拾伊数量基础理论课",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1bryvOdBVbY6tItRt1rOU8Q?pwd=ixpg",
-      "code": "ixpg",
+      "url": "https://pan.baidu.com/s/1-nUa_2XW6RiX9CF9dCeThA?pwd=jfyg",
+      "code": "jfyg",
       "section": "公考类",
-      "context": "2027四海拾伊数量基础理论课 链接：https://pan.baidu.com/s/1bryvOdBVbY6tItRt1rOU8Q?pwd=ixpg 提取码：ixpg",
+      "context": "2027四海拾伊数量基础理论课 链接：https://pan.baidu.com/s/1-nUa_2XW6RiX9CF9dCeThA?pwd=jfyg 提取码：jfyg",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -16037,16 +16037,16 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "2027四海拾伊数量基础理论课 公考类 2027四海拾伊数量基础理论课 链接：https://pan.baidu.com/s/1bryvOdBVbY6tItRt1rOU8Q?pwd=ixpg 提取码：ixpg ixpg baidu https://pan.baidu.com/s/1bryvOdBVbY6tItRt1rOU8Q?pwd=ixpg"
+      "searchText": "2027四海拾伊数量基础理论课 公考类 2027四海拾伊数量基础理论课 链接：https://pan.baidu.com/s/1-nUa_2XW6RiX9CF9dCeThA?pwd=jfyg 提取码：jfyg jfyg baidu https://pan.baidu.com/s/1-nUa_2XW6RiX9CF9dCeThA?pwd=jfyg"
     },
     {
       "id": "r911",
       "title": "2027年国省考袁东申论大作文领跑营",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1aTGpEwFK8W72sBg_yoNdfw?pwd=mfb8",
-      "code": "mfb8",
+      "url": "https://pan.baidu.com/s/1WcWzZsjGPYgwRr-Z_n8lLw?pwd=mbhk",
+      "code": "mbhk",
       "section": "公考类",
-      "context": "2027年国省考袁东申论大作文领跑营 链接：https://pan.baidu.com/s/1aTGpEwFK8W72sBg_yoNdfw?pwd=mfb8 提取码：mfb8",
+      "context": "2027年国省考袁东申论大作文领跑营 链接：https://pan.baidu.com/s/1WcWzZsjGPYgwRr-Z_n8lLw?pwd=mbhk 提取码：mbhk",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -16054,16 +16054,16 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "2027年国省考袁东申论大作文领跑营 公考类 2027年国省考袁东申论大作文领跑营 链接：https://pan.baidu.com/s/1aTGpEwFK8W72sBg_yoNdfw?pwd=mfb8 提取码：mfb8 mfb8 baidu https://pan.baidu.com/s/1aTGpEwFK8W72sBg_yoNdfw?pwd=mfb8"
+      "searchText": "2027年国省考袁东申论大作文领跑营 公考类 2027年国省考袁东申论大作文领跑营 链接：https://pan.baidu.com/s/1WcWzZsjGPYgwRr-Z_n8lLw?pwd=mbhk 提取码：mbhk mbhk baidu https://pan.baidu.com/s/1WcWzZsjGPYgwRr-Z_n8lLw?pwd=mbhk"
     },
     {
       "id": "r912",
       "title": "2027花生十三逻辑判断600题精讲课",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1sQoXbAVqsetI9qvn0T7E_g?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1itB8Idnj08K6P1mspfK2Nw?pwd=b5tg",
+      "code": "b5tg",
       "section": "公考类",
-      "context": "2027花生十三逻辑判断600题精讲课 链接：https://pan.baidu.com/s/1sQoXbAVqsetI9qvn0T7E_g?pwd=jhf6 提取码：jhf6",
+      "context": "2027花生十三逻辑判断600题精讲课 链接：https://pan.baidu.com/s/1itB8Idnj08K6P1mspfK2Nw?pwd=b5tg 提取码：b5tg",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -16071,7 +16071,7 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "2027花生十三逻辑判断600题精讲课 公考类 2027花生十三逻辑判断600题精讲课 链接：https://pan.baidu.com/s/1sQoXbAVqsetI9qvn0T7E_g?pwd=jhf6 提取码：jhf6 jhf6 baidu https://pan.baidu.com/s/1sQoXbAVqsetI9qvn0T7E_g?pwd=jhf6"
+      "searchText": "2027花生十三逻辑判断600题精讲课 公考类 2027花生十三逻辑判断600题精讲课 链接：https://pan.baidu.com/s/1itB8Idnj08K6P1mspfK2Nw?pwd=b5tg 提取码：b5tg b5tg baidu https://pan.baidu.com/s/1itB8Idnj08K6P1mspfK2Nw?pwd=b5tg"
     },
     {
       "id": "r913",
@@ -16095,10 +16095,10 @@ window.PAN_SEARCH_DATA = {
       "id": "r914",
       "title": "2026半月谈抄出申论80+第三季",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1sza8NRQspG2ry2v-R8SpFQ?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1sSfW_PVhNUCRQWHrqIuRSQ?pwd=b5tg",
+      "code": "b5tg",
       "section": "公考类",
-      "context": "2026半月谈抄出申论80+第三季 链接：https://pan.baidu.com/s/1sza8NRQspG2ry2v-R8SpFQ?pwd=jhf6 提取码：jhf6",
+      "context": "2026半月谈抄出申论80+第三季 链接：https://pan.baidu.com/s/1sSfW_PVhNUCRQWHrqIuRSQ?pwd=b5tg 提取码：b5tg",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -16106,16 +16106,16 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "2026半月谈抄出申论80+第三季 公考类 2026半月谈抄出申论80+第三季 链接：https://pan.baidu.com/s/1sza8NRQspG2ry2v-R8SpFQ?pwd=jhf6 提取码：jhf6 jhf6 baidu https://pan.baidu.com/s/1sza8NRQspG2ry2v-R8SpFQ?pwd=jhf6"
+      "searchText": "2026半月谈抄出申论80+第三季 公考类 2026半月谈抄出申论80+第三季 链接：https://pan.baidu.com/s/1sSfW_PVhNUCRQWHrqIuRSQ?pwd=b5tg 提取码：b5tg b5tg baidu https://pan.baidu.com/s/1sSfW_PVhNUCRQWHrqIuRSQ?pwd=b5tg"
     },
     {
       "id": "r915",
       "title": "2027上岸村王永恒资料分析母题研究",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1Kdv7pTWEPabLLJLToQOUgQ?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1e0M-EFDniqITyJvCPftnRg?pwd=b5tg",
+      "code": "b5tg",
       "section": "公考类",
-      "context": "2027上岸村王永恒资料分析母题研究 链接：https://pan.baidu.com/s/1Kdv7pTWEPabLLJLToQOUgQ?pwd=jhf6 提取码：jhf6",
+      "context": "2027上岸村王永恒资料分析母题研究 链接：https://pan.baidu.com/s/1e0M-EFDniqITyJvCPftnRg?pwd=b5tg 提取码：b5tg",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -16123,7 +16123,7 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "2027上岸村王永恒资料分析母题研究 公考类 2027上岸村王永恒资料分析母题研究 链接：https://pan.baidu.com/s/1Kdv7pTWEPabLLJLToQOUgQ?pwd=jhf6 提取码：jhf6 jhf6 baidu https://pan.baidu.com/s/1Kdv7pTWEPabLLJLToQOUgQ?pwd=jhf6"
+      "searchText": "2027上岸村王永恒资料分析母题研究 公考类 2027上岸村王永恒资料分析母题研究 链接：https://pan.baidu.com/s/1e0M-EFDniqITyJvCPftnRg?pwd=b5tg 提取码：b5tg b5tg baidu https://pan.baidu.com/s/1e0M-EFDniqITyJvCPftnRg?pwd=b5tg"
     },
     {
       "id": "r916",
@@ -16146,10 +16146,10 @@ window.PAN_SEARCH_DATA = {
       "id": "r917",
       "title": "数资 2027牟立志数资夜生活",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1Uup0XnfRI4lTeOkyXqUmmQ?pwd=ixpg",
-      "code": "ixpg",
+      "url": "https://pan.baidu.com/s/1ptemmW9FYF5145QEv2pwvA?pwd=54rr",
+      "code": "54rr",
       "section": "其他类别考试",
-      "context": "数资】2027牟立志数资夜生活 链接：https://pan.baidu.com/s/1Uup0XnfRI4lTeOkyXqUmmQ?pwd=ixpg 提取码：ixpg",
+      "context": "数资】2027牟立志数资夜生活 链接：https://pan.baidu.com/s/1ptemmW9FYF5145QEv2pwvA?pwd=54rr 提取码：54rr",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -16157,17 +16157,17 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "数资】2027牟立志数资夜生活 其他类别考试 数资】2027牟立志数资夜生活 链接：https://pan.baidu.com/s/1Uup0XnfRI4lTeOkyXqUmmQ?pwd=ixpg 提取码：ixpg ixpg baidu https://pan.baidu.com/s/1Uup0XnfRI4lTeOkyXqUmmQ?pwd=ixpg 数资 2027牟立志数资夜生活",
+      "searchText": "数资 2027牟立志数资夜生活 其他类别考试 数资】2027牟立志数资夜生活 链接：https://pan.baidu.com/s/1ptemmW9FYF5145QEv2pwvA?pwd=54rr 提取码：54rr 54rr baidu https://pan.baidu.com/s/1ptemmW9FYF5145QEv2pwvA?pwd=54rr",
       "sourceTitle": "数资】2027牟立志数资夜生活"
     },
     {
       "id": "r918",
       "title": "2027王永恒资料分析三合一理论体系课",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1lNfzeygi7v6kCVft1eERIA?pwd=ixpg",
-      "code": "ixpg",
+      "url": "https://pan.baidu.com/s/1BCgaD6R4rnG_Hq2jL96ITA?pwd=54rr",
+      "code": "54rr",
       "section": "公考类",
-      "context": "2027王永恒资料分析三合一理论体系课 链接：https://pan.baidu.com/s/1lNfzeygi7v6kCVft1eERIA?pwd=ixpg 提取码：ixpg",
+      "context": "2027王永恒资料分析三合一理论体系课 链接：https://pan.baidu.com/s/1BCgaD6R4rnG_Hq2jL96ITA?pwd=54rr 提取码：54rr",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -16175,16 +16175,16 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "2027王永恒资料分析三合一理论体系课 公考类 2027王永恒资料分析三合一理论体系课 链接：https://pan.baidu.com/s/1lNfzeygi7v6kCVft1eERIA?pwd=ixpg 提取码：ixpg ixpg baidu https://pan.baidu.com/s/1lNfzeygi7v6kCVft1eERIA?pwd=ixpg"
+      "searchText": "2027王永恒资料分析三合一理论体系课 公考类 2027王永恒资料分析三合一理论体系课 链接：https://pan.baidu.com/s/1BCgaD6R4rnG_Hq2jL96ITA?pwd=54rr 提取码：54rr 54rr baidu https://pan.baidu.com/s/1BCgaD6R4rnG_Hq2jL96ITA?pwd=54rr"
     },
     {
       "id": "r919",
       "title": "2027国省事考花生十三行测600题精讲课",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/10WvUeRjYJKfDsKnAy9hV7w?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1xJMBjOsonRQdcJ0qXl4csA?pwd=jfyg",
+      "code": "jfyg",
       "section": "公考类",
-      "context": "2027国省事考花生十三行测600题精讲课 链接：https://pan.baidu.com/s/10WvUeRjYJKfDsKnAy9hV7w?pwd=jhf6 提取码：jhf6",
+      "context": "2027国省事考花生十三行测600题精讲课 链接：https://pan.baidu.com/s/1xJMBjOsonRQdcJ0qXl4csA?pwd=jfyg 提取码：jfyg",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -16192,16 +16192,16 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "2027国省事考花生十三行测600题精讲课 公考类 2027国省事考花生十三行测600题精讲课 链接：https://pan.baidu.com/s/10WvUeRjYJKfDsKnAy9hV7w?pwd=jhf6 提取码：jhf6 jhf6 baidu https://pan.baidu.com/s/10WvUeRjYJKfDsKnAy9hV7w?pwd=jhf6"
+      "searchText": "2027国省事考花生十三行测600题精讲课 公考类 2027国省事考花生十三行测600题精讲课 链接：https://pan.baidu.com/s/1xJMBjOsonRQdcJ0qXl4csA?pwd=jfyg 提取码：jfyg jfyg baidu https://pan.baidu.com/s/1xJMBjOsonRQdcJ0qXl4csA?pwd=jfyg"
     },
     {
       "id": "r920",
       "title": "2027唐宋算经速算思维课",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1eSpbpGVOSwiM9xxcPO1wpw?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1Hf3eyG0W7XjIpY28pcBL_A?pwd=b5tg",
+      "code": "b5tg",
       "section": "其他类别考试",
-      "context": "2027唐宋算经速算思维课 链接：https://pan.baidu.com/s/1eSpbpGVOSwiM9xxcPO1wpw?pwd=jhf6 提取码：jhf6",
+      "context": "2027唐宋算经速算思维课 链接：https://pan.baidu.com/s/1Hf3eyG0W7XjIpY28pcBL_A?pwd=b5tg 提取码：b5tg",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -16209,16 +16209,16 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "2027唐宋算经速算思维课 其他类别考试 2027唐宋算经速算思维课 链接：https://pan.baidu.com/s/1eSpbpGVOSwiM9xxcPO1wpw?pwd=jhf6 提取码：jhf6 jhf6 baidu https://pan.baidu.com/s/1eSpbpGVOSwiM9xxcPO1wpw?pwd=jhf6"
+      "searchText": "2027唐宋算经速算思维课 其他类别考试 2027唐宋算经速算思维课 链接：https://pan.baidu.com/s/1Hf3eyG0W7XjIpY28pcBL_A?pwd=b5tg 提取码：b5tg b5tg baidu https://pan.baidu.com/s/1Hf3eyG0W7XjIpY28pcBL_A?pwd=b5tg"
     },
     {
       "id": "r921",
       "title": "海绵公考 省考十日速通，李焕&楚香凝&韩超&刘亚男",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1fKBMFerkWCm7bgmntWyq9w?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1bLINI1M6fVRNoPj7KGBp0w?pwd=b5tg",
+      "code": "b5tg",
       "section": "公考类",
-      "context": "海绵公考】省考十日速通，李焕&楚香凝&韩超&刘亚男 链接：https://pan.baidu.com/s/1fKBMFerkWCm7bgmntWyq9w?pwd=jhf6 提取码：jhf6",
+      "context": "海绵公考】省考十日速通，李焕&楚香凝&韩超&刘亚男 链接：https://pan.baidu.com/s/1bLINI1M6fVRNoPj7KGBp0w?pwd=b5tg 提取码：b5tg",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -16226,7 +16226,7 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "海绵公考】省考十日速通，李焕&楚香凝&韩超&刘亚男 公考类 海绵公考】省考十日速通，李焕&楚香凝&韩超&刘亚男 链接：https://pan.baidu.com/s/1fKBMFerkWCm7bgmntWyq9w?pwd=jhf6 提取码：jhf6 jhf6 baidu https://pan.baidu.com/s/1fKBMFerkWCm7bgmntWyq9w?pwd=jhf6 海绵公考 省考十日速通，李焕&楚香凝&韩超&刘亚男",
+      "searchText": "海绵公考 省考十日速通，李焕&楚香凝&韩超&刘亚男 公考类 海绵公考】省考十日速通，李焕&楚香凝&韩超&刘亚男 链接：https://pan.baidu.com/s/1bLINI1M6fVRNoPj7KGBp0w?pwd=b5tg 提取码：b5tg b5tg baidu https://pan.baidu.com/s/1bLINI1M6fVRNoPj7KGBp0w?pwd=b5tg",
       "sourceTitle": "海绵公考】省考十日速通，李焕&楚香凝&韩超&刘亚男"
     },
     {
@@ -16545,10 +16545,10 @@ window.PAN_SEARCH_DATA = {
       "id": "r941",
       "title": "112 2026年为民公考国考真题精讲提升冲刺班",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1Od3oZzNCMOgCKkkMwArZyw?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1RXbpTcY8Y2uAbPi9f3lAvg?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "112】2026年为民公考国考真题精讲提升冲刺班 链接：https://pan.baidu.com/s/1Od3oZzNCMOgCKkkMwArZyw?pwd=bzsd 提取码：bzsd",
+      "context": "112】2026年为民公考国考真题精讲提升冲刺班 链接：https://pan.baidu.com/s/1RXbpTcY8Y2uAbPi9f3lAvg?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -16556,7 +16556,7 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "112】2026年为民公考国考真题精讲提升冲刺班 公考类 112】2026年为民公考国考真题精讲提升冲刺班 链接：https://pan.baidu.com/s/1Od3oZzNCMOgCKkkMwArZyw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1Od3oZzNCMOgCKkkMwArZyw?pwd=bzsd 112 2026年为民公考国考真题精讲提升冲刺班",
+      "searchText": "112 2026年为民公考国考真题精讲提升冲刺班 公考类 112】2026年为民公考国考真题精讲提升冲刺班 链接：https://pan.baidu.com/s/1RXbpTcY8Y2uAbPi9f3lAvg?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1RXbpTcY8Y2uAbPi9f3lAvg?pwd=ysgi",
       "sourceTitle": "112】2026年为民公考国考真题精讲提升冲刺班"
     },
     {
@@ -16868,10 +16868,10 @@ window.PAN_SEARCH_DATA = {
       "id": "r959",
       "title": "117 2026忧郁牛牛考前冲刺押题全家桶（国考+小联考）",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/12oKAErMapCFCPMuQtDLBEg?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1r-FfEkesifCA9DkoV5uJEQ?pwd=ysgi",
+      "code": "ysgi",
       "section": "事业单位",
-      "context": "117】2026忧郁牛牛考前冲刺押题全家桶（国考+小联考） 链接：https://pan.baidu.com/s/12oKAErMapCFCPMuQtDLBEg?pwd=bzsd 提取码：bzsd",
+      "context": "117】2026忧郁牛牛考前冲刺押题全家桶（国考+小联考） 链接：https://pan.baidu.com/s/1r-FfEkesifCA9DkoV5uJEQ?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -16879,17 +16879,17 @@ window.PAN_SEARCH_DATA = {
           "section": "事业单位"
         }
       ],
-      "searchText": "117】2026忧郁牛牛考前冲刺押题全家桶（国考+小联考） 事业单位 117】2026忧郁牛牛考前冲刺押题全家桶（国考+小联考） 链接：https://pan.baidu.com/s/12oKAErMapCFCPMuQtDLBEg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/12oKAErMapCFCPMuQtDLBEg?pwd=bzsd 117 2026忧郁牛牛考前冲刺押题全家桶（国考+小联考）",
+      "searchText": "117 2026忧郁牛牛考前冲刺押题全家桶（国考+小联考） 事业单位 117】2026忧郁牛牛考前冲刺押题全家桶（国考+小联考） 链接：https://pan.baidu.com/s/1r-FfEkesifCA9DkoV5uJEQ?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1r-FfEkesifCA9DkoV5uJEQ?pwd=ysgi",
       "sourceTitle": "117】2026忧郁牛牛考前冲刺押题全家桶（国考+小联考）"
     },
     {
       "id": "r960",
       "title": "015 2026年国考大懒猫言语理解理论课",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/17CIXvyF6hsDBBlQVvV9olw?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/13gJ_H4X1dgZbowEGv8BO5g?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "015】2026年国考大懒猫言语理解理论课 链接：https://pan.baidu.com/s/17CIXvyF6hsDBBlQVvV9olw?pwd=bzsd 提取码：bzsd",
+      "context": "015】2026年国考大懒猫言语理解理论课 链接：https://pan.baidu.com/s/13gJ_H4X1dgZbowEGv8BO5g?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -16897,17 +16897,17 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "015】2026年国考大懒猫言语理解理论课 公考类 015】2026年国考大懒猫言语理解理论课 链接：https://pan.baidu.com/s/17CIXvyF6hsDBBlQVvV9olw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/17CIXvyF6hsDBBlQVvV9olw?pwd=bzsd 015 2026年国考大懒猫言语理解理论课",
+      "searchText": "015 2026年国考大懒猫言语理解理论课 公考类 015】2026年国考大懒猫言语理解理论课 链接：https://pan.baidu.com/s/13gJ_H4X1dgZbowEGv8BO5g?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/13gJ_H4X1dgZbowEGv8BO5g?pwd=ysgi",
       "sourceTitle": "015】2026年国考大懒猫言语理解理论课"
     },
     {
       "id": "r961",
       "title": "104 2026年时政是条线冲刺课",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/15utDXNFlAwWEZ_E7WYkXfw?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1UeWAjedMSINDjn4dtsRSDg?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "104】2026年时政是条线冲刺课 链接：https://pan.baidu.com/s/15utDXNFlAwWEZ_E7WYkXfw?pwd=bzsd 提取码：bzsd",
+      "context": "104】2026年时政是条线冲刺课 链接：https://pan.baidu.com/s/1UeWAjedMSINDjn4dtsRSDg?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -16915,17 +16915,17 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "104】2026年时政是条线冲刺课 公考类 104】2026年时政是条线冲刺课 链接：https://pan.baidu.com/s/15utDXNFlAwWEZ_E7WYkXfw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/15utDXNFlAwWEZ_E7WYkXfw?pwd=bzsd 104 2026年时政是条线冲刺课",
+      "searchText": "104 2026年时政是条线冲刺课 公考类 104】2026年时政是条线冲刺课 链接：https://pan.baidu.com/s/1UeWAjedMSINDjn4dtsRSDg?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1UeWAjedMSINDjn4dtsRSDg?pwd=ysgi",
       "sourceTitle": "104】2026年时政是条线冲刺课"
     },
     {
       "id": "r962",
       "title": "011 26爱打篮球的公考人资料分析加速度（速算＋理论+专项刷题）",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1Bv9y3-Xo0LlK-DwDk55KGg?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1ukC-3wgZYFeehaFtPN0unQ?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "011】26爱打篮球的公考人资料分析加速度（速算＋理论+专项刷题） 链接：https://pan.baidu.com/s/1Bv9y3-Xo0LlK-DwDk55KGg?pwd=bzsd 提取码：bzsd",
+      "context": "011】26爱打篮球的公考人资料分析加速度（速算＋理论+专项刷题） 链接：https://pan.baidu.com/s/1ukC-3wgZYFeehaFtPN0unQ?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -16933,17 +16933,17 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "011】26爱打篮球的公考人资料分析加速度（速算＋理论+专项刷题） 公考类 011】26爱打篮球的公考人资料分析加速度（速算＋理论+专项刷题） 链接：https://pan.baidu.com/s/1Bv9y3-Xo0LlK-DwDk55KGg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1Bv9y3-Xo0LlK-DwDk55KGg?pwd=bzsd 011 26爱打篮球的公考人资料分析加速度（速算＋理论+专项刷题）",
+      "searchText": "011 26爱打篮球的公考人资料分析加速度（速算＋理论+专项刷题） 公考类 011】26爱打篮球的公考人资料分析加速度（速算＋理论+专项刷题） 链接：https://pan.baidu.com/s/1ukC-3wgZYFeehaFtPN0unQ?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1ukC-3wgZYFeehaFtPN0unQ?pwd=ysgi",
       "sourceTitle": "011】26爱打篮球的公考人资料分析加速度（速算＋理论+专项刷题）"
     },
     {
       "id": "r963",
       "title": "058 苏金鹏2026数量关系通关课（理论+拔高刷题）",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/14IRdyNdlGIz9RdiCBXBnvg?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1J8S4xs8UuZBa_3fpN-KV9g?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "058】苏金鹏2026数量关系通关课（理论+拔高刷题） 链接：https://pan.baidu.com/s/14IRdyNdlGIz9RdiCBXBnvg?pwd=bzsd 提取码：bzsd",
+      "context": "058】苏金鹏2026数量关系通关课（理论+拔高刷题） 链接：https://pan.baidu.com/s/1J8S4xs8UuZBa_3fpN-KV9g?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -16951,17 +16951,17 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "058】苏金鹏2026数量关系通关课（理论+拔高刷题） 公考类 058】苏金鹏2026数量关系通关课（理论+拔高刷题） 链接：https://pan.baidu.com/s/14IRdyNdlGIz9RdiCBXBnvg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/14IRdyNdlGIz9RdiCBXBnvg?pwd=bzsd 058 苏金鹏2026数量关系通关课（理论+拔高刷题）",
+      "searchText": "058 苏金鹏2026数量关系通关课（理论+拔高刷题） 公考类 058】苏金鹏2026数量关系通关课（理论+拔高刷题） 链接：https://pan.baidu.com/s/1J8S4xs8UuZBa_3fpN-KV9g?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1J8S4xs8UuZBa_3fpN-KV9g?pwd=ysgi",
       "sourceTitle": "058】苏金鹏2026数量关系通关课（理论+拔高刷题）"
     },
     {
       "id": "r964",
       "title": "033 2026年CG（五合一）行测+申论夸夸刷",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1z_XLv84IHqWoXvCHGQ9Kzg?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/12hkOb6S5J6goQdjIwfuplw?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "033】2026年CG（五合一）行测+申论夸夸刷 链接：https://pan.baidu.com/s/1z_XLv84IHqWoXvCHGQ9Kzg?pwd=bzsd 提取码：bzsd",
+      "context": "033】2026年CG（五合一）行测+申论夸夸刷 链接：https://pan.baidu.com/s/12hkOb6S5J6goQdjIwfuplw?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -16969,17 +16969,17 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "033】2026年CG（五合一）行测+申论夸夸刷 公考类 033】2026年CG（五合一）行测+申论夸夸刷 链接：https://pan.baidu.com/s/1z_XLv84IHqWoXvCHGQ9Kzg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1z_XLv84IHqWoXvCHGQ9Kzg?pwd=bzsd 033 2026年CG（五合一）行测+申论夸夸刷",
+      "searchText": "033 2026年CG（五合一）行测+申论夸夸刷 公考类 033】2026年CG（五合一）行测+申论夸夸刷 链接：https://pan.baidu.com/s/12hkOb6S5J6goQdjIwfuplw?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/12hkOb6S5J6goQdjIwfuplw?pwd=ysgi",
       "sourceTitle": "033】2026年CG（五合一）行测+申论夸夸刷"
     },
     {
       "id": "r965",
       "title": "76 2026小驴申论笔试系统课",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1TlJvDQhj5b006RJxXWcwLg?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/17fSvYzNjG258uYOXwB8BRw?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "76】2026小驴申论笔试系统课 链接：https://pan.baidu.com/s/1TlJvDQhj5b006RJxXWcwLg?pwd=bzsd 提取码：bzsd",
+      "context": "76】2026小驴申论笔试系统课 链接：https://pan.baidu.com/s/17fSvYzNjG258uYOXwB8BRw?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -16987,17 +16987,17 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "76】2026小驴申论笔试系统课 公考类 76】2026小驴申论笔试系统课 链接：https://pan.baidu.com/s/1TlJvDQhj5b006RJxXWcwLg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1TlJvDQhj5b006RJxXWcwLg?pwd=bzsd 76 2026小驴申论笔试系统课",
+      "searchText": "76 2026小驴申论笔试系统课 公考类 76】2026小驴申论笔试系统课 链接：https://pan.baidu.com/s/17fSvYzNjG258uYOXwB8BRw?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/17fSvYzNjG258uYOXwB8BRw?pwd=ysgi",
       "sourceTitle": "76】2026小驴申论笔试系统课"
     },
     {
       "id": "r966",
       "title": "2026顾斐宝藏成语800词精讲",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1MxrVNWoI1HWQ0Xs5E9DUog?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1KQLZjnDHJVoEFc4gWT7F1w?pwd=ysgi",
+      "code": "ysgi",
       "section": "其他类别考试",
-      "context": "2026顾斐宝藏成语800词精讲 链接：https://pan.baidu.com/s/1MxrVNWoI1HWQ0Xs5E9DUog?pwd=bzsd 提取码：bzsd",
+      "context": "2026顾斐宝藏成语800词精讲 链接：https://pan.baidu.com/s/1KQLZjnDHJVoEFc4gWT7F1w?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -17005,16 +17005,16 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "2026顾斐宝藏成语800词精讲 其他类别考试 2026顾斐宝藏成语800词精讲 链接：https://pan.baidu.com/s/1MxrVNWoI1HWQ0Xs5E9DUog?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1MxrVNWoI1HWQ0Xs5E9DUog?pwd=bzsd"
+      "searchText": "2026顾斐宝藏成语800词精讲 其他类别考试 2026顾斐宝藏成语800词精讲 链接：https://pan.baidu.com/s/1KQLZjnDHJVoEFc4gWT7F1w?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1KQLZjnDHJVoEFc4gWT7F1w?pwd=ysgi"
     },
     {
       "id": "r967",
       "title": "2026年省考花生十三飞扬套题班1期",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1rnJqBo5TlnJkJDFuZ2rJsQ?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1RKhXuwxbiKEgUWQ1vfcXcg?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "2026年省考花生十三飞扬套题班1期 链接：https://pan.baidu.com/s/1rnJqBo5TlnJkJDFuZ2rJsQ?pwd=bzsd 提取码：bzsd",
+      "context": "2026年省考花生十三飞扬套题班1期 链接：https://pan.baidu.com/s/1RKhXuwxbiKEgUWQ1vfcXcg?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -17022,16 +17022,16 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "2026年省考花生十三飞扬套题班1期 公考类 2026年省考花生十三飞扬套题班1期 链接：https://pan.baidu.com/s/1rnJqBo5TlnJkJDFuZ2rJsQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1rnJqBo5TlnJkJDFuZ2rJsQ?pwd=bzsd"
+      "searchText": "2026年省考花生十三飞扬套题班1期 公考类 2026年省考花生十三飞扬套题班1期 链接：https://pan.baidu.com/s/1RKhXuwxbiKEgUWQ1vfcXcg?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1RKhXuwxbiKEgUWQ1vfcXcg?pwd=ysgi"
     },
     {
       "id": "r968",
       "title": "05 超好运小bud",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1SXyTnDjYn4VD6dV0HUfpbA?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1eqL1mDdvxLoRKAMl8p2qoA?pwd=ysgi",
+      "code": "ysgi",
       "section": "其他类别考试",
-      "context": "05】超好运小bud 链接：https://pan.baidu.com/s/1SXyTnDjYn4VD6dV0HUfpbA?pwd=bzsd 提取码：bzsd",
+      "context": "05】超好运小bud 链接：https://pan.baidu.com/s/1eqL1mDdvxLoRKAMl8p2qoA?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -17039,17 +17039,17 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "05】超好运小bud 其他类别考试 05】超好运小bud 链接：https://pan.baidu.com/s/1SXyTnDjYn4VD6dV0HUfpbA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1SXyTnDjYn4VD6dV0HUfpbA?pwd=bzsd 05 超好运小bud",
+      "searchText": "05 超好运小bud 其他类别考试 05】超好运小bud 链接：https://pan.baidu.com/s/1eqL1mDdvxLoRKAMl8p2qoA?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1eqL1mDdvxLoRKAMl8p2qoA?pwd=ysgi",
       "sourceTitle": "05】超好运小bud"
     },
     {
       "id": "r969",
       "title": "047 2026年白鹭申论破题阵突破营",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1IUX4j1hDuVZIs4GL3ynWfw?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1n9tP3nEoYKMwlGPvbIpf_Q?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "047】2026年白鹭申论破题阵突破营 链接：https://pan.baidu.com/s/1IUX4j1hDuVZIs4GL3ynWfw?pwd=bzsd 提取码：bzsd",
+      "context": "047】2026年白鹭申论破题阵突破营 链接：https://pan.baidu.com/s/1n9tP3nEoYKMwlGPvbIpf_Q?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -17057,17 +17057,17 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "047】2026年白鹭申论破题阵突破营 公考类 047】2026年白鹭申论破题阵突破营 链接：https://pan.baidu.com/s/1IUX4j1hDuVZIs4GL3ynWfw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1IUX4j1hDuVZIs4GL3ynWfw?pwd=bzsd 047 2026年白鹭申论破题阵突破营",
+      "searchText": "047 2026年白鹭申论破题阵突破营 公考类 047】2026年白鹭申论破题阵突破营 链接：https://pan.baidu.com/s/1n9tP3nEoYKMwlGPvbIpf_Q?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1n9tP3nEoYKMwlGPvbIpf_Q?pwd=ysgi",
       "sourceTitle": "047】2026年白鹭申论破题阵突破营"
     },
     {
       "id": "r970",
       "title": "2026省考袁东申论大作文专项冲刺班",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1brZ00WTGsDYR6XSrhYldnQ?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1Bw6WkOTzslfJZN4Fjh6Vnw?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "2026省考袁东申论大作文专项冲刺班 链接：https://pan.baidu.com/s/1brZ00WTGsDYR6XSrhYldnQ?pwd=bzsd 提取码：bzsd",
+      "context": "2026省考袁东申论大作文专项冲刺班 链接：https://pan.baidu.com/s/1Bw6WkOTzslfJZN4Fjh6Vnw?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -17075,16 +17075,16 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "2026省考袁东申论大作文专项冲刺班 公考类 2026省考袁东申论大作文专项冲刺班 链接：https://pan.baidu.com/s/1brZ00WTGsDYR6XSrhYldnQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1brZ00WTGsDYR6XSrhYldnQ?pwd=bzsd"
+      "searchText": "2026省考袁东申论大作文专项冲刺班 公考类 2026省考袁东申论大作文专项冲刺班 链接：https://pan.baidu.com/s/1Bw6WkOTzslfJZN4Fjh6Vnw?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1Bw6WkOTzslfJZN4Fjh6Vnw?pwd=ysgi"
     },
     {
       "id": "r971",
       "title": "002 2026年国省事三考大姨夫三合一全家桶",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/17lMZzgKSMsF9ifdZIAoCKQ?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1O0FI7X9vP6fxYE7g6owVEw?pwd=ysgi",
+      "code": "ysgi",
       "section": "其他类别考试",
-      "context": "002】2026年国省事三考大姨夫三合一全家桶 链接：https://pan.baidu.com/s/17lMZzgKSMsF9ifdZIAoCKQ?pwd=bzsd 提取码：bzsd",
+      "context": "002】2026年国省事三考大姨夫三合一全家桶 链接：https://pan.baidu.com/s/1O0FI7X9vP6fxYE7g6owVEw?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -17092,17 +17092,17 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "002】2026年国省事三考大姨夫三合一全家桶 其他类别考试 002】2026年国省事三考大姨夫三合一全家桶 链接：https://pan.baidu.com/s/17lMZzgKSMsF9ifdZIAoCKQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/17lMZzgKSMsF9ifdZIAoCKQ?pwd=bzsd 002 2026年国省事三考大姨夫三合一全家桶",
+      "searchText": "002 2026年国省事三考大姨夫三合一全家桶 其他类别考试 002】2026年国省事三考大姨夫三合一全家桶 链接：https://pan.baidu.com/s/1O0FI7X9vP6fxYE7g6owVEw?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1O0FI7X9vP6fxYE7g6owVEw?pwd=ysgi",
       "sourceTitle": "002】2026年国省事三考大姨夫三合一全家桶"
     },
     {
       "id": "r972",
       "title": "2026年省考飞扬申论分析理解题早课",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1a23pWmS-ddV_SJ7-lfVkFQ?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1EmcKP5kGJnr3EWV6BHwjTA?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "2026年省考飞扬申论分析理解题早课 链接：https://pan.baidu.com/s/1a23pWmS-ddV_SJ7-lfVkFQ?pwd=bzsd 提取码：bzsd",
+      "context": "2026年省考飞扬申论分析理解题早课 链接：https://pan.baidu.com/s/1EmcKP5kGJnr3EWV6BHwjTA?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -17110,16 +17110,16 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "2026年省考飞扬申论分析理解题早课 公考类 2026年省考飞扬申论分析理解题早课 链接：https://pan.baidu.com/s/1a23pWmS-ddV_SJ7-lfVkFQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1a23pWmS-ddV_SJ7-lfVkFQ?pwd=bzsd"
+      "searchText": "2026年省考飞扬申论分析理解题早课 公考类 2026年省考飞扬申论分析理解题早课 链接：https://pan.baidu.com/s/1EmcKP5kGJnr3EWV6BHwjTA?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1EmcKP5kGJnr3EWV6BHwjTA?pwd=ysgi"
     },
     {
       "id": "r973",
       "title": "2026年超小马省考笔试冲刺加油站",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1Ywf4G49X6MHd8zkGJPZr4w?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1A3_C8oUU3R90EjcMQhq8jg?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "2026年超小马省考笔试冲刺加油站 链接：https://pan.baidu.com/s/1Ywf4G49X6MHd8zkGJPZr4w?pwd=bzsd 提取码：bzsd",
+      "context": "2026年超小马省考笔试冲刺加油站 链接：https://pan.baidu.com/s/1A3_C8oUU3R90EjcMQhq8jg?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -17127,16 +17127,16 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "2026年超小马省考笔试冲刺加油站 公考类 2026年超小马省考笔试冲刺加油站 链接：https://pan.baidu.com/s/1Ywf4G49X6MHd8zkGJPZr4w?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1Ywf4G49X6MHd8zkGJPZr4w?pwd=bzsd"
+      "searchText": "2026年超小马省考笔试冲刺加油站 公考类 2026年超小马省考笔试冲刺加油站 链接：https://pan.baidu.com/s/1A3_C8oUU3R90EjcMQhq8jg?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1A3_C8oUU3R90EjcMQhq8jg?pwd=ysgi"
     },
     {
       "id": "r974",
       "title": "152 2026年天晓申论套卷刷题课（11套卷）",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1JJE1ZXEVOmyeY17XhWrfAg?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1yaiW56Psw39w9FlspRIN5A?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "152】2026年天晓申论套卷刷题课（11套卷） 链接：https://pan.baidu.com/s/1JJE1ZXEVOmyeY17XhWrfAg?pwd=bzsd 提取码：bzsd",
+      "context": "152】2026年天晓申论套卷刷题课（11套卷） 链接：https://pan.baidu.com/s/1yaiW56Psw39w9FlspRIN5A?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -17144,17 +17144,17 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "152】2026年天晓申论套卷刷题课（11套卷） 公考类 152】2026年天晓申论套卷刷题课（11套卷） 链接：https://pan.baidu.com/s/1JJE1ZXEVOmyeY17XhWrfAg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1JJE1ZXEVOmyeY17XhWrfAg?pwd=bzsd 152 2026年天晓申论套卷刷题课（11套卷）",
+      "searchText": "152 2026年天晓申论套卷刷题课（11套卷） 公考类 152】2026年天晓申论套卷刷题课（11套卷） 链接：https://pan.baidu.com/s/1yaiW56Psw39w9FlspRIN5A?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1yaiW56Psw39w9FlspRIN5A?pwd=ysgi",
       "sourceTitle": "152】2026年天晓申论套卷刷题课（11套卷）"
     },
     {
       "id": "r975",
       "title": "006 2026年超格行测申论（六合一）理论实战班",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1r305bpr-Eoo7KAKoISNzYw?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1dw4vKNxfa0sye82X1PZiCw?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "006】2026年超格行测申论（六合一）理论实战班 链接：https://pan.baidu.com/s/1r305bpr-Eoo7KAKoISNzYw?pwd=bzsd 提取码：bzsd",
+      "context": "006】2026年超格行测申论（六合一）理论实战班 链接：https://pan.baidu.com/s/1dw4vKNxfa0sye82X1PZiCw?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -17162,7 +17162,7 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "006】2026年超格行测申论（六合一）理论实战班 公考类 006】2026年超格行测申论（六合一）理论实战班 链接：https://pan.baidu.com/s/1r305bpr-Eoo7KAKoISNzYw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1r305bpr-Eoo7KAKoISNzYw?pwd=bzsd 006 2026年超格行测申论（六合一）理论实战班",
+      "searchText": "006 2026年超格行测申论（六合一）理论实战班 公考类 006】2026年超格行测申论（六合一）理论实战班 链接：https://pan.baidu.com/s/1dw4vKNxfa0sye82X1PZiCw?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1dw4vKNxfa0sye82X1PZiCw?pwd=ysgi",
       "sourceTitle": "006】2026年超格行测申论（六合一）理论实战班"
     },
     {
@@ -17186,10 +17186,10 @@ window.PAN_SEARCH_DATA = {
       "id": "r977",
       "title": "001 2026年国省考小黑政治理论+常识判断系统班",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/11num3HuSByIxqbIPl8wWIA?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1QwXhlDw1dfMIN-lC4eEe2Q?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "001】2026年国省考小黑政治理论+常识判断系统班 链接：https://pan.baidu.com/s/11num3HuSByIxqbIPl8wWIA?pwd=bzsd 提取码：bzsd",
+      "context": "001】2026年国省考小黑政治理论+常识判断系统班 链接：https://pan.baidu.com/s/1QwXhlDw1dfMIN-lC4eEe2Q?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -17197,17 +17197,17 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "001】2026年国省考小黑政治理论+常识判断系统班 公考类 001】2026年国省考小黑政治理论+常识判断系统班 链接：https://pan.baidu.com/s/11num3HuSByIxqbIPl8wWIA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/11num3HuSByIxqbIPl8wWIA?pwd=bzsd 001 2026年国省考小黑政治理论+常识判断系统班",
+      "searchText": "001 2026年国省考小黑政治理论+常识判断系统班 公考类 001】2026年国省考小黑政治理论+常识判断系统班 链接：https://pan.baidu.com/s/1QwXhlDw1dfMIN-lC4eEe2Q?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1QwXhlDw1dfMIN-lC4eEe2Q?pwd=ysgi",
       "sourceTitle": "001】2026年国省考小黑政治理论+常识判断系统班"
     },
     {
       "id": "r978",
       "title": "2026多省联考大宝小宝言语新春焕新刷题班",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1eCJfgRL8Ay88P6mPVhIiuQ?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1ueslrwkbp85T6qatUw1Bmw?pwd=ysgi",
+      "code": "ysgi",
       "section": "事业单位",
-      "context": "2026多省联考大宝小宝言语新春焕新刷题班 链接：https://pan.baidu.com/s/1eCJfgRL8Ay88P6mPVhIiuQ?pwd=bzsd 提取码：bzsd",
+      "context": "2026多省联考大宝小宝言语新春焕新刷题班 链接：https://pan.baidu.com/s/1ueslrwkbp85T6qatUw1Bmw?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -17215,16 +17215,16 @@ window.PAN_SEARCH_DATA = {
           "section": "事业单位"
         }
       ],
-      "searchText": "2026多省联考大宝小宝言语新春焕新刷题班 事业单位 2026多省联考大宝小宝言语新春焕新刷题班 链接：https://pan.baidu.com/s/1eCJfgRL8Ay88P6mPVhIiuQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1eCJfgRL8Ay88P6mPVhIiuQ?pwd=bzsd"
+      "searchText": "2026多省联考大宝小宝言语新春焕新刷题班 事业单位 2026多省联考大宝小宝言语新春焕新刷题班 链接：https://pan.baidu.com/s/1ueslrwkbp85T6qatUw1Bmw?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1ueslrwkbp85T6qatUw1Bmw?pwd=ysgi"
     },
     {
       "id": "r979",
       "title": "055 2026小张申论系统课",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1wVzFoJyM6b6t23PTvy6qBg?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1ABKttga0hJbRhuvVNs5tqA?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "055】2026小张申论系统课 链接：https://pan.baidu.com/s/1wVzFoJyM6b6t23PTvy6qBg?pwd=bzsd 提取码：bzsd",
+      "context": "055】2026小张申论系统课 链接：https://pan.baidu.com/s/1ABKttga0hJbRhuvVNs5tqA?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -17232,17 +17232,17 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "055】2026小张申论系统课 公考类 055】2026小张申论系统课 链接：https://pan.baidu.com/s/1wVzFoJyM6b6t23PTvy6qBg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1wVzFoJyM6b6t23PTvy6qBg?pwd=bzsd 055 2026小张申论系统课",
+      "searchText": "055 2026小张申论系统课 公考类 055】2026小张申论系统课 链接：https://pan.baidu.com/s/1ABKttga0hJbRhuvVNs5tqA?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1ABKttga0hJbRhuvVNs5tqA?pwd=ysgi",
       "sourceTitle": "055】2026小张申论系统课"
     },
     {
       "id": "r980",
       "title": "080 2026年超哥政治理论背诵手册",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/15To29tMgTeNYiQrTxiFROg?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1NKS-eArpVcEt-XtKKbZPog?pwd=ysgi",
+      "code": "ysgi",
       "section": "其他类别考试",
-      "context": "080】2026年超哥政治理论背诵手册 链接：https://pan.baidu.com/s/15To29tMgTeNYiQrTxiFROg?pwd=bzsd 提取码：bzsd",
+      "context": "080】2026年超哥政治理论背诵手册 链接：https://pan.baidu.com/s/1NKS-eArpVcEt-XtKKbZPog?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -17250,17 +17250,17 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "080】2026年超哥政治理论背诵手册 其他类别考试 080】2026年超哥政治理论背诵手册 链接：https://pan.baidu.com/s/15To29tMgTeNYiQrTxiFROg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/15To29tMgTeNYiQrTxiFROg?pwd=bzsd 080 2026年超哥政治理论背诵手册",
+      "searchText": "080 2026年超哥政治理论背诵手册 其他类别考试 080】2026年超哥政治理论背诵手册 链接：https://pan.baidu.com/s/1NKS-eArpVcEt-XtKKbZPog?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1NKS-eArpVcEt-XtKKbZPog?pwd=ysgi",
       "sourceTitle": "080】2026年超哥政治理论背诵手册"
     },
     {
       "id": "r981",
       "title": "013 2026晨宇言语大神思维体系课",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/12DnKyBdg2w4aFOE58CbobQ?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1eeJtxNMS7iizMtSLkhpKpg?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "013】2026晨宇言语大神思维体系课 链接：https://pan.baidu.com/s/12DnKyBdg2w4aFOE58CbobQ?pwd=bzsd 提取码：bzsd",
+      "context": "013】2026晨宇言语大神思维体系课 链接：https://pan.baidu.com/s/1eeJtxNMS7iizMtSLkhpKpg?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -17268,17 +17268,17 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "013】2026晨宇言语大神思维体系课 公考类 013】2026晨宇言语大神思维体系课 链接：https://pan.baidu.com/s/12DnKyBdg2w4aFOE58CbobQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/12DnKyBdg2w4aFOE58CbobQ?pwd=bzsd 013 2026晨宇言语大神思维体系课",
+      "searchText": "013 2026晨宇言语大神思维体系课 公考类 013】2026晨宇言语大神思维体系课 链接：https://pan.baidu.com/s/1eeJtxNMS7iizMtSLkhpKpg?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1eeJtxNMS7iizMtSLkhpKpg?pwd=ysgi",
       "sourceTitle": "013】2026晨宇言语大神思维体系课"
     },
     {
       "id": "r982",
       "title": "174 2026年申论系统课：手把手教你零基础到高分 未雨",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1LptNtdWXh56YMfNhaZhnQg?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1zYBZBknu0EPaAoxhnqMRzA?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "174】2026年申论系统课：手把手教你零基础到高分【未雨 链接：https://pan.baidu.com/s/1LptNtdWXh56YMfNhaZhnQg?pwd=bzsd 提取码：bzsd",
+      "context": "174】2026年申论系统课：手把手教你零基础到高分【未雨 链接：https://pan.baidu.com/s/1zYBZBknu0EPaAoxhnqMRzA?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -17286,17 +17286,17 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "174】2026年申论系统课：手把手教你零基础到高分【未雨 公考类 174】2026年申论系统课：手把手教你零基础到高分【未雨 链接：https://pan.baidu.com/s/1LptNtdWXh56YMfNhaZhnQg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1LptNtdWXh56YMfNhaZhnQg?pwd=bzsd 174 2026年申论系统课：手把手教你零基础到高分 未雨",
+      "searchText": "174 2026年申论系统课：手把手教你零基础到高分 未雨 公考类 174】2026年申论系统课：手把手教你零基础到高分【未雨 链接：https://pan.baidu.com/s/1zYBZBknu0EPaAoxhnqMRzA?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1zYBZBknu0EPaAoxhnqMRzA?pwd=ysgi",
       "sourceTitle": "174】2026年申论系统课：手把手教你零基础到高分【未雨"
     },
     {
       "id": "r983",
       "title": "2026多省联考大宝小宝言语冲刺绝杀十套卷",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1QcNPOvdj8hwAr2m1xRZtFg?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1w743kLloKazi6aalUsly2Q?pwd=ysgi",
+      "code": "ysgi",
       "section": "事业单位",
-      "context": "2026多省联考大宝小宝言语冲刺绝杀十套卷 链接：https://pan.baidu.com/s/1QcNPOvdj8hwAr2m1xRZtFg?pwd=bzsd 提取码：bzsd",
+      "context": "2026多省联考大宝小宝言语冲刺绝杀十套卷 链接：https://pan.baidu.com/s/1w743kLloKazi6aalUsly2Q?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -17304,16 +17304,16 @@ window.PAN_SEARCH_DATA = {
           "section": "事业单位"
         }
       ],
-      "searchText": "2026多省联考大宝小宝言语冲刺绝杀十套卷 事业单位 2026多省联考大宝小宝言语冲刺绝杀十套卷 链接：https://pan.baidu.com/s/1QcNPOvdj8hwAr2m1xRZtFg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1QcNPOvdj8hwAr2m1xRZtFg?pwd=bzsd"
+      "searchText": "2026多省联考大宝小宝言语冲刺绝杀十套卷 事业单位 2026多省联考大宝小宝言语冲刺绝杀十套卷 链接：https://pan.baidu.com/s/1w743kLloKazi6aalUsly2Q?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1w743kLloKazi6aalUsly2Q?pwd=ysgi"
     },
     {
       "id": "r984",
       "title": "039 2026年阿里木江言语系统班",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1y-v-ZaYV_o724lGqjgQFFA?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1DU4DffFXtxWi21DaVvyoFQ?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "039】2026年阿里木江言语系统班 链接：https://pan.baidu.com/s/1y-v-ZaYV_o724lGqjgQFFA?pwd=bzsd 提取码：bzsd",
+      "context": "039】2026年阿里木江言语系统班 链接：https://pan.baidu.com/s/1DU4DffFXtxWi21DaVvyoFQ?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -17321,17 +17321,17 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "039】2026年阿里木江言语系统班 公考类 039】2026年阿里木江言语系统班 链接：https://pan.baidu.com/s/1y-v-ZaYV_o724lGqjgQFFA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1y-v-ZaYV_o724lGqjgQFFA?pwd=bzsd 039 2026年阿里木江言语系统班",
+      "searchText": "039 2026年阿里木江言语系统班 公考类 039】2026年阿里木江言语系统班 链接：https://pan.baidu.com/s/1DU4DffFXtxWi21DaVvyoFQ?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1DU4DffFXtxWi21DaVvyoFQ?pwd=ysgi",
       "sourceTitle": "039】2026年阿里木江言语系统班"
     },
     {
       "id": "r985",
       "title": "046 2026年柳岩逻辑填空必刷300题",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/10gVlt2cI23ws_TFdruHQkA?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1sWfYCjUlYJ7rHQf_RUw0ZA?pwd=ysgi",
+      "code": "ysgi",
       "section": "其他类别考试",
-      "context": "046】2026年柳岩逻辑填空必刷300题 链接：https://pan.baidu.com/s/10gVlt2cI23ws_TFdruHQkA?pwd=bzsd 提取码：bzsd",
+      "context": "046】2026年柳岩逻辑填空必刷300题 链接：https://pan.baidu.com/s/1sWfYCjUlYJ7rHQf_RUw0ZA?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -17339,17 +17339,17 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "046】2026年柳岩逻辑填空必刷300题 其他类别考试 046】2026年柳岩逻辑填空必刷300题 链接：https://pan.baidu.com/s/10gVlt2cI23ws_TFdruHQkA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/10gVlt2cI23ws_TFdruHQkA?pwd=bzsd 046 2026年柳岩逻辑填空必刷300题",
+      "searchText": "046 2026年柳岩逻辑填空必刷300题 其他类别考试 046】2026年柳岩逻辑填空必刷300题 链接：https://pan.baidu.com/s/1sWfYCjUlYJ7rHQf_RUw0ZA?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1sWfYCjUlYJ7rHQf_RUw0ZA?pwd=ysgi",
       "sourceTitle": "046】2026年柳岩逻辑填空必刷300题"
     },
     {
       "id": "r986",
       "title": "2026省考龙飞判断试题精讲定义判断",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/12O0IQ7Tg1Tf--tcGErlbug?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1xOS1CIoRYheKHRdbuZIGKw?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "2026省考龙飞判断试题精讲定义判断 链接：https://pan.baidu.com/s/12O0IQ7Tg1Tf--tcGErlbug?pwd=bzsd 提取码：bzsd",
+      "context": "2026省考龙飞判断试题精讲定义判断 链接：https://pan.baidu.com/s/1xOS1CIoRYheKHRdbuZIGKw?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -17357,16 +17357,16 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "2026省考龙飞判断试题精讲定义判断 公考类 2026省考龙飞判断试题精讲定义判断 链接：https://pan.baidu.com/s/12O0IQ7Tg1Tf--tcGErlbug?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/12O0IQ7Tg1Tf--tcGErlbug?pwd=bzsd"
+      "searchText": "2026省考龙飞判断试题精讲定义判断 公考类 2026省考龙飞判断试题精讲定义判断 链接：https://pan.baidu.com/s/1xOS1CIoRYheKHRdbuZIGKw?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1xOS1CIoRYheKHRdbuZIGKw?pwd=ysgi"
     },
     {
       "id": "r987",
       "title": "098 2026年广东省考政治理论（考点速通）",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1Vuh85eWm8HdXB_0v-lqXRg?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1t41jvst49mbb-HywcgxKGg?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "098】2026年广东省考政治理论（考点速通） 链接：https://pan.baidu.com/s/1Vuh85eWm8HdXB_0v-lqXRg?pwd=bzsd 提取码：bzsd",
+      "context": "098】2026年广东省考政治理论（考点速通） 链接：https://pan.baidu.com/s/1t41jvst49mbb-HywcgxKGg?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -17374,17 +17374,17 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "098】2026年广东省考政治理论（考点速通） 公考类 098】2026年广东省考政治理论（考点速通） 链接：https://pan.baidu.com/s/1Vuh85eWm8HdXB_0v-lqXRg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1Vuh85eWm8HdXB_0v-lqXRg?pwd=bzsd 098 2026年广东省考政治理论（考点速通）",
+      "searchText": "098 2026年广东省考政治理论（考点速通） 公考类 098】2026年广东省考政治理论（考点速通） 链接：https://pan.baidu.com/s/1t41jvst49mbb-HywcgxKGg?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1t41jvst49mbb-HywcgxKGg?pwd=ysgi",
       "sourceTitle": "098】2026年广东省考政治理论（考点速通）"
     },
     {
       "id": "r988",
       "title": "045 资料估算拔高9讲+1000道最新五年真题 叽叽喳喳的公考",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1_KC0EfMzp1Yey5sn0MFsfQ?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1pVDrwAzG-uzVvi-DacfnYA?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "045】资料估算拔高9讲+1000道最新五年真题【叽叽喳喳的公考 链接：https://pan.baidu.com/s/1_KC0EfMzp1Yey5sn0MFsfQ?pwd=bzsd 提取码：bzsd",
+      "context": "045】资料估算拔高9讲+1000道最新五年真题【叽叽喳喳的公考 链接：https://pan.baidu.com/s/1pVDrwAzG-uzVvi-DacfnYA?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -17392,17 +17392,17 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "045】资料估算拔高9讲+1000道最新五年真题【叽叽喳喳的公考 公考类 045】资料估算拔高9讲+1000道最新五年真题【叽叽喳喳的公考 链接：https://pan.baidu.com/s/1_KC0EfMzp1Yey5sn0MFsfQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1_KC0EfMzp1Yey5sn0MFsfQ?pwd=bzsd 045 资料估算拔高9讲+1000道最新五年真题 叽叽喳喳的公考",
+      "searchText": "045 资料估算拔高9讲+1000道最新五年真题 叽叽喳喳的公考 公考类 045】资料估算拔高9讲+1000道最新五年真题【叽叽喳喳的公考 链接：https://pan.baidu.com/s/1pVDrwAzG-uzVvi-DacfnYA?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1pVDrwAzG-uzVvi-DacfnYA?pwd=ysgi",
       "sourceTitle": "045】资料估算拔高9讲+1000道最新五年真题【叽叽喳喳的公考"
     },
     {
       "id": "r989",
       "title": "2026山东省考备考资料",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/13jNINRu8iq1FSpFJkmaYZA?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1XXDDoIazxuQSOMSldLFjVw?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "2026山东省考备考资料 链接：https://pan.baidu.com/s/13jNINRu8iq1FSpFJkmaYZA?pwd=bzsd 提取码：bzsd",
+      "context": "2026山东省考备考资料 链接：https://pan.baidu.com/s/1XXDDoIazxuQSOMSldLFjVw?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -17410,16 +17410,16 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "2026山东省考备考资料 公考类 2026山东省考备考资料 链接：https://pan.baidu.com/s/13jNINRu8iq1FSpFJkmaYZA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/13jNINRu8iq1FSpFJkmaYZA?pwd=bzsd"
+      "searchText": "2026山东省考备考资料 公考类 2026山东省考备考资料 链接：https://pan.baidu.com/s/1XXDDoIazxuQSOMSldLFjVw?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1XXDDoIazxuQSOMSldLFjVw?pwd=ysgi"
     },
     {
       "id": "r990",
       "title": "2026申论系统课 贺冲",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1O3mgcUHUFJ6XCwv6ko0e7A?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1KrBLhXkXdgKne5mJ8yGA7g?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "2026申论系统课 贺冲 链接：https://pan.baidu.com/s/1O3mgcUHUFJ6XCwv6ko0e7A?pwd=bzsd 提取码：bzsd",
+      "context": "2026申论系统课 贺冲 链接：https://pan.baidu.com/s/1KrBLhXkXdgKne5mJ8yGA7g?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -17427,16 +17427,16 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "2026申论系统课 贺冲 公考类 2026申论系统课 贺冲 链接：https://pan.baidu.com/s/1O3mgcUHUFJ6XCwv6ko0e7A?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1O3mgcUHUFJ6XCwv6ko0e7A?pwd=bzsd"
+      "searchText": "2026申论系统课 贺冲 公考类 2026申论系统课 贺冲 链接：https://pan.baidu.com/s/1KrBLhXkXdgKne5mJ8yGA7g?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1KrBLhXkXdgKne5mJ8yGA7g?pwd=ysgi"
     },
     {
       "id": "r991",
       "title": "018 2026年花生十三全科争议题专项解析班",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1lYeKiZQNDLziTyh40wbA7g?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1lPGSGWcJb-D47ni3-ssBEg?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "018】2026年花生十三全科争议题专项解析班 链接：https://pan.baidu.com/s/1lYeKiZQNDLziTyh40wbA7g?pwd=bzsd 提取码：bzsd",
+      "context": "018】2026年花生十三全科争议题专项解析班 链接：https://pan.baidu.com/s/1lPGSGWcJb-D47ni3-ssBEg?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -17444,17 +17444,17 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "018】2026年花生十三全科争议题专项解析班 公考类 018】2026年花生十三全科争议题专项解析班 链接：https://pan.baidu.com/s/1lYeKiZQNDLziTyh40wbA7g?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1lYeKiZQNDLziTyh40wbA7g?pwd=bzsd 018 2026年花生十三全科争议题专项解析班",
+      "searchText": "018 2026年花生十三全科争议题专项解析班 公考类 018】2026年花生十三全科争议题专项解析班 链接：https://pan.baidu.com/s/1lPGSGWcJb-D47ni3-ssBEg?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1lPGSGWcJb-D47ni3-ssBEg?pwd=ysgi",
       "sourceTitle": "018】2026年花生十三全科争议题专项解析班"
     },
     {
       "id": "r992",
       "title": "062 2026年国省考王军涛常识判断理论课",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/17BZiztg1lMdmDNdLqksIsA?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1tsxzGS9oWVa4Iyb60YzJnw?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "062】2026年国省考王军涛常识判断理论课 链接：https://pan.baidu.com/s/17BZiztg1lMdmDNdLqksIsA?pwd=bzsd 提取码：bzsd",
+      "context": "062】2026年国省考王军涛常识判断理论课 链接：https://pan.baidu.com/s/1tsxzGS9oWVa4Iyb60YzJnw?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -17462,17 +17462,17 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "062】2026年国省考王军涛常识判断理论课 公考类 062】2026年国省考王军涛常识判断理论课 链接：https://pan.baidu.com/s/17BZiztg1lMdmDNdLqksIsA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/17BZiztg1lMdmDNdLqksIsA?pwd=bzsd 062 2026年国省考王军涛常识判断理论课",
+      "searchText": "062 2026年国省考王军涛常识判断理论课 公考类 062】2026年国省考王军涛常识判断理论课 链接：https://pan.baidu.com/s/1tsxzGS9oWVa4Iyb60YzJnw?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1tsxzGS9oWVa4Iyb60YzJnw?pwd=ysgi",
       "sourceTitle": "062】2026年国省考王军涛常识判断理论课"
     },
     {
       "id": "r993",
       "title": "0001 2026袁东（初心公考）合集",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1zmc-F2V107J3jSX9Dtuarw?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1OprC8P_VV9SW9XD-Rb71JA?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "0001】2026袁东（初心公考）合集 链接：https://pan.baidu.com/s/1zmc-F2V107J3jSX9Dtuarw?pwd=bzsd 提取码：bzsd",
+      "context": "0001】2026袁东（初心公考）合集 链接：https://pan.baidu.com/s/1OprC8P_VV9SW9XD-Rb71JA?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -17480,17 +17480,17 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "0001】2026袁东（初心公考）合集 公考类 0001】2026袁东（初心公考）合集 链接：https://pan.baidu.com/s/1zmc-F2V107J3jSX9Dtuarw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1zmc-F2V107J3jSX9Dtuarw?pwd=bzsd 0001 2026袁东（初心公考）合集",
+      "searchText": "0001 2026袁东（初心公考）合集 公考类 0001】2026袁东（初心公考）合集 链接：https://pan.baidu.com/s/1OprC8P_VV9SW9XD-Rb71JA?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1OprC8P_VV9SW9XD-Rb71JA?pwd=ysgi",
       "sourceTitle": "0001】2026袁东（初心公考）合集"
     },
     {
       "id": "r994",
       "title": "2026李铁314多省联考政治理论",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1DHW1n-zccSkN3y2vQpmUbA?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/185dNdi8rYchxi3yR07Zy-g?pwd=ysgi",
+      "code": "ysgi",
       "section": "事业单位",
-      "context": "2026李铁314多省联考政治理论 链接：https://pan.baidu.com/s/1DHW1n-zccSkN3y2vQpmUbA?pwd=bzsd 提取码：bzsd",
+      "context": "2026李铁314多省联考政治理论 链接：https://pan.baidu.com/s/185dNdi8rYchxi3yR07Zy-g?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -17498,16 +17498,16 @@ window.PAN_SEARCH_DATA = {
           "section": "事业单位"
         }
       ],
-      "searchText": "2026李铁314多省联考政治理论 事业单位 2026李铁314多省联考政治理论 链接：https://pan.baidu.com/s/1DHW1n-zccSkN3y2vQpmUbA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1DHW1n-zccSkN3y2vQpmUbA?pwd=bzsd"
+      "searchText": "2026李铁314多省联考政治理论 事业单位 2026李铁314多省联考政治理论 链接：https://pan.baidu.com/s/185dNdi8rYchxi3yR07Zy-g?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/185dNdi8rYchxi3yR07Zy-g?pwd=ysgi"
     },
     {
       "id": "r995",
       "title": "146 2026年天晓申论理论课（新大纲）",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1WParZPyhYgyHmwdsR3k13w?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1AyOA0znoGm8J_HNCm5FfFQ?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "146】2026年天晓申论理论课（新大纲） 链接：https://pan.baidu.com/s/1WParZPyhYgyHmwdsR3k13w?pwd=bzsd 提取码：bzsd",
+      "context": "146】2026年天晓申论理论课（新大纲） 链接：https://pan.baidu.com/s/1AyOA0znoGm8J_HNCm5FfFQ?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -17515,17 +17515,17 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "146】2026年天晓申论理论课（新大纲） 公考类 146】2026年天晓申论理论课（新大纲） 链接：https://pan.baidu.com/s/1WParZPyhYgyHmwdsR3k13w?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1WParZPyhYgyHmwdsR3k13w?pwd=bzsd 146 2026年天晓申论理论课（新大纲）",
+      "searchText": "146 2026年天晓申论理论课（新大纲） 公考类 146】2026年天晓申论理论课（新大纲） 链接：https://pan.baidu.com/s/1AyOA0znoGm8J_HNCm5FfFQ?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1AyOA0znoGm8J_HNCm5FfFQ?pwd=ysgi",
       "sourceTitle": "146】2026年天晓申论理论课（新大纲）"
     },
     {
       "id": "r996",
       "title": "106 2026四海逻辑判断600题刷题精讲班",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1ykFZIx2jQV_Uo3IW7iPeSA?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1gRhbexS2slmkwnvQdKwg5w?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "106】2026四海逻辑判断600题刷题精讲班 链接：https://pan.baidu.com/s/1ykFZIx2jQV_Uo3IW7iPeSA?pwd=bzsd 提取码：bzsd",
+      "context": "106】2026四海逻辑判断600题刷题精讲班 链接：https://pan.baidu.com/s/1gRhbexS2slmkwnvQdKwg5w?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -17533,17 +17533,17 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "106】2026四海逻辑判断600题刷题精讲班 公考类 106】2026四海逻辑判断600题刷题精讲班 链接：https://pan.baidu.com/s/1ykFZIx2jQV_Uo3IW7iPeSA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1ykFZIx2jQV_Uo3IW7iPeSA?pwd=bzsd 106 2026四海逻辑判断600题刷题精讲班",
+      "searchText": "106 2026四海逻辑判断600题刷题精讲班 公考类 106】2026四海逻辑判断600题刷题精讲班 链接：https://pan.baidu.com/s/1gRhbexS2slmkwnvQdKwg5w?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1gRhbexS2slmkwnvQdKwg5w?pwd=ysgi",
       "sourceTitle": "106】2026四海逻辑判断600题刷题精讲班"
     },
     {
       "id": "r997",
       "title": "087 2026年龙飞立体图推理论刷题班",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1MxdhplHozBzZWRmVE25blg?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1EHItbGSDcHBCMR_vt-2Zow?pwd=ysgi",
+      "code": "ysgi",
       "section": "其他类别考试",
-      "context": "087】2026年龙飞立体图推理论刷题班 链接：https://pan.baidu.com/s/1MxdhplHozBzZWRmVE25blg?pwd=bzsd 提取码：bzsd",
+      "context": "087】2026年龙飞立体图推理论刷题班 链接：https://pan.baidu.com/s/1EHItbGSDcHBCMR_vt-2Zow?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -17551,17 +17551,17 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "087】2026年龙飞立体图推理论刷题班 其他类别考试 087】2026年龙飞立体图推理论刷题班 链接：https://pan.baidu.com/s/1MxdhplHozBzZWRmVE25blg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1MxdhplHozBzZWRmVE25blg?pwd=bzsd 087 2026年龙飞立体图推理论刷题班",
+      "searchText": "087 2026年龙飞立体图推理论刷题班 其他类别考试 087】2026年龙飞立体图推理论刷题班 链接：https://pan.baidu.com/s/1EHItbGSDcHBCMR_vt-2Zow?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1EHItbGSDcHBCMR_vt-2Zow?pwd=ysgi",
       "sourceTitle": "087】2026年龙飞立体图推理论刷题班"
     },
     {
       "id": "r998",
       "title": "095 2026年花生十三飞扬行测申论套题二期",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1kf1ZeeFXlguzRcTEkqLB6w?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1kimqia_s7pJg1Cg33vMd9w?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "095】2026年花生十三飞扬行测申论套题二期 链接：https://pan.baidu.com/s/1kf1ZeeFXlguzRcTEkqLB6w?pwd=bzsd 提取码：bzsd",
+      "context": "095】2026年花生十三飞扬行测申论套题二期 链接：https://pan.baidu.com/s/1kimqia_s7pJg1Cg33vMd9w?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -17569,17 +17569,17 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "095】2026年花生十三飞扬行测申论套题二期 公考类 095】2026年花生十三飞扬行测申论套题二期 链接：https://pan.baidu.com/s/1kf1ZeeFXlguzRcTEkqLB6w?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1kf1ZeeFXlguzRcTEkqLB6w?pwd=bzsd 095 2026年花生十三飞扬行测申论套题二期",
+      "searchText": "095 2026年花生十三飞扬行测申论套题二期 公考类 095】2026年花生十三飞扬行测申论套题二期 链接：https://pan.baidu.com/s/1kimqia_s7pJg1Cg33vMd9w?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1kimqia_s7pJg1Cg33vMd9w?pwd=ysgi",
       "sourceTitle": "095】2026年花生十三飞扬行测申论套题二期"
     },
     {
       "id": "r999",
       "title": "124 2026年超哥政治理论冲刺大盘点",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1qGbNaOMxnTspUEouUjghJw?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1UPcq-vtB478_Sn6pw5kFKA?pwd=ysgi",
+      "code": "ysgi",
       "section": "其他类别考试",
-      "context": "124】2026年超哥政治理论冲刺大盘点 链接：https://pan.baidu.com/s/1qGbNaOMxnTspUEouUjghJw?pwd=bzsd 提取码：bzsd",
+      "context": "124】2026年超哥政治理论冲刺大盘点 链接：https://pan.baidu.com/s/1UPcq-vtB478_Sn6pw5kFKA?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -17587,17 +17587,17 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "124】2026年超哥政治理论冲刺大盘点 其他类别考试 124】2026年超哥政治理论冲刺大盘点 链接：https://pan.baidu.com/s/1qGbNaOMxnTspUEouUjghJw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1qGbNaOMxnTspUEouUjghJw?pwd=bzsd 124 2026年超哥政治理论冲刺大盘点",
+      "searchText": "124 2026年超哥政治理论冲刺大盘点 其他类别考试 124】2026年超哥政治理论冲刺大盘点 链接：https://pan.baidu.com/s/1UPcq-vtB478_Sn6pw5kFKA?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1UPcq-vtB478_Sn6pw5kFKA?pwd=ysgi",
       "sourceTitle": "124】2026年超哥政治理论冲刺大盘点"
     },
     {
       "id": "r1000",
       "title": "031 2026年青菜白玉汤判断推理体系课",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1Bbnj2YWTsxi338PVxJeSOw?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1eygm_UCIrWu-CCUX6eRZIw?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "031】2026年青菜白玉汤判断推理体系课 链接：https://pan.baidu.com/s/1Bbnj2YWTsxi338PVxJeSOw?pwd=bzsd 提取码：bzsd",
+      "context": "031】2026年青菜白玉汤判断推理体系课 链接：https://pan.baidu.com/s/1eygm_UCIrWu-CCUX6eRZIw?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -17605,17 +17605,17 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "031】2026年青菜白玉汤判断推理体系课 公考类 031】2026年青菜白玉汤判断推理体系课 链接：https://pan.baidu.com/s/1Bbnj2YWTsxi338PVxJeSOw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1Bbnj2YWTsxi338PVxJeSOw?pwd=bzsd 031 2026年青菜白玉汤判断推理体系课",
+      "searchText": "031 2026年青菜白玉汤判断推理体系课 公考类 031】2026年青菜白玉汤判断推理体系课 链接：https://pan.baidu.com/s/1eygm_UCIrWu-CCUX6eRZIw?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1eygm_UCIrWu-CCUX6eRZIw?pwd=ysgi",
       "sourceTitle": "031】2026年青菜白玉汤判断推理体系课"
     },
     {
       "id": "r1001",
       "title": "2026年省考飞扬申论提出对策题早课",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1LtW1fsNLPZTNLXhK-tzkKA?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1MaxVMx_f1DiR47SFu2MKUw?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "2026年省考飞扬申论提出对策题早课 链接：https://pan.baidu.com/s/1LtW1fsNLPZTNLXhK-tzkKA?pwd=bzsd 提取码：bzsd",
+      "context": "2026年省考飞扬申论提出对策题早课 链接：https://pan.baidu.com/s/1MaxVMx_f1DiR47SFu2MKUw?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -17623,16 +17623,16 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "2026年省考飞扬申论提出对策题早课 公考类 2026年省考飞扬申论提出对策题早课 链接：https://pan.baidu.com/s/1LtW1fsNLPZTNLXhK-tzkKA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1LtW1fsNLPZTNLXhK-tzkKA?pwd=bzsd"
+      "searchText": "2026年省考飞扬申论提出对策题早课 公考类 2026年省考飞扬申论提出对策题早课 链接：https://pan.baidu.com/s/1MaxVMx_f1DiR47SFu2MKUw?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1MaxVMx_f1DiR47SFu2MKUw?pwd=ysgi"
     },
     {
       "id": "r1002",
       "title": "105 2026年超哥政治理论考前200题",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1Jny--nu215dPqOriZE0K0w?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1XT4ieFVmbikJut2nzVCi1w?pwd=ysgi",
+      "code": "ysgi",
       "section": "其他类别考试",
-      "context": "105】2026年超哥政治理论考前200题 链接：https://pan.baidu.com/s/1Jny--nu215dPqOriZE0K0w?pwd=bzsd 提取码：bzsd",
+      "context": "105】2026年超哥政治理论考前200题 链接：https://pan.baidu.com/s/1XT4ieFVmbikJut2nzVCi1w?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -17640,7 +17640,7 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "105】2026年超哥政治理论考前200题 其他类别考试 105】2026年超哥政治理论考前200题 链接：https://pan.baidu.com/s/1Jny--nu215dPqOriZE0K0w?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1Jny--nu215dPqOriZE0K0w?pwd=bzsd 105 2026年超哥政治理论考前200题",
+      "searchText": "105 2026年超哥政治理论考前200题 其他类别考试 105】2026年超哥政治理论考前200题 链接：https://pan.baidu.com/s/1XT4ieFVmbikJut2nzVCi1w?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1XT4ieFVmbikJut2nzVCi1w?pwd=ysgi",
       "sourceTitle": "105】2026年超哥政治理论考前200题"
     },
     {
@@ -17665,10 +17665,10 @@ window.PAN_SEARCH_DATA = {
       "id": "r1004",
       "title": "003 2026龙飞平面图形推理筑基先行班",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1S7y4vUw2D9jUR1L_uvBQYg?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1s51IZK0OkPmQcAMnVCF_NQ?pwd=ysgi",
+      "code": "ysgi",
       "section": "其他类别考试",
-      "context": "003】2026龙飞平面图形推理筑基先行班 链接：https://pan.baidu.com/s/1S7y4vUw2D9jUR1L_uvBQYg?pwd=bzsd 提取码：bzsd",
+      "context": "003】2026龙飞平面图形推理筑基先行班 链接：https://pan.baidu.com/s/1s51IZK0OkPmQcAMnVCF_NQ?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -17676,17 +17676,17 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "003】2026龙飞平面图形推理筑基先行班 其他类别考试 003】2026龙飞平面图形推理筑基先行班 链接：https://pan.baidu.com/s/1S7y4vUw2D9jUR1L_uvBQYg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1S7y4vUw2D9jUR1L_uvBQYg?pwd=bzsd 003 2026龙飞平面图形推理筑基先行班",
+      "searchText": "003 2026龙飞平面图形推理筑基先行班 其他类别考试 003】2026龙飞平面图形推理筑基先行班 链接：https://pan.baidu.com/s/1s51IZK0OkPmQcAMnVCF_NQ?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1s51IZK0OkPmQcAMnVCF_NQ?pwd=ysgi",
       "sourceTitle": "003】2026龙飞平面图形推理筑基先行班"
     },
     {
       "id": "r1005",
       "title": "054 2026年CG（五合一）行测+申论超大杯",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1lrSR8W2y0d1n3yz2IHQr6g?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/15wRdb27C9i8TrhFgqC9SjQ?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "054】2026年CG（五合一）行测+申论超大杯 链接：https://pan.baidu.com/s/1lrSR8W2y0d1n3yz2IHQr6g?pwd=bzsd 提取码：bzsd",
+      "context": "054】2026年CG（五合一）行测+申论超大杯 链接：https://pan.baidu.com/s/15wRdb27C9i8TrhFgqC9SjQ?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -17694,17 +17694,17 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "054】2026年CG（五合一）行测+申论超大杯 公考类 054】2026年CG（五合一）行测+申论超大杯 链接：https://pan.baidu.com/s/1lrSR8W2y0d1n3yz2IHQr6g?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1lrSR8W2y0d1n3yz2IHQr6g?pwd=bzsd 054 2026年CG（五合一）行测+申论超大杯",
+      "searchText": "054 2026年CG（五合一）行测+申论超大杯 公考类 054】2026年CG（五合一）行测+申论超大杯 链接：https://pan.baidu.com/s/15wRdb27C9i8TrhFgqC9SjQ?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/15wRdb27C9i8TrhFgqC9SjQ?pwd=ysgi",
       "sourceTitle": "054】2026年CG（五合一）行测+申论超大杯"
     },
     {
       "id": "r1006",
       "title": "068 2026年晨宇言语理解刷题课",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1gVCnOLcqlzskZXber-av9w?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1VhVIRaAUkVXvgiMBCINMlQ?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "068】2026年晨宇言语理解刷题课 链接：https://pan.baidu.com/s/1gVCnOLcqlzskZXber-av9w?pwd=bzsd 提取码：bzsd",
+      "context": "068】2026年晨宇言语理解刷题课 链接：https://pan.baidu.com/s/1VhVIRaAUkVXvgiMBCINMlQ?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -17712,17 +17712,17 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "068】2026年晨宇言语理解刷题课 公考类 068】2026年晨宇言语理解刷题课 链接：https://pan.baidu.com/s/1gVCnOLcqlzskZXber-av9w?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1gVCnOLcqlzskZXber-av9w?pwd=bzsd 068 2026年晨宇言语理解刷题课",
+      "searchText": "068 2026年晨宇言语理解刷题课 公考类 068】2026年晨宇言语理解刷题课 链接：https://pan.baidu.com/s/1VhVIRaAUkVXvgiMBCINMlQ?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1VhVIRaAUkVXvgiMBCINMlQ?pwd=ysgi",
       "sourceTitle": "068】2026年晨宇言语理解刷题课"
     },
     {
       "id": "r1007",
       "title": "2026年四诗风雅颂言语",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1nzuZ503v8X0qMLSwWAJQyQ?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1DTxjDT29HYLTgei4uhx7PQ?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "2026年四诗风雅颂言语 链接：https://pan.baidu.com/s/1nzuZ503v8X0qMLSwWAJQyQ?pwd=bzsd 提取码：bzsd",
+      "context": "2026年四诗风雅颂言语 链接：https://pan.baidu.com/s/1DTxjDT29HYLTgei4uhx7PQ?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -17730,16 +17730,16 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "2026年四诗风雅颂言语 公考类 2026年四诗风雅颂言语 链接：https://pan.baidu.com/s/1nzuZ503v8X0qMLSwWAJQyQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1nzuZ503v8X0qMLSwWAJQyQ?pwd=bzsd"
+      "searchText": "2026年四诗风雅颂言语 公考类 2026年四诗风雅颂言语 链接：https://pan.baidu.com/s/1DTxjDT29HYLTgei4uhx7PQ?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1DTxjDT29HYLTgei4uhx7PQ?pwd=ysgi"
     },
     {
       "id": "r1008",
       "title": "012 2026年国考过了暖冬笔试系统班",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1OPiUm0TYILoQ290umfL1eg?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1zA4Do39tFwyKhZVKTiGIlg?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "012】2026年国考过了暖冬笔试系统班 链接：https://pan.baidu.com/s/1OPiUm0TYILoQ290umfL1eg?pwd=bzsd 提取码：bzsd",
+      "context": "012】2026年国考过了暖冬笔试系统班 链接：https://pan.baidu.com/s/1zA4Do39tFwyKhZVKTiGIlg?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -17747,17 +17747,17 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "012】2026年国考过了暖冬笔试系统班 公考类 012】2026年国考过了暖冬笔试系统班 链接：https://pan.baidu.com/s/1OPiUm0TYILoQ290umfL1eg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1OPiUm0TYILoQ290umfL1eg?pwd=bzsd 012 2026年国考过了暖冬笔试系统班",
+      "searchText": "012 2026年国考过了暖冬笔试系统班 公考类 012】2026年国考过了暖冬笔试系统班 链接：https://pan.baidu.com/s/1zA4Do39tFwyKhZVKTiGIlg?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1zA4Do39tFwyKhZVKTiGIlg?pwd=ysgi",
       "sourceTitle": "012】2026年国考过了暖冬笔试系统班"
     },
     {
       "id": "r1009",
       "title": "016 2026年上岸村国省考行测申论一卡通",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1VdCTWlxlz04sNgTlEWYJDA?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1k3LbZdmEi1d0hYrW1mi2UQ?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "016】2026年上岸村国省考行测申论一卡通 链接：https://pan.baidu.com/s/1VdCTWlxlz04sNgTlEWYJDA?pwd=bzsd 提取码：bzsd",
+      "context": "016】2026年上岸村国省考行测申论一卡通 链接：https://pan.baidu.com/s/1k3LbZdmEi1d0hYrW1mi2UQ?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -17765,17 +17765,17 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "016】2026年上岸村国省考行测申论一卡通 公考类 016】2026年上岸村国省考行测申论一卡通 链接：https://pan.baidu.com/s/1VdCTWlxlz04sNgTlEWYJDA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1VdCTWlxlz04sNgTlEWYJDA?pwd=bzsd 016 2026年上岸村国省考行测申论一卡通",
+      "searchText": "016 2026年上岸村国省考行测申论一卡通 公考类 016】2026年上岸村国省考行测申论一卡通 链接：https://pan.baidu.com/s/1k3LbZdmEi1d0hYrW1mi2UQ?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1k3LbZdmEi1d0hYrW1mi2UQ?pwd=ysgi",
       "sourceTitle": "016】2026年上岸村国省考行测申论一卡通"
     },
     {
       "id": "r1010",
       "title": "2026江苏省考申论通关班",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/14f8vdneZ55Xz1lDFfZzrwQ?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1482ObHbAfTTQa5Ioil6qfw?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "2026江苏省考申论通关班 链接：https://pan.baidu.com/s/14f8vdneZ55Xz1lDFfZzrwQ?pwd=bzsd 提取码：bzsd",
+      "context": "2026江苏省考申论通关班 链接：https://pan.baidu.com/s/1482ObHbAfTTQa5Ioil6qfw?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -17783,16 +17783,16 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "2026江苏省考申论通关班 公考类 2026江苏省考申论通关班 链接：https://pan.baidu.com/s/14f8vdneZ55Xz1lDFfZzrwQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/14f8vdneZ55Xz1lDFfZzrwQ?pwd=bzsd"
+      "searchText": "2026江苏省考申论通关班 公考类 2026江苏省考申论通关班 链接：https://pan.baidu.com/s/1482ObHbAfTTQa5Ioil6qfw?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1482ObHbAfTTQa5Ioil6qfw?pwd=ysgi"
     },
     {
       "id": "r1011",
       "title": "052 2026年老闻言语百日攻坚",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1QSyXE7RsJD_Y9aS5wh2qkQ?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1L7DH9E0GcFi0sUDTlR0Fag?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "052】2026年老闻言语百日攻坚 链接：https://pan.baidu.com/s/1QSyXE7RsJD_Y9aS5wh2qkQ?pwd=bzsd 提取码：bzsd",
+      "context": "052】2026年老闻言语百日攻坚 链接：https://pan.baidu.com/s/1L7DH9E0GcFi0sUDTlR0Fag?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -17800,17 +17800,17 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "052】2026年老闻言语百日攻坚 公考类 052】2026年老闻言语百日攻坚 链接：https://pan.baidu.com/s/1QSyXE7RsJD_Y9aS5wh2qkQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1QSyXE7RsJD_Y9aS5wh2qkQ?pwd=bzsd 052 2026年老闻言语百日攻坚",
+      "searchText": "052 2026年老闻言语百日攻坚 公考类 052】2026年老闻言语百日攻坚 链接：https://pan.baidu.com/s/1L7DH9E0GcFi0sUDTlR0Fag?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1L7DH9E0GcFi0sUDTlR0Fag?pwd=ysgi",
       "sourceTitle": "052】2026年老闻言语百日攻坚"
     },
     {
       "id": "r1012",
       "title": "2026年省考初心行测领跑营理论刷题班",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/17Fxvv7tf8G_i5yydm9rPvw?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/14q7MOqeLrtG9sKwbxR-MUg?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "2026年省考初心行测领跑营理论刷题班 链接：https://pan.baidu.com/s/17Fxvv7tf8G_i5yydm9rPvw?pwd=bzsd 提取码：bzsd",
+      "context": "2026年省考初心行测领跑营理论刷题班 链接：https://pan.baidu.com/s/14q7MOqeLrtG9sKwbxR-MUg?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -17818,16 +17818,16 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "2026年省考初心行测领跑营理论刷题班 公考类 2026年省考初心行测领跑营理论刷题班 链接：https://pan.baidu.com/s/17Fxvv7tf8G_i5yydm9rPvw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/17Fxvv7tf8G_i5yydm9rPvw?pwd=bzsd"
+      "searchText": "2026年省考初心行测领跑营理论刷题班 公考类 2026年省考初心行测领跑营理论刷题班 链接：https://pan.baidu.com/s/14q7MOqeLrtG9sKwbxR-MUg?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/14q7MOqeLrtG9sKwbxR-MUg?pwd=ysgi"
     },
     {
       "id": "r1013",
       "title": "2026笨鸟国考省考政治理论全家桶",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/10WRCX85UqPzdFtBPULSBag?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/11UOmA4xPcpfc3icuU4IMQw?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "2026笨鸟国考省考政治理论全家桶 链接：https://pan.baidu.com/s/10WRCX85UqPzdFtBPULSBag?pwd=bzsd 提取码：bzsd",
+      "context": "2026笨鸟国考省考政治理论全家桶 链接：https://pan.baidu.com/s/11UOmA4xPcpfc3icuU4IMQw?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -17835,16 +17835,16 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "2026笨鸟国考省考政治理论全家桶 公考类 2026笨鸟国考省考政治理论全家桶 链接：https://pan.baidu.com/s/10WRCX85UqPzdFtBPULSBag?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/10WRCX85UqPzdFtBPULSBag?pwd=bzsd"
+      "searchText": "2026笨鸟国考省考政治理论全家桶 公考类 2026笨鸟国考省考政治理论全家桶 链接：https://pan.baidu.com/s/11UOmA4xPcpfc3icuU4IMQw?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/11UOmA4xPcpfc3icuU4IMQw?pwd=ysgi"
     },
     {
       "id": "r1014",
       "title": "2026厂长资料数量提升班",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1MSlR7vs6k4p_8sJgXhaSoQ?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1qAh70CUkLA1oToBt-lWW2A?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "2026厂长资料数量提升班 链接：https://pan.baidu.com/s/1MSlR7vs6k4p_8sJgXhaSoQ?pwd=bzsd 提取码：bzsd",
+      "context": "2026厂长资料数量提升班 链接：https://pan.baidu.com/s/1qAh70CUkLA1oToBt-lWW2A?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -17852,16 +17852,16 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "2026厂长资料数量提升班 公考类 2026厂长资料数量提升班 链接：https://pan.baidu.com/s/1MSlR7vs6k4p_8sJgXhaSoQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1MSlR7vs6k4p_8sJgXhaSoQ?pwd=bzsd"
+      "searchText": "2026厂长资料数量提升班 公考类 2026厂长资料数量提升班 链接：https://pan.baidu.com/s/1qAh70CUkLA1oToBt-lWW2A?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1qAh70CUkLA1oToBt-lWW2A?pwd=ysgi"
     },
     {
       "id": "r1015",
       "title": "078 2026年国考李铁政治理论冲刺课",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1Y_iHe1ZVWYo_ye7CSbhj8Q?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1BIKubgdOtbz1p-e9wtd2DQ?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "078】2026年国考李铁政治理论冲刺课 链接：https://pan.baidu.com/s/1Y_iHe1ZVWYo_ye7CSbhj8Q?pwd=bzsd 提取码：bzsd",
+      "context": "078】2026年国考李铁政治理论冲刺课 链接：https://pan.baidu.com/s/1BIKubgdOtbz1p-e9wtd2DQ?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -17869,17 +17869,17 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "078】2026年国考李铁政治理论冲刺课 公考类 078】2026年国考李铁政治理论冲刺课 链接：https://pan.baidu.com/s/1Y_iHe1ZVWYo_ye7CSbhj8Q?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1Y_iHe1ZVWYo_ye7CSbhj8Q?pwd=bzsd 078 2026年国考李铁政治理论冲刺课",
+      "searchText": "078 2026年国考李铁政治理论冲刺课 公考类 078】2026年国考李铁政治理论冲刺课 链接：https://pan.baidu.com/s/1BIKubgdOtbz1p-e9wtd2DQ?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1BIKubgdOtbz1p-e9wtd2DQ?pwd=ysgi",
       "sourceTitle": "078】2026年国考李铁政治理论冲刺课"
     },
     {
       "id": "r1016",
       "title": "025 2026年老夫子申论公文素养课",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1UeCwhmrvYBNZ4UmHE8AXgg?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1mEhWF8XnnZWugpce5TDx7A?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "025】2026年老夫子申论公文素养课 链接：https://pan.baidu.com/s/1UeCwhmrvYBNZ4UmHE8AXgg?pwd=bzsd 提取码：bzsd",
+      "context": "025】2026年老夫子申论公文素养课 链接：https://pan.baidu.com/s/1mEhWF8XnnZWugpce5TDx7A?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -17887,17 +17887,17 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "025】2026年老夫子申论公文素养课 公考类 025】2026年老夫子申论公文素养课 链接：https://pan.baidu.com/s/1UeCwhmrvYBNZ4UmHE8AXgg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1UeCwhmrvYBNZ4UmHE8AXgg?pwd=bzsd 025 2026年老夫子申论公文素养课",
+      "searchText": "025 2026年老夫子申论公文素养课 公考类 025】2026年老夫子申论公文素养课 链接：https://pan.baidu.com/s/1mEhWF8XnnZWugpce5TDx7A?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1mEhWF8XnnZWugpce5TDx7A?pwd=ysgi",
       "sourceTitle": "025】2026年老夫子申论公文素养课"
     },
     {
       "id": "r1017",
       "title": "121 2026年江苏省考考前行测模考课 启禾",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1WSUKrjop5u29VbzVJG9lWQ?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1-6FdhWE6cbLUfuLnKGAN4A?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "121】2026年江苏省考考前行测模考课【启禾 链接：https://pan.baidu.com/s/1WSUKrjop5u29VbzVJG9lWQ?pwd=bzsd 提取码：bzsd",
+      "context": "121】2026年江苏省考考前行测模考课【启禾 链接：https://pan.baidu.com/s/1-6FdhWE6cbLUfuLnKGAN4A?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -17905,17 +17905,17 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "121】2026年江苏省考考前行测模考课【启禾 公考类 121】2026年江苏省考考前行测模考课【启禾 链接：https://pan.baidu.com/s/1WSUKrjop5u29VbzVJG9lWQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1WSUKrjop5u29VbzVJG9lWQ?pwd=bzsd 121 2026年江苏省考考前行测模考课 启禾",
+      "searchText": "121 2026年江苏省考考前行测模考课 启禾 公考类 121】2026年江苏省考考前行测模考课【启禾 链接：https://pan.baidu.com/s/1-6FdhWE6cbLUfuLnKGAN4A?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1-6FdhWE6cbLUfuLnKGAN4A?pwd=ysgi",
       "sourceTitle": "121】2026年江苏省考考前行测模考课【启禾"
     },
     {
       "id": "r1018",
       "title": "101 2026年章晓铭硬核图推600题 上岸村",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/10m9Etm5ereGgCwWCt0rrmQ?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1jt_rvLMdW1VaZzZaloCS2A?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "101】2026年章晓铭硬核图推600题【上岸村 链接：https://pan.baidu.com/s/10m9Etm5ereGgCwWCt0rrmQ?pwd=bzsd 提取码：bzsd",
+      "context": "101】2026年章晓铭硬核图推600题【上岸村 链接：https://pan.baidu.com/s/1jt_rvLMdW1VaZzZaloCS2A?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -17923,17 +17923,17 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "101】2026年章晓铭硬核图推600题【上岸村 公考类 101】2026年章晓铭硬核图推600题【上岸村 链接：https://pan.baidu.com/s/10m9Etm5ereGgCwWCt0rrmQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/10m9Etm5ereGgCwWCt0rrmQ?pwd=bzsd 101 2026年章晓铭硬核图推600题 上岸村",
+      "searchText": "101 2026年章晓铭硬核图推600题 上岸村 公考类 101】2026年章晓铭硬核图推600题【上岸村 链接：https://pan.baidu.com/s/1jt_rvLMdW1VaZzZaloCS2A?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1jt_rvLMdW1VaZzZaloCS2A?pwd=ysgi",
       "sourceTitle": "101】2026年章晓铭硬核图推600题【上岸村"
     },
     {
       "id": "r1019",
       "title": "套题班 2026年省考套卷实战班（10套卷）+冲刺点睛课程",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1n-IFtN3nYk8_Rlr3nZi4ag?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1cog-gYwLbS0WSMDe91eMHw?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "套题班】2026年省考套卷实战班（10套卷）+冲刺点睛课程 链接：https://pan.baidu.com/s/1n-IFtN3nYk8_Rlr3nZi4ag?pwd=bzsd 提取码：bzsd",
+      "context": "套题班】2026年省考套卷实战班（10套卷）+冲刺点睛课程 链接：https://pan.baidu.com/s/1cog-gYwLbS0WSMDe91eMHw?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -17941,17 +17941,17 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "套题班】2026年省考套卷实战班（10套卷）+冲刺点睛课程 公考类 套题班】2026年省考套卷实战班（10套卷）+冲刺点睛课程 链接：https://pan.baidu.com/s/1n-IFtN3nYk8_Rlr3nZi4ag?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1n-IFtN3nYk8_Rlr3nZi4ag?pwd=bzsd 套题班 2026年省考套卷实战班（10套卷）+冲刺点睛课程",
+      "searchText": "套题班 2026年省考套卷实战班（10套卷）+冲刺点睛课程 公考类 套题班】2026年省考套卷实战班（10套卷）+冲刺点睛课程 链接：https://pan.baidu.com/s/1cog-gYwLbS0WSMDe91eMHw?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1cog-gYwLbS0WSMDe91eMHw?pwd=ysgi",
       "sourceTitle": "套题班】2026年省考套卷实战班（10套卷）+冲刺点睛课程"
     },
     {
       "id": "r1020",
       "title": "003 广东省考名师专属",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1jmBgwnDFUghbWuJA4oIrCQ?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1Ao2S1u1s_61EJ2WbYK_qsQ?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "003】广东省考名师专属 链接：https://pan.baidu.com/s/1jmBgwnDFUghbWuJA4oIrCQ?pwd=bzsd 提取码：bzsd",
+      "context": "003】广东省考名师专属 链接：https://pan.baidu.com/s/1Ao2S1u1s_61EJ2WbYK_qsQ?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -17959,17 +17959,17 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "003】广东省考名师专属 公考类 003】广东省考名师专属 链接：https://pan.baidu.com/s/1jmBgwnDFUghbWuJA4oIrCQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1jmBgwnDFUghbWuJA4oIrCQ?pwd=bzsd 003 广东省考名师专属",
+      "searchText": "003 广东省考名师专属 公考类 003】广东省考名师专属 链接：https://pan.baidu.com/s/1Ao2S1u1s_61EJ2WbYK_qsQ?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1Ao2S1u1s_61EJ2WbYK_qsQ?pwd=ysgi",
       "sourceTitle": "003】广东省考名师专属"
     },
     {
       "id": "r1021",
       "title": "2026鸿哥数量旗舰班带刷题",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1KoWaBDBM-mPlnkxcB-vMhw?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1_dkPJiiLZtGejFGJ5jhhFg?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "2026鸿哥数量旗舰班带刷题 链接：https://pan.baidu.com/s/1KoWaBDBM-mPlnkxcB-vMhw?pwd=bzsd 提取码：bzsd",
+      "context": "2026鸿哥数量旗舰班带刷题 链接：https://pan.baidu.com/s/1_dkPJiiLZtGejFGJ5jhhFg?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -17977,16 +17977,16 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "2026鸿哥数量旗舰班带刷题 公考类 2026鸿哥数量旗舰班带刷题 链接：https://pan.baidu.com/s/1KoWaBDBM-mPlnkxcB-vMhw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1KoWaBDBM-mPlnkxcB-vMhw?pwd=bzsd"
+      "searchText": "2026鸿哥数量旗舰班带刷题 公考类 2026鸿哥数量旗舰班带刷题 链接：https://pan.baidu.com/s/1_dkPJiiLZtGejFGJ5jhhFg?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1_dkPJiiLZtGejFGJ5jhhFg?pwd=ysgi"
     },
     {
       "id": "r1022",
       "title": "083 2026年飞扬申论大作文早课",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1T_eM5rEELOiqPn7LEhHwCA?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1ygHJypOYVpCyK2YGfWFp1g?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "083】2026年飞扬申论大作文早课 链接：https://pan.baidu.com/s/1T_eM5rEELOiqPn7LEhHwCA?pwd=bzsd 提取码：bzsd",
+      "context": "083】2026年飞扬申论大作文早课 链接：https://pan.baidu.com/s/1ygHJypOYVpCyK2YGfWFp1g?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -17994,17 +17994,17 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "083】2026年飞扬申论大作文早课 公考类 083】2026年飞扬申论大作文早课 链接：https://pan.baidu.com/s/1T_eM5rEELOiqPn7LEhHwCA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1T_eM5rEELOiqPn7LEhHwCA?pwd=bzsd 083 2026年飞扬申论大作文早课",
+      "searchText": "083 2026年飞扬申论大作文早课 公考类 083】2026年飞扬申论大作文早课 链接：https://pan.baidu.com/s/1ygHJypOYVpCyK2YGfWFp1g?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1ygHJypOYVpCyK2YGfWFp1g?pwd=ysgi",
       "sourceTitle": "083】2026年飞扬申论大作文早课"
     },
     {
       "id": "r1023",
       "title": "安徽省公务员考试财会视频课程",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1ALgYFPsS_70KBK2nL_cJTA?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/18mGRLtV6dmNTyIZ194tetg?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "安徽省公务员考试财会视频课程 链接：https://pan.baidu.com/s/1ALgYFPsS_70KBK2nL_cJTA?pwd=bzsd 提取码：bzsd",
+      "context": "安徽省公务员考试财会视频课程 链接：https://pan.baidu.com/s/18mGRLtV6dmNTyIZ194tetg?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -18012,16 +18012,16 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "安徽省公务员考试财会视频课程 公考类 安徽省公务员考试财会视频课程 链接：https://pan.baidu.com/s/1ALgYFPsS_70KBK2nL_cJTA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1ALgYFPsS_70KBK2nL_cJTA?pwd=bzsd"
+      "searchText": "安徽省公务员考试财会视频课程 公考类 安徽省公务员考试财会视频课程 链接：https://pan.baidu.com/s/18mGRLtV6dmNTyIZ194tetg?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/18mGRLtV6dmNTyIZ194tetg?pwd=ysgi"
     },
     {
       "id": "r1024",
       "title": "135 2026年省考CG行测申论超大杯刷题营",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1OM6X7qKROzff0VfPlFhYig?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1oSqy7JNwAaHqmE_v4kuIUw?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "135】2026年省考CG行测申论超大杯刷题营 链接：https://pan.baidu.com/s/1OM6X7qKROzff0VfPlFhYig?pwd=bzsd 提取码：bzsd",
+      "context": "135】2026年省考CG行测申论超大杯刷题营 链接：https://pan.baidu.com/s/1oSqy7JNwAaHqmE_v4kuIUw?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -18029,17 +18029,17 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "135】2026年省考CG行测申论超大杯刷题营 公考类 135】2026年省考CG行测申论超大杯刷题营 链接：https://pan.baidu.com/s/1OM6X7qKROzff0VfPlFhYig?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1OM6X7qKROzff0VfPlFhYig?pwd=bzsd 135 2026年省考CG行测申论超大杯刷题营",
+      "searchText": "135 2026年省考CG行测申论超大杯刷题营 公考类 135】2026年省考CG行测申论超大杯刷题营 链接：https://pan.baidu.com/s/1oSqy7JNwAaHqmE_v4kuIUw?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1oSqy7JNwAaHqmE_v4kuIUw?pwd=ysgi",
       "sourceTitle": "135】2026年省考CG行测申论超大杯刷题营"
     },
     {
       "id": "r1025",
       "title": "言语 2026省考柳岩逻辑填空刷题7天抢分计划",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1vM-CwtLH1Q3GCQYqM5PLOA?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1aSdE50tBhtEcSVFyqA-eMg?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "言语】2026省考柳岩逻辑填空刷题7天抢分计划 链接：https://pan.baidu.com/s/1vM-CwtLH1Q3GCQYqM5PLOA?pwd=bzsd 提取码：bzsd",
+      "context": "言语】2026省考柳岩逻辑填空刷题7天抢分计划 链接：https://pan.baidu.com/s/1aSdE50tBhtEcSVFyqA-eMg?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -18047,17 +18047,17 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "言语】2026省考柳岩逻辑填空刷题7天抢分计划 公考类 言语】2026省考柳岩逻辑填空刷题7天抢分计划 链接：https://pan.baidu.com/s/1vM-CwtLH1Q3GCQYqM5PLOA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1vM-CwtLH1Q3GCQYqM5PLOA?pwd=bzsd 言语 2026省考柳岩逻辑填空刷题7天抢分计划",
+      "searchText": "言语 2026省考柳岩逻辑填空刷题7天抢分计划 公考类 言语】2026省考柳岩逻辑填空刷题7天抢分计划 链接：https://pan.baidu.com/s/1aSdE50tBhtEcSVFyqA-eMg?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1aSdE50tBhtEcSVFyqA-eMg?pwd=ysgi",
       "sourceTitle": "言语】2026省考柳岩逻辑填空刷题7天抢分计划"
     },
     {
       "id": "r1026",
       "title": "127 2026年国考飞扬申论热点梳理",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1XsgJd1Kq77jDfzoAG0AdYQ?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1EFOvP96FvaGHua4iOgVDBg?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "127】2026年国考飞扬申论热点梳理 链接：https://pan.baidu.com/s/1XsgJd1Kq77jDfzoAG0AdYQ?pwd=bzsd 提取码：bzsd",
+      "context": "127】2026年国考飞扬申论热点梳理 链接：https://pan.baidu.com/s/1EFOvP96FvaGHua4iOgVDBg?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -18065,17 +18065,17 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "127】2026年国考飞扬申论热点梳理 公考类 127】2026年国考飞扬申论热点梳理 链接：https://pan.baidu.com/s/1XsgJd1Kq77jDfzoAG0AdYQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1XsgJd1Kq77jDfzoAG0AdYQ?pwd=bzsd 127 2026年国考飞扬申论热点梳理",
+      "searchText": "127 2026年国考飞扬申论热点梳理 公考类 127】2026年国考飞扬申论热点梳理 链接：https://pan.baidu.com/s/1EFOvP96FvaGHua4iOgVDBg?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1EFOvP96FvaGHua4iOgVDBg?pwd=ysgi",
       "sourceTitle": "127】2026年国考飞扬申论热点梳理"
     },
     {
       "id": "r1027",
       "title": "010 2026年国考珂佩申论基础班",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1yPy3x2_x070BqvhJrylgSw?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1RVI5c2O1pJHcqdutpgx2NQ?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "010】2026年国考珂佩申论基础班 链接：https://pan.baidu.com/s/1yPy3x2_x070BqvhJrylgSw?pwd=bzsd 提取码：bzsd",
+      "context": "010】2026年国考珂佩申论基础班 链接：https://pan.baidu.com/s/1RVI5c2O1pJHcqdutpgx2NQ?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -18083,17 +18083,17 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "010】2026年国考珂佩申论基础班 公考类 010】2026年国考珂佩申论基础班 链接：https://pan.baidu.com/s/1yPy3x2_x070BqvhJrylgSw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1yPy3x2_x070BqvhJrylgSw?pwd=bzsd 010 2026年国考珂佩申论基础班",
+      "searchText": "010 2026年国考珂佩申论基础班 公考类 010】2026年国考珂佩申论基础班 链接：https://pan.baidu.com/s/1RVI5c2O1pJHcqdutpgx2NQ?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1RVI5c2O1pJHcqdutpgx2NQ?pwd=ysgi",
       "sourceTitle": "010】2026年国考珂佩申论基础班"
     },
     {
       "id": "r1028",
       "title": "032 2026年龙飞平面图推500题刷题精讲班",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1jRd6HnKWRbcNfQNuAWgs3A?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/18iO4Go7Xc2U4RUKhNwcc0g?pwd=ysgi",
+      "code": "ysgi",
       "section": "其他类别考试",
-      "context": "032】2026年龙飞平面图推500题刷题精讲班 链接：https://pan.baidu.com/s/1jRd6HnKWRbcNfQNuAWgs3A?pwd=bzsd 提取码：bzsd",
+      "context": "032】2026年龙飞平面图推500题刷题精讲班 链接：https://pan.baidu.com/s/18iO4Go7Xc2U4RUKhNwcc0g?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -18101,17 +18101,17 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "032】2026年龙飞平面图推500题刷题精讲班 其他类别考试 032】2026年龙飞平面图推500题刷题精讲班 链接：https://pan.baidu.com/s/1jRd6HnKWRbcNfQNuAWgs3A?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1jRd6HnKWRbcNfQNuAWgs3A?pwd=bzsd 032 2026年龙飞平面图推500题刷题精讲班",
+      "searchText": "032 2026年龙飞平面图推500题刷题精讲班 其他类别考试 032】2026年龙飞平面图推500题刷题精讲班 链接：https://pan.baidu.com/s/18iO4Go7Xc2U4RUKhNwcc0g?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/18iO4Go7Xc2U4RUKhNwcc0g?pwd=ysgi",
       "sourceTitle": "032】2026年龙飞平面图推500题刷题精讲班"
     },
     {
       "id": "r1029",
       "title": "言语 2026省考柳岩逻辑填空1000高频词闭环突破",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1rxqGON4-4Jm1L29wZSdLQQ?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1pV9fKQQW7S-uhzIt_h3knQ?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "言语】2026省考柳岩逻辑填空1000高频词闭环突破 链接：https://pan.baidu.com/s/1rxqGON4-4Jm1L29wZSdLQQ?pwd=bzsd 提取码：bzsd",
+      "context": "言语】2026省考柳岩逻辑填空1000高频词闭环突破 链接：https://pan.baidu.com/s/1pV9fKQQW7S-uhzIt_h3knQ?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -18119,17 +18119,17 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "言语】2026省考柳岩逻辑填空1000高频词闭环突破 公考类 言语】2026省考柳岩逻辑填空1000高频词闭环突破 链接：https://pan.baidu.com/s/1rxqGON4-4Jm1L29wZSdLQQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1rxqGON4-4Jm1L29wZSdLQQ?pwd=bzsd 言语 2026省考柳岩逻辑填空1000高频词闭环突破",
+      "searchText": "言语 2026省考柳岩逻辑填空1000高频词闭环突破 公考类 言语】2026省考柳岩逻辑填空1000高频词闭环突破 链接：https://pan.baidu.com/s/1pV9fKQQW7S-uhzIt_h3knQ?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1pV9fKQQW7S-uhzIt_h3knQ?pwd=ysgi",
       "sourceTitle": "言语】2026省考柳岩逻辑填空1000高频词闭环突破"
     },
     {
       "id": "r1030",
       "title": "2026天晓申论套卷批改班 11期",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1jzMvi6vyTt-nL1wchRCtYg?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1ktRF-35iqew0E6ri4O8_Nw?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "2026天晓申论套卷批改班【11期 链接：https://pan.baidu.com/s/1jzMvi6vyTt-nL1wchRCtYg?pwd=bzsd 提取码：bzsd",
+      "context": "2026天晓申论套卷批改班【11期 链接：https://pan.baidu.com/s/1ktRF-35iqew0E6ri4O8_Nw?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -18137,17 +18137,17 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "2026天晓申论套卷批改班【11期 公考类 2026天晓申论套卷批改班【11期 链接：https://pan.baidu.com/s/1jzMvi6vyTt-nL1wchRCtYg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1jzMvi6vyTt-nL1wchRCtYg?pwd=bzsd 2026天晓申论套卷批改班 11期",
+      "searchText": "2026天晓申论套卷批改班 11期 公考类 2026天晓申论套卷批改班【11期 链接：https://pan.baidu.com/s/1ktRF-35iqew0E6ri4O8_Nw?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1ktRF-35iqew0E6ri4O8_Nw?pwd=ysgi",
       "sourceTitle": "2026天晓申论套卷批改班【11期"
     },
     {
       "id": "r1031",
       "title": "041 数量关系系统理论课 叽叽喳喳的公考",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1qBzRwvc1cQu2s6SybXiSkA?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/16Dmiw-UQTMCgsS253X_bIw?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "041】数量关系系统理论课【叽叽喳喳的公考 链接：https://pan.baidu.com/s/1qBzRwvc1cQu2s6SybXiSkA?pwd=bzsd 提取码：bzsd",
+      "context": "041】数量关系系统理论课【叽叽喳喳的公考 链接：https://pan.baidu.com/s/16Dmiw-UQTMCgsS253X_bIw?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -18155,17 +18155,17 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "041】数量关系系统理论课【叽叽喳喳的公考 公考类 041】数量关系系统理论课【叽叽喳喳的公考 链接：https://pan.baidu.com/s/1qBzRwvc1cQu2s6SybXiSkA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1qBzRwvc1cQu2s6SybXiSkA?pwd=bzsd 041 数量关系系统理论课 叽叽喳喳的公考",
+      "searchText": "041 数量关系系统理论课 叽叽喳喳的公考 公考类 041】数量关系系统理论课【叽叽喳喳的公考 链接：https://pan.baidu.com/s/16Dmiw-UQTMCgsS253X_bIw?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/16Dmiw-UQTMCgsS253X_bIw?pwd=ysgi",
       "sourceTitle": "041】数量关系系统理论课【叽叽喳喳的公考"
     },
     {
       "id": "r1032",
       "title": "009 2026年金标尺四川定向乡镇公务员高端班",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1-N9yguYY9SRZKmISathuTw?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/10YVgnohD2gWAIHKwM5auHg?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "009】2026年金标尺四川定向乡镇公务员高端班 链接：https://pan.baidu.com/s/1-N9yguYY9SRZKmISathuTw?pwd=bzsd 提取码：bzsd",
+      "context": "009】2026年金标尺四川定向乡镇公务员高端班 链接：https://pan.baidu.com/s/10YVgnohD2gWAIHKwM5auHg?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -18173,17 +18173,17 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "009】2026年金标尺四川定向乡镇公务员高端班 公考类 009】2026年金标尺四川定向乡镇公务员高端班 链接：https://pan.baidu.com/s/1-N9yguYY9SRZKmISathuTw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1-N9yguYY9SRZKmISathuTw?pwd=bzsd 009 2026年金标尺四川定向乡镇公务员高端班",
+      "searchText": "009 2026年金标尺四川定向乡镇公务员高端班 公考类 009】2026年金标尺四川定向乡镇公务员高端班 链接：https://pan.baidu.com/s/10YVgnohD2gWAIHKwM5auHg?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/10YVgnohD2gWAIHKwM5auHg?pwd=ysgi",
       "sourceTitle": "009】2026年金标尺四川定向乡镇公务员高端班"
     },
     {
       "id": "r1033",
       "title": "新建文件夹",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1iYfd3mUXjuC6q1Mc6VO-vA?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1sgCtyd2KzjBEK8wPE0aU9w?pwd=ysgi",
+      "code": "ysgi",
       "section": "其他类别考试",
-      "context": "新建文件夹 链接：https://pan.baidu.com/s/1iYfd3mUXjuC6q1Mc6VO-vA?pwd=bzsd 提取码：bzsd",
+      "context": "新建文件夹 链接：https://pan.baidu.com/s/1sgCtyd2KzjBEK8wPE0aU9w?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -18191,16 +18191,16 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "新建文件夹 其他类别考试 新建文件夹 链接：https://pan.baidu.com/s/1iYfd3mUXjuC6q1Mc6VO-vA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1iYfd3mUXjuC6q1Mc6VO-vA?pwd=bzsd"
+      "searchText": "新建文件夹 其他类别考试 新建文件夹 链接：https://pan.baidu.com/s/1sgCtyd2KzjBEK8wPE0aU9w?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1sgCtyd2KzjBEK8wPE0aU9w?pwd=ysgi"
     },
     {
       "id": "r1034",
       "title": "2026省考飞扬申论热点梳理",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1RtyNHlklOwAraNIkHfauDg?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1FuP4KRfUVoiK87uSU4QQKA?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "2026省考飞扬申论热点梳理 链接：https://pan.baidu.com/s/1RtyNHlklOwAraNIkHfauDg?pwd=bzsd 提取码：bzsd",
+      "context": "2026省考飞扬申论热点梳理 链接：https://pan.baidu.com/s/1FuP4KRfUVoiK87uSU4QQKA?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -18208,16 +18208,16 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "2026省考飞扬申论热点梳理 公考类 2026省考飞扬申论热点梳理 链接：https://pan.baidu.com/s/1RtyNHlklOwAraNIkHfauDg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1RtyNHlklOwAraNIkHfauDg?pwd=bzsd"
+      "searchText": "2026省考飞扬申论热点梳理 公考类 2026省考飞扬申论热点梳理 链接：https://pan.baidu.com/s/1FuP4KRfUVoiK87uSU4QQKA?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1FuP4KRfUVoiK87uSU4QQKA?pwd=ysgi"
     },
     {
       "id": "r1035",
       "title": "118 2026年飞扬申论综合题早课",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1LBhHCLzcRB4Ppnq-XtewAQ?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1h4WWa9FXfJeS3GSUTYQQEg?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "118】2026年飞扬申论综合题早课 链接：https://pan.baidu.com/s/1LBhHCLzcRB4Ppnq-XtewAQ?pwd=bzsd 提取码：bzsd",
+      "context": "118】2026年飞扬申论综合题早课 链接：https://pan.baidu.com/s/1h4WWa9FXfJeS3GSUTYQQEg?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -18225,17 +18225,17 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "118】2026年飞扬申论综合题早课 公考类 118】2026年飞扬申论综合题早课 链接：https://pan.baidu.com/s/1LBhHCLzcRB4Ppnq-XtewAQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1LBhHCLzcRB4Ppnq-XtewAQ?pwd=bzsd 118 2026年飞扬申论综合题早课",
+      "searchText": "118 2026年飞扬申论综合题早课 公考类 118】2026年飞扬申论综合题早课 链接：https://pan.baidu.com/s/1h4WWa9FXfJeS3GSUTYQQEg?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1h4WWa9FXfJeS3GSUTYQQEg?pwd=ysgi",
       "sourceTitle": "118】2026年飞扬申论综合题早课"
     },
     {
       "id": "r1036",
       "title": "063 2026年上岸村王炎数量关系·讲练大满贯",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1aZ9EeSQhjcb-kiefJCGXBQ?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1tds0cFjSwYBQgzC72TcLIg?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "063】2026年上岸村王炎数量关系·讲练大满贯 链接：https://pan.baidu.com/s/1aZ9EeSQhjcb-kiefJCGXBQ?pwd=bzsd 提取码：bzsd",
+      "context": "063】2026年上岸村王炎数量关系·讲练大满贯 链接：https://pan.baidu.com/s/1tds0cFjSwYBQgzC72TcLIg?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -18243,17 +18243,17 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "063】2026年上岸村王炎数量关系·讲练大满贯 公考类 063】2026年上岸村王炎数量关系·讲练大满贯 链接：https://pan.baidu.com/s/1aZ9EeSQhjcb-kiefJCGXBQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1aZ9EeSQhjcb-kiefJCGXBQ?pwd=bzsd 063 2026年上岸村王炎数量关系·讲练大满贯",
+      "searchText": "063 2026年上岸村王炎数量关系·讲练大满贯 公考类 063】2026年上岸村王炎数量关系·讲练大满贯 链接：https://pan.baidu.com/s/1tds0cFjSwYBQgzC72TcLIg?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1tds0cFjSwYBQgzC72TcLIg?pwd=ysgi",
       "sourceTitle": "063】2026年上岸村王炎数量关系·讲练大满贯"
     },
     {
       "id": "r1037",
       "title": "039 政治理论 2026公考大姨夫军涛政治理论系统班",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1LFqTIMJxpsJXqeW-kE4IXw?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1uSmTL3Hn9vMYpia6Ox98TA?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "039】【政治理论】2026公考大姨夫军涛政治理论系统班 链接：https://pan.baidu.com/s/1LFqTIMJxpsJXqeW-kE4IXw?pwd=bzsd 提取码：bzsd",
+      "context": "039】【政治理论】2026公考大姨夫军涛政治理论系统班 链接：https://pan.baidu.com/s/1uSmTL3Hn9vMYpia6Ox98TA?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -18261,17 +18261,17 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "039】【政治理论】2026公考大姨夫军涛政治理论系统班 公考类 039】【政治理论】2026公考大姨夫军涛政治理论系统班 链接：https://pan.baidu.com/s/1LFqTIMJxpsJXqeW-kE4IXw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1LFqTIMJxpsJXqeW-kE4IXw?pwd=bzsd 039 政治理论 2026公考大姨夫军涛政治理论系统班",
+      "searchText": "039 政治理论 2026公考大姨夫军涛政治理论系统班 公考类 039】【政治理论】2026公考大姨夫军涛政治理论系统班 链接：https://pan.baidu.com/s/1uSmTL3Hn9vMYpia6Ox98TA?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1uSmTL3Hn9vMYpia6Ox98TA?pwd=ysgi",
       "sourceTitle": "039】【政治理论】2026公考大姨夫军涛政治理论系统班"
     },
     {
       "id": "r1038",
       "title": "言语 2026省考&事业编雨菲言语冲刺预测班",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/15xvyqN2VWOjrDrhSl7Nf2g?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1cCPSxOoFWjv-ubPim579Pg?pwd=ysgi",
+      "code": "ysgi",
       "section": "事业单位",
-      "context": "言语】2026省考&事业编雨菲言语冲刺预测班 链接：https://pan.baidu.com/s/15xvyqN2VWOjrDrhSl7Nf2g?pwd=bzsd 提取码：bzsd",
+      "context": "言语】2026省考&事业编雨菲言语冲刺预测班 链接：https://pan.baidu.com/s/1cCPSxOoFWjv-ubPim579Pg?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -18279,17 +18279,17 @@ window.PAN_SEARCH_DATA = {
           "section": "事业单位"
         }
       ],
-      "searchText": "言语】2026省考&事业编雨菲言语冲刺预测班 事业单位 言语】2026省考&事业编雨菲言语冲刺预测班 链接：https://pan.baidu.com/s/15xvyqN2VWOjrDrhSl7Nf2g?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/15xvyqN2VWOjrDrhSl7Nf2g?pwd=bzsd 言语 2026省考&事业编雨菲言语冲刺预测班",
+      "searchText": "言语 2026省考&事业编雨菲言语冲刺预测班 事业单位 言语】2026省考&事业编雨菲言语冲刺预测班 链接：https://pan.baidu.com/s/1cCPSxOoFWjv-ubPim579Pg?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1cCPSxOoFWjv-ubPim579Pg?pwd=ysgi",
       "sourceTitle": "言语】2026省考&事业编雨菲言语冲刺预测班"
     },
     {
       "id": "r1039",
       "title": "067 2026国考大宝小宝言语刷题答疑课",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1V_6Lf9brJZDNeQwdozcraw?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1r-U4a9BYoW8Yh_YHOOF2IQ?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "067】2026国考大宝小宝言语刷题答疑课 链接：https://pan.baidu.com/s/1V_6Lf9brJZDNeQwdozcraw?pwd=bzsd 提取码：bzsd",
+      "context": "067】2026国考大宝小宝言语刷题答疑课 链接：https://pan.baidu.com/s/1r-U4a9BYoW8Yh_YHOOF2IQ?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -18297,17 +18297,17 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "067】2026国考大宝小宝言语刷题答疑课 公考类 067】2026国考大宝小宝言语刷题答疑课 链接：https://pan.baidu.com/s/1V_6Lf9brJZDNeQwdozcraw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1V_6Lf9brJZDNeQwdozcraw?pwd=bzsd 067 2026国考大宝小宝言语刷题答疑课",
+      "searchText": "067 2026国考大宝小宝言语刷题答疑课 公考类 067】2026国考大宝小宝言语刷题答疑课 链接：https://pan.baidu.com/s/1r-U4a9BYoW8Yh_YHOOF2IQ?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1r-U4a9BYoW8Yh_YHOOF2IQ?pwd=ysgi",
       "sourceTitle": "067】2026国考大宝小宝言语刷题答疑课"
     },
     {
       "id": "r1040",
       "title": "144 2026年四海拾伊资料分析600题",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1sZb-peiwk93r1FnCzSaRcQ?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1GM0yjzRQRgO24JnPqRY_AA?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "144】2026年四海拾伊资料分析600题 链接：https://pan.baidu.com/s/1sZb-peiwk93r1FnCzSaRcQ?pwd=bzsd 提取码：bzsd",
+      "context": "144】2026年四海拾伊资料分析600题 链接：https://pan.baidu.com/s/1GM0yjzRQRgO24JnPqRY_AA?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -18315,17 +18315,17 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "144】2026年四海拾伊资料分析600题 公考类 144】2026年四海拾伊资料分析600题 链接：https://pan.baidu.com/s/1sZb-peiwk93r1FnCzSaRcQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1sZb-peiwk93r1FnCzSaRcQ?pwd=bzsd 144 2026年四海拾伊资料分析600题",
+      "searchText": "144 2026年四海拾伊资料分析600题 公考类 144】2026年四海拾伊资料分析600题 链接：https://pan.baidu.com/s/1GM0yjzRQRgO24JnPqRY_AA?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1GM0yjzRQRgO24JnPqRY_AA?pwd=ysgi",
       "sourceTitle": "144】2026年四海拾伊资料分析600题"
     },
     {
       "id": "r1041",
       "title": "021 2026年江牧云申论十全大补抢分课",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1WQBqnBQgivhVUcwAa1hZyA?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1_t0JYp0b_lpPylLh8ZzWHg?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "021】2026年江牧云申论十全大补抢分课 链接：https://pan.baidu.com/s/1WQBqnBQgivhVUcwAa1hZyA?pwd=bzsd 提取码：bzsd",
+      "context": "021】2026年江牧云申论十全大补抢分课 链接：https://pan.baidu.com/s/1_t0JYp0b_lpPylLh8ZzWHg?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -18333,17 +18333,17 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "021】2026年江牧云申论十全大补抢分课 公考类 021】2026年江牧云申论十全大补抢分课 链接：https://pan.baidu.com/s/1WQBqnBQgivhVUcwAa1hZyA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1WQBqnBQgivhVUcwAa1hZyA?pwd=bzsd 021 2026年江牧云申论十全大补抢分课",
+      "searchText": "021 2026年江牧云申论十全大补抢分课 公考类 021】2026年江牧云申论十全大补抢分课 链接：https://pan.baidu.com/s/1_t0JYp0b_lpPylLh8ZzWHg?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1_t0JYp0b_lpPylLh8ZzWHg?pwd=ysgi",
       "sourceTitle": "021】2026年江牧云申论十全大补抢分课"
     },
     {
       "id": "r1042",
       "title": "整理资料",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1ANaPcE73OBij7iWDB4k8vA?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1Cf_CaHR5e0QyuZ6FtisR4A?pwd=ysgi",
+      "code": "ysgi",
       "section": "其他类别考试",
-      "context": "整理资料 链接：https://pan.baidu.com/s/1ANaPcE73OBij7iWDB4k8vA?pwd=bzsd 提取码：bzsd",
+      "context": "整理资料 链接：https://pan.baidu.com/s/1Cf_CaHR5e0QyuZ6FtisR4A?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -18351,16 +18351,16 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "整理资料 其他类别考试 整理资料 链接：https://pan.baidu.com/s/1ANaPcE73OBij7iWDB4k8vA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1ANaPcE73OBij7iWDB4k8vA?pwd=bzsd"
+      "searchText": "整理资料 其他类别考试 整理资料 链接：https://pan.baidu.com/s/1Cf_CaHR5e0QyuZ6FtisR4A?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1Cf_CaHR5e0QyuZ6FtisR4A?pwd=ysgi"
     },
     {
       "id": "r1043",
       "title": "18 忧郁牛牛数量刷题",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1YaAZtrWsvb7M8SPY2NGX6Q?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1s_FHeB5qw9Qvi4-3YftnjA?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "18】忧郁牛牛数量刷题 链接：https://pan.baidu.com/s/1YaAZtrWsvb7M8SPY2NGX6Q?pwd=bzsd 提取码：bzsd",
+      "context": "18】忧郁牛牛数量刷题 链接：https://pan.baidu.com/s/1s_FHeB5qw9Qvi4-3YftnjA?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -18368,17 +18368,17 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "18】忧郁牛牛数量刷题 公考类 18】忧郁牛牛数量刷题 链接：https://pan.baidu.com/s/1YaAZtrWsvb7M8SPY2NGX6Q?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1YaAZtrWsvb7M8SPY2NGX6Q?pwd=bzsd 18 忧郁牛牛数量刷题",
+      "searchText": "18 忧郁牛牛数量刷题 公考类 18】忧郁牛牛数量刷题 链接：https://pan.baidu.com/s/1s_FHeB5qw9Qvi4-3YftnjA?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1s_FHeB5qw9Qvi4-3YftnjA?pwd=ysgi",
       "sourceTitle": "18】忧郁牛牛数量刷题"
     },
     {
       "id": "r1044",
       "title": "038 2026年小黑政治理论常识全家桶",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1utBivTMSgUpjwcLVaETvXA?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1PKQagorl_QVK-cbFASvJZQ?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "038】2026年小黑政治理论常识全家桶 链接：https://pan.baidu.com/s/1utBivTMSgUpjwcLVaETvXA?pwd=bzsd 提取码：bzsd",
+      "context": "038】2026年小黑政治理论常识全家桶 链接：https://pan.baidu.com/s/1PKQagorl_QVK-cbFASvJZQ?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -18386,17 +18386,17 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "038】2026年小黑政治理论常识全家桶 公考类 038】2026年小黑政治理论常识全家桶 链接：https://pan.baidu.com/s/1utBivTMSgUpjwcLVaETvXA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1utBivTMSgUpjwcLVaETvXA?pwd=bzsd 038 2026年小黑政治理论常识全家桶",
+      "searchText": "038 2026年小黑政治理论常识全家桶 公考类 038】2026年小黑政治理论常识全家桶 链接：https://pan.baidu.com/s/1PKQagorl_QVK-cbFASvJZQ?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1PKQagorl_QVK-cbFASvJZQ?pwd=ysgi",
       "sourceTitle": "038】2026年小黑政治理论常识全家桶"
     },
     {
       "id": "r1045",
       "title": "061 2026年陈老司国考申论基础强化",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1soCONb1z4ZzcO3VVAOw1tg?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1GJrieSmFwrHAnwd5qBbr1w?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "061】2026年陈老司国考申论基础强化 链接：https://pan.baidu.com/s/1soCONb1z4ZzcO3VVAOw1tg?pwd=bzsd 提取码：bzsd",
+      "context": "061】2026年陈老司国考申论基础强化 链接：https://pan.baidu.com/s/1GJrieSmFwrHAnwd5qBbr1w?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -18404,17 +18404,17 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "061】2026年陈老司国考申论基础强化 公考类 061】2026年陈老司国考申论基础强化 链接：https://pan.baidu.com/s/1soCONb1z4ZzcO3VVAOw1tg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1soCONb1z4ZzcO3VVAOw1tg?pwd=bzsd 061 2026年陈老司国考申论基础强化",
+      "searchText": "061 2026年陈老司国考申论基础强化 公考类 061】2026年陈老司国考申论基础强化 链接：https://pan.baidu.com/s/1GJrieSmFwrHAnwd5qBbr1w?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1GJrieSmFwrHAnwd5qBbr1w?pwd=ysgi",
       "sourceTitle": "061】2026年陈老司国考申论基础强化"
     },
     {
       "id": "r1046",
       "title": "2026张远山国省考行政执法申论",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1aFLA4RmqQiW5Bm1TiXyToQ?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1XX9Edjy_te1iDrlViYUHeA?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "2026张远山国省考行政执法申论 链接：https://pan.baidu.com/s/1aFLA4RmqQiW5Bm1TiXyToQ?pwd=bzsd 提取码：bzsd",
+      "context": "2026张远山国省考行政执法申论 链接：https://pan.baidu.com/s/1XX9Edjy_te1iDrlViYUHeA?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -18422,7 +18422,7 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "2026张远山国省考行政执法申论 公考类 2026张远山国省考行政执法申论 链接：https://pan.baidu.com/s/1aFLA4RmqQiW5Bm1TiXyToQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1aFLA4RmqQiW5Bm1TiXyToQ?pwd=bzsd"
+      "searchText": "2026张远山国省考行政执法申论 公考类 2026张远山国省考行政执法申论 链接：https://pan.baidu.com/s/1XX9Edjy_te1iDrlViYUHeA?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1XX9Edjy_te1iDrlViYUHeA?pwd=ysgi"
     },
     {
       "id": "r1047",
@@ -18482,10 +18482,10 @@ window.PAN_SEARCH_DATA = {
       "id": "r1050",
       "title": "公考冲刺上大分 数量关系冲刺课2026国考省考-叽叽喳喳",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1BlC9TVAB8lwkzj-RRf9-eg?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/105gEf1eBv2dse8VohY9_-g?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "公考冲刺上大分】数量关系冲刺课2026国考省考-叽叽喳喳 链接：https://pan.baidu.com/s/1BlC9TVAB8lwkzj-RRf9-eg?pwd=bzsd 提取码：bzsd",
+      "context": "公考冲刺上大分】数量关系冲刺课2026国考省考-叽叽喳喳 链接：https://pan.baidu.com/s/105gEf1eBv2dse8VohY9_-g?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -18493,7 +18493,7 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "公考冲刺上大分】数量关系冲刺课2026国考省考-叽叽喳喳 公考类 公考冲刺上大分】数量关系冲刺课2026国考省考-叽叽喳喳 链接：https://pan.baidu.com/s/1BlC9TVAB8lwkzj-RRf9-eg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1BlC9TVAB8lwkzj-RRf9-eg?pwd=bzsd 公考冲刺上大分 数量关系冲刺课2026国考省考-叽叽喳喳",
+      "searchText": "公考冲刺上大分 数量关系冲刺课2026国考省考-叽叽喳喳 公考类 公考冲刺上大分】数量关系冲刺课2026国考省考-叽叽喳喳 链接：https://pan.baidu.com/s/105gEf1eBv2dse8VohY9_-g?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/105gEf1eBv2dse8VohY9_-g?pwd=ysgi",
       "sourceTitle": "公考冲刺上大分】数量关系冲刺课2026国考省考-叽叽喳喳"
     },
     {
@@ -18748,10 +18748,10 @@ window.PAN_SEARCH_DATA = {
       "id": "r1065",
       "title": "097 2026年小张申论系统课 第22期",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1lWA4UoXFoaEXsYIA2ng0NA?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/14uhi2ew-vhYrJecaS_PWDQ?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "097】2026年小张申论系统课【第22期 链接：https://pan.baidu.com/s/1lWA4UoXFoaEXsYIA2ng0NA?pwd=bzsd 提取码：bzsd",
+      "context": "097】2026年小张申论系统课【第22期 链接：https://pan.baidu.com/s/14uhi2ew-vhYrJecaS_PWDQ?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -18759,7 +18759,7 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "097】2026年小张申论系统课【第22期 公考类 097】2026年小张申论系统课【第22期 链接：https://pan.baidu.com/s/1lWA4UoXFoaEXsYIA2ng0NA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1lWA4UoXFoaEXsYIA2ng0NA?pwd=bzsd 097 2026年小张申论系统课 第22期",
+      "searchText": "097 2026年小张申论系统课 第22期 公考类 097】2026年小张申论系统课【第22期 链接：https://pan.baidu.com/s/14uhi2ew-vhYrJecaS_PWDQ?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/14uhi2ew-vhYrJecaS_PWDQ?pwd=ysgi",
       "sourceTitle": "097】2026年小张申论系统课【第22期"
     },
     {
@@ -18802,10 +18802,10 @@ window.PAN_SEARCH_DATA = {
       "id": "r1068",
       "title": "072 2026AJGK图推视频解析",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1wgsVw2GiTaHXSNovaO_nVw?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1L_7LWE-ZWZ9mgXAPnueeTA?pwd=ysgi",
+      "code": "ysgi",
       "section": "其他类别考试",
-      "context": "072】2026AJGK图推视频解析 链接：https://pan.baidu.com/s/1wgsVw2GiTaHXSNovaO_nVw?pwd=bzsd 提取码：bzsd",
+      "context": "072】2026AJGK图推视频解析 链接：https://pan.baidu.com/s/1L_7LWE-ZWZ9mgXAPnueeTA?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -18813,7 +18813,7 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "072】2026AJGK图推视频解析 其他类别考试 072】2026AJGK图推视频解析 链接：https://pan.baidu.com/s/1wgsVw2GiTaHXSNovaO_nVw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1wgsVw2GiTaHXSNovaO_nVw?pwd=bzsd 072 2026AJGK图推视频解析",
+      "searchText": "072 2026AJGK图推视频解析 其他类别考试 072】2026AJGK图推视频解析 链接：https://pan.baidu.com/s/1L_7LWE-ZWZ9mgXAPnueeTA?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1L_7LWE-ZWZ9mgXAPnueeTA?pwd=ysgi",
       "sourceTitle": "072】2026AJGK图推视频解析"
     },
     {
@@ -18856,10 +18856,10 @@ window.PAN_SEARCH_DATA = {
       "id": "r1071",
       "title": "137 2026年跃跃公考广东行测1：1套题班",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1lAZ1M4DTf42vwfzeUC89NA?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1Q6RciEVI4ZgPsK7uNMzGjw?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "137】2026年跃跃公考广东行测1：1套题班 链接：https://pan.baidu.com/s/1lAZ1M4DTf42vwfzeUC89NA?pwd=bzsd 提取码：bzsd",
+      "context": "137】2026年跃跃公考广东行测1：1套题班 链接：https://pan.baidu.com/s/1Q6RciEVI4ZgPsK7uNMzGjw?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -18867,7 +18867,7 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "137】2026年跃跃公考广东行测1：1套题班 公考类 137】2026年跃跃公考广东行测1：1套题班 链接：https://pan.baidu.com/s/1lAZ1M4DTf42vwfzeUC89NA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1lAZ1M4DTf42vwfzeUC89NA?pwd=bzsd 137 2026年跃跃公考广东行测1：1套题班",
+      "searchText": "137 2026年跃跃公考广东行测1：1套题班 公考类 137】2026年跃跃公考广东行测1：1套题班 链接：https://pan.baidu.com/s/1Q6RciEVI4ZgPsK7uNMzGjw?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1Q6RciEVI4ZgPsK7uNMzGjw?pwd=ysgi",
       "sourceTitle": "137】2026年跃跃公考广东行测1：1套题班"
     },
     {
@@ -18978,10 +18978,10 @@ window.PAN_SEARCH_DATA = {
       "id": "r1078",
       "title": "048 2026年忧郁牛牛行测训练营",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1mkA_08SiFwcJb9qI1noZdw?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1nPMn4KTveak6EnjHuqjJww?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "048】2026年忧郁牛牛行测训练营 链接：https://pan.baidu.com/s/1mkA_08SiFwcJb9qI1noZdw?pwd=bzsd 提取码：bzsd",
+      "context": "048】2026年忧郁牛牛行测训练营 链接：https://pan.baidu.com/s/1nPMn4KTveak6EnjHuqjJww?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -18989,7 +18989,7 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "048】2026年忧郁牛牛行测训练营 公考类 048】2026年忧郁牛牛行测训练营 链接：https://pan.baidu.com/s/1mkA_08SiFwcJb9qI1noZdw?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1mkA_08SiFwcJb9qI1noZdw?pwd=bzsd 048 2026年忧郁牛牛行测训练营",
+      "searchText": "048 2026年忧郁牛牛行测训练营 公考类 048】2026年忧郁牛牛行测训练营 链接：https://pan.baidu.com/s/1nPMn4KTveak6EnjHuqjJww?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1nPMn4KTveak6EnjHuqjJww?pwd=ysgi",
       "sourceTitle": "048】2026年忧郁牛牛行测训练营"
     },
     {
@@ -19156,10 +19156,10 @@ window.PAN_SEARCH_DATA = {
       "id": "r1088",
       "title": "113 2026年国考飞扬申论考前冲刺课",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/19qvRIM5loDWt0NazUi0llg?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/16AG2td7cqUBN6AjO2K5Qtw?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "113】2026年国考飞扬申论考前冲刺课 链接：https://pan.baidu.com/s/19qvRIM5loDWt0NazUi0llg?pwd=bzsd 提取码：bzsd",
+      "context": "113】2026年国考飞扬申论考前冲刺课 链接：https://pan.baidu.com/s/16AG2td7cqUBN6AjO2K5Qtw?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -19167,7 +19167,7 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "113】2026年国考飞扬申论考前冲刺课 公考类 113】2026年国考飞扬申论考前冲刺课 链接：https://pan.baidu.com/s/19qvRIM5loDWt0NazUi0llg?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/19qvRIM5loDWt0NazUi0llg?pwd=bzsd 113 2026年国考飞扬申论考前冲刺课",
+      "searchText": "113 2026年国考飞扬申论考前冲刺课 公考类 113】2026年国考飞扬申论考前冲刺课 链接：https://pan.baidu.com/s/16AG2td7cqUBN6AjO2K5Qtw?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/16AG2td7cqUBN6AjO2K5Qtw?pwd=ysgi",
       "sourceTitle": "113】2026年国考飞扬申论考前冲刺课"
     },
     {
@@ -19191,10 +19191,10 @@ window.PAN_SEARCH_DATA = {
       "id": "r1090",
       "title": "022 2026年小P公考数资判系统班",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1uGAJzdjfWyu6URiIwmJwwQ?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1YeVankBCnU7sO-tdjajkMw?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "022】2026年小P公考数资判系统班 链接：https://pan.baidu.com/s/1uGAJzdjfWyu6URiIwmJwwQ?pwd=bzsd 提取码：bzsd",
+      "context": "022】2026年小P公考数资判系统班 链接：https://pan.baidu.com/s/1YeVankBCnU7sO-tdjajkMw?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -19202,7 +19202,7 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "022】2026年小P公考数资判系统班 公考类 022】2026年小P公考数资判系统班 链接：https://pan.baidu.com/s/1uGAJzdjfWyu6URiIwmJwwQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1uGAJzdjfWyu6URiIwmJwwQ?pwd=bzsd 022 2026年小P公考数资判系统班",
+      "searchText": "022 2026年小P公考数资判系统班 公考类 022】2026年小P公考数资判系统班 链接：https://pan.baidu.com/s/1YeVankBCnU7sO-tdjajkMw?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1YeVankBCnU7sO-tdjajkMw?pwd=ysgi",
       "sourceTitle": "022】2026年小P公考数资判系统班"
     },
     {
@@ -19475,10 +19475,10 @@ window.PAN_SEARCH_DATA = {
       "id": "r1106",
       "title": "人民日报经典素材",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1zFmnzgmY7UA5be9kbKYE6w?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1kHPoaTKb1FL6XQ7NW0wlAg?pwd=ysgi",
+      "code": "ysgi",
       "section": "其他类别考试",
-      "context": "人民日报经典素材 链接：https://pan.baidu.com/s/1zFmnzgmY7UA5be9kbKYE6w?pwd=bzsd 提取码：bzsd",
+      "context": "人民日报经典素材 链接：https://pan.baidu.com/s/1kHPoaTKb1FL6XQ7NW0wlAg?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -19486,7 +19486,7 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "人民日报经典素材 其他类别考试 人民日报经典素材 链接：https://pan.baidu.com/s/1zFmnzgmY7UA5be9kbKYE6w?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1zFmnzgmY7UA5be9kbKYE6w?pwd=bzsd"
+      "searchText": "人民日报经典素材 其他类别考试 人民日报经典素材 链接：https://pan.baidu.com/s/1kHPoaTKb1FL6XQ7NW0wlAg?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1kHPoaTKb1FL6XQ7NW0wlAg?pwd=ysgi"
     },
     {
       "id": "r1107",
@@ -19527,10 +19527,10 @@ window.PAN_SEARCH_DATA = {
       "id": "r1109",
       "title": "140 2026年高照数字推理460题",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/17fqtxBRWGgNsJ_Yast_WlQ?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1e2IK-SS9Cw__Lq6ZhHVYnw?pwd=ysgi",
+      "code": "ysgi",
       "section": "其他类别考试",
-      "context": "140】2026年高照数字推理460题 链接：https://pan.baidu.com/s/17fqtxBRWGgNsJ_Yast_WlQ?pwd=bzsd 提取码：bzsd",
+      "context": "140】2026年高照数字推理460题 链接：https://pan.baidu.com/s/1e2IK-SS9Cw__Lq6ZhHVYnw?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -19538,7 +19538,7 @@ window.PAN_SEARCH_DATA = {
           "section": "其他类别考试"
         }
       ],
-      "searchText": "140】2026年高照数字推理460题 其他类别考试 140】2026年高照数字推理460题 链接：https://pan.baidu.com/s/17fqtxBRWGgNsJ_Yast_WlQ?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/17fqtxBRWGgNsJ_Yast_WlQ?pwd=bzsd 140 2026年高照数字推理460题",
+      "searchText": "140 2026年高照数字推理460题 其他类别考试 140】2026年高照数字推理460题 链接：https://pan.baidu.com/s/1e2IK-SS9Cw__Lq6ZhHVYnw?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1e2IK-SS9Cw__Lq6ZhHVYnw?pwd=ysgi",
       "sourceTitle": "140】2026年高照数字推理460题"
     },
     {
@@ -19652,10 +19652,10 @@ window.PAN_SEARCH_DATA = {
       "id": "r1116",
       "title": "2026年省考飞扬申论归纳概括题早课",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/14cGVSbOTS9Ky9Y1kCvDU0A?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1-UhzUMs_biGJieph8KSH9Q?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "2026年省考飞扬申论归纳概括题早课 链接：https://pan.baidu.com/s/14cGVSbOTS9Ky9Y1kCvDU0A?pwd=bzsd 提取码：bzsd",
+      "context": "2026年省考飞扬申论归纳概括题早课 链接：https://pan.baidu.com/s/1-UhzUMs_biGJieph8KSH9Q?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -19663,7 +19663,7 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "2026年省考飞扬申论归纳概括题早课 公考类 2026年省考飞扬申论归纳概括题早课 链接：https://pan.baidu.com/s/14cGVSbOTS9Ky9Y1kCvDU0A?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/14cGVSbOTS9Ky9Y1kCvDU0A?pwd=bzsd"
+      "searchText": "2026年省考飞扬申论归纳概括题早课 公考类 2026年省考飞扬申论归纳概括题早课 链接：https://pan.baidu.com/s/1-UhzUMs_biGJieph8KSH9Q?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1-UhzUMs_biGJieph8KSH9Q?pwd=ysgi"
     },
     {
       "id": "r1117",
@@ -19988,10 +19988,10 @@ window.PAN_SEARCH_DATA = {
       "id": "r1135",
       "title": "004 2026站长申论",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1fCeicSI4bI0ANuTnqj2-EA?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1ccuHl7FldWFmTpFnFa9YSA?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "004】2026站长申论 链接：https://pan.baidu.com/s/1fCeicSI4bI0ANuTnqj2-EA?pwd=bzsd 提取码：bzsd",
+      "context": "004】2026站长申论 链接：https://pan.baidu.com/s/1ccuHl7FldWFmTpFnFa9YSA?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -19999,7 +19999,7 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "004】2026站长申论 公考类 004】2026站长申论 链接：https://pan.baidu.com/s/1fCeicSI4bI0ANuTnqj2-EA?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1fCeicSI4bI0ANuTnqj2-EA?pwd=bzsd 004 2026站长申论",
+      "searchText": "004 2026站长申论 公考类 004】2026站长申论 链接：https://pan.baidu.com/s/1ccuHl7FldWFmTpFnFa9YSA?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1ccuHl7FldWFmTpFnFa9YSA?pwd=ysgi",
       "sourceTitle": "004】2026站长申论"
     },
     {
@@ -20040,10 +20040,10 @@ window.PAN_SEARCH_DATA = {
       "id": "r1138",
       "title": "128 2026年小黑国省考政治理论考前必刷50题",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1akMwXaRHkvcqzC1_i0Mz-Q?pwd=bzsd",
-      "code": "bzsd",
+      "url": "https://pan.baidu.com/s/1JLwqigcC1eS8QFxxLylkyA?pwd=ysgi",
+      "code": "ysgi",
       "section": "公考类",
-      "context": "128】2026年小黑国省考政治理论考前必刷50题 链接：https://pan.baidu.com/s/1akMwXaRHkvcqzC1_i0Mz-Q?pwd=bzsd 提取码：bzsd",
+      "context": "128】2026年小黑国省考政治理论考前必刷50题 链接：https://pan.baidu.com/s/1JLwqigcC1eS8QFxxLylkyA?pwd=ysgi 提取码：ysgi",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -20051,7 +20051,7 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "128】2026年小黑国省考政治理论考前必刷50题 公考类 128】2026年小黑国省考政治理论考前必刷50题 链接：https://pan.baidu.com/s/1akMwXaRHkvcqzC1_i0Mz-Q?pwd=bzsd 提取码：bzsd bzsd baidu https://pan.baidu.com/s/1akMwXaRHkvcqzC1_i0Mz-Q?pwd=bzsd 128 2026年小黑国省考政治理论考前必刷50题",
+      "searchText": "128 2026年小黑国省考政治理论考前必刷50题 公考类 128】2026年小黑国省考政治理论考前必刷50题 链接：https://pan.baidu.com/s/1JLwqigcC1eS8QFxxLylkyA?pwd=ysgi 提取码：ysgi ysgi baidu https://pan.baidu.com/s/1JLwqigcC1eS8QFxxLylkyA?pwd=ysgi",
       "sourceTitle": "128】2026年小黑国省考政治理论考前必刷50题"
     },
     {
@@ -20165,10 +20165,10 @@ window.PAN_SEARCH_DATA = {
       "id": "r1145",
       "title": "2027小马哥申论理论+刷题全程班",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1270d0qKKE-0b0YS7J0YoUg?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1K6LHsy-VmWaVAoViO5isVg?pwd=b5tg",
+      "code": "b5tg",
       "section": "公考类",
-      "context": "2027小马哥申论理论+刷题全程班 链接：https://pan.baidu.com/s/1270d0qKKE-0b0YS7J0YoUg?pwd=jhf6 提取码：jhf6",
+      "context": "2027小马哥申论理论+刷题全程班 链接：https://pan.baidu.com/s/1K6LHsy-VmWaVAoViO5isVg?pwd=b5tg 提取码：b5tg",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -20176,7 +20176,7 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "2027小马哥申论理论+刷题全程班 公考类 2027小马哥申论理论+刷题全程班 链接：https://pan.baidu.com/s/1270d0qKKE-0b0YS7J0YoUg?pwd=jhf6 提取码：jhf6 jhf6 baidu https://pan.baidu.com/s/1270d0qKKE-0b0YS7J0YoUg?pwd=jhf6"
+      "searchText": "2027小马哥申论理论+刷题全程班 公考类 2027小马哥申论理论+刷题全程班 链接：https://pan.baidu.com/s/1K6LHsy-VmWaVAoViO5isVg?pwd=b5tg 提取码：b5tg b5tg baidu https://pan.baidu.com/s/1K6LHsy-VmWaVAoViO5isVg?pwd=b5tg"
     },
     {
       "id": "r1146",
@@ -20233,10 +20233,10 @@ window.PAN_SEARCH_DATA = {
       "id": "r1149",
       "title": "2027年刘文超小马哥行测申论360全程班",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1pwhyon7XGVljkRYSfgyiXw?pwd=f6q1",
-      "code": "f6q1",
+      "url": "https://pan.baidu.com/s/1RjvwG2Hb9RQ0xf6lNyDo9g?pwd=b5tg",
+      "code": "b5tg",
       "section": "公考类",
-      "context": "2027年刘文超小马哥行测申论360全程班 链接：https://pan.baidu.com/s/1pwhyon7XGVljkRYSfgyiXw?pwd=f6q1 提取码：f6q1",
+      "context": "2027年刘文超小马哥行测申论360全程班 链接：https://pan.baidu.com/s/1RjvwG2Hb9RQ0xf6lNyDo9g?pwd=b5tg 提取码：b5tg",
       "sources": [
         {
           "file": "百度网盘链接.txt",
@@ -20244,7 +20244,7 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "2027年刘文超小马哥行测申论360全程班 公考类 2027年刘文超小马哥行测申论360全程班 链接：https://pan.baidu.com/s/1pwhyon7XGVljkRYSfgyiXw?pwd=f6q1 提取码：f6q1 f6q1 baidu https://pan.baidu.com/s/1pwhyon7XGVljkRYSfgyiXw?pwd=f6q1"
+      "searchText": "2027年刘文超小马哥行测申论360全程班 公考类 2027年刘文超小马哥行测申论360全程班 链接：https://pan.baidu.com/s/1RjvwG2Hb9RQ0xf6lNyDo9g?pwd=b5tg 提取码：b5tg b5tg baidu https://pan.baidu.com/s/1RjvwG2Hb9RQ0xf6lNyDo9g?pwd=b5tg"
     },
     {
       "id": "r1150",
@@ -20614,8 +20614,8 @@ window.PAN_SEARCH_DATA = {
       "id": "r1171",
       "title": "2027年国省考相丽君申论解题思维趣学营",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1Uk58TqK8YK23OWbbxBG1kQ?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1B0T4Z3eQicloPsYsriwE7Q?pwd=b5tg",
+      "code": "b5tg",
       "section": "后台新增",
       "context": "2027年国省考相丽君申论解题思维趣学营",
       "sources": [
@@ -20625,14 +20625,14 @@ window.PAN_SEARCH_DATA = {
           "section": "后台新增"
         }
       ],
-      "searchText": "2027年国省考相丽君申论解题思维趣学营 后台新增 2027年国省考相丽君申论解题思维趣学营 jhf6 baidu https://pan.baidu.com/s/1Uk58TqK8YK23OWbbxBG1kQ?pwd=jhf6"
+      "searchText": "2027年国省考相丽君申论解题思维趣学营 后台新增 2027年国省考相丽君申论解题思维趣学营 b5tg baidu https://pan.baidu.com/s/1B0T4Z3eQicloPsYsriwE7Q?pwd=b5tg"
     },
     {
       "id": "r1172",
       "title": "2027kiwi申论全程班",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1ZJCPX3ZLxzBZMY55_Jasww?pwd=mfb8",
-      "code": "mfb8",
+      "url": "https://pan.baidu.com/s/17hbknNkyQ8TglZXZHE6q-w?pwd=mbhk",
+      "code": "mbhk",
       "section": "申论",
       "context": "2027kiwi申论全程班",
       "sources": [
@@ -20642,7 +20642,7 @@ window.PAN_SEARCH_DATA = {
           "section": "申论"
         }
       ],
-      "searchText": "2027kiwi申论全程班 申论 2027kiwi申论全程班 mfb8 baidu https://pan.baidu.com/s/1ZJCPX3ZLxzBZMY55_Jasww?pwd=mfb8"
+      "searchText": "2027kiwi申论全程班 申论 2027kiwi申论全程班 mbhk baidu https://pan.baidu.com/s/17hbknNkyQ8TglZXZHE6q-w?pwd=mbhk"
     },
     {
       "id": "r1173",
@@ -20682,8 +20682,8 @@ window.PAN_SEARCH_DATA = {
       "id": "r1175",
       "title": "2027陈怀安行测圣经资料分析系统课",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1qfyhhSVeYbe0r_VLuIK1Bw?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1NPTeNZOlXQJRee7icH1vkQ?pwd=b5tg",
+      "code": "b5tg",
       "section": "资料分析",
       "context": "2027陈怀安行测圣经资料分析系统课",
       "sources": [
@@ -20693,7 +20693,7 @@ window.PAN_SEARCH_DATA = {
           "section": "资料分析"
         }
       ],
-      "searchText": "2027陈怀安行测圣经资料分析系统课 资料分析 2027陈怀安行测圣经资料分析系统课 jhf6 baidu https://pan.baidu.com/s/1qfyhhSVeYbe0r_VLuIK1Bw?pwd=jhf6"
+      "searchText": "2027陈怀安行测圣经资料分析系统课 资料分析 2027陈怀安行测圣经资料分析系统课 b5tg baidu https://pan.baidu.com/s/1NPTeNZOlXQJRee7icH1vkQ?pwd=b5tg"
     },
     {
       "id": "r1176",
@@ -21026,7 +21026,7 @@ window.PAN_SEARCH_DATA = {
       "id": "r1197",
       "title": "2027陈怀安行测圣经判断推理系统课",
       "platform": "baidu",
-      "code": "ixpg",
+      "code": "54rr",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027陈怀安行测圣经判断推理系统课",
       "sources": [
@@ -21036,14 +21036,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027陈怀安行测圣经判断推理系统课 百度批量新增 百度网盘批量导入：2027陈怀安行测圣经判断推理系统课 ixpg baidu https://pan.baidu.com/s/1cE9lvHoUT6zUGHbwt94WcA?pwd=ixpg",
-      "url": "https://pan.baidu.com/s/1cE9lvHoUT6zUGHbwt94WcA?pwd=ixpg"
+      "searchText": "2027陈怀安行测圣经判断推理系统课 百度批量新增 百度网盘批量导入：2027陈怀安行测圣经判断推理系统课 54rr baidu https://pan.baidu.com/s/13dR4yxAGJ_MRKZUFiCnONQ?pwd=54rr",
+      "url": "https://pan.baidu.com/s/13dR4yxAGJ_MRKZUFiCnONQ?pwd=54rr"
     },
     {
       "id": "r1198",
       "title": "2027上岸村天琦申论高分的规则",
       "platform": "baidu",
-      "code": "mfb8",
+      "code": "mbhk",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027上岸村天琦申论高分的规则",
       "sources": [
@@ -21053,8 +21053,8 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027上岸村天琦申论高分的规则 百度批量新增 百度网盘批量导入：2027上岸村天琦申论高分的规则 mfb8 baidu https://pan.baidu.com/s/1Tclq5Riv1W6UG9juf7rqUA?pwd=mfb8",
-      "url": "https://pan.baidu.com/s/1Tclq5Riv1W6UG9juf7rqUA?pwd=mfb8"
+      "searchText": "2027上岸村天琦申论高分的规则 百度批量新增 百度网盘批量导入：2027上岸村天琦申论高分的规则 mbhk baidu https://pan.baidu.com/s/1MQpC7Gw_zUZBjn1hiu3kCw?pwd=mbhk",
+      "url": "https://pan.baidu.com/s/1MQpC7Gw_zUZBjn1hiu3kCw?pwd=mbhk"
     },
     {
       "id": "r1199",
@@ -21167,7 +21167,7 @@ window.PAN_SEARCH_DATA = {
       "id": "r1205",
       "title": "005 2026年马克时政梳理",
       "platform": "baidu",
-      "code": "m5nm",
+      "code": "ucgt",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：005】2026年马克时政梳理",
       "sources": [
@@ -21177,8 +21177,8 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "005】2026年马克时政梳理 百度批量新增 百度网盘批量导入：005】2026年马克时政梳理 m5nm baidu https://pan.baidu.com/s/1c2ZBBLm--JjOVdTLCNjoPw?pwd=m5nm 005 2026年马克时政梳理",
-      "url": "https://pan.baidu.com/s/1c2ZBBLm--JjOVdTLCNjoPw?pwd=m5nm",
+      "searchText": "005 2026年马克时政梳理 百度批量新增 百度网盘批量导入：005】2026年马克时政梳理 ucgt baidu https://pan.baidu.com/s/1cmx-YRTCEWUFT9SkSxRnZA?pwd=ucgt",
+      "url": "https://pan.baidu.com/s/1cmx-YRTCEWUFT9SkSxRnZA?pwd=ucgt",
       "sourceTitle": "005】2026年马克时政梳理"
     },
     {
@@ -21220,7 +21220,7 @@ window.PAN_SEARCH_DATA = {
       "id": "r1208",
       "title": "李铁合集",
       "platform": "baidu",
-      "code": "m5nm",
+      "code": "ucgt",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：李铁合集",
       "sources": [
@@ -21230,8 +21230,8 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "李铁合集 百度批量新增 百度网盘批量导入：李铁合集 m5nm baidu https://pan.baidu.com/s/11ZG_FvmJ8Y0NxpaYxn-0Iw?pwd=m5nm",
-      "url": "https://pan.baidu.com/s/11ZG_FvmJ8Y0NxpaYxn-0Iw?pwd=m5nm"
+      "searchText": "李铁合集 百度批量新增 百度网盘批量导入：李铁合集 ucgt baidu https://pan.baidu.com/s/1iKF6gACbsXbdDC04fDHhrQ?pwd=ucgt",
+      "url": "https://pan.baidu.com/s/1iKF6gACbsXbdDC04fDHhrQ?pwd=ucgt"
     },
     {
       "id": "r1209",
@@ -21306,7 +21306,7 @@ window.PAN_SEARCH_DATA = {
       "id": "r1213",
       "title": "王君涛丨27花生十三系统班政治理论听课笔记",
       "platform": "baidu",
-      "code": "f6q1",
+      "code": "jfyg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：王君涛丨27花生十三系统班政治理论听课笔记",
       "sources": [
@@ -21316,14 +21316,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "王君涛丨27花生十三系统班政治理论听课笔记 百度批量新增 百度网盘批量导入：王君涛丨27花生十三系统班政治理论听课笔记 f6q1 baidu https://pan.baidu.com/s/1BUZ0wr-Tzym7VzQDWF1dTQ?pwd=f6q1",
-      "url": "https://pan.baidu.com/s/1BUZ0wr-Tzym7VzQDWF1dTQ?pwd=f6q1"
+      "searchText": "王君涛丨27花生十三系统班政治理论听课笔记 百度批量新增 百度网盘批量导入：王君涛丨27花生十三系统班政治理论听课笔记 jfyg baidu https://pan.baidu.com/s/1Wnj68uXFvA9SvafhfrbFBg?pwd=jfyg",
+      "url": "https://pan.baidu.com/s/1Wnj68uXFvA9SvafhfrbFBg?pwd=jfyg"
     },
     {
       "id": "r1214",
       "title": "2026年四海拾伊15天速算训练营 61&62&63期",
       "platform": "baidu",
-      "code": "f6q1",
+      "code": "jfyg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2026年四海拾伊15天速算训练营【61&62&63期",
       "sources": [
@@ -21333,15 +21333,15 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2026年四海拾伊15天速算训练营【61&62&63期 百度批量新增 百度网盘批量导入：2026年四海拾伊15天速算训练营【61&62&63期 f6q1 baidu https://pan.baidu.com/s/1FkgKwMaxHxWzui0sVpybYg?pwd=f6q1 2026年四海拾伊15天速算训练营 61&62&63期",
-      "url": "https://pan.baidu.com/s/1FkgKwMaxHxWzui0sVpybYg?pwd=f6q1",
+      "searchText": "2026年四海拾伊15天速算训练营 61&62&63期 百度批量新增 百度网盘批量导入：2026年四海拾伊15天速算训练营【61&62&63期 jfyg baidu https://pan.baidu.com/s/1b5kx9Da_fVxFRPfTi9y2Eg?pwd=jfyg",
+      "url": "https://pan.baidu.com/s/1b5kx9Da_fVxFRPfTi9y2Eg?pwd=jfyg",
       "sourceTitle": "2026年四海拾伊15天速算训练营【61&62&63期"
     },
     {
       "id": "r1215",
       "title": "刷题 花生十三刷题合集",
       "platform": "baidu",
-      "code": "f6q1",
+      "code": "jfyg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：刷题】花生十三刷题合集",
       "sources": [
@@ -21351,8 +21351,8 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "刷题】花生十三刷题合集 百度批量新增 百度网盘批量导入：刷题】花生十三刷题合集 f6q1 baidu https://pan.baidu.com/s/1Zpvu770lpVEzx3Jtn4oysA?pwd=f6q1 刷题 花生十三刷题合集",
-      "url": "https://pan.baidu.com/s/1Zpvu770lpVEzx3Jtn4oysA?pwd=f6q1",
+      "searchText": "刷题 花生十三刷题合集 百度批量新增 百度网盘批量导入：刷题】花生十三刷题合集 jfyg baidu https://pan.baidu.com/s/193l2X7Wvn001UwoTlSaEDA?pwd=jfyg",
+      "url": "https://pan.baidu.com/s/193l2X7Wvn001UwoTlSaEDA?pwd=jfyg",
       "sourceTitle": "刷题】花生十三刷题合集"
     },
     {
@@ -21395,7 +21395,7 @@ window.PAN_SEARCH_DATA = {
       "id": "r1218",
       "title": "2027小P公考国省考数资判系统班",
       "platform": "baidu",
-      "code": "ixpg",
+      "code": "54rr",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027小P公考国省考数资判系统班",
       "sources": [
@@ -21405,8 +21405,8 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027小P公考国省考数资判系统班 百度批量新增 百度网盘批量导入：2027小P公考国省考数资判系统班 ixpg baidu https://pan.baidu.com/s/1kLXWxZTimS9fB6rFR_pg5g?pwd=ixpg",
-      "url": "https://pan.baidu.com/s/1kLXWxZTimS9fB6rFR_pg5g?pwd=ixpg"
+      "searchText": "2027小P公考国省考数资判系统班 百度批量新增 百度网盘批量导入：2027小P公考国省考数资判系统班 54rr baidu https://pan.baidu.com/s/176dVJS7WdNIxdxOx2QvrKw?pwd=54rr",
+      "url": "https://pan.baidu.com/s/176dVJS7WdNIxdxOx2QvrKw?pwd=54rr"
     },
     {
       "id": "r1219",
@@ -21958,7 +21958,7 @@ window.PAN_SEARCH_DATA = {
       "id": "r1251",
       "title": "判断推理笔记",
       "platform": "baidu",
-      "code": "rf51",
+      "code": "beyd",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：判断推理笔记",
       "sources": [
@@ -21968,14 +21968,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "判断推理笔记 百度批量新增 百度网盘批量导入：判断推理笔记 rf51 baidu https://pan.baidu.com/s/1qw-qpyVv8EYcIivA0qMKcA?pwd=rf51",
-      "url": "https://pan.baidu.com/s/1qw-qpyVv8EYcIivA0qMKcA?pwd=rf51"
+      "searchText": "判断推理笔记 百度批量新增 百度网盘批量导入：判断推理笔记 beyd baidu https://pan.baidu.com/s/1Phc4mDgJ_9UGIIy6HkQuuA?pwd=beyd",
+      "url": "https://pan.baidu.com/s/1Phc4mDgJ_9UGIIy6HkQuuA?pwd=beyd"
     },
     {
       "id": "r1252",
       "title": "2027资料包",
       "platform": "baidu",
-      "code": "rf51",
+      "code": "beyd",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027资料包",
       "sources": [
@@ -21985,14 +21985,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027资料包 百度批量新增 百度网盘批量导入：2027资料包 rf51 baidu https://pan.baidu.com/s/1QQLjyBnete-rkv218bc8Qw?pwd=rf51",
-      "url": "https://pan.baidu.com/s/1QQLjyBnete-rkv218bc8Qw?pwd=rf51"
+      "searchText": "2027资料包 百度批量新增 百度网盘批量导入：2027资料包 beyd baidu https://pan.baidu.com/s/1LpK3qICCPnmqh6t19NBu4g?pwd=beyd",
+      "url": "https://pan.baidu.com/s/1LpK3qICCPnmqh6t19NBu4g?pwd=beyd"
     },
     {
       "id": "r1253",
       "title": "数量关系",
       "platform": "baidu",
-      "code": "rf51",
+      "code": "beyd",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：数量关系",
       "sources": [
@@ -22002,14 +22002,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "数量关系 百度批量新增 百度网盘批量导入：数量关系 rf51 baidu https://pan.baidu.com/s/1xXKHgxhR4rIH6GMQkScAGg?pwd=rf51",
-      "url": "https://pan.baidu.com/s/1xXKHgxhR4rIH6GMQkScAGg?pwd=rf51"
+      "searchText": "数量关系 百度批量新增 百度网盘批量导入：数量关系 beyd baidu https://pan.baidu.com/s/17jX2sECNxEea5hzH8Hrxyw?pwd=beyd",
+      "url": "https://pan.baidu.com/s/17jX2sECNxEea5hzH8Hrxyw?pwd=beyd"
     },
     {
       "id": "r1254",
       "title": "资料分析笔记",
       "platform": "baidu",
-      "code": "rf51",
+      "code": "beyd",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：资料分析笔记",
       "sources": [
@@ -22019,14 +22019,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "资料分析笔记 百度批量新增 百度网盘批量导入：资料分析笔记 rf51 baidu https://pan.baidu.com/s/1fXxHwyW3lDEPrw4NCd5iqA?pwd=rf51",
-      "url": "https://pan.baidu.com/s/1fXxHwyW3lDEPrw4NCd5iqA?pwd=rf51"
+      "searchText": "资料分析笔记 百度批量新增 百度网盘批量导入：资料分析笔记 beyd baidu https://pan.baidu.com/s/1wLz4BKnyOFq8zH3jZIWHag?pwd=beyd",
+      "url": "https://pan.baidu.com/s/1wLz4BKnyOFq8zH3jZIWHag?pwd=beyd"
     },
     {
       "id": "r1255",
       "title": "花生十三",
       "platform": "baidu",
-      "code": "rf51",
+      "code": "beyd",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：花生十三",
       "sources": [
@@ -22036,14 +22036,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "花生十三 百度批量新增 百度网盘批量导入：花生十三 rf51 baidu https://pan.baidu.com/s/1EvINg8-AW60_JK7gjOVrMw?pwd=rf51",
-      "url": "https://pan.baidu.com/s/1EvINg8-AW60_JK7gjOVrMw?pwd=rf51"
+      "searchText": "花生十三 百度批量新增 百度网盘批量导入：花生十三 beyd baidu https://pan.baidu.com/s/1eTg1ka7orAIDdDVfp8YY1g?pwd=beyd",
+      "url": "https://pan.baidu.com/s/1eTg1ka7orAIDdDVfp8YY1g?pwd=beyd"
     },
     {
       "id": "r1256",
       "title": "数量关系笔记",
       "platform": "baidu",
-      "code": "rf51",
+      "code": "beyd",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：数量关系笔记",
       "sources": [
@@ -22053,14 +22053,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "数量关系笔记 百度批量新增 百度网盘批量导入：数量关系笔记 rf51 baidu https://pan.baidu.com/s/1-9q2si7BAqrL_Rj1D9QB4g?pwd=rf51",
-      "url": "https://pan.baidu.com/s/1-9q2si7BAqrL_Rj1D9QB4g?pwd=rf51"
+      "searchText": "数量关系笔记 百度批量新增 百度网盘批量导入：数量关系笔记 beyd baidu https://pan.baidu.com/s/1Ej4egjiJvUSNagGTEvDqmA?pwd=beyd",
+      "url": "https://pan.baidu.com/s/1Ej4egjiJvUSNagGTEvDqmA?pwd=beyd"
     },
     {
       "id": "r1257",
       "title": "言语理解笔记",
       "platform": "baidu",
-      "code": "rf51",
+      "code": "beyd",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：言语理解笔记",
       "sources": [
@@ -22070,8 +22070,8 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "言语理解笔记 百度批量新增 百度网盘批量导入：言语理解笔记 rf51 baidu https://pan.baidu.com/s/19s16jvJPmt7iI5w36ApEKA?pwd=rf51",
-      "url": "https://pan.baidu.com/s/19s16jvJPmt7iI5w36ApEKA?pwd=rf51"
+      "searchText": "言语理解笔记 百度批量新增 百度网盘批量导入：言语理解笔记 beyd baidu https://pan.baidu.com/s/1gvKUkCgGN6V0tS-HtIEugg?pwd=beyd",
+      "url": "https://pan.baidu.com/s/1gvKUkCgGN6V0tS-HtIEugg?pwd=beyd"
     },
     {
       "id": "r1258",
@@ -22094,8 +22094,8 @@ window.PAN_SEARCH_DATA = {
       "id": "r1259",
       "title": "2027kiwi申论全程班",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1gsOq4n_V71CuTCh76-2X0w?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1jNkFnkqzhk6VqWS5_UOmdA?pwd=b5tg",
+      "code": "b5tg",
       "section": "申论",
       "context": "2027kiwi申论全程班",
       "sources": [
@@ -22105,7 +22105,7 @@ window.PAN_SEARCH_DATA = {
           "section": "申论"
         }
       ],
-      "searchText": "2027kiwi申论全程班 申论 2027kiwi申论全程班 jhf6 baidu https://pan.baidu.com/s/1gsOq4n_V71CuTCh76-2X0w?pwd=jhf6"
+      "searchText": "2027kiwi申论全程班 申论 2027kiwi申论全程班 b5tg baidu https://pan.baidu.com/s/1jNkFnkqzhk6VqWS5_UOmdA?pwd=b5tg"
     },
     {
       "id": "r1260",
@@ -22824,7 +22824,7 @@ window.PAN_SEARCH_DATA = {
       "id": "r1300",
       "title": "申论 2027站长申论基础班",
       "platform": "baidu",
-      "code": "mfb8",
+      "code": "mbhk",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：申论】2027站长申论基础班",
       "sources": [
@@ -22834,15 +22834,15 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "申论】2027站长申论基础班 百度批量新增 百度网盘批量导入：申论】2027站长申论基础班 mfb8 baidu https://pan.baidu.com/s/1Oq3kgBy2MDRm5_5DBxgxvA?pwd=mfb8 申论 2027站长申论基础班",
-      "url": "https://pan.baidu.com/s/1Oq3kgBy2MDRm5_5DBxgxvA?pwd=mfb8",
+      "searchText": "申论 2027站长申论基础班 百度批量新增 百度网盘批量导入：申论】2027站长申论基础班 mbhk baidu https://pan.baidu.com/s/1GJy7t-onaiu2s9Cq9uPPqw?pwd=mbhk",
+      "url": "https://pan.baidu.com/s/1GJy7t-onaiu2s9Cq9uPPqw?pwd=mbhk",
       "sourceTitle": "申论】2027站长申论基础班"
     },
     {
       "id": "r1301",
       "title": "2027公考名师",
       "platform": "baidu",
-      "code": "ixpg",
+      "code": "54rr",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027公考名师",
       "sources": [
@@ -22852,14 +22852,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027公考名师 百度批量新增 百度网盘批量导入：2027公考名师 ixpg baidu https://pan.baidu.com/s/1GYafo-H94qmIyQGcYAMMlQ?pwd=ixpg",
-      "url": "https://pan.baidu.com/s/1GYafo-H94qmIyQGcYAMMlQ?pwd=ixpg"
+      "searchText": "2027公考名师 百度批量新增 百度网盘批量导入：2027公考名师 54rr baidu https://pan.baidu.com/s/154BEV2yvtlh7QPERDBfprg?pwd=54rr",
+      "url": "https://pan.baidu.com/s/154BEV2yvtlh7QPERDBfprg?pwd=54rr"
     },
     {
       "id": "r1302",
       "title": "袁东丨27申论实战班基础课复盘笔记",
       "platform": "baidu",
-      "code": "mfb8",
+      "code": "mbhk",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：袁东丨27申论实战班基础课复盘笔记",
       "sources": [
@@ -22869,14 +22869,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "袁东丨27申论实战班基础课复盘笔记 百度批量新增 百度网盘批量导入：袁东丨27申论实战班基础课复盘笔记 mfb8 baidu https://pan.baidu.com/s/1HWVroI_25tJ6idw6KEdhhA?pwd=mfb8",
-      "url": "https://pan.baidu.com/s/1HWVroI_25tJ6idw6KEdhhA?pwd=mfb8"
+      "searchText": "袁东丨27申论实战班基础课复盘笔记 百度批量新增 百度网盘批量导入：袁东丨27申论实战班基础课复盘笔记 mbhk baidu https://pan.baidu.com/s/1K_ByjTyID0O6jgFpV5QIEA?pwd=mbhk",
+      "url": "https://pan.baidu.com/s/1K_ByjTyID0O6jgFpV5QIEA?pwd=mbhk"
     },
     {
       "id": "r1303",
       "title": "2027年袁东申论套题实战班",
       "platform": "baidu",
-      "code": "mfb8",
+      "code": "mbhk",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027年袁东申论套题实战班",
       "sources": [
@@ -22886,14 +22886,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027年袁东申论套题实战班 百度批量新增 百度网盘批量导入：2027年袁东申论套题实战班 mfb8 baidu https://pan.baidu.com/s/1kbeJGeXCTFXChhm2XG1xbA?pwd=mfb8",
-      "url": "https://pan.baidu.com/s/1kbeJGeXCTFXChhm2XG1xbA?pwd=mfb8"
+      "searchText": "2027年袁东申论套题实战班 百度批量新增 百度网盘批量导入：2027年袁东申论套题实战班 mbhk baidu https://pan.baidu.com/s/1VifCNy8i6N4wkuZeKIhX8A?pwd=mbhk",
+      "url": "https://pan.baidu.com/s/1VifCNy8i6N4wkuZeKIhX8A?pwd=mbhk"
     },
     {
       "id": "r1304",
       "title": "2027上岸村天琦申论大作文技巧课",
       "platform": "baidu",
-      "code": "jhf6",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027上岸村天琦申论大作文技巧课",
       "sources": [
@@ -22903,14 +22903,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027上岸村天琦申论大作文技巧课 百度批量新增 百度网盘批量导入：2027上岸村天琦申论大作文技巧课 jhf6 baidu https://pan.baidu.com/s/1cn0pRUjo5EeIQNWhNZYu6w?pwd=jhf6",
-      "url": "https://pan.baidu.com/s/1cn0pRUjo5EeIQNWhNZYu6w?pwd=jhf6"
+      "searchText": "2027上岸村天琦申论大作文技巧课 百度批量新增 百度网盘批量导入：2027上岸村天琦申论大作文技巧课 b5tg baidu https://pan.baidu.com/s/1ptLQ1MaozicT8PmYyNnGRQ?pwd=b5tg",
+      "url": "https://pan.baidu.com/s/1ptLQ1MaozicT8PmYyNnGRQ?pwd=b5tg"
     },
     {
       "id": "r1305",
       "title": "综应A 2027年事考超格综A夸夸刷刷题营",
       "platform": "baidu",
-      "code": "f6q1",
+      "code": "jfyg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：综应A】2027年事考超格综A夸夸刷刷题营",
       "sources": [
@@ -22920,15 +22920,15 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "综应A】2027年事考超格综A夸夸刷刷题营 百度批量新增 百度网盘批量导入：综应A】2027年事考超格综A夸夸刷刷题营 f6q1 baidu https://pan.baidu.com/s/1126IddydFg4FeXQfdR9YrA?pwd=f6q1 综应A 2027年事考超格综A夸夸刷刷题营",
-      "url": "https://pan.baidu.com/s/1126IddydFg4FeXQfdR9YrA?pwd=f6q1",
+      "searchText": "综应A 2027年事考超格综A夸夸刷刷题营 百度批量新增 百度网盘批量导入：综应A】2027年事考超格综A夸夸刷刷题营 jfyg baidu https://pan.baidu.com/s/19qaEw0KjWVSoVjqmKmFDtA?pwd=jfyg",
+      "url": "https://pan.baidu.com/s/19qaEw0KjWVSoVjqmKmFDtA?pwd=jfyg",
       "sourceTitle": "综应A】2027年事考超格综A夸夸刷刷题营"
     },
     {
       "id": "r1306",
       "title": "人民日报每日精读（笔记+思维导图版）",
       "platform": "baidu",
-      "code": "ixpg",
+      "code": "54rr",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：人民日报每日精读（笔记+思维导图版）",
       "sources": [
@@ -22938,14 +22938,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "人民日报每日精读（笔记+思维导图版） 百度批量新增 百度网盘批量导入：人民日报每日精读（笔记+思维导图版） ixpg baidu https://pan.baidu.com/s/1GHZ6L_plhtRGrjVIE_BZVQ?pwd=ixpg",
-      "url": "https://pan.baidu.com/s/1GHZ6L_plhtRGrjVIE_BZVQ?pwd=ixpg"
+      "searchText": "人民日报每日精读（笔记+思维导图版） 百度批量新增 百度网盘批量导入：人民日报每日精读（笔记+思维导图版） 54rr baidu https://pan.baidu.com/s/1TnCrtlE1H1Rxc6Mv_a5K7g?pwd=54rr",
+      "url": "https://pan.baidu.com/s/1TnCrtlE1H1Rxc6Mv_a5K7g?pwd=54rr"
     },
     {
       "id": "r1307",
       "title": "2027 袁东合集",
       "platform": "baidu",
-      "code": "mfb8",
+      "code": "mbhk",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027】袁东合集",
       "sources": [
@@ -22955,15 +22955,15 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027】袁东合集 百度批量新增 百度网盘批量导入：2027】袁东合集 mfb8 baidu https://pan.baidu.com/s/1--A1MYgdvP-NX1dIe6GP5A?pwd=mfb8 2027 袁东合集",
-      "url": "https://pan.baidu.com/s/1--A1MYgdvP-NX1dIe6GP5A?pwd=mfb8",
+      "searchText": "2027 袁东合集 百度批量新增 百度网盘批量导入：2027】袁东合集 mbhk baidu https://pan.baidu.com/s/19vhwAf-Wnc96HaRVm-9qGQ?pwd=mbhk",
+      "url": "https://pan.baidu.com/s/19vhwAf-Wnc96HaRVm-9qGQ?pwd=mbhk",
       "sourceTitle": "2027】袁东合集"
     },
     {
       "id": "r1308",
       "title": "人民日报（成语积累+逻辑填空）",
       "platform": "baidu",
-      "code": "ixpg",
+      "code": "54rr",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：人民日报（成语积累+逻辑填空）",
       "sources": [
@@ -22973,14 +22973,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "人民日报（成语积累+逻辑填空） 百度批量新增 百度网盘批量导入：人民日报（成语积累+逻辑填空） ixpg baidu https://pan.baidu.com/s/1HSyedGHhCSxq-77iI-z5og?pwd=ixpg",
-      "url": "https://pan.baidu.com/s/1HSyedGHhCSxq-77iI-z5og?pwd=ixpg"
+      "searchText": "人民日报（成语积累+逻辑填空） 百度批量新增 百度网盘批量导入：人民日报（成语积累+逻辑填空） 54rr baidu https://pan.baidu.com/s/1BvUfb2WV_oZ3SkQhhMfdAg?pwd=54rr",
+      "url": "https://pan.baidu.com/s/1BvUfb2WV_oZ3SkQhhMfdAg?pwd=54rr"
     },
     {
       "id": "r1309",
       "title": "2027苏金朋判断推理系统课（图推逻辑类比定义）",
       "platform": "baidu",
-      "code": "ixpg",
+      "code": "54rr",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027苏金朋判断推理系统课（图推逻辑类比定义）",
       "sources": [
@@ -22990,14 +22990,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027苏金朋判断推理系统课（图推逻辑类比定义） 百度批量新增 百度网盘批量导入：2027苏金朋判断推理系统课（图推逻辑类比定义） ixpg baidu https://pan.baidu.com/s/109juOgG4DdrRbczzWXrusA?pwd=ixpg",
-      "url": "https://pan.baidu.com/s/109juOgG4DdrRbczzWXrusA?pwd=ixpg"
+      "searchText": "2027苏金朋判断推理系统课（图推逻辑类比定义） 百度批量新增 百度网盘批量导入：2027苏金朋判断推理系统课（图推逻辑类比定义） 54rr baidu https://pan.baidu.com/s/1eFvkj5ST53dBt9kDeQSFWQ?pwd=54rr",
+      "url": "https://pan.baidu.com/s/1eFvkj5ST53dBt9kDeQSFWQ?pwd=54rr"
     },
     {
       "id": "r1310",
       "title": "2027国考大懒猫言语刷题课一期",
       "platform": "baidu",
-      "code": "ixpg",
+      "code": "54rr",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027国考大懒猫言语刷题课一期",
       "sources": [
@@ -23007,14 +23007,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027国考大懒猫言语刷题课一期 百度批量新增 百度网盘批量导入：2027国考大懒猫言语刷题课一期 ixpg baidu https://pan.baidu.com/s/15hWOrllpjUUzjifXUUZKiw?pwd=ixpg",
-      "url": "https://pan.baidu.com/s/15hWOrllpjUUzjifXUUZKiw?pwd=ixpg"
+      "searchText": "2027国考大懒猫言语刷题课一期 百度批量新增 百度网盘批量导入：2027国考大懒猫言语刷题课一期 54rr baidu https://pan.baidu.com/s/156Nhi7ZogasCz86BU15JRQ?pwd=54rr",
+      "url": "https://pan.baidu.com/s/156Nhi7ZogasCz86BU15JRQ?pwd=54rr"
     },
     {
       "id": "r1311",
       "title": "速算 高照抖音速算直播课",
       "platform": "baidu",
-      "code": "ixpg",
+      "code": "54rr",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：速算】高照抖音速算直播课",
       "sources": [
@@ -23024,15 +23024,15 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "速算】高照抖音速算直播课 百度批量新增 百度网盘批量导入：速算】高照抖音速算直播课 ixpg baidu https://pan.baidu.com/s/1Z4yQQmmZCiXR_42QFJzrrg?pwd=ixpg 速算 高照抖音速算直播课",
-      "url": "https://pan.baidu.com/s/1Z4yQQmmZCiXR_42QFJzrrg?pwd=ixpg",
+      "searchText": "速算 高照抖音速算直播课 百度批量新增 百度网盘批量导入：速算】高照抖音速算直播课 54rr baidu https://pan.baidu.com/s/1T4wNz_M58AUycM3OiljT7g?pwd=54rr",
+      "url": "https://pan.baidu.com/s/1T4wNz_M58AUycM3OiljT7g?pwd=54rr",
       "sourceTitle": "速算】高照抖音速算直播课"
     },
     {
       "id": "r1312",
       "title": "2027年袁东申论超大杯刷题提升班",
       "platform": "baidu",
-      "code": "mfb8",
+      "code": "mbhk",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027年袁东申论超大杯刷题提升班",
       "sources": [
@@ -23042,14 +23042,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027年袁东申论超大杯刷题提升班 百度批量新增 百度网盘批量导入：2027年袁东申论超大杯刷题提升班 mfb8 baidu https://pan.baidu.com/s/1nCzVuOmuSB_wUqvuFERWnA?pwd=mfb8",
-      "url": "https://pan.baidu.com/s/1nCzVuOmuSB_wUqvuFERWnA?pwd=mfb8"
+      "searchText": "2027年袁东申论超大杯刷题提升班 百度批量新增 百度网盘批量导入：2027年袁东申论超大杯刷题提升班 mbhk baidu https://pan.baidu.com/s/1ftet2szflUC4Hufkvk-GOA?pwd=mbhk",
+      "url": "https://pan.baidu.com/s/1ftet2szflUC4Hufkvk-GOA?pwd=mbhk"
     },
     {
       "id": "r1313",
       "title": "人民日报每日晨读（逐字稿+押题范文）",
       "platform": "baidu",
-      "code": "ixpg",
+      "code": "54rr",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：人民日报每日晨读（逐字稿+押题范文）",
       "sources": [
@@ -23059,14 +23059,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "人民日报每日晨读（逐字稿+押题范文） 百度批量新增 百度网盘批量导入：人民日报每日晨读（逐字稿+押题范文） ixpg baidu https://pan.baidu.com/s/1AAUBvpmd3UvSsvPsPgjsCQ?pwd=ixpg",
-      "url": "https://pan.baidu.com/s/1AAUBvpmd3UvSsvPsPgjsCQ?pwd=ixpg"
+      "searchText": "人民日报每日晨读（逐字稿+押题范文） 百度批量新增 百度网盘批量导入：人民日报每日晨读（逐字稿+押题范文） 54rr baidu https://pan.baidu.com/s/1v4oHssLCIEWv6-bmANn8RQ?pwd=54rr",
+      "url": "https://pan.baidu.com/s/1v4oHssLCIEWv6-bmANn8RQ?pwd=54rr"
     },
     {
       "id": "r1314",
       "title": "2027龙飞百大图形推理",
       "platform": "baidu",
-      "code": "ixpg",
+      "code": "54rr",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027龙飞百大图形推理",
       "sources": [
@@ -23076,14 +23076,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027龙飞百大图形推理 百度批量新增 百度网盘批量导入：2027龙飞百大图形推理 ixpg baidu https://pan.baidu.com/s/1QhQGgxxytBqGDRFAye0qXQ?pwd=ixpg",
-      "url": "https://pan.baidu.com/s/1QhQGgxxytBqGDRFAye0qXQ?pwd=ixpg"
+      "searchText": "2027龙飞百大图形推理 百度批量新增 百度网盘批量导入：2027龙飞百大图形推理 54rr baidu https://pan.baidu.com/s/1oz53Rv0MwbZdUmgSTppB5w?pwd=54rr",
+      "url": "https://pan.baidu.com/s/1oz53Rv0MwbZdUmgSTppB5w?pwd=54rr"
     },
     {
       "id": "r1315",
       "title": "2027陈怀安行测圣经资料分析系统课(1)",
       "platform": "baidu",
-      "code": "ixpg",
+      "code": "54rr",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027陈怀安行测圣经资料分析系统课(1)",
       "sources": [
@@ -23093,14 +23093,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027陈怀安行测圣经资料分析系统课(1) 百度批量新增 百度网盘批量导入：2027陈怀安行测圣经资料分析系统课(1) ixpg baidu https://pan.baidu.com/s/1DNSr5YvDXYjUTiEEkqujug?pwd=ixpg",
-      "url": "https://pan.baidu.com/s/1DNSr5YvDXYjUTiEEkqujug?pwd=ixpg"
+      "searchText": "2027陈怀安行测圣经资料分析系统课(1) 百度批量新增 百度网盘批量导入：2027陈怀安行测圣经资料分析系统课(1) 54rr baidu https://pan.baidu.com/s/1_u343goNKqSUE73uqEqrbQ?pwd=54rr",
+      "url": "https://pan.baidu.com/s/1_u343goNKqSUE73uqEqrbQ?pwd=54rr"
     },
     {
       "id": "r1316",
       "title": "小P丨27资料分析理论课笔记",
       "platform": "baidu",
-      "code": "ixpg",
+      "code": "54rr",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：小P丨27资料分析理论课笔记",
       "sources": [
@@ -23110,14 +23110,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "小P丨27资料分析理论课笔记 百度批量新增 百度网盘批量导入：小P丨27资料分析理论课笔记 ixpg baidu https://pan.baidu.com/s/1HQhUpbAz77Z4-chVTIcgKQ?pwd=ixpg",
-      "url": "https://pan.baidu.com/s/1HQhUpbAz77Z4-chVTIcgKQ?pwd=ixpg"
+      "searchText": "小P丨27资料分析理论课笔记 百度批量新增 百度网盘批量导入：小P丨27资料分析理论课笔记 54rr baidu https://pan.baidu.com/s/16YiP2bqQJL29n64XzJDUgw?pwd=54rr",
+      "url": "https://pan.baidu.com/s/16YiP2bqQJL29n64XzJDUgw?pwd=54rr"
     },
     {
       "id": "r1317",
       "title": "2027瞪哥院长私人定制上岸班",
       "platform": "baidu",
-      "code": "jhf6",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027瞪哥院长私人定制上岸班",
       "sources": [
@@ -23127,14 +23127,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027瞪哥院长私人定制上岸班 百度批量新增 百度网盘批量导入：2027瞪哥院长私人定制上岸班 jhf6 baidu https://pan.baidu.com/s/1MyRbLLkGIYIVBD_LQetPlg?pwd=jhf6",
-      "url": "https://pan.baidu.com/s/1MyRbLLkGIYIVBD_LQetPlg?pwd=jhf6"
+      "searchText": "2027瞪哥院长私人定制上岸班 百度批量新增 百度网盘批量导入：2027瞪哥院长私人定制上岸班 b5tg baidu https://pan.baidu.com/s/1kbKTdRsLhIcoL6qPu2s2mg?pwd=b5tg",
+      "url": "https://pan.baidu.com/s/1kbKTdRsLhIcoL6qPu2s2mg?pwd=b5tg"
     },
     {
       "id": "r1318",
       "title": "2027杨攀政治理论基础课",
       "platform": "baidu",
-      "code": "jhf6",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027杨攀政治理论基础课",
       "sources": [
@@ -23144,8 +23144,8 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027杨攀政治理论基础课 百度批量新增 百度网盘批量导入：2027杨攀政治理论基础课 jhf6 baidu https://pan.baidu.com/s/1IfBFEK7aMJ6UtVGKAvo-Eg?pwd=jhf6",
-      "url": "https://pan.baidu.com/s/1IfBFEK7aMJ6UtVGKAvo-Eg?pwd=jhf6"
+      "searchText": "2027杨攀政治理论基础课 百度批量新增 百度网盘批量导入：2027杨攀政治理论基础课 b5tg baidu https://pan.baidu.com/s/17HEOR6vYTnjpVIbk69tq_Q?pwd=b5tg",
+      "url": "https://pan.baidu.com/s/17HEOR6vYTnjpVIbk69tq_Q?pwd=b5tg"
     },
     {
       "id": "r1319",
@@ -23168,7 +23168,7 @@ window.PAN_SEARCH_DATA = {
       "id": "r1320",
       "title": "2027杨攀政治理论素养课-精读《求是》",
       "platform": "baidu",
-      "code": "jhf6",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027杨攀政治理论素养课-精读《求是》",
       "sources": [
@@ -23178,8 +23178,8 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027杨攀政治理论素养课-精读《求是》 百度批量新增 百度网盘批量导入：2027杨攀政治理论素养课-精读《求是》 jhf6 baidu https://pan.baidu.com/s/1IvbL4LsThuKTyWtSSPXYxA?pwd=jhf6",
-      "url": "https://pan.baidu.com/s/1IvbL4LsThuKTyWtSSPXYxA?pwd=jhf6"
+      "searchText": "2027杨攀政治理论素养课-精读《求是》 百度批量新增 百度网盘批量导入：2027杨攀政治理论素养课-精读《求是》 b5tg baidu https://pan.baidu.com/s/18qnjlExPs0YSZvE8O69oGw?pwd=b5tg",
+      "url": "https://pan.baidu.com/s/18qnjlExPs0YSZvE8O69oGw?pwd=b5tg"
     },
     {
       "id": "r1321",
@@ -23342,7 +23342,7 @@ window.PAN_SEARCH_DATA = {
       "id": "r1330",
       "title": "2025李铁全年时政",
       "platform": "baidu",
-      "code": "m5nm",
+      "code": "ucgt",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2025李铁全年时政",
       "sources": [
@@ -23352,14 +23352,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2025李铁全年时政 百度批量新增 百度网盘批量导入：2025李铁全年时政 m5nm baidu https://pan.baidu.com/s/1X8292U5mJeoCdrfmFCg0qQ?pwd=m5nm",
-      "url": "https://pan.baidu.com/s/1X8292U5mJeoCdrfmFCg0qQ?pwd=m5nm"
+      "searchText": "2025李铁全年时政 百度批量新增 百度网盘批量导入：2025李铁全年时政 ucgt baidu https://pan.baidu.com/s/1cnEYECkiLxfp5LOgJusDsA?pwd=ucgt",
+      "url": "https://pan.baidu.com/s/1cnEYECkiLxfp5LOgJusDsA?pwd=ucgt"
     },
     {
       "id": "r1331",
       "title": "2026年晨读",
       "platform": "baidu",
-      "code": "m5nm",
+      "code": "ucgt",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2026年晨读",
       "sources": [
@@ -23369,14 +23369,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2026年晨读 百度批量新增 百度网盘批量导入：2026年晨读 m5nm baidu https://pan.baidu.com/s/1Nmc1CYhCK68d-PUy-STfwQ?pwd=m5nm",
-      "url": "https://pan.baidu.com/s/1Nmc1CYhCK68d-PUy-STfwQ?pwd=m5nm"
+      "searchText": "2026年晨读 百度批量新增 百度网盘批量导入：2026年晨读 ucgt baidu https://pan.baidu.com/s/1pE8yK6urDfBgJa_sFvFoeg?pwd=ucgt",
+      "url": "https://pan.baidu.com/s/1pE8yK6urDfBgJa_sFvFoeg?pwd=ucgt"
     },
     {
       "id": "r1332",
       "title": "2025年千君全年时政",
       "platform": "baidu",
-      "code": "m5nm",
+      "code": "ucgt",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2025年千君全年时政",
       "sources": [
@@ -23386,14 +23386,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2025年千君全年时政 百度批量新增 百度网盘批量导入：2025年千君全年时政 m5nm baidu https://pan.baidu.com/s/1GPtr45ASYlcTLN2zdvV5Sg?pwd=m5nm",
-      "url": "https://pan.baidu.com/s/1GPtr45ASYlcTLN2zdvV5Sg?pwd=m5nm"
+      "searchText": "2025年千君全年时政 百度批量新增 百度网盘批量导入：2025年千君全年时政 ucgt baidu https://pan.baidu.com/s/13bQUtus4bDWPXE9JVAOdoQ?pwd=ucgt",
+      "url": "https://pan.baidu.com/s/13bQUtus4bDWPXE9JVAOdoQ?pwd=ucgt"
     },
     {
       "id": "r1333",
       "title": "2026年千君时政月月谈",
       "platform": "baidu",
-      "code": "m5nm",
+      "code": "ucgt",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2026年千君时政月月谈",
       "sources": [
@@ -23403,14 +23403,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2026年千君时政月月谈 百度批量新增 百度网盘批量导入：2026年千君时政月月谈 m5nm baidu https://pan.baidu.com/s/1PxCt_2MB5njRyfTAOyMEBw?pwd=m5nm",
-      "url": "https://pan.baidu.com/s/1PxCt_2MB5njRyfTAOyMEBw?pwd=m5nm"
+      "searchText": "2026年千君时政月月谈 百度批量新增 百度网盘批量导入：2026年千君时政月月谈 ucgt baidu https://pan.baidu.com/s/1cUp_NRmjdfgQE4wZ4wd-Mw?pwd=ucgt",
+      "url": "https://pan.baidu.com/s/1cUp_NRmjdfgQE4wZ4wd-Mw?pwd=ucgt"
     },
     {
       "id": "r1334",
       "title": "2026年时政讲练班 CG",
       "platform": "baidu",
-      "code": "m5nm",
+      "code": "ucgt",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2026年时政讲练班【CG",
       "sources": [
@@ -23420,15 +23420,15 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2026年时政讲练班【CG 百度批量新增 百度网盘批量导入：2026年时政讲练班【CG m5nm baidu https://pan.baidu.com/s/1D9ka2RsGOTI8flc-ItLvDg?pwd=m5nm 2026年时政讲练班 CG",
-      "url": "https://pan.baidu.com/s/1D9ka2RsGOTI8flc-ItLvDg?pwd=m5nm",
+      "searchText": "2026年时政讲练班 CG 百度批量新增 百度网盘批量导入：2026年时政讲练班【CG ucgt baidu https://pan.baidu.com/s/1P0riFWLB6WYTHXFT68Cwgg?pwd=ucgt",
+      "url": "https://pan.baidu.com/s/1P0riFWLB6WYTHXFT68Cwgg?pwd=ucgt",
       "sourceTitle": "2026年时政讲练班【CG"
     },
     {
       "id": "r1335",
       "title": "2026李铁河南三支一扶全家桶",
       "platform": "baidu",
-      "code": "m5nm",
+      "code": "ucgt",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2026李铁河南三支一扶全家桶",
       "sources": [
@@ -23438,14 +23438,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2026李铁河南三支一扶全家桶 百度批量新增 百度网盘批量导入：2026李铁河南三支一扶全家桶 m5nm baidu https://pan.baidu.com/s/1s9VnK6cqv90IiN-EPrVTWg?pwd=m5nm",
-      "url": "https://pan.baidu.com/s/1s9VnK6cqv90IiN-EPrVTWg?pwd=m5nm"
+      "searchText": "2026李铁河南三支一扶全家桶 百度批量新增 百度网盘批量导入：2026李铁河南三支一扶全家桶 ucgt baidu https://pan.baidu.com/s/16tv28J15AgAKv1l9QO0uOg?pwd=ucgt",
+      "url": "https://pan.baidu.com/s/16tv28J15AgAKv1l9QO0uOg?pwd=ucgt"
     },
     {
       "id": "r1336",
       "title": "2026李铁全年时政",
       "platform": "baidu",
-      "code": "m5nm",
+      "code": "ucgt",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2026李铁全年时政",
       "sources": [
@@ -23455,14 +23455,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2026李铁全年时政 百度批量新增 百度网盘批量导入：2026李铁全年时政 m5nm baidu https://pan.baidu.com/s/1CQGvh6M5ay2YWOZh6CeodQ?pwd=m5nm",
-      "url": "https://pan.baidu.com/s/1CQGvh6M5ay2YWOZh6CeodQ?pwd=m5nm"
+      "searchText": "2026李铁全年时政 百度批量新增 百度网盘批量导入：2026李铁全年时政 ucgt baidu https://pan.baidu.com/s/1ex-v13_vgI7lWU4L-lEI4A?pwd=ucgt",
+      "url": "https://pan.baidu.com/s/1ex-v13_vgI7lWU4L-lEI4A?pwd=ucgt"
     },
     {
       "id": "r1337",
       "title": "2025秦明全年时政",
       "platform": "baidu",
-      "code": "m5nm",
+      "code": "ucgt",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2025秦明全年时政",
       "sources": [
@@ -23472,14 +23472,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2025秦明全年时政 百度批量新增 百度网盘批量导入：2025秦明全年时政 m5nm baidu https://pan.baidu.com/s/16_vvPf7r5fsmJZoI4v9-oQ?pwd=m5nm",
-      "url": "https://pan.baidu.com/s/16_vvPf7r5fsmJZoI4v9-oQ?pwd=m5nm"
+      "searchText": "2025秦明全年时政 百度批量新增 百度网盘批量导入：2025秦明全年时政 ucgt baidu https://pan.baidu.com/s/1bhiKQm99OU9LCHefo9bDMQ?pwd=ucgt",
+      "url": "https://pan.baidu.com/s/1bhiKQm99OU9LCHefo9bDMQ?pwd=ucgt"
     },
     {
       "id": "r1338",
       "title": "2026年政治理论&全年时政 JS",
       "platform": "baidu",
-      "code": "m5nm",
+      "code": "ucgt",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2026年政治理论&全年时政【JS",
       "sources": [
@@ -23489,8 +23489,8 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2026年政治理论&全年时政【JS 百度批量新增 百度网盘批量导入：2026年政治理论&全年时政【JS m5nm baidu https://pan.baidu.com/s/1Y1N7693KyRhjm7j_bFYASg?pwd=m5nm 2026年政治理论&全年时政 JS",
-      "url": "https://pan.baidu.com/s/1Y1N7693KyRhjm7j_bFYASg?pwd=m5nm",
+      "searchText": "2026年政治理论&全年时政 JS 百度批量新增 百度网盘批量导入：2026年政治理论&全年时政【JS ucgt baidu https://pan.baidu.com/s/1-RNd5G4tvdmT6hxvqW44Bg?pwd=ucgt",
+      "url": "https://pan.baidu.com/s/1-RNd5G4tvdmT6hxvqW44Bg?pwd=ucgt",
       "sourceTitle": "2026年政治理论&全年时政【JS"
     },
     {
@@ -23515,7 +23515,7 @@ window.PAN_SEARCH_DATA = {
       "id": "r1340",
       "title": "2025年时政讲练班 CG",
       "platform": "baidu",
-      "code": "m5nm",
+      "code": "ucgt",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2025年时政讲练班【CG",
       "sources": [
@@ -23525,15 +23525,15 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2025年时政讲练班【CG 百度批量新增 百度网盘批量导入：2025年时政讲练班【CG m5nm baidu https://pan.baidu.com/s/1LCYdpb0B_7RqDHmYC8y0lg?pwd=m5nm 2025年时政讲练班 CG",
-      "url": "https://pan.baidu.com/s/1LCYdpb0B_7RqDHmYC8y0lg?pwd=m5nm",
+      "searchText": "2025年时政讲练班 CG 百度批量新增 百度网盘批量导入：2025年时政讲练班【CG ucgt baidu https://pan.baidu.com/s/15Oplvg1JRuBVyVp7MhCgOA?pwd=ucgt",
+      "url": "https://pan.baidu.com/s/15Oplvg1JRuBVyVp7MhCgOA?pwd=ucgt",
       "sourceTitle": "2025年时政讲练班【CG"
     },
     {
       "id": "r1341",
       "title": "07 2026年上岸村张薇公安时政点兵营",
       "platform": "baidu",
-      "code": "m5nm",
+      "code": "ucgt",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：07】2026年上岸村张薇公安时政点兵营",
       "sources": [
@@ -23543,15 +23543,15 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "07】2026年上岸村张薇公安时政点兵营 百度批量新增 百度网盘批量导入：07】2026年上岸村张薇公安时政点兵营 m5nm baidu https://pan.baidu.com/s/1RKvRgrVnw-OaLz9IlyjVQg?pwd=m5nm 07 2026年上岸村张薇公安时政点兵营",
-      "url": "https://pan.baidu.com/s/1RKvRgrVnw-OaLz9IlyjVQg?pwd=m5nm",
+      "searchText": "07 2026年上岸村张薇公安时政点兵营 百度批量新增 百度网盘批量导入：07】2026年上岸村张薇公安时政点兵营 ucgt baidu https://pan.baidu.com/s/1pspcOGovG0_aXvDaPJ_QZg?pwd=ucgt",
+      "url": "https://pan.baidu.com/s/1pspcOGovG0_aXvDaPJ_QZg?pwd=ucgt",
       "sourceTitle": "07】2026年上岸村张薇公安时政点兵营"
     },
     {
       "id": "r1342",
       "title": "2026秦明时政热点专项课",
       "platform": "baidu",
-      "code": "m5nm",
+      "code": "ucgt",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2026秦明时政热点专项课",
       "sources": [
@@ -23561,14 +23561,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2026秦明时政热点专项课 百度批量新增 百度网盘批量导入：2026秦明时政热点专项课 m5nm baidu https://pan.baidu.com/s/1qBFvB5hIM85rkrOza_gUow?pwd=m5nm",
-      "url": "https://pan.baidu.com/s/1qBFvB5hIM85rkrOza_gUow?pwd=m5nm"
+      "searchText": "2026秦明时政热点专项课 百度批量新增 百度网盘批量导入：2026秦明时政热点专项课 ucgt baidu https://pan.baidu.com/s/1E1eTUC5LmwzQ6nRngZ-MUg?pwd=ucgt",
+      "url": "https://pan.baidu.com/s/1E1eTUC5LmwzQ6nRngZ-MUg?pwd=ucgt"
     },
     {
       "id": "r1343",
       "title": "C、2027申论合集",
       "platform": "baidu",
-      "code": "gfxw",
+      "code": "sg7v",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：C、2027申论合集",
       "sources": [
@@ -23578,14 +23578,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "C、2027申论合集 百度批量新增 百度网盘批量导入：C、2027申论合集 gfxw baidu https://pan.baidu.com/s/1nkmfmjgGptimJK6geNNphA?pwd=gfxw",
-      "url": "https://pan.baidu.com/s/1nkmfmjgGptimJK6geNNphA?pwd=gfxw"
+      "searchText": "C、2027申论合集 百度批量新增 百度网盘批量导入：C、2027申论合集 sg7v baidu https://pan.baidu.com/s/1SZfEjok2i9d2koPUOhwKCA?pwd=sg7v",
+      "url": "https://pan.baidu.com/s/1SZfEjok2i9d2koPUOhwKCA?pwd=sg7v"
     },
     {
       "id": "r1344",
       "title": "A、2027机构合集（花生、超格、上岸村）",
       "platform": "baidu",
-      "code": "gfxw",
+      "code": "sg7v",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：A、2027机构合集（花生、超格、上岸村）",
       "sources": [
@@ -23595,14 +23595,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "A、2027机构合集（花生、超格、上岸村） 百度批量新增 百度网盘批量导入：A、2027机构合集（花生、超格、上岸村） gfxw baidu https://pan.baidu.com/s/1AJt--6WR9ki38kxJerRPEQ?pwd=gfxw",
-      "url": "https://pan.baidu.com/s/1AJt--6WR9ki38kxJerRPEQ?pwd=gfxw"
+      "searchText": "A、2027机构合集（花生、超格、上岸村） 百度批量新增 百度网盘批量导入：A、2027机构合集（花生、超格、上岸村） sg7v baidu https://pan.baidu.com/s/1jiQ_BSxSNdtLNTtkMF-F8Q?pwd=sg7v",
+      "url": "https://pan.baidu.com/s/1jiQ_BSxSNdtLNTtkMF-F8Q?pwd=sg7v"
     },
     {
       "id": "r1345",
       "title": "D、2027时政、公基合集",
       "platform": "baidu",
-      "code": "gfxw",
+      "code": "sg7v",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：D、2027时政、公基合集",
       "sources": [
@@ -23612,14 +23612,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "D、2027时政、公基合集 百度批量新增 百度网盘批量导入：D、2027时政、公基合集 gfxw baidu https://pan.baidu.com/s/1Xm8KhExChXk_40-DTei05w?pwd=gfxw",
-      "url": "https://pan.baidu.com/s/1Xm8KhExChXk_40-DTei05w?pwd=gfxw"
+      "searchText": "D、2027时政、公基合集 百度批量新增 百度网盘批量导入：D、2027时政、公基合集 sg7v baidu https://pan.baidu.com/s/1XZRxB_DMGaOdUVL2SAS-Gw?pwd=sg7v",
+      "url": "https://pan.baidu.com/s/1XZRxB_DMGaOdUVL2SAS-Gw?pwd=sg7v"
     },
     {
       "id": "r1346",
       "title": "B、2027行测名师合集",
       "platform": "baidu",
-      "code": "gfxw",
+      "code": "sg7v",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：B、2027行测名师合集",
       "sources": [
@@ -23629,14 +23629,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "B、2027行测名师合集 百度批量新增 百度网盘批量导入：B、2027行测名师合集 gfxw baidu https://pan.baidu.com/s/1Pwv-Bc1FhRrRgfFx6wEnNg?pwd=gfxw",
-      "url": "https://pan.baidu.com/s/1Pwv-Bc1FhRrRgfFx6wEnNg?pwd=gfxw"
+      "searchText": "B、2027行测名师合集 百度批量新增 百度网盘批量导入：B、2027行测名师合集 sg7v baidu https://pan.baidu.com/s/1NlXfFL-3TlTGIcodVNhByQ?pwd=sg7v",
+      "url": "https://pan.baidu.com/s/1NlXfFL-3TlTGIcodVNhByQ?pwd=sg7v"
     },
     {
       "id": "r1347",
       "title": "2027薛睿公考逻辑必刷678题",
       "platform": "baidu",
-      "code": "ixpg",
+      "code": "54rr",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027薛睿公考逻辑必刷678题",
       "sources": [
@@ -23646,14 +23646,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027薛睿公考逻辑必刷678题 百度批量新增 百度网盘批量导入：2027薛睿公考逻辑必刷678题 ixpg baidu https://pan.baidu.com/s/16brnSHi0tKrvDFzXaNOoFQ?pwd=ixpg",
-      "url": "https://pan.baidu.com/s/16brnSHi0tKrvDFzXaNOoFQ?pwd=ixpg"
+      "searchText": "2027薛睿公考逻辑必刷678题 百度批量新增 百度网盘批量导入：2027薛睿公考逻辑必刷678题 54rr baidu https://pan.baidu.com/s/11yyX_oF_lZQIAKl-y1V7AQ?pwd=54rr",
+      "url": "https://pan.baidu.com/s/11yyX_oF_lZQIAKl-y1V7AQ?pwd=54rr"
     },
     {
       "id": "r1348",
       "title": "2027年公考薛睿逻辑判断系统课",
       "platform": "baidu",
-      "code": "jhf6",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027年公考薛睿逻辑判断系统课",
       "sources": [
@@ -23663,8 +23663,8 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027年公考薛睿逻辑判断系统课 百度批量新增 百度网盘批量导入：2027年公考薛睿逻辑判断系统课 jhf6 baidu https://pan.baidu.com/s/14UJPJTOGXj-nv78M5QoYog?pwd=jhf6",
-      "url": "https://pan.baidu.com/s/14UJPJTOGXj-nv78M5QoYog?pwd=jhf6"
+      "searchText": "2027年公考薛睿逻辑判断系统课 百度批量新增 百度网盘批量导入：2027年公考薛睿逻辑判断系统课 b5tg baidu https://pan.baidu.com/s/1Dcv0fVRqhgFqWP-1Gz0OEw?pwd=b5tg",
+      "url": "https://pan.baidu.com/s/1Dcv0fVRqhgFqWP-1Gz0OEw?pwd=b5tg"
     },
     {
       "id": "r1349",
@@ -25956,7 +25956,7 @@ window.PAN_SEARCH_DATA = {
       "id": "r1494",
       "title": "2027陈怀安行测小课堂",
       "platform": "baidu",
-      "code": "jhf6",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027陈怀安行测小课堂",
       "sources": [
@@ -25966,14 +25966,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027陈怀安行测小课堂 百度批量新增 百度网盘批量导入：2027陈怀安行测小课堂 jhf6 baidu https://pan.baidu.com/s/1fLLzzjkvwwjAkNFfF-IInA?pwd=jhf6",
-      "url": "https://pan.baidu.com/s/1fLLzzjkvwwjAkNFfF-IInA?pwd=jhf6"
+      "searchText": "2027陈怀安行测小课堂 百度批量新增 百度网盘批量导入：2027陈怀安行测小课堂 b5tg baidu https://pan.baidu.com/s/1x_M8-QHY5yflKzp5EC_TTw?pwd=b5tg",
+      "url": "https://pan.baidu.com/s/1x_M8-QHY5yflKzp5EC_TTw?pwd=b5tg"
     },
     {
       "id": "r1495",
       "title": "2027国省考季四海公考行测海海刷1期",
       "platform": "baidu",
-      "code": "f6q1",
+      "code": "jfyg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027国省考季四海公考行测海海刷1期",
       "sources": [
@@ -25983,8 +25983,8 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027国省考季四海公考行测海海刷1期 百度批量新增 百度网盘批量导入：2027国省考季四海公考行测海海刷1期 f6q1 baidu https://pan.baidu.com/s/1qj9MO4Uw6HXPNpfBm9-ZAg?pwd=f6q1",
-      "url": "https://pan.baidu.com/s/1qj9MO4Uw6HXPNpfBm9-ZAg?pwd=f6q1"
+      "searchText": "2027国省考季四海公考行测海海刷1期 百度批量新增 百度网盘批量导入：2027国省考季四海公考行测海海刷1期 jfyg baidu https://pan.baidu.com/s/1jRTufDrqkRKMhdH4jixKBA?pwd=jfyg",
+      "url": "https://pan.baidu.com/s/1jRTufDrqkRKMhdH4jixKBA?pwd=jfyg"
     },
     {
       "id": "r1496",
@@ -26075,7 +26075,7 @@ window.PAN_SEARCH_DATA = {
       "id": "r1501",
       "title": "2027国考李小北申论系统班",
       "platform": "baidu",
-      "code": "mfb8",
+      "code": "mbhk",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027国考李小北申论系统班",
       "sources": [
@@ -26085,14 +26085,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027国考李小北申论系统班 百度批量新增 百度网盘批量导入：2027国考李小北申论系统班 mfb8 baidu https://pan.baidu.com/s/1SgLBmw_M7gmx_pMJ3IYW4w?pwd=mfb8",
-      "url": "https://pan.baidu.com/s/1SgLBmw_M7gmx_pMJ3IYW4w?pwd=mfb8"
+      "searchText": "2027国考李小北申论系统班 百度批量新增 百度网盘批量导入：2027国考李小北申论系统班 mbhk baidu https://pan.baidu.com/s/1J-F3HLvzczjDDqH7BXZ-9g?pwd=mbhk",
+      "url": "https://pan.baidu.com/s/1J-F3HLvzczjDDqH7BXZ-9g?pwd=mbhk"
     },
     {
       "id": "r1502",
       "title": "001 2027超格系列（夸夸刷超大杯等）",
       "platform": "baidu",
-      "code": "jhf6",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：001】2027超格系列（夸夸刷超大杯等）",
       "sources": [
@@ -26102,15 +26102,15 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "001】2027超格系列（夸夸刷超大杯等） 百度批量新增 百度网盘批量导入：001】2027超格系列（夸夸刷超大杯等） jhf6 baidu https://pan.baidu.com/s/1KzniT_ZCSqNtoIsJdFcOVw?pwd=jhf6 001 2027超格系列（夸夸刷超大杯等）",
-      "url": "https://pan.baidu.com/s/1KzniT_ZCSqNtoIsJdFcOVw?pwd=jhf6",
+      "searchText": "001 2027超格系列（夸夸刷超大杯等） 百度批量新增 百度网盘批量导入：001】2027超格系列（夸夸刷超大杯等） b5tg baidu https://pan.baidu.com/s/16WXCzerK9GBYDXEeWENBeA?pwd=b5tg",
+      "url": "https://pan.baidu.com/s/16WXCzerK9GBYDXEeWENBeA?pwd=b5tg",
       "sourceTitle": "001】2027超格系列（夸夸刷超大杯等）"
     },
     {
       "id": "r1503",
       "title": "2027年江苏名优笔试通关专项课",
       "platform": "baidu",
-      "code": "jhf6",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027年江苏名优笔试通关专项课",
       "sources": [
@@ -26120,8 +26120,8 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027年江苏名优笔试通关专项课 百度批量新增 百度网盘批量导入：2027年江苏名优笔试通关专项课 jhf6 baidu https://pan.baidu.com/s/1PfTyx6Ai6ZW-BNH4hhobjg?pwd=jhf6",
-      "url": "https://pan.baidu.com/s/1PfTyx6Ai6ZW-BNH4hhobjg?pwd=jhf6"
+      "searchText": "2027年江苏名优笔试通关专项课 百度批量新增 百度网盘批量导入：2027年江苏名优笔试通关专项课 b5tg baidu https://pan.baidu.com/s/1poDquvh-E5dP7UN3vzjIwQ?pwd=b5tg",
+      "url": "https://pan.baidu.com/s/1poDquvh-E5dP7UN3vzjIwQ?pwd=b5tg"
     },
     {
       "id": "r1504",
@@ -26143,7 +26143,7 @@ window.PAN_SEARCH_DATA = {
       "id": "r1505",
       "title": "2027图形推理千题册",
       "platform": "baidu",
-      "code": "ixpg",
+      "code": "54rr",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027图形推理千题册",
       "sources": [
@@ -26153,14 +26153,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027图形推理千题册 百度批量新增 百度网盘批量导入：2027图形推理千题册 ixpg baidu https://pan.baidu.com/s/1uPfXB3KUwYqauxviEaq27Q?pwd=ixpg",
-      "url": "https://pan.baidu.com/s/1uPfXB3KUwYqauxviEaq27Q?pwd=ixpg"
+      "searchText": "2027图形推理千题册 百度批量新增 百度网盘批量导入：2027图形推理千题册 54rr baidu https://pan.baidu.com/s/1mFnGBX-joPgjcqVSD-En6g?pwd=54rr",
+      "url": "https://pan.baidu.com/s/1mFnGBX-joPgjcqVSD-En6g?pwd=54rr"
     },
     {
       "id": "r1506",
       "title": "2027类比推理千题册",
       "platform": "baidu",
-      "code": "ixpg",
+      "code": "54rr",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027类比推理千题册",
       "sources": [
@@ -26170,14 +26170,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027类比推理千题册 百度批量新增 百度网盘批量导入：2027类比推理千题册 ixpg baidu https://pan.baidu.com/s/1MefXlzrz_nL4bpSdYV7v9w?pwd=ixpg",
-      "url": "https://pan.baidu.com/s/1MefXlzrz_nL4bpSdYV7v9w?pwd=ixpg"
+      "searchText": "2027类比推理千题册 百度批量新增 百度网盘批量导入：2027类比推理千题册 54rr baidu https://pan.baidu.com/s/1EBfS4_bSvNNt67DRxJJjRg?pwd=54rr",
+      "url": "https://pan.baidu.com/s/1EBfS4_bSvNNt67DRxJJjRg?pwd=54rr"
     },
     {
       "id": "r1507",
       "title": "2026版AJGK图推1000题",
       "platform": "baidu",
-      "code": "ixpg",
+      "code": "54rr",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2026版AJGK图推1000题",
       "sources": [
@@ -26187,14 +26187,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2026版AJGK图推1000题 百度批量新增 百度网盘批量导入：2026版AJGK图推1000题 ixpg baidu https://pan.baidu.com/s/1IhXYTY7oihdRu82wmHwivQ?pwd=ixpg",
-      "url": "https://pan.baidu.com/s/1IhXYTY7oihdRu82wmHwivQ?pwd=ixpg"
+      "searchText": "2026版AJGK图推1000题 百度批量新增 百度网盘批量导入：2026版AJGK图推1000题 54rr baidu https://pan.baidu.com/s/1Kb3m__UTY8GBOV0vZJ99sw?pwd=54rr",
+      "url": "https://pan.baidu.com/s/1Kb3m__UTY8GBOV0vZJ99sw?pwd=54rr"
     },
     {
       "id": "r1508",
       "title": "2027逻辑填空千题册",
       "platform": "baidu",
-      "code": "ixpg",
+      "code": "54rr",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027逻辑填空千题册",
       "sources": [
@@ -26204,14 +26204,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027逻辑填空千题册 百度批量新增 百度网盘批量导入：2027逻辑填空千题册 ixpg baidu https://pan.baidu.com/s/1ioAJKhb3Up_WEMMxt2gFXA?pwd=ixpg",
-      "url": "https://pan.baidu.com/s/1ioAJKhb3Up_WEMMxt2gFXA?pwd=ixpg"
+      "searchText": "2027逻辑填空千题册 百度批量新增 百度网盘批量导入：2027逻辑填空千题册 54rr baidu https://pan.baidu.com/s/1GoOaDJTjQnIcnopfysq5lA?pwd=54rr",
+      "url": "https://pan.baidu.com/s/1GoOaDJTjQnIcnopfysq5lA?pwd=54rr"
     },
     {
       "id": "r1509",
       "title": "2027语句表达千题册",
       "platform": "baidu",
-      "code": "ixpg",
+      "code": "54rr",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027语句表达千题册",
       "sources": [
@@ -26221,14 +26221,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027语句表达千题册 百度批量新增 百度网盘批量导入：2027语句表达千题册 ixpg baidu https://pan.baidu.com/s/1AbAgWAfU96p6z7iC50pllw?pwd=ixpg",
-      "url": "https://pan.baidu.com/s/1AbAgWAfU96p6z7iC50pllw?pwd=ixpg"
+      "searchText": "2027语句表达千题册 百度批量新增 百度网盘批量导入：2027语句表达千题册 54rr baidu https://pan.baidu.com/s/1nG6zSdENagMYmq0s0Az4KQ?pwd=54rr",
+      "url": "https://pan.baidu.com/s/1nG6zSdENagMYmq0s0Az4KQ?pwd=54rr"
     },
     {
       "id": "r1510",
       "title": "2027片段阅读千题册",
       "platform": "baidu",
-      "code": "ixpg",
+      "code": "54rr",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027片段阅读千题册",
       "sources": [
@@ -26238,14 +26238,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027片段阅读千题册 百度批量新增 百度网盘批量导入：2027片段阅读千题册 ixpg baidu https://pan.baidu.com/s/1rM4y2TS2kPwIaIYAE-I0tg?pwd=ixpg",
-      "url": "https://pan.baidu.com/s/1rM4y2TS2kPwIaIYAE-I0tg?pwd=ixpg"
+      "searchText": "2027片段阅读千题册 百度批量新增 百度网盘批量导入：2027片段阅读千题册 54rr baidu https://pan.baidu.com/s/1GhBa_7oYu2zDgM3-q-gx_Q?pwd=54rr",
+      "url": "https://pan.baidu.com/s/1GhBa_7oYu2zDgM3-q-gx_Q?pwd=54rr"
     },
     {
       "id": "r1511",
       "title": "2027李梦圆申论理筑根基课",
       "platform": "baidu",
-      "code": "jhf6",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027李梦圆申论理筑根基课",
       "sources": [
@@ -26255,14 +26255,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027李梦圆申论理筑根基课 百度批量新增 百度网盘批量导入：2027李梦圆申论理筑根基课 jhf6 baidu https://pan.baidu.com/s/1-MgPOxlmxhJGK9Zy0faMZg?pwd=jhf6",
-      "url": "https://pan.baidu.com/s/1-MgPOxlmxhJGK9Zy0faMZg?pwd=jhf6"
+      "searchText": "2027李梦圆申论理筑根基课 百度批量新增 百度网盘批量导入：2027李梦圆申论理筑根基课 b5tg baidu https://pan.baidu.com/s/1q1hn7K5XGPiYbb01x1I4_g?pwd=b5tg",
+      "url": "https://pan.baidu.com/s/1q1hn7K5XGPiYbb01x1I4_g?pwd=b5tg"
     },
     {
       "id": "r1512",
       "title": "2027李梦圆申论0圆精刷营",
       "platform": "baidu",
-      "code": "jhf6",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027李梦圆申论0圆精刷营",
       "sources": [
@@ -26272,14 +26272,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027李梦圆申论0圆精刷营 百度批量新增 百度网盘批量导入：2027李梦圆申论0圆精刷营 jhf6 baidu https://pan.baidu.com/s/1wVprWMYy3N-UMIyL8V1trw?pwd=jhf6",
-      "url": "https://pan.baidu.com/s/1wVprWMYy3N-UMIyL8V1trw?pwd=jhf6"
+      "searchText": "2027李梦圆申论0圆精刷营 百度批量新增 百度网盘批量导入：2027李梦圆申论0圆精刷营 b5tg baidu https://pan.baidu.com/s/1pW8YaYBnDp5KUcuaqWs19g?pwd=b5tg",
+      "url": "https://pan.baidu.com/s/1pW8YaYBnDp5KUcuaqWs19g?pwd=b5tg"
     },
     {
       "id": "r1513",
       "title": "2027年时政是条线理论课（小Y在日记）",
       "platform": "baidu",
-      "code": "m5nm",
+      "code": "ucgt",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027年时政是条线理论课（小Y在日记）",
       "sources": [
@@ -26289,8 +26289,8 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027年时政是条线理论课（小Y在日记） 百度批量新增 百度网盘批量导入：2027年时政是条线理论课（小Y在日记） m5nm baidu https://pan.baidu.com/s/1pIYXhRzZbK1aG7yoN-3kcQ?pwd=m5nm",
-      "url": "https://pan.baidu.com/s/1pIYXhRzZbK1aG7yoN-3kcQ?pwd=m5nm"
+      "searchText": "2027年时政是条线理论课（小Y在日记） 百度批量新增 百度网盘批量导入：2027年时政是条线理论课（小Y在日记） ucgt baidu https://pan.baidu.com/s/1JUGILYI_EnFxeyDVOEn6Ag?pwd=ucgt",
+      "url": "https://pan.baidu.com/s/1JUGILYI_EnFxeyDVOEn6Ag?pwd=ucgt"
     },
     {
       "id": "r1514",
@@ -26314,7 +26314,7 @@ window.PAN_SEARCH_DATA = {
       "id": "r1515",
       "title": "政治理论 2027超格璐璐马原带背刷题",
       "platform": "baidu",
-      "code": "jhf6",
+      "code": "jfyg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：政治理论】2027超格璐璐马原带背刷题",
       "sources": [
@@ -26324,8 +26324,8 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "政治理论】2027超格璐璐马原带背刷题 百度批量新增 百度网盘批量导入：政治理论】2027超格璐璐马原带背刷题 jhf6 baidu https://pan.baidu.com/s/1ydjmGdDcY33quyJPU6te4A?pwd=jhf6 政治理论 2027超格璐璐马原带背刷题",
-      "url": "https://pan.baidu.com/s/1ydjmGdDcY33quyJPU6te4A?pwd=jhf6",
+      "searchText": "政治理论 2027超格璐璐马原带背刷题 百度批量新增 百度网盘批量导入：政治理论】2027超格璐璐马原带背刷题 jfyg baidu https://pan.baidu.com/s/18Al4xrdZBxtmA1SrSNE3Cw?pwd=jfyg",
+      "url": "https://pan.baidu.com/s/18Al4xrdZBxtmA1SrSNE3Cw?pwd=jfyg",
       "sourceTitle": "政治理论】2027超格璐璐马原带背刷题"
     },
     {
@@ -26349,7 +26349,7 @@ window.PAN_SEARCH_DATA = {
       "id": "r1517",
       "title": "2027四海拾伊资料海海刷复盘",
       "platform": "baidu",
-      "code": "f6q1",
+      "code": "jfyg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027四海拾伊资料海海刷复盘",
       "sources": [
@@ -26359,8 +26359,8 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027四海拾伊资料海海刷复盘 百度批量新增 百度网盘批量导入：2027四海拾伊资料海海刷复盘 f6q1 baidu https://pan.baidu.com/s/16fcBGGz5swRyLNLxJUuV5w?pwd=f6q1",
-      "url": "https://pan.baidu.com/s/16fcBGGz5swRyLNLxJUuV5w?pwd=f6q1"
+      "searchText": "2027四海拾伊资料海海刷复盘 百度批量新增 百度网盘批量导入：2027四海拾伊资料海海刷复盘 jfyg baidu https://pan.baidu.com/s/1CyHH9L_JDTARr8aDQiMe4A?pwd=jfyg",
+      "url": "https://pan.baidu.com/s/1CyHH9L_JDTARr8aDQiMe4A?pwd=jfyg"
     },
     {
       "id": "r1518",
@@ -26384,7 +26384,7 @@ window.PAN_SEARCH_DATA = {
       "id": "r1519",
       "title": "2027上岸村李陈定义判断方法论",
       "platform": "baidu",
-      "code": "jhf6",
+      "code": "jfyg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027上岸村李陈定义判断方法论",
       "sources": [
@@ -26394,8 +26394,8 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027上岸村李陈定义判断方法论 百度批量新增 百度网盘批量导入：2027上岸村李陈定义判断方法论 jhf6 baidu https://pan.baidu.com/s/1trrNSNSOrN8G4_v0aWx62Q?pwd=jhf6",
-      "url": "https://pan.baidu.com/s/1trrNSNSOrN8G4_v0aWx62Q?pwd=jhf6"
+      "searchText": "2027上岸村李陈定义判断方法论 百度批量新增 百度网盘批量导入：2027上岸村李陈定义判断方法论 jfyg baidu https://pan.baidu.com/s/1Spv1nVNl1cv-zGdqh0EsVQ?pwd=jfyg",
+      "url": "https://pan.baidu.com/s/1Spv1nVNl1cv-zGdqh0EsVQ?pwd=jfyg"
     },
     {
       "id": "r1520",
@@ -26418,7 +26418,7 @@ window.PAN_SEARCH_DATA = {
       "id": "r1521",
       "title": "2027上岸村林凡资料飞升200题",
       "platform": "baidu",
-      "code": "f6q1",
+      "code": "jfyg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027上岸村林凡资料飞升200题",
       "sources": [
@@ -26428,14 +26428,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027上岸村林凡资料飞升200题 百度批量新增 百度网盘批量导入：2027上岸村林凡资料飞升200题 f6q1 baidu https://pan.baidu.com/s/1DBY-GrukTmXaCQzbBv5fKQ?pwd=f6q1",
-      "url": "https://pan.baidu.com/s/1DBY-GrukTmXaCQzbBv5fKQ?pwd=f6q1"
+      "searchText": "2027上岸村林凡资料飞升200题 百度批量新增 百度网盘批量导入：2027上岸村林凡资料飞升200题 jfyg baidu https://pan.baidu.com/s/1F3YmSXGTC4vuuqa57sOb4Q?pwd=jfyg",
+      "url": "https://pan.baidu.com/s/1F3YmSXGTC4vuuqa57sOb4Q?pwd=jfyg"
     },
     {
       "id": "r1522",
       "title": "Y局政治理论绝技秘籍",
       "platform": "baidu",
-      "code": "ixpg",
+      "code": "54rr",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：Y局政治理论绝技秘籍",
       "sources": [
@@ -26445,14 +26445,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "Y局政治理论绝技秘籍 百度批量新增 百度网盘批量导入：Y局政治理论绝技秘籍 ixpg baidu https://pan.baidu.com/s/1TWlMKHEkiaIc7BRx8ly4Qw?pwd=ixpg",
-      "url": "https://pan.baidu.com/s/1TWlMKHEkiaIc7BRx8ly4Qw?pwd=ixpg"
+      "searchText": "Y局政治理论绝技秘籍 百度批量新增 百度网盘批量导入：Y局政治理论绝技秘籍 54rr baidu https://pan.baidu.com/s/1dFosnguBHIWlKUssxuNB5w?pwd=54rr",
+      "url": "https://pan.baidu.com/s/1dFosnguBHIWlKUssxuNB5w?pwd=54rr"
     },
     {
       "id": "r1523",
       "title": "青青草原“刷题班”二期",
       "platform": "baidu",
-      "code": "ixpg",
+      "code": "54rr",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：青青草原“刷题班”二期",
       "sources": [
@@ -26462,14 +26462,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "青青草原“刷题班”二期 百度批量新增 百度网盘批量导入：青青草原“刷题班”二期 ixpg baidu https://pan.baidu.com/s/17afvdDnKo5BsM66VejJxLQ?pwd=ixpg",
-      "url": "https://pan.baidu.com/s/17afvdDnKo5BsM66VejJxLQ?pwd=ixpg"
+      "searchText": "青青草原“刷题班”二期 百度批量新增 百度网盘批量导入：青青草原“刷题班”二期 54rr baidu https://pan.baidu.com/s/1PJ5ZAxyabvX7bhf341a_gg?pwd=54rr",
+      "url": "https://pan.baidu.com/s/1PJ5ZAxyabvX7bhf341a_gg?pwd=54rr"
     },
     {
       "id": "r1524",
       "title": "Y局DY直播视频录播系列（一）",
       "platform": "baidu",
-      "code": "ixpg",
+      "code": "54rr",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：Y局DY直播视频录播系列（一）",
       "sources": [
@@ -26479,14 +26479,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "Y局DY直播视频录播系列（一） 百度批量新增 百度网盘批量导入：Y局DY直播视频录播系列（一） ixpg baidu https://pan.baidu.com/s/1MJ6v246nxZGkP1iT1Ql2og?pwd=ixpg",
-      "url": "https://pan.baidu.com/s/1MJ6v246nxZGkP1iT1Ql2og?pwd=ixpg"
+      "searchText": "Y局DY直播视频录播系列（一） 百度批量新增 百度网盘批量导入：Y局DY直播视频录播系列（一） 54rr baidu https://pan.baidu.com/s/1sj8dxmpByIQYOVeYda98yg?pwd=54rr",
+      "url": "https://pan.baidu.com/s/1sj8dxmpByIQYOVeYda98yg?pwd=54rr"
     },
     {
       "id": "r1525",
       "title": "Y村通关刷题课一期",
       "platform": "baidu",
-      "code": "ixpg",
+      "code": "54rr",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：Y村通关刷题课一期",
       "sources": [
@@ -26496,14 +26496,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "Y村通关刷题课一期 百度批量新增 百度网盘批量导入：Y村通关刷题课一期 ixpg baidu https://pan.baidu.com/s/1nmzMGz4zCU4cadM54OmFZQ?pwd=ixpg",
-      "url": "https://pan.baidu.com/s/1nmzMGz4zCU4cadM54OmFZQ?pwd=ixpg"
+      "searchText": "Y村通关刷题课一期 百度批量新增 百度网盘批量导入：Y村通关刷题课一期 54rr baidu https://pan.baidu.com/s/1fWJW92O7YK42Bura4t4WGQ?pwd=54rr",
+      "url": "https://pan.baidu.com/s/1fWJW92O7YK42Bura4t4WGQ?pwd=54rr"
     },
     {
       "id": "r1526",
       "title": "青青草原“刷题班”三期",
       "platform": "baidu",
-      "code": "ixpg",
+      "code": "54rr",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：青青草原“刷题班”三期",
       "sources": [
@@ -26513,14 +26513,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "青青草原“刷题班”三期 百度批量新增 百度网盘批量导入：青青草原“刷题班”三期 ixpg baidu https://pan.baidu.com/s/16Df2gYtXV0mwak2LIj0ekQ?pwd=ixpg",
-      "url": "https://pan.baidu.com/s/16Df2gYtXV0mwak2LIj0ekQ?pwd=ixpg"
+      "searchText": "青青草原“刷题班”三期 百度批量新增 百度网盘批量导入：青青草原“刷题班”三期 54rr baidu https://pan.baidu.com/s/1N5uc1mev4Tcx9iKkv-a7fw?pwd=54rr",
+      "url": "https://pan.baidu.com/s/1N5uc1mev4Tcx9iKkv-a7fw?pwd=54rr"
     },
     {
       "id": "r1527",
       "title": "Y村“小套题”一期",
       "platform": "baidu",
-      "code": "ixpg",
+      "code": "54rr",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：Y村“小套题”一期",
       "sources": [
@@ -26530,14 +26530,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "Y村“小套题”一期 百度批量新增 百度网盘批量导入：Y村“小套题”一期 ixpg baidu https://pan.baidu.com/s/14tJHJjORINQ9Y4yucn1DQA?pwd=ixpg",
-      "url": "https://pan.baidu.com/s/14tJHJjORINQ9Y4yucn1DQA?pwd=ixpg"
+      "searchText": "Y村“小套题”一期 百度批量新增 百度网盘批量导入：Y村“小套题”一期 54rr baidu https://pan.baidu.com/s/1MoCvyUrOOQZ-HX_VgTKlig?pwd=54rr",
+      "url": "https://pan.baidu.com/s/1MoCvyUrOOQZ-HX_VgTKlig?pwd=54rr"
     },
     {
       "id": "r1528",
       "title": "2027羊圈圈不背成语600词",
       "platform": "baidu",
-      "code": "ixpg",
+      "code": "54rr",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027羊圈圈不背成语600词",
       "sources": [
@@ -26547,14 +26547,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027羊圈圈不背成语600词 百度批量新增 百度网盘批量导入：2027羊圈圈不背成语600词 ixpg baidu https://pan.baidu.com/s/19ECt8q2nm5LplwLdHNyKIA?pwd=ixpg",
-      "url": "https://pan.baidu.com/s/19ECt8q2nm5LplwLdHNyKIA?pwd=ixpg"
+      "searchText": "2027羊圈圈不背成语600词 百度批量新增 百度网盘批量导入：2027羊圈圈不背成语600词 54rr baidu https://pan.baidu.com/s/1qB5KLkZBBConDJjJAw1MyQ?pwd=54rr",
+      "url": "https://pan.baidu.com/s/1qB5KLkZBBConDJjJAw1MyQ?pwd=54rr"
     },
     {
       "id": "r1529",
       "title": "2027李梦圆申论50题精刷营",
       "platform": "baidu",
-      "code": "mfb8",
+      "code": "mbhk",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027李梦圆申论50题精刷营",
       "sources": [
@@ -26564,8 +26564,8 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027李梦圆申论50题精刷营 百度批量新增 百度网盘批量导入：2027李梦圆申论50题精刷营 mfb8 baidu https://pan.baidu.com/s/10OuKP3b2z6SFEW0Fyqjlhw?pwd=mfb8",
-      "url": "https://pan.baidu.com/s/10OuKP3b2z6SFEW0Fyqjlhw?pwd=mfb8"
+      "searchText": "2027李梦圆申论50题精刷营 百度批量新增 百度网盘批量导入：2027李梦圆申论50题精刷营 mbhk baidu https://pan.baidu.com/s/1icZi3-IDNQlPkVOmwuIneA?pwd=mbhk",
+      "url": "https://pan.baidu.com/s/1icZi3-IDNQlPkVOmwuIneA?pwd=mbhk"
     },
     {
       "id": "r1530",
@@ -26588,7 +26588,7 @@ window.PAN_SEARCH_DATA = {
       "id": "r1531",
       "title": "言语 2027四海柳岩逻辑填空12天带练领读计划",
       "platform": "baidu",
-      "code": "jhf6",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：言语】2027四海柳岩逻辑填空12天带练领读计划",
       "sources": [
@@ -26598,16 +26598,16 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "言语】2027四海柳岩逻辑填空12天带练领读计划 百度批量新增 百度网盘批量导入：言语】2027四海柳岩逻辑填空12天带练领读计划 jhf6 baidu https://pan.baidu.com/s/1JmPsiOKIyQpYoG5W0aPXHQ?pwd=jhf6 言语 2027四海柳岩逻辑填空12天带练领读计划",
-      "url": "https://pan.baidu.com/s/1JmPsiOKIyQpYoG5W0aPXHQ?pwd=jhf6",
+      "searchText": "言语 2027四海柳岩逻辑填空12天带练领读计划 百度批量新增 百度网盘批量导入：言语】2027四海柳岩逻辑填空12天带练领读计划 b5tg baidu https://pan.baidu.com/s/10X-KxF-qDfRxzvRFKTMLVw?pwd=b5tg",
+      "url": "https://pan.baidu.com/s/10X-KxF-qDfRxzvRFKTMLVw?pwd=b5tg",
       "sourceTitle": "言语】2027四海柳岩逻辑填空12天带练领读计划"
     },
     {
       "id": "r1532",
       "title": "政治理论 2027超哥政治理论时政热点小锦囊",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1EnhgkZYqLa5RYu2uYjMyHA?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1nYxn213xqB_qHSm0VSkiKg?pwd=ucgt",
+      "code": "ucgt",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：政治理论】2027超哥政治理论时政热点小锦囊",
       "sources": [
@@ -26617,15 +26617,15 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "政治理论】2027超哥政治理论时政热点小锦囊 百度批量新增 百度网盘批量导入：政治理论】2027超哥政治理论时政热点小锦囊 jhf6 baidu https://pan.baidu.com/s/1EnhgkZYqLa5RYu2uYjMyHA?pwd=jhf6 政治理论 2027超哥政治理论时政热点小锦囊",
+      "searchText": "政治理论 2027超哥政治理论时政热点小锦囊 百度批量新增 百度网盘批量导入：政治理论】2027超哥政治理论时政热点小锦囊 ucgt baidu https://pan.baidu.com/s/1nYxn213xqB_qHSm0VSkiKg?pwd=ucgt",
       "sourceTitle": "政治理论】2027超哥政治理论时政热点小锦囊"
     },
     {
       "id": "r1533",
       "title": "政治理论 2027超哥政治理论时政热点小锦囊",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1g2MSdxLJW7Hd5dB1seMThA?pwd=f6q1",
-      "code": "f6q1",
+      "url": "https://pan.baidu.com/s/1YtvR88m154LOmu8Cn9TUNw?pwd=b5tg",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：政治理论】2027超哥政治理论时政热点小锦囊",
       "sources": [
@@ -26635,15 +26635,15 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "政治理论】2027超哥政治理论时政热点小锦囊 百度批量新增 百度网盘批量导入：政治理论】2027超哥政治理论时政热点小锦囊 f6q1 baidu https://pan.baidu.com/s/1g2MSdxLJW7Hd5dB1seMThA?pwd=f6q1 政治理论 2027超哥政治理论时政热点小锦囊",
+      "searchText": "政治理论 2027超哥政治理论时政热点小锦囊 百度批量新增 百度网盘批量导入：政治理论】2027超哥政治理论时政热点小锦囊 b5tg baidu https://pan.baidu.com/s/1YtvR88m154LOmu8Cn9TUNw?pwd=b5tg",
       "sourceTitle": "政治理论】2027超哥政治理论时政热点小锦囊"
     },
     {
       "id": "r1534",
       "title": "2027国省事考花生十三行测600题精讲课",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1jzsCXR5tCctP5VWw7ja86w?pwd=f6q1",
-      "code": "f6q1",
+      "url": "https://pan.baidu.com/s/1yLrnQ4H8gmcg8hy47NnKuw?pwd=b5tg",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027国省事考花生十三行测600题精讲课",
       "sources": [
@@ -26653,14 +26653,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027国省事考花生十三行测600题精讲课 百度批量新增 百度网盘批量导入：2027国省事考花生十三行测600题精讲课 f6q1 baidu https://pan.baidu.com/s/1jzsCXR5tCctP5VWw7ja86w?pwd=f6q1"
+      "searchText": "2027国省事考花生十三行测600题精讲课 百度批量新增 百度网盘批量导入：2027国省事考花生十三行测600题精讲课 b5tg baidu https://pan.baidu.com/s/1yLrnQ4H8gmcg8hy47NnKuw?pwd=b5tg"
     },
     {
       "id": "r1535",
       "title": "政治理论 2027超格璐璐马原带背刷题",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1jh-7p7Jio5j9IG02Pt-TIw?pwd=f6q1",
-      "code": "f6q1",
+      "url": "https://pan.baidu.com/s/1q0YQ5umXb5QS5RebUoMxTQ?pwd=b5tg",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：政治理论】2027超格璐璐马原带背刷题",
       "sources": [
@@ -26670,7 +26670,7 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "政治理论】2027超格璐璐马原带背刷题 百度批量新增 百度网盘批量导入：政治理论】2027超格璐璐马原带背刷题 f6q1 baidu https://pan.baidu.com/s/1jh-7p7Jio5j9IG02Pt-TIw?pwd=f6q1 政治理论 2027超格璐璐马原带背刷题",
+      "searchText": "政治理论 2027超格璐璐马原带背刷题 百度批量新增 百度网盘批量导入：政治理论】2027超格璐璐马原带背刷题 b5tg baidu https://pan.baidu.com/s/1q0YQ5umXb5QS5RebUoMxTQ?pwd=b5tg",
       "sourceTitle": "政治理论】2027超格璐璐马原带背刷题"
     },
     {
@@ -26695,8 +26695,8 @@ window.PAN_SEARCH_DATA = {
       "id": "r1537",
       "title": "X 薛睿（MBA大师）",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1aF8z2m_N3yvjDuHdomvguw?pwd=f6q1",
-      "code": "f6q1",
+      "url": "https://pan.baidu.com/s/1OaDrVnCUxEQPqC30ETvKzw?pwd=b5tg",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：X 薛睿（MBA大师）",
       "sources": [
@@ -26706,14 +26706,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "X 薛睿（MBA大师） 百度批量新增 百度网盘批量导入：X 薛睿（MBA大师） f6q1 baidu https://pan.baidu.com/s/1aF8z2m_N3yvjDuHdomvguw?pwd=f6q1"
+      "searchText": "X 薛睿（MBA大师） 百度批量新增 百度网盘批量导入：X 薛睿（MBA大师） b5tg baidu https://pan.baidu.com/s/1OaDrVnCUxEQPqC30ETvKzw?pwd=b5tg"
     },
     {
       "id": "r1538",
       "title": "2027上岸村兰亭论道综A理论筑基",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1uPj79--7TBiJMGid8JvM1Q?pwd=f6q1",
-      "code": "f6q1",
+      "url": "https://pan.baidu.com/s/1IuejlCGzcIl0xxypCCeSSw?pwd=b5tg",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027上岸村兰亭论道综A理论筑基",
       "sources": [
@@ -26723,7 +26723,7 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027上岸村兰亭论道综A理论筑基 百度批量新增 百度网盘批量导入：2027上岸村兰亭论道综A理论筑基 f6q1 baidu https://pan.baidu.com/s/1uPj79--7TBiJMGid8JvM1Q?pwd=f6q1"
+      "searchText": "2027上岸村兰亭论道综A理论筑基 百度批量新增 百度网盘批量导入：2027上岸村兰亭论道综A理论筑基 b5tg baidu https://pan.baidu.com/s/1IuejlCGzcIl0xxypCCeSSw?pwd=b5tg"
     },
     {
       "id": "r1539",
@@ -26746,8 +26746,8 @@ window.PAN_SEARCH_DATA = {
       "id": "r1540",
       "title": "2027国省考季花生十三飞扬系统班",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1DiVrOHJzoqaG2Ex2jvpaHA?pwd=f6q1",
-      "code": "f6q1",
+      "url": "https://pan.baidu.com/s/167vKGa79-6AaC3l7GOriMQ?pwd=b5tg",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027国省考季花生十三飞扬系统班",
       "sources": [
@@ -26757,7 +26757,7 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027国省考季花生十三飞扬系统班 百度批量新增 百度网盘批量导入：2027国省考季花生十三飞扬系统班 f6q1 baidu https://pan.baidu.com/s/1DiVrOHJzoqaG2Ex2jvpaHA?pwd=f6q1"
+      "searchText": "2027国省考季花生十三飞扬系统班 百度批量新增 百度网盘批量导入：2027国省考季花生十三飞扬系统班 b5tg baidu https://pan.baidu.com/s/167vKGa79-6AaC3l7GOriMQ?pwd=b5tg"
     },
     {
       "id": "r1541",
@@ -26797,8 +26797,8 @@ window.PAN_SEARCH_DATA = {
       "id": "r1543",
       "title": "2027上岸村李陈定义判断方法论",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1c-6-EEdUBO3pguBw5WbyDA?pwd=f6q1",
-      "code": "f6q1",
+      "url": "https://pan.baidu.com/s/1xkzNVkHhS0mdUxOsQzppjg?pwd=b5tg",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027上岸村李陈定义判断方法论",
       "sources": [
@@ -26808,14 +26808,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027上岸村李陈定义判断方法论 百度批量新增 百度网盘批量导入：2027上岸村李陈定义判断方法论 f6q1 baidu https://pan.baidu.com/s/1c-6-EEdUBO3pguBw5WbyDA?pwd=f6q1"
+      "searchText": "2027上岸村李陈定义判断方法论 百度批量新增 百度网盘批量导入：2027上岸村李陈定义判断方法论 b5tg baidu https://pan.baidu.com/s/1xkzNVkHhS0mdUxOsQzppjg?pwd=b5tg"
     },
     {
       "id": "r1544",
       "title": "2027四海拾伊数量基础理论课",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1bJq7hEDGCqhmSuGeGbbUyQ?pwd=f6q1",
-      "code": "f6q1",
+      "url": "https://pan.baidu.com/s/18BA2Fh_DRc15VEA1X_tLtQ?pwd=54rr",
+      "code": "54rr",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027四海拾伊数量基础理论课",
       "sources": [
@@ -26825,7 +26825,7 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027四海拾伊数量基础理论课 百度批量新增 百度网盘批量导入：2027四海拾伊数量基础理论课 f6q1 baidu https://pan.baidu.com/s/1bJq7hEDGCqhmSuGeGbbUyQ?pwd=f6q1"
+      "searchText": "2027四海拾伊数量基础理论课 百度批量新增 百度网盘批量导入：2027四海拾伊数量基础理论课 54rr baidu https://pan.baidu.com/s/18BA2Fh_DRc15VEA1X_tLtQ?pwd=54rr"
     },
     {
       "id": "r1545",
@@ -26866,8 +26866,8 @@ window.PAN_SEARCH_DATA = {
       "id": "r1547",
       "title": "政治理论 2027超哥国省考政治理论刷题课",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/17OOl8ejycfjl5hAKsjrJzQ?pwd=f6q1",
-      "code": "f6q1",
+      "url": "https://pan.baidu.com/s/1aSPzZkUuEHZ_aJSItSdu6Q?pwd=ucgt",
+      "code": "ucgt",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：政治理论】2027超哥国省考政治理论刷题课",
       "sources": [
@@ -26877,7 +26877,7 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "政治理论】2027超哥国省考政治理论刷题课 百度批量新增 百度网盘批量导入：政治理论】2027超哥国省考政治理论刷题课 f6q1 baidu https://pan.baidu.com/s/17OOl8ejycfjl5hAKsjrJzQ?pwd=f6q1 政治理论 2027超哥国省考政治理论刷题课",
+      "searchText": "政治理论 2027超哥国省考政治理论刷题课 百度批量新增 百度网盘批量导入：政治理论】2027超哥国省考政治理论刷题课 ucgt baidu https://pan.baidu.com/s/1aSPzZkUuEHZ_aJSItSdu6Q?pwd=ucgt",
       "sourceTitle": "政治理论】2027超哥国省考政治理论刷题课"
     },
     {
@@ -26972,8 +26972,8 @@ window.PAN_SEARCH_DATA = {
       "id": "r1553",
       "title": "2027国省考大懒猫言语理论课",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1fFcakL5xCqGcot2GOC0PDw?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1_pdcEtLDeXEOayEX8s5vdA?pwd=b5tg",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027国省考大懒猫言语理论课",
       "sources": [
@@ -26983,14 +26983,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027国省考大懒猫言语理论课 百度批量新增 百度网盘批量导入：2027国省考大懒猫言语理论课 jhf6 baidu https://pan.baidu.com/s/1fFcakL5xCqGcot2GOC0PDw?pwd=jhf6"
+      "searchText": "2027国省考大懒猫言语理论课 百度批量新增 百度网盘批量导入：2027国省考大懒猫言语理论课 b5tg baidu https://pan.baidu.com/s/1_pdcEtLDeXEOayEX8s5vdA?pwd=b5tg"
     },
     {
       "id": "r1554",
       "title": "2027国考大懒猫言语刷题课一期",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1UeuVYKBLlGs5w1wgnZtjng?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1WSrVJoa9GnrPLAWakDMz5w?pwd=b5tg",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027国考大懒猫言语刷题课一期",
       "sources": [
@@ -27000,7 +27000,7 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027国考大懒猫言语刷题课一期 百度批量新增 百度网盘批量导入：2027国考大懒猫言语刷题课一期 jhf6 baidu https://pan.baidu.com/s/1UeuVYKBLlGs5w1wgnZtjng?pwd=jhf6"
+      "searchText": "2027国考大懒猫言语刷题课一期 百度批量新增 百度网盘批量导入：2027国考大懒猫言语刷题课一期 b5tg baidu https://pan.baidu.com/s/1WSrVJoa9GnrPLAWakDMz5w?pwd=b5tg"
     },
     {
       "id": "r1555",
@@ -27023,8 +27023,8 @@ window.PAN_SEARCH_DATA = {
       "id": "r1556",
       "title": "2027王永恒资料分析三合一理论体系课",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1ZHJ026C5gS8GOwaUhXfhRQ?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1mUGLYXUSP6un0_-YnGwu-Q?pwd=b5tg",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027王永恒资料分析三合一理论体系课",
       "sources": [
@@ -27034,14 +27034,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027王永恒资料分析三合一理论体系课 百度批量新增 百度网盘批量导入：2027王永恒资料分析三合一理论体系课 jhf6 baidu https://pan.baidu.com/s/1ZHJ026C5gS8GOwaUhXfhRQ?pwd=jhf6"
+      "searchText": "2027王永恒资料分析三合一理论体系课 百度批量新增 百度网盘批量导入：2027王永恒资料分析三合一理论体系课 b5tg baidu https://pan.baidu.com/s/1mUGLYXUSP6un0_-YnGwu-Q?pwd=b5tg"
     },
     {
       "id": "r1557",
       "title": "Z 朱曦",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/13Ew3ftOcQpb-WRzQ0gIr1A?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1egRgT3kNACfRJWqOJ4r6fw?pwd=b5tg",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：Z 朱曦",
       "sources": [
@@ -27051,14 +27051,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "Z 朱曦 百度批量新增 百度网盘批量导入：Z 朱曦 jhf6 baidu https://pan.baidu.com/s/13Ew3ftOcQpb-WRzQ0gIr1A?pwd=jhf6"
+      "searchText": "Z 朱曦 百度批量新增 百度网盘批量导入：Z 朱曦 b5tg baidu https://pan.baidu.com/s/1egRgT3kNACfRJWqOJ4r6fw?pwd=b5tg"
     },
     {
       "id": "r1558",
       "title": "2027薛睿公考逻辑必刷678题",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1Q00GFQ6aEwymhXIWgcXNcA?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1KHG_0R2wpxotDDSpBOdslQ?pwd=b5tg",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027薛睿公考逻辑必刷678题",
       "sources": [
@@ -27068,14 +27068,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027薛睿公考逻辑必刷678题 百度批量新增 百度网盘批量导入：2027薛睿公考逻辑必刷678题 jhf6 baidu https://pan.baidu.com/s/1Q00GFQ6aEwymhXIWgcXNcA?pwd=jhf6"
+      "searchText": "2027薛睿公考逻辑必刷678题 百度批量新增 百度网盘批量导入：2027薛睿公考逻辑必刷678题 b5tg baidu https://pan.baidu.com/s/1KHG_0R2wpxotDDSpBOdslQ?pwd=b5tg"
     },
     {
       "id": "r1559",
       "title": "2027龙飞百大图形推理",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1A-8x9EJ9QG8sqwmpy1hXYA?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1PzZJJ8NC91V0-oOsGL_0Ow?pwd=b5tg",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027龙飞百大图形推理",
       "sources": [
@@ -27085,7 +27085,7 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027龙飞百大图形推理 百度批量新增 百度网盘批量导入：2027龙飞百大图形推理 jhf6 baidu https://pan.baidu.com/s/1A-8x9EJ9QG8sqwmpy1hXYA?pwd=jhf6"
+      "searchText": "2027龙飞百大图形推理 百度批量新增 百度网盘批量导入：2027龙飞百大图形推理 b5tg baidu https://pan.baidu.com/s/1PzZJJ8NC91V0-oOsGL_0Ow?pwd=b5tg"
     },
     {
       "id": "r1560",
@@ -27108,8 +27108,8 @@ window.PAN_SEARCH_DATA = {
       "id": "r1561",
       "title": "2027苏金朋判断推理系统课（图推逻辑类比定义）",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/15mPMddrsx2qmsLrPhIZ3kw?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1WDzGRtkLYd0Td_aS8IvgJg?pwd=b5tg",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027苏金朋判断推理系统课（图推逻辑类比定义）",
       "sources": [
@@ -27119,14 +27119,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027苏金朋判断推理系统课（图推逻辑类比定义） 百度批量新增 百度网盘批量导入：2027苏金朋判断推理系统课（图推逻辑类比定义） jhf6 baidu https://pan.baidu.com/s/15mPMddrsx2qmsLrPhIZ3kw?pwd=jhf6"
+      "searchText": "2027苏金朋判断推理系统课（图推逻辑类比定义） 百度批量新增 百度网盘批量导入：2027苏金朋判断推理系统课（图推逻辑类比定义） b5tg baidu https://pan.baidu.com/s/1WDzGRtkLYd0Td_aS8IvgJg?pwd=b5tg"
     },
     {
       "id": "r1562",
       "title": "2027陈怀安行测圣经判断推理系统课",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1Utj2TyGWzWtdR5IecPMRnA?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1Oatb7d88l6kp0WDZbHBnsg?pwd=b5tg",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027陈怀安行测圣经判断推理系统课",
       "sources": [
@@ -27136,7 +27136,7 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027陈怀安行测圣经判断推理系统课 百度批量新增 百度网盘批量导入：2027陈怀安行测圣经判断推理系统课 jhf6 baidu https://pan.baidu.com/s/1Utj2TyGWzWtdR5IecPMRnA?pwd=jhf6"
+      "searchText": "2027陈怀安行测圣经判断推理系统课 百度批量新增 百度网盘批量导入：2027陈怀安行测圣经判断推理系统课 b5tg baidu https://pan.baidu.com/s/1Oatb7d88l6kp0WDZbHBnsg?pwd=b5tg"
     },
     {
       "id": "r1563",
@@ -27159,8 +27159,8 @@ window.PAN_SEARCH_DATA = {
       "id": "r1564",
       "title": "2027考季大懒猫言语刷刷刷直播课",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1AjSTCO0VppQ6RdRmPl7jHA?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1uqqdgPeiv1N_Kd-Ev7bA9g?pwd=b5tg",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027考季大懒猫言语刷刷刷直播课",
       "sources": [
@@ -27170,7 +27170,7 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027考季大懒猫言语刷刷刷直播课 百度批量新增 百度网盘批量导入：2027考季大懒猫言语刷刷刷直播课 jhf6 baidu https://pan.baidu.com/s/1AjSTCO0VppQ6RdRmPl7jHA?pwd=jhf6"
+      "searchText": "2027考季大懒猫言语刷刷刷直播课 百度批量新增 百度网盘批量导入：2027考季大懒猫言语刷刷刷直播课 b5tg baidu https://pan.baidu.com/s/1uqqdgPeiv1N_Kd-Ev7bA9g?pwd=b5tg"
     },
     {
       "id": "r1565",
@@ -27211,8 +27211,8 @@ window.PAN_SEARCH_DATA = {
       "id": "r1567",
       "title": "2027薛睿国省事考图形推理24决",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1IAHLbGJPhx_hPbg4dePflg?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/18S5ijX7tR1lrVrm021I9vQ?pwd=b5tg",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027薛睿国省事考图形推理24决",
       "sources": [
@@ -27222,14 +27222,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027薛睿国省事考图形推理24决 百度批量新增 百度网盘批量导入：2027薛睿国省事考图形推理24决 jhf6 baidu https://pan.baidu.com/s/1IAHLbGJPhx_hPbg4dePflg?pwd=jhf6"
+      "searchText": "2027薛睿国省事考图形推理24决 百度批量新增 百度网盘批量导入：2027薛睿国省事考图形推理24决 b5tg baidu https://pan.baidu.com/s/18S5ijX7tR1lrVrm021I9vQ?pwd=b5tg"
     },
     {
       "id": "r1568",
       "title": "言语 2027雨菲言语选词填空大满贯",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1qY3P_72I3LL3VeaoIBpweg?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1ciaeMFXBeocvK5Y6iIS4bQ?pwd=b5tg",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：言语】2027雨菲言语选词填空大满贯",
       "sources": [
@@ -27239,15 +27239,15 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "言语】2027雨菲言语选词填空大满贯 百度批量新增 百度网盘批量导入：言语】2027雨菲言语选词填空大满贯 jhf6 baidu https://pan.baidu.com/s/1qY3P_72I3LL3VeaoIBpweg?pwd=jhf6 言语 2027雨菲言语选词填空大满贯",
+      "searchText": "言语 2027雨菲言语选词填空大满贯 百度批量新增 百度网盘批量导入：言语】2027雨菲言语选词填空大满贯 b5tg baidu https://pan.baidu.com/s/1ciaeMFXBeocvK5Y6iIS4bQ?pwd=b5tg",
       "sourceTitle": "言语】2027雨菲言语选词填空大满贯"
     },
     {
       "id": "r1569",
       "title": "2027年袁东申论超大杯刷题提升班",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1Hy60v4DRxryvWvVYJjgWTw?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1gEUaUhM4reCLQs9uW4T94Q?pwd=b5tg",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027年袁东申论超大杯刷题提升班",
       "sources": [
@@ -27257,14 +27257,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027年袁东申论超大杯刷题提升班 百度批量新增 百度网盘批量导入：2027年袁东申论超大杯刷题提升班 jhf6 baidu https://pan.baidu.com/s/1Hy60v4DRxryvWvVYJjgWTw?pwd=jhf6"
+      "searchText": "2027年袁东申论超大杯刷题提升班 百度批量新增 百度网盘批量导入：2027年袁东申论超大杯刷题提升班 b5tg baidu https://pan.baidu.com/s/1gEUaUhM4reCLQs9uW4T94Q?pwd=b5tg"
     },
     {
       "id": "r1570",
       "title": "2027上岸村天琦申论高分的规则",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1jdsMOr2LhB8ghw8meu-tPg?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1EFFLxr9SxLjZ4SAZhCCJ-Q?pwd=b5tg",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027上岸村天琦申论高分的规则",
       "sources": [
@@ -27274,7 +27274,7 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027上岸村天琦申论高分的规则 百度批量新增 百度网盘批量导入：2027上岸村天琦申论高分的规则 jhf6 baidu https://pan.baidu.com/s/1jdsMOr2LhB8ghw8meu-tPg?pwd=jhf6"
+      "searchText": "2027上岸村天琦申论高分的规则 百度批量新增 百度网盘批量导入：2027上岸村天琦申论高分的规则 b5tg baidu https://pan.baidu.com/s/1EFFLxr9SxLjZ4SAZhCCJ-Q?pwd=b5tg"
     },
     {
       "id": "r1571",
@@ -27314,8 +27314,8 @@ window.PAN_SEARCH_DATA = {
       "id": "r1573",
       "title": "2027李梦圆申论50题精刷营",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1tywvu1GdwY1754U2Gn7mdQ?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1xTwYhwEhfO7OKUhDpUZ52w?pwd=b5tg",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027李梦圆申论50题精刷营",
       "sources": [
@@ -27325,14 +27325,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027李梦圆申论50题精刷营 百度批量新增 百度网盘批量导入：2027李梦圆申论50题精刷营 jhf6 baidu https://pan.baidu.com/s/1tywvu1GdwY1754U2Gn7mdQ?pwd=jhf6"
+      "searchText": "2027李梦圆申论50题精刷营 百度批量新增 百度网盘批量导入：2027李梦圆申论50题精刷营 b5tg baidu https://pan.baidu.com/s/1xTwYhwEhfO7OKUhDpUZ52w?pwd=b5tg"
     },
     {
       "id": "r1574",
       "title": "2027年时政是条线理论课（小Y在日记）",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1VCajtWJiPjCSFvgbnQMyzw?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1hHZwzbqVowscB5MvakXVJw?pwd=b5tg",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027年时政是条线理论课（小Y在日记）",
       "sources": [
@@ -27342,14 +27342,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027年时政是条线理论课（小Y在日记） 百度批量新增 百度网盘批量导入：2027年时政是条线理论课（小Y在日记） jhf6 baidu https://pan.baidu.com/s/1VCajtWJiPjCSFvgbnQMyzw?pwd=jhf6"
+      "searchText": "2027年时政是条线理论课（小Y在日记） 百度批量新增 百度网盘批量导入：2027年时政是条线理论课（小Y在日记） b5tg baidu https://pan.baidu.com/s/1hHZwzbqVowscB5MvakXVJw?pwd=b5tg"
     },
     {
       "id": "r1575",
       "title": "申论 2027站长申论基础班",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1axZM9CacrVelDuF7NOzDfQ?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1pDe_9MtrGWEgVGfj0D5szQ?pwd=b5tg",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：申论】2027站长申论基础班",
       "sources": [
@@ -27359,7 +27359,7 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "申论】2027站长申论基础班 百度批量新增 百度网盘批量导入：申论】2027站长申论基础班 jhf6 baidu https://pan.baidu.com/s/1axZM9CacrVelDuF7NOzDfQ?pwd=jhf6 申论 2027站长申论基础班",
+      "searchText": "申论 2027站长申论基础班 百度批量新增 百度网盘批量导入：申论】2027站长申论基础班 b5tg baidu https://pan.baidu.com/s/1pDe_9MtrGWEgVGfj0D5szQ?pwd=b5tg",
       "sourceTitle": "申论】2027站长申论基础班"
     },
     {
@@ -27488,8 +27488,8 @@ window.PAN_SEARCH_DATA = {
       "id": "r1583",
       "title": "行测申论 2027超格行测+申论（五合一）超大杯刷题营（精讲桶）",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1QnwwfF2-S7NaxEtWYZZPsA?pwd=f6q1",
-      "code": "f6q1",
+      "url": "https://pan.baidu.com/s/1eO87XMpcrFeSKActPdcLdw?pwd=jfyg",
+      "code": "jfyg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：行测申论】2027超格行测+申论（五合一）超大杯刷题营（精讲桶）",
       "sources": [
@@ -27499,15 +27499,15 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "行测申论】2027超格行测+申论（五合一）超大杯刷题营（精讲桶） 百度批量新增 百度网盘批量导入：行测申论】2027超格行测+申论（五合一）超大杯刷题营（精讲桶） f6q1 baidu https://pan.baidu.com/s/1QnwwfF2-S7NaxEtWYZZPsA?pwd=f6q1 行测申论 2027超格行测+申论（五合一）超大杯刷题营（精讲桶）",
+      "searchText": "行测申论 2027超格行测+申论（五合一）超大杯刷题营（精讲桶） 百度批量新增 百度网盘批量导入：行测申论】2027超格行测+申论（五合一）超大杯刷题营（精讲桶） jfyg baidu https://pan.baidu.com/s/1eO87XMpcrFeSKActPdcLdw?pwd=jfyg",
       "sourceTitle": "行测申论】2027超格行测+申论（五合一）超大杯刷题营（精讲桶）"
     },
     {
       "id": "r1584",
       "title": "行测申论 2027超格行测+申论（六合一）实战公考疯狂刷2500题（实战桶）",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1ho-XT0HTUB30MRJvV1YEzQ?pwd=f6q1",
-      "code": "f6q1",
+      "url": "https://pan.baidu.com/s/1PMYM8OlhO5aNkTHKCsnSGA?pwd=jfyg",
+      "code": "jfyg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：行测申论】2027超格行测+申论（六合一）实战公考疯狂刷2500题（实战桶）",
       "sources": [
@@ -27517,15 +27517,15 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "行测申论】2027超格行测+申论（六合一）实战公考疯狂刷2500题（实战桶） 百度批量新增 百度网盘批量导入：行测申论】2027超格行测+申论（六合一）实战公考疯狂刷2500题（实战桶） f6q1 baidu https://pan.baidu.com/s/1ho-XT0HTUB30MRJvV1YEzQ?pwd=f6q1 行测申论 2027超格行测+申论（六合一）实战公考疯狂刷2500题（实战桶）",
+      "searchText": "行测申论 2027超格行测+申论（六合一）实战公考疯狂刷2500题（实战桶） 百度批量新增 百度网盘批量导入：行测申论】2027超格行测+申论（六合一）实战公考疯狂刷2500题（实战桶） jfyg baidu https://pan.baidu.com/s/1PMYM8OlhO5aNkTHKCsnSGA?pwd=jfyg",
       "sourceTitle": "行测申论】2027超格行测+申论（六合一）实战公考疯狂刷2500题（实战桶）"
     },
     {
       "id": "r1585",
       "title": "行政执法 2027超格阿萌省考行政执法专业课",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1sXZVPp8rw1jSIOXiri4flw?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1U0RX5wpHcARZ5jCHaB2hBA?pwd=jfyg",
+      "code": "jfyg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：行政执法】2027超格阿萌省考行政执法专业课",
       "sources": [
@@ -27535,15 +27535,15 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "行政执法】2027超格阿萌省考行政执法专业课 百度批量新增 百度网盘批量导入：行政执法】2027超格阿萌省考行政执法专业课 jhf6 baidu https://pan.baidu.com/s/1sXZVPp8rw1jSIOXiri4flw?pwd=jhf6 行政执法 2027超格阿萌省考行政执法专业课",
+      "searchText": "行政执法 2027超格阿萌省考行政执法专业课 百度批量新增 百度网盘批量导入：行政执法】2027超格阿萌省考行政执法专业课 jfyg baidu https://pan.baidu.com/s/1U0RX5wpHcARZ5jCHaB2hBA?pwd=jfyg",
       "sourceTitle": "行政执法】2027超格阿萌省考行政执法专业课"
     },
     {
       "id": "r1586",
       "title": "行政执法 2027超格阿萌省考行政执法专业课",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1hn7dhX29XZOPtDeaxEdIqA?pwd=f6q1",
-      "code": "f6q1",
+      "url": "https://pan.baidu.com/s/1liFDlRg797r4Y4nq1MzXYA?pwd=b5tg",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：行政执法】2027超格阿萌省考行政执法专业课",
       "sources": [
@@ -27553,15 +27553,15 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "行政执法】2027超格阿萌省考行政执法专业课 百度批量新增 百度网盘批量导入：行政执法】2027超格阿萌省考行政执法专业课 f6q1 baidu https://pan.baidu.com/s/1hn7dhX29XZOPtDeaxEdIqA?pwd=f6q1 行政执法 2027超格阿萌省考行政执法专业课",
+      "searchText": "行政执法 2027超格阿萌省考行政执法专业课 百度批量新增 百度网盘批量导入：行政执法】2027超格阿萌省考行政执法专业课 b5tg baidu https://pan.baidu.com/s/1liFDlRg797r4Y4nq1MzXYA?pwd=b5tg",
       "sourceTitle": "行政执法】2027超格阿萌省考行政执法专业课"
     },
     {
       "id": "r1587",
       "title": "行测申论 2027超格行测+申论（五合一）酷酷刷刷题营（实战桶）",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1g2lBLS2I5Hk6SLa_Q8zgng?pwd=f6q1",
-      "code": "f6q1",
+      "url": "https://pan.baidu.com/s/1aIC6IBmDRdR9GB0EfB4EDg?pwd=jfyg",
+      "code": "jfyg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：行测申论】2027超格行测+申论（五合一）酷酷刷刷题营（实战桶）",
       "sources": [
@@ -27571,15 +27571,15 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "行测申论】2027超格行测+申论（五合一）酷酷刷刷题营（实战桶） 百度批量新增 百度网盘批量导入：行测申论】2027超格行测+申论（五合一）酷酷刷刷题营（实战桶） f6q1 baidu https://pan.baidu.com/s/1g2lBLS2I5Hk6SLa_Q8zgng?pwd=f6q1 行测申论 2027超格行测+申论（五合一）酷酷刷刷题营（实战桶）",
+      "searchText": "行测申论 2027超格行测+申论（五合一）酷酷刷刷题营（实战桶） 百度批量新增 百度网盘批量导入：行测申论】2027超格行测+申论（五合一）酷酷刷刷题营（实战桶） jfyg baidu https://pan.baidu.com/s/1aIC6IBmDRdR9GB0EfB4EDg?pwd=jfyg",
       "sourceTitle": "行测申论】2027超格行测+申论（五合一）酷酷刷刷题营（实战桶）"
     },
     {
       "id": "r1588",
       "title": "行测申论 2027超格行测+申论（六合一）实战公考理论速讲（实战桶）",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1UPbkfqAo7TeoELiOWpSPkg?pwd=f6q1",
-      "code": "f6q1",
+      "url": "https://pan.baidu.com/s/1yHqgBUnCKEQq5eCX8AmiYw?pwd=jfyg",
+      "code": "jfyg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：行测申论】2027超格行测+申论（六合一）实战公考理论速讲（实战桶）",
       "sources": [
@@ -27589,15 +27589,15 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "行测申论】2027超格行测+申论（六合一）实战公考理论速讲（实战桶） 百度批量新增 百度网盘批量导入：行测申论】2027超格行测+申论（六合一）实战公考理论速讲（实战桶） f6q1 baidu https://pan.baidu.com/s/1UPbkfqAo7TeoELiOWpSPkg?pwd=f6q1 行测申论 2027超格行测+申论（六合一）实战公考理论速讲（实战桶）",
+      "searchText": "行测申论 2027超格行测+申论（六合一）实战公考理论速讲（实战桶） 百度批量新增 百度网盘批量导入：行测申论】2027超格行测+申论（六合一）实战公考理论速讲（实战桶） jfyg baidu https://pan.baidu.com/s/1yHqgBUnCKEQq5eCX8AmiYw?pwd=jfyg",
       "sourceTitle": "行测申论】2027超格行测+申论（六合一）实战公考理论速讲（实战桶）"
     },
     {
       "id": "r1589",
       "title": "行测申论 2027超格行测+申论（六合一）理论实战班（精讲桶）",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1iuXOBBRj_tcHtg65b26zOw?pwd=f6q1",
-      "code": "f6q1",
+      "url": "https://pan.baidu.com/s/1TQ5xKfsbq2QAIUYuD3PLcQ?pwd=jfyg",
+      "code": "jfyg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：行测申论】2027超格行测+申论（六合一）理论实战班（精讲桶）",
       "sources": [
@@ -27607,15 +27607,15 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "行测申论】2027超格行测+申论（六合一）理论实战班（精讲桶） 百度批量新增 百度网盘批量导入：行测申论】2027超格行测+申论（六合一）理论实战班（精讲桶） f6q1 baidu https://pan.baidu.com/s/1iuXOBBRj_tcHtg65b26zOw?pwd=f6q1 行测申论 2027超格行测+申论（六合一）理论实战班（精讲桶）",
+      "searchText": "行测申论 2027超格行测+申论（六合一）理论实战班（精讲桶） 百度批量新增 百度网盘批量导入：行测申论】2027超格行测+申论（六合一）理论实战班（精讲桶） jfyg baidu https://pan.baidu.com/s/1TQ5xKfsbq2QAIUYuD3PLcQ?pwd=jfyg",
       "sourceTitle": "行测申论】2027超格行测+申论（六合一）理论实战班（精讲桶）"
     },
     {
       "id": "r1590",
       "title": "行测申论 2027超格行测+申论（五合一）夸夸刷刷题营（精讲桶）",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1W5s1h1qalnE5qFJqX0VZ2A?pwd=f6q1",
-      "code": "f6q1",
+      "url": "https://pan.baidu.com/s/1i_juN5vZpteJ2XvzQV9elw?pwd=jfyg",
+      "code": "jfyg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：行测申论】2027超格行测+申论（五合一）夸夸刷刷题营（精讲桶）",
       "sources": [
@@ -27625,15 +27625,15 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "行测申论】2027超格行测+申论（五合一）夸夸刷刷题营（精讲桶） 百度批量新增 百度网盘批量导入：行测申论】2027超格行测+申论（五合一）夸夸刷刷题营（精讲桶） f6q1 baidu https://pan.baidu.com/s/1W5s1h1qalnE5qFJqX0VZ2A?pwd=f6q1 行测申论 2027超格行测+申论（五合一）夸夸刷刷题营（精讲桶）",
+      "searchText": "行测申论 2027超格行测+申论（五合一）夸夸刷刷题营（精讲桶） 百度批量新增 百度网盘批量导入：行测申论】2027超格行测+申论（五合一）夸夸刷刷题营（精讲桶） jfyg baidu https://pan.baidu.com/s/1i_juN5vZpteJ2XvzQV9elw?pwd=jfyg",
       "sourceTitle": "行测申论】2027超格行测+申论（五合一）夸夸刷刷题营（精讲桶）"
     },
     {
       "id": "r1591",
       "title": "综应D 2027超格全国事业单位全程班D类（职测+综应）",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1mz1jxHmK0eGF49yHqPDXRg?pwd=f6q1",
-      "code": "f6q1",
+      "url": "https://pan.baidu.com/s/1K-88X62j2Ms4w0c6xApIEg?pwd=jfyg",
+      "code": "jfyg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：综应D】2027超格全国事业单位全程班D类（职测+综应）",
       "sources": [
@@ -27643,15 +27643,15 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "综应D】2027超格全国事业单位全程班D类（职测+综应） 百度批量新增 百度网盘批量导入：综应D】2027超格全国事业单位全程班D类（职测+综应） f6q1 baidu https://pan.baidu.com/s/1mz1jxHmK0eGF49yHqPDXRg?pwd=f6q1 综应D 2027超格全国事业单位全程班D类（职测+综应）",
+      "searchText": "综应D 2027超格全国事业单位全程班D类（职测+综应） 百度批量新增 百度网盘批量导入：综应D】2027超格全国事业单位全程班D类（职测+综应） jfyg baidu https://pan.baidu.com/s/1K-88X62j2Ms4w0c6xApIEg?pwd=jfyg",
       "sourceTitle": "综应D】2027超格全国事业单位全程班D类（职测+综应）"
     },
     {
       "id": "r1592",
       "title": "2027薛睿逻辑328判断推理专题强化课",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1KfsNplRcxpA6zbGXOCNSrw?pwd=ixpg",
-      "code": "ixpg",
+      "url": "https://pan.baidu.com/s/1J3s6jTBu801RsBXpCfpIMg?pwd=54rr",
+      "code": "54rr",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027薛睿逻辑328判断推理专题强化课",
       "sources": [
@@ -27661,14 +27661,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027薛睿逻辑328判断推理专题强化课 百度批量新增 百度网盘批量导入：2027薛睿逻辑328判断推理专题强化课 ixpg baidu https://pan.baidu.com/s/1KfsNplRcxpA6zbGXOCNSrw?pwd=ixpg"
+      "searchText": "2027薛睿逻辑328判断推理专题强化课 百度批量新增 百度网盘批量导入：2027薛睿逻辑328判断推理专题强化课 54rr baidu https://pan.baidu.com/s/1J3s6jTBu801RsBXpCfpIMg?pwd=54rr"
     },
     {
       "id": "r1593",
       "title": "2027薛睿逻辑328判断推理专题强化课",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1jK0v0yAhcp9r3D0jWlS0kQ?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1vfA77KW8w_yNW1-9FWOlyQ?pwd=b5tg",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027薛睿逻辑328判断推理专题强化课",
       "sources": [
@@ -27678,14 +27678,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027薛睿逻辑328判断推理专题强化课 百度批量新增 百度网盘批量导入：2027薛睿逻辑328判断推理专题强化课 jhf6 baidu https://pan.baidu.com/s/1jK0v0yAhcp9r3D0jWlS0kQ?pwd=jhf6"
+      "searchText": "2027薛睿逻辑328判断推理专题强化课 百度批量新增 百度网盘批量导入：2027薛睿逻辑328判断推理专题强化课 b5tg baidu https://pan.baidu.com/s/1vfA77KW8w_yNW1-9FWOlyQ?pwd=b5tg"
     },
     {
       "id": "r1594",
       "title": "2027年岳飞资料分析理论技巧班",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1PP6kf8qojEJJwZr_houhDQ?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1luBd6n5tL5SF4F14MlJGIg?pwd=b5tg",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027年岳飞资料分析理论技巧班",
       "sources": [
@@ -27695,7 +27695,7 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027年岳飞资料分析理论技巧班 百度批量新增 百度网盘批量导入：2027年岳飞资料分析理论技巧班 jhf6 baidu https://pan.baidu.com/s/1PP6kf8qojEJJwZr_houhDQ?pwd=jhf6"
+      "searchText": "2027年岳飞资料分析理论技巧班 百度批量新增 百度网盘批量导入：2027年岳飞资料分析理论技巧班 b5tg baidu https://pan.baidu.com/s/1luBd6n5tL5SF4F14MlJGIg?pwd=b5tg"
     },
     {
       "id": "r1595",
@@ -27718,8 +27718,8 @@ window.PAN_SEARCH_DATA = {
       "id": "r1596",
       "title": "2027上岸村章晓铭图形推理1000题",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1qqksHoahCDT71LzSh8Dr-g?pwd=ixpg",
-      "code": "ixpg",
+      "url": "https://pan.baidu.com/s/1apUUdW2S-YMpPYEhsOvekQ?pwd=54rr",
+      "code": "54rr",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027上岸村章晓铭图形推理1000题",
       "sources": [
@@ -27729,7 +27729,7 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027上岸村章晓铭图形推理1000题 百度批量新增 百度网盘批量导入：2027上岸村章晓铭图形推理1000题 ixpg baidu https://pan.baidu.com/s/1qqksHoahCDT71LzSh8Dr-g?pwd=ixpg"
+      "searchText": "2027上岸村章晓铭图形推理1000题 百度批量新增 百度网盘批量导入：2027上岸村章晓铭图形推理1000题 54rr baidu https://pan.baidu.com/s/1apUUdW2S-YMpPYEhsOvekQ?pwd=54rr"
     },
     {
       "id": "r1597",
@@ -27770,8 +27770,8 @@ window.PAN_SEARCH_DATA = {
       "id": "r1599",
       "title": "2027上岸村黑马言语理解实战500题",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1rECfntmX1J0C8cF1pgbvTw?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1gDcks4ilC0m_3L6DKggwHQ?pwd=b5tg",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027上岸村黑马言语理解实战500题",
       "sources": [
@@ -27781,7 +27781,7 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027上岸村黑马言语理解实战500题 百度批量新增 百度网盘批量导入：2027上岸村黑马言语理解实战500题 jhf6 baidu https://pan.baidu.com/s/1rECfntmX1J0C8cF1pgbvTw?pwd=jhf6"
+      "searchText": "2027上岸村黑马言语理解实战500题 百度批量新增 百度网盘批量导入：2027上岸村黑马言语理解实战500题 b5tg baidu https://pan.baidu.com/s/1gDcks4ilC0m_3L6DKggwHQ?pwd=b5tg"
     },
     {
       "id": "r1600",
@@ -27805,8 +27805,8 @@ window.PAN_SEARCH_DATA = {
       "id": "r1601",
       "title": "2027草莓熊广东公考申论全程班",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1hfbjKMnK1kzjTooLMAwELQ?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1SsAVSmYBXYDwcq7sTYHerQ?pwd=b5tg",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027草莓熊广东公考申论全程班",
       "sources": [
@@ -27816,14 +27816,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027草莓熊广东公考申论全程班 百度批量新增 百度网盘批量导入：2027草莓熊广东公考申论全程班 jhf6 baidu https://pan.baidu.com/s/1hfbjKMnK1kzjTooLMAwELQ?pwd=jhf6"
+      "searchText": "2027草莓熊广东公考申论全程班 百度批量新增 百度网盘批量导入：2027草莓熊广东公考申论全程班 b5tg baidu https://pan.baidu.com/s/1SsAVSmYBXYDwcq7sTYHerQ?pwd=b5tg"
     },
     {
       "id": "r1602",
       "title": "2027年国省考相丽君申论政治素养刷题班",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1giOJlW0bhLTqjxGN9Sd2xg?pwd=mfb8",
-      "code": "mfb8",
+      "url": "https://pan.baidu.com/s/1UfUQbNqfcze1v0pWfzzW2g?pwd=mbhk",
+      "code": "mbhk",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027年国省考相丽君申论政治素养刷题班",
       "sources": [
@@ -27833,14 +27833,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027年国省考相丽君申论政治素养刷题班 百度批量新增 百度网盘批量导入：2027年国省考相丽君申论政治素养刷题班 mfb8 baidu https://pan.baidu.com/s/1giOJlW0bhLTqjxGN9Sd2xg?pwd=mfb8"
+      "searchText": "2027年国省考相丽君申论政治素养刷题班 百度批量新增 百度网盘批量导入：2027年国省考相丽君申论政治素养刷题班 mbhk baidu https://pan.baidu.com/s/1UfUQbNqfcze1v0pWfzzW2g?pwd=mbhk"
     },
     {
       "id": "r1603",
       "title": "2027四海龙飞图推海海刷1期复盘",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1JGTF3tKsdG_qhQxj-JA2cQ?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1DjXtUdjXcFBow-o6AFEyqg?pwd=jfyg",
+      "code": "jfyg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027四海龙飞图推海海刷1期复盘",
       "sources": [
@@ -27850,14 +27850,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027四海龙飞图推海海刷1期复盘 百度批量新增 百度网盘批量导入：2027四海龙飞图推海海刷1期复盘 jhf6 baidu https://pan.baidu.com/s/1JGTF3tKsdG_qhQxj-JA2cQ?pwd=jhf6"
+      "searchText": "2027四海龙飞图推海海刷1期复盘 百度批量新增 百度网盘批量导入：2027四海龙飞图推海海刷1期复盘 jfyg baidu https://pan.baidu.com/s/1DjXtUdjXcFBow-o6AFEyqg?pwd=jfyg"
     },
     {
       "id": "r1604",
       "title": "2027四海龙飞图推海海刷1期复盘",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1H6J46KVHUOpUSUcUkq1Arw?pwd=f6q1",
-      "code": "f6q1",
+      "url": "https://pan.baidu.com/s/1qu7HlQPNAFcdZE6QtExyeA?pwd=b5tg",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027四海龙飞图推海海刷1期复盘",
       "sources": [
@@ -27867,14 +27867,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027四海龙飞图推海海刷1期复盘 百度批量新增 百度网盘批量导入：2027四海龙飞图推海海刷1期复盘 f6q1 baidu https://pan.baidu.com/s/1H6J46KVHUOpUSUcUkq1Arw?pwd=f6q1"
+      "searchText": "2027四海龙飞图推海海刷1期复盘 百度批量新增 百度网盘批量导入：2027四海龙飞图推海海刷1期复盘 b5tg baidu https://pan.baidu.com/s/1qu7HlQPNAFcdZE6QtExyeA?pwd=b5tg"
     },
     {
       "id": "r1605",
       "title": "2027上岸村行测5000题",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1B1AUenKq83gbYZNQoUulTQ?pwd=f6q1",
-      "code": "f6q1",
+      "url": "https://pan.baidu.com/s/1reI3J6hYVqKyrwN1b7m5qA?pwd=jfyg",
+      "code": "jfyg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027上岸村行测5000题",
       "sources": [
@@ -27884,14 +27884,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027上岸村行测5000题 百度批量新增 百度网盘批量导入：2027上岸村行测5000题 f6q1 baidu https://pan.baidu.com/s/1B1AUenKq83gbYZNQoUulTQ?pwd=f6q1"
+      "searchText": "2027上岸村行测5000题 百度批量新增 百度网盘批量导入：2027上岸村行测5000题 jfyg baidu https://pan.baidu.com/s/1reI3J6hYVqKyrwN1b7m5qA?pwd=jfyg"
     },
     {
       "id": "r1606",
       "title": "2027四海拾伊资料海海刷复盘(1)",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1TxtyAaOWZWcZi4z5A1W62Q?pwd=f6q1",
-      "code": "f6q1",
+      "url": "https://pan.baidu.com/s/1MLEHwAYUuctzFstz8CmF0w?pwd=jfyg",
+      "code": "jfyg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027四海拾伊资料海海刷复盘(1)",
       "sources": [
@@ -27901,14 +27901,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027四海拾伊资料海海刷复盘(1) 百度批量新增 百度网盘批量导入：2027四海拾伊资料海海刷复盘(1) f6q1 baidu https://pan.baidu.com/s/1TxtyAaOWZWcZi4z5A1W62Q?pwd=f6q1"
+      "searchText": "2027四海拾伊资料海海刷复盘(1) 百度批量新增 百度网盘批量导入：2027四海拾伊资料海海刷复盘(1) jfyg baidu https://pan.baidu.com/s/1MLEHwAYUuctzFstz8CmF0w?pwd=jfyg"
     },
     {
       "id": "r1607",
       "title": "2027国省考季四海公考行测海海刷1期(1)",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1vECFdRXVIqf_6ALc5fP_wA?pwd=f6q1",
-      "code": "f6q1",
+      "url": "https://pan.baidu.com/s/1yEqOpjdIJm7laF_2xuf7VQ?pwd=jfyg",
+      "code": "jfyg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027国省考季四海公考行测海海刷1期(1)",
       "sources": [
@@ -27918,14 +27918,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027国省考季四海公考行测海海刷1期(1) 百度批量新增 百度网盘批量导入：2027国省考季四海公考行测海海刷1期(1) f6q1 baidu https://pan.baidu.com/s/1vECFdRXVIqf_6ALc5fP_wA?pwd=f6q1"
+      "searchText": "2027国省考季四海公考行测海海刷1期(1) 百度批量新增 百度网盘批量导入：2027国省考季四海公考行测海海刷1期(1) jfyg baidu https://pan.baidu.com/s/1yEqOpjdIJm7laF_2xuf7VQ?pwd=jfyg"
     },
     {
       "id": "r1608",
       "title": "2027逻辑判断千题册",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1s4sCrB8nMJdBWbJRC9NW5w?pwd=ixpg",
-      "code": "ixpg",
+      "url": "https://pan.baidu.com/s/1zM4btC7xrpZZD1E9U3vijQ?pwd=54rr",
+      "code": "54rr",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027逻辑判断千题册",
       "sources": [
@@ -27935,14 +27935,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027逻辑判断千题册 百度批量新增 百度网盘批量导入：2027逻辑判断千题册 ixpg baidu https://pan.baidu.com/s/1s4sCrB8nMJdBWbJRC9NW5w?pwd=ixpg"
+      "searchText": "2027逻辑判断千题册 百度批量新增 百度网盘批量导入：2027逻辑判断千题册 54rr baidu https://pan.baidu.com/s/1zM4btC7xrpZZD1E9U3vijQ?pwd=54rr"
     },
     {
       "id": "r1609",
       "title": "2027语句表达千题册(1)",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/15ScqMdA0bJJyXzFhCBTyVQ?pwd=ixpg",
-      "code": "ixpg",
+      "url": "https://pan.baidu.com/s/1ej83pWT6zBeEfi2GgC-ZRg?pwd=54rr",
+      "code": "54rr",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027语句表达千题册(1)",
       "sources": [
@@ -27952,14 +27952,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027语句表达千题册(1) 百度批量新增 百度网盘批量导入：2027语句表达千题册(1) ixpg baidu https://pan.baidu.com/s/15ScqMdA0bJJyXzFhCBTyVQ?pwd=ixpg"
+      "searchText": "2027语句表达千题册(1) 百度批量新增 百度网盘批量导入：2027语句表达千题册(1) 54rr baidu https://pan.baidu.com/s/1ej83pWT6zBeEfi2GgC-ZRg?pwd=54rr"
     },
     {
       "id": "r1610",
       "title": "2027国考大懒猫言语刷题课二期",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1N1p_gxbrYlBxbyV0WXDtEA?pwd=ixpg",
-      "code": "ixpg",
+      "url": "https://pan.baidu.com/s/1iPtpIU9fJDUkqBLNSAwCKw?pwd=54rr",
+      "code": "54rr",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027国考大懒猫言语刷题课二期",
       "sources": [
@@ -27969,14 +27969,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027国考大懒猫言语刷题课二期 百度批量新增 百度网盘批量导入：2027国考大懒猫言语刷题课二期 ixpg baidu https://pan.baidu.com/s/1N1p_gxbrYlBxbyV0WXDtEA?pwd=ixpg"
+      "searchText": "2027国考大懒猫言语刷题课二期 百度批量新增 百度网盘批量导入：2027国考大懒猫言语刷题课二期 54rr baidu https://pan.baidu.com/s/1iPtpIU9fJDUkqBLNSAwCKw?pwd=54rr"
     },
     {
       "id": "r1611",
       "title": "2027国考大懒猫言语刷题课二期",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1Fxk86dB60c6tUsKTgygPFg?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1YmdN7dbU-L7SBxz3aFQZmg?pwd=b5tg",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027国考大懒猫言语刷题课二期",
       "sources": [
@@ -27986,14 +27986,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027国考大懒猫言语刷题课二期 百度批量新增 百度网盘批量导入：2027国考大懒猫言语刷题课二期 jhf6 baidu https://pan.baidu.com/s/1Fxk86dB60c6tUsKTgygPFg?pwd=jhf6"
+      "searchText": "2027国考大懒猫言语刷题课二期 百度批量新增 百度网盘批量导入：2027国考大懒猫言语刷题课二期 b5tg baidu https://pan.baidu.com/s/1YmdN7dbU-L7SBxz3aFQZmg?pwd=b5tg"
     },
     {
       "id": "r1612",
       "title": "2027逻辑填空千题册(1)",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1kaiQOPr6u6s89eIec-02FA?pwd=ixpg",
-      "code": "ixpg",
+      "url": "https://pan.baidu.com/s/1X-yrS18WdfBOg9loOexzNQ?pwd=54rr",
+      "code": "54rr",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027逻辑填空千题册(1)",
       "sources": [
@@ -28003,14 +28003,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027逻辑填空千题册(1) 百度批量新增 百度网盘批量导入：2027逻辑填空千题册(1) ixpg baidu https://pan.baidu.com/s/1kaiQOPr6u6s89eIec-02FA?pwd=ixpg"
+      "searchText": "2027逻辑填空千题册(1) 百度批量新增 百度网盘批量导入：2027逻辑填空千题册(1) 54rr baidu https://pan.baidu.com/s/1X-yrS18WdfBOg9loOexzNQ?pwd=54rr"
     },
     {
       "id": "r1613",
       "title": "2027国考大懒猫言语刷题课一期(1)",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1REXHnyvPBAGAvYMC2Nu1LA?pwd=ixpg",
-      "code": "ixpg",
+      "url": "https://pan.baidu.com/s/1Hn6MHUVUZNd-5ryE6PvQbQ?pwd=54rr",
+      "code": "54rr",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027国考大懒猫言语刷题课一期(1)",
       "sources": [
@@ -28020,14 +28020,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027国考大懒猫言语刷题课一期(1) 百度批量新增 百度网盘批量导入：2027国考大懒猫言语刷题课一期(1) ixpg baidu https://pan.baidu.com/s/1REXHnyvPBAGAvYMC2Nu1LA?pwd=ixpg"
+      "searchText": "2027国考大懒猫言语刷题课一期(1) 百度批量新增 百度网盘批量导入：2027国考大懒猫言语刷题课一期(1) 54rr baidu https://pan.baidu.com/s/1Hn6MHUVUZNd-5ryE6PvQbQ?pwd=54rr"
     },
     {
       "id": "r1614",
       "title": "2027片段阅读千题册(1)",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1AHQzdDXB39nW5dg7ZgjMxA?pwd=ixpg",
-      "code": "ixpg",
+      "url": "https://pan.baidu.com/s/1ZPZ04GFr3ywIjO0goqjfHg?pwd=54rr",
+      "code": "54rr",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027片段阅读千题册(1)",
       "sources": [
@@ -28037,14 +28037,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027片段阅读千题册(1) 百度批量新增 百度网盘批量导入：2027片段阅读千题册(1) ixpg baidu https://pan.baidu.com/s/1AHQzdDXB39nW5dg7ZgjMxA?pwd=ixpg"
+      "searchText": "2027片段阅读千题册(1) 百度批量新增 百度网盘批量导入：2027片段阅读千题册(1) 54rr baidu https://pan.baidu.com/s/1ZPZ04GFr3ywIjO0goqjfHg?pwd=54rr"
     },
     {
       "id": "r1615",
       "title": "2027类比推理千题册(1)",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1Sl1UoODyhBOfz8n_hbreLw?pwd=ixpg",
-      "code": "ixpg",
+      "url": "https://pan.baidu.com/s/1zXEGBObZjkwhwl8tcNhcjg?pwd=54rr",
+      "code": "54rr",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027类比推理千题册(1)",
       "sources": [
@@ -28054,14 +28054,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027类比推理千题册(1) 百度批量新增 百度网盘批量导入：2027类比推理千题册(1) ixpg baidu https://pan.baidu.com/s/1Sl1UoODyhBOfz8n_hbreLw?pwd=ixpg"
+      "searchText": "2027类比推理千题册(1) 百度批量新增 百度网盘批量导入：2027类比推理千题册(1) 54rr baidu https://pan.baidu.com/s/1zXEGBObZjkwhwl8tcNhcjg?pwd=54rr"
     },
     {
       "id": "r1616",
       "title": "2027图形推理千题册(1)",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1yNe-Om32ADurOc-A_jjeTw?pwd=ixpg",
-      "code": "ixpg",
+      "url": "https://pan.baidu.com/s/1DrYEq7TH5-drqoRc_7pfGQ?pwd=54rr",
+      "code": "54rr",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027图形推理千题册(1)",
       "sources": [
@@ -28071,14 +28071,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027图形推理千题册(1) 百度批量新增 百度网盘批量导入：2027图形推理千题册(1) ixpg baidu https://pan.baidu.com/s/1yNe-Om32ADurOc-A_jjeTw?pwd=ixpg"
+      "searchText": "2027图形推理千题册(1) 百度批量新增 百度网盘批量导入：2027图形推理千题册(1) 54rr baidu https://pan.baidu.com/s/1DrYEq7TH5-drqoRc_7pfGQ?pwd=54rr"
     },
     {
       "id": "r1617",
       "title": "2026版AJGK图推1000题(1)",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1MHXMfZZndq8iD6xFQXOKtg?pwd=ixpg",
-      "code": "ixpg",
+      "url": "https://pan.baidu.com/s/1LhcoSVtvQ-N5IqbcsHBLwA?pwd=54rr",
+      "code": "54rr",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2026版AJGK图推1000题(1)",
       "sources": [
@@ -28088,7 +28088,7 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2026版AJGK图推1000题(1) 百度批量新增 百度网盘批量导入：2026版AJGK图推1000题(1) ixpg baidu https://pan.baidu.com/s/1MHXMfZZndq8iD6xFQXOKtg?pwd=ixpg"
+      "searchText": "2026版AJGK图推1000题(1) 百度批量新增 百度网盘批量导入：2026版AJGK图推1000题(1) 54rr baidu https://pan.baidu.com/s/1LhcoSVtvQ-N5IqbcsHBLwA?pwd=54rr"
     },
     {
       "id": "r1618",
@@ -29113,8 +29113,8 @@ window.PAN_SEARCH_DATA = {
       "id": "r1676",
       "title": "2027白鹭申论扎马步特训营2.0",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1xbzqXDWUBAeFm7IprqrAtw?pwd=mfb8",
-      "code": "mfb8",
+      "url": "https://pan.baidu.com/s/1REaglIL4VdkmUSoC_BvcAQ?pwd=mbhk",
+      "code": "mbhk",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027白鹭申论扎马步特训营2.0",
       "sources": [
@@ -29124,14 +29124,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027白鹭申论扎马步特训营2.0 百度批量新增 百度网盘批量导入：2027白鹭申论扎马步特训营2.0 mfb8 baidu https://pan.baidu.com/s/1xbzqXDWUBAeFm7IprqrAtw?pwd=mfb8"
+      "searchText": "2027白鹭申论扎马步特训营2.0 百度批量新增 百度网盘批量导入：2027白鹭申论扎马步特训营2.0 mbhk baidu https://pan.baidu.com/s/1REaglIL4VdkmUSoC_BvcAQ?pwd=mbhk"
     },
     {
       "id": "r1677",
       "title": "B 白鹭",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1DRywC41Bq_rYq-obVSNATQ?pwd=mfb8",
-      "code": "mfb8",
+      "url": "https://pan.baidu.com/s/1JbeIoGUfGE7Q8Pps2-ebPA?pwd=mbhk",
+      "code": "mbhk",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：B 白鹭",
       "sources": [
@@ -29141,7 +29141,7 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "B 白鹭 百度批量新增 百度网盘批量导入：B 白鹭 mfb8 baidu https://pan.baidu.com/s/1DRywC41Bq_rYq-obVSNATQ?pwd=mfb8"
+      "searchText": "B 白鹭 百度批量新增 百度网盘批量导入：B 白鹭 mbhk baidu https://pan.baidu.com/s/1JbeIoGUfGE7Q8Pps2-ebPA?pwd=mbhk"
     },
     {
       "id": "r1678",
@@ -29165,8 +29165,8 @@ window.PAN_SEARCH_DATA = {
       "id": "r1679",
       "title": "2027白鹭申论扎马步特训营2.0",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1bfmjpIUnq3SJa2WntJyHjQ?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1mOPg7uKpo_C3KeBGrBYHuQ?pwd=b5tg",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027白鹭申论扎马步特训营2.0",
       "sources": [
@@ -29176,14 +29176,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027白鹭申论扎马步特训营2.0 百度批量新增 百度网盘批量导入：2027白鹭申论扎马步特训营2.0 jhf6 baidu https://pan.baidu.com/s/1bfmjpIUnq3SJa2WntJyHjQ?pwd=jhf6"
+      "searchText": "2027白鹭申论扎马步特训营2.0 百度批量新增 百度网盘批量导入：2027白鹭申论扎马步特训营2.0 b5tg baidu https://pan.baidu.com/s/1mOPg7uKpo_C3KeBGrBYHuQ?pwd=b5tg"
     },
     {
       "id": "r1680",
       "title": "Z 张弓（上岸村）",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1QGlXqNoMmKHh6TcJdfTfzQ?pwd=ixpg",
-      "code": "ixpg",
+      "url": "https://pan.baidu.com/s/1mxKsw6cATOTeRTAX_nq7VA?pwd=54rr",
+      "code": "54rr",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：Z 张弓（上岸村）",
       "sources": [
@@ -29193,14 +29193,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "Z 张弓（上岸村） 百度批量新增 百度网盘批量导入：Z 张弓（上岸村） ixpg baidu https://pan.baidu.com/s/1QGlXqNoMmKHh6TcJdfTfzQ?pwd=ixpg"
+      "searchText": "Z 张弓（上岸村） 百度批量新增 百度网盘批量导入：Z 张弓（上岸村） 54rr baidu https://pan.baidu.com/s/1mxKsw6cATOTeRTAX_nq7VA?pwd=54rr"
     },
     {
       "id": "r1681",
       "title": "2027四海葛蓉逻辑填空刷题精讲",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1b0_Yk-8ZKRb1aWuNN2R2yA?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1E5-mhY5ewWkRF6gMPcex-g?pwd=b5tg",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027四海葛蓉逻辑填空刷题精讲",
       "sources": [
@@ -29210,14 +29210,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027四海葛蓉逻辑填空刷题精讲 百度批量新增 百度网盘批量导入：2027四海葛蓉逻辑填空刷题精讲 jhf6 baidu https://pan.baidu.com/s/1b0_Yk-8ZKRb1aWuNN2R2yA?pwd=jhf6"
+      "searchText": "2027四海葛蓉逻辑填空刷题精讲 百度批量新增 百度网盘批量导入：2027四海葛蓉逻辑填空刷题精讲 b5tg baidu https://pan.baidu.com/s/1E5-mhY5ewWkRF6gMPcex-g?pwd=b5tg"
     },
     {
       "id": "r1682",
       "title": "2027岳飞资料分析理论技巧班",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1m-Sh-8vKaZR-by4fQcE9vQ?pwd=ixpg",
-      "code": "ixpg",
+      "url": "https://pan.baidu.com/s/1jcdRcjDAO10toIszgE2ZVw?pwd=54rr",
+      "code": "54rr",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027岳飞资料分析理论技巧班",
       "sources": [
@@ -29227,7 +29227,7 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027岳飞资料分析理论技巧班 百度批量新增 百度网盘批量导入：2027岳飞资料分析理论技巧班 ixpg baidu https://pan.baidu.com/s/1m-Sh-8vKaZR-by4fQcE9vQ?pwd=ixpg"
+      "searchText": "2027岳飞资料分析理论技巧班 百度批量新增 百度网盘批量导入：2027岳飞资料分析理论技巧班 54rr baidu https://pan.baidu.com/s/1jcdRcjDAO10toIszgE2ZVw?pwd=54rr"
     },
     {
       "id": "r1683",
@@ -29267,8 +29267,8 @@ window.PAN_SEARCH_DATA = {
       "id": "r1685",
       "title": "2027上岸村张弓言语选词大典",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1Yy89skuqZpBYQngWXMQmxQ?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1fjaCDCl2Qiz3eifM1tEDkg?pwd=b5tg",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027上岸村张弓言语选词大典",
       "sources": [
@@ -29278,14 +29278,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027上岸村张弓言语选词大典 百度批量新增 百度网盘批量导入：2027上岸村张弓言语选词大典 jhf6 baidu https://pan.baidu.com/s/1Yy89skuqZpBYQngWXMQmxQ?pwd=jhf6"
+      "searchText": "2027上岸村张弓言语选词大典 百度批量新增 百度网盘批量导入：2027上岸村张弓言语选词大典 b5tg baidu https://pan.baidu.com/s/1fjaCDCl2Qiz3eifM1tEDkg?pwd=b5tg"
     },
     {
       "id": "r1686",
       "title": "2027国省考逻辑不楠判断推理理论课",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1uwIxlJBeorHQq12mUyZJeA?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1HllYBtQX4KMzurIclSrGVQ?pwd=b5tg",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027国省考逻辑不楠判断推理理论课",
       "sources": [
@@ -29295,14 +29295,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027国省考逻辑不楠判断推理理论课 百度批量新增 百度网盘批量导入：2027国省考逻辑不楠判断推理理论课 jhf6 baidu https://pan.baidu.com/s/1uwIxlJBeorHQq12mUyZJeA?pwd=jhf6"
+      "searchText": "2027国省考逻辑不楠判断推理理论课 百度批量新增 百度网盘批量导入：2027国省考逻辑不楠判断推理理论课 b5tg baidu https://pan.baidu.com/s/1HllYBtQX4KMzurIclSrGVQ?pwd=b5tg"
     },
     {
       "id": "r1687",
       "title": "2027岳飞资料分析每日速算练习",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1yGv48OD6L50Byy6CNea49A?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1MDJrKRNA_2Od7TNbFIo0iw?pwd=b5tg",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027岳飞资料分析每日速算练习",
       "sources": [
@@ -29312,14 +29312,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027岳飞资料分析每日速算练习 百度批量新增 百度网盘批量导入：2027岳飞资料分析每日速算练习 jhf6 baidu https://pan.baidu.com/s/1yGv48OD6L50Byy6CNea49A?pwd=jhf6"
+      "searchText": "2027岳飞资料分析每日速算练习 百度批量新增 百度网盘批量导入：2027岳飞资料分析每日速算练习 b5tg baidu https://pan.baidu.com/s/1MDJrKRNA_2Od7TNbFIo0iw?pwd=b5tg"
     },
     {
       "id": "r1688",
       "title": "图推 2027刘义恒图形推理700题",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1_4ww-M6jJChOa8hX4qjvYA?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/176ti2utYzJcw44eby9rabQ?pwd=b5tg",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：图推】2027刘义恒图形推理700题",
       "sources": [
@@ -29329,15 +29329,15 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "图推】2027刘义恒图形推理700题 百度批量新增 百度网盘批量导入：图推】2027刘义恒图形推理700题 jhf6 baidu https://pan.baidu.com/s/1_4ww-M6jJChOa8hX4qjvYA?pwd=jhf6 图推 2027刘义恒图形推理700题",
+      "searchText": "图推 2027刘义恒图形推理700题 百度批量新增 百度网盘批量导入：图推】2027刘义恒图形推理700题 b5tg baidu https://pan.baidu.com/s/176ti2utYzJcw44eby9rabQ?pwd=b5tg",
       "sourceTitle": "图推】2027刘义恒图形推理700题"
     },
     {
       "id": "r1689",
       "title": "科推 2027超格科学推理（适用于广东、北京、上海地区）",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1-gahlm6O-7NwXzSQiywfIg?pwd=f6q1",
-      "code": "f6q1",
+      "url": "https://pan.baidu.com/s/13c6y2F4AjpfRL5F5c9riGw?pwd=jfyg",
+      "code": "jfyg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：科推】2027超格科学推理（适用于广东、北京、上海地区）",
       "sources": [
@@ -29347,15 +29347,15 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "科推】2027超格科学推理（适用于广东、北京、上海地区） 百度批量新增 百度网盘批量导入：科推】2027超格科学推理（适用于广东、北京、上海地区） f6q1 baidu https://pan.baidu.com/s/1-gahlm6O-7NwXzSQiywfIg?pwd=f6q1 科推 2027超格科学推理（适用于广东、北京、上海地区）",
+      "searchText": "科推 2027超格科学推理（适用于广东、北京、上海地区） 百度批量新增 百度网盘批量导入：科推】2027超格科学推理（适用于广东、北京、上海地区） jfyg baidu https://pan.baidu.com/s/13c6y2F4AjpfRL5F5c9riGw?pwd=jfyg",
       "sourceTitle": "科推】2027超格科学推理（适用于广东、北京、上海地区）"
     },
     {
       "id": "r1690",
       "title": "2027天晓申论理论课",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1CGdJtSKQYxIXF9s4qHEBPQ?pwd=mfb8",
-      "code": "mfb8",
+      "url": "https://pan.baidu.com/s/1nAH9VJbVLvtObJaKPJyzSA?pwd=mbhk",
+      "code": "mbhk",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027天晓申论理论课",
       "sources": [
@@ -29365,14 +29365,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027天晓申论理论课 百度批量新增 百度网盘批量导入：2027天晓申论理论课 mfb8 baidu https://pan.baidu.com/s/1CGdJtSKQYxIXF9s4qHEBPQ?pwd=mfb8"
+      "searchText": "2027天晓申论理论课 百度批量新增 百度网盘批量导入：2027天晓申论理论课 mbhk baidu https://pan.baidu.com/s/1nAH9VJbVLvtObJaKPJyzSA?pwd=mbhk"
     },
     {
       "id": "r1691",
       "title": "2027天晓申论理论课",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1VIg6D9MgT_TBGYuRl-uZ0g?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/155Y_g7SOJmwfQrNEJ_eIeQ?pwd=b5tg",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027天晓申论理论课",
       "sources": [
@@ -29382,7 +29382,7 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027天晓申论理论课 百度批量新增 百度网盘批量导入：2027天晓申论理论课 jhf6 baidu https://pan.baidu.com/s/1VIg6D9MgT_TBGYuRl-uZ0g?pwd=jhf6"
+      "searchText": "2027天晓申论理论课 百度批量新增 百度网盘批量导入：2027天晓申论理论课 b5tg baidu https://pan.baidu.com/s/155Y_g7SOJmwfQrNEJ_eIeQ?pwd=b5tg"
     },
     {
       "id": "r1692",
@@ -29405,8 +29405,8 @@ window.PAN_SEARCH_DATA = {
       "id": "r1693",
       "title": "2027薛睿公考一拖五系统课（实战应用指南）",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1lH_3VvHJ1negv4hh7Xuvew?pwd=ixpg",
-      "code": "ixpg",
+      "url": "https://pan.baidu.com/s/1dNsmXxwHFFK6SLu7dpOOEQ?pwd=54rr",
+      "code": "54rr",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027薛睿公考一拖五系统课（实战应用指南）",
       "sources": [
@@ -29416,14 +29416,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027薛睿公考一拖五系统课（实战应用指南） 百度批量新增 百度网盘批量导入：2027薛睿公考一拖五系统课（实战应用指南） ixpg baidu https://pan.baidu.com/s/1lH_3VvHJ1negv4hh7Xuvew?pwd=ixpg"
+      "searchText": "2027薛睿公考一拖五系统课（实战应用指南） 百度批量新增 百度网盘批量导入：2027薛睿公考一拖五系统课（实战应用指南） 54rr baidu https://pan.baidu.com/s/1dNsmXxwHFFK6SLu7dpOOEQ?pwd=54rr"
     },
     {
       "id": "r1694",
       "title": "2027薛睿公考逻辑判断系统课",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1pJAUDtiKywQeAI6j1uOBcg?pwd=ixpg",
-      "code": "ixpg",
+      "url": "https://pan.baidu.com/s/1no178KdEJnRKQYQrXS9VRw?pwd=54rr",
+      "code": "54rr",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027薛睿公考逻辑判断系统课",
       "sources": [
@@ -29433,7 +29433,7 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027薛睿公考逻辑判断系统课 百度批量新增 百度网盘批量导入：2027薛睿公考逻辑判断系统课 ixpg baidu https://pan.baidu.com/s/1pJAUDtiKywQeAI6j1uOBcg?pwd=ixpg"
+      "searchText": "2027薛睿公考逻辑判断系统课 百度批量新增 百度网盘批量导入：2027薛睿公考逻辑判断系统课 54rr baidu https://pan.baidu.com/s/1no178KdEJnRKQYQrXS9VRw?pwd=54rr"
     },
     {
       "id": "r1695",
@@ -29457,8 +29457,8 @@ window.PAN_SEARCH_DATA = {
       "id": "r1696",
       "title": "2027考季四海公考君涛政治理论专项突破",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1ki2NJ-ciiOL_bLExPbVQDw?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1_4EgrNA4td9GLo3sVJ2GZQ?pwd=b5tg",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027考季四海公考君涛政治理论专项突破",
       "sources": [
@@ -29468,14 +29468,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027考季四海公考君涛政治理论专项突破 百度批量新增 百度网盘批量导入：2027考季四海公考君涛政治理论专项突破 jhf6 baidu https://pan.baidu.com/s/1ki2NJ-ciiOL_bLExPbVQDw?pwd=jhf6"
+      "searchText": "2027考季四海公考君涛政治理论专项突破 百度批量新增 百度网盘批量导入：2027考季四海公考君涛政治理论专项突破 b5tg baidu https://pan.baidu.com/s/1_4EgrNA4td9GLo3sVJ2GZQ?pwd=b5tg"
     },
     {
       "id": "r1697",
       "title": "2027考季四海花生十三飞扬套题冲刺1期",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1PiagGpU3kGCu7hx6BAxhfw?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1dDNXCO2yPaojM15wGsMkKg?pwd=b5tg",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027考季四海花生十三飞扬套题冲刺1期",
       "sources": [
@@ -29485,14 +29485,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027考季四海花生十三飞扬套题冲刺1期 百度批量新增 百度网盘批量导入：2027考季四海花生十三飞扬套题冲刺1期 jhf6 baidu https://pan.baidu.com/s/1PiagGpU3kGCu7hx6BAxhfw?pwd=jhf6"
+      "searchText": "2027考季四海花生十三飞扬套题冲刺1期 百度批量新增 百度网盘批量导入：2027考季四海花生十三飞扬套题冲刺1期 b5tg baidu https://pan.baidu.com/s/1dDNXCO2yPaojM15wGsMkKg?pwd=b5tg"
     },
     {
       "id": "r1698",
       "title": "言语 2027雨菲言语选词填空600题",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/18wXHoMfT5q7YxBzMefP8GA?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1_32iNC1vu4Vv6-alnP6Ruw?pwd=b5tg",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：言语】2027雨菲言语选词填空600题",
       "sources": [
@@ -29502,7 +29502,7 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "言语】2027雨菲言语选词填空600题 百度批量新增 百度网盘批量导入：言语】2027雨菲言语选词填空600题 jhf6 baidu https://pan.baidu.com/s/18wXHoMfT5q7YxBzMefP8GA?pwd=jhf6 言语 2027雨菲言语选词填空600题",
+      "searchText": "言语 2027雨菲言语选词填空600题 百度批量新增 百度网盘批量导入：言语】2027雨菲言语选词填空600题 b5tg baidu https://pan.baidu.com/s/1_32iNC1vu4Vv6-alnP6Ruw?pwd=b5tg",
       "sourceTitle": "言语】2027雨菲言语选词填空600题"
     },
     {
@@ -29526,8 +29526,8 @@ window.PAN_SEARCH_DATA = {
       "id": "r1700",
       "title": "2027上岸樱桃园广东申论系统课",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1DdSERpC_Lco_G3Yb6Aua0g?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/16XVhlsWJbEVrOsTJhM1r9g?pwd=b5tg",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027上岸樱桃园广东申论系统课",
       "sources": [
@@ -29537,14 +29537,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027上岸樱桃园广东申论系统课 百度批量新增 百度网盘批量导入：2027上岸樱桃园广东申论系统课 jhf6 baidu https://pan.baidu.com/s/1DdSERpC_Lco_G3Yb6Aua0g?pwd=jhf6"
+      "searchText": "2027上岸樱桃园广东申论系统课 百度批量新增 百度网盘批量导入：2027上岸樱桃园广东申论系统课 b5tg baidu https://pan.baidu.com/s/16XVhlsWJbEVrOsTJhM1r9g?pwd=b5tg"
     },
     {
       "id": "r1701",
       "title": "政治理论 2027超哥政治理论背诵手册（早自习）",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1M0m-zjzRsUMOKFvUTNZSpA?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/12d9M5cO36MAR65sRrQGvyQ?pwd=b5tg",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：政治理论】2027超哥政治理论背诵手册（早自习）",
       "sources": [
@@ -29554,15 +29554,15 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "政治理论】2027超哥政治理论背诵手册（早自习） 百度批量新增 百度网盘批量导入：政治理论】2027超哥政治理论背诵手册（早自习） jhf6 baidu https://pan.baidu.com/s/1M0m-zjzRsUMOKFvUTNZSpA?pwd=jhf6 政治理论 2027超哥政治理论背诵手册（早自习）",
+      "searchText": "政治理论 2027超哥政治理论背诵手册（早自习） 百度批量新增 百度网盘批量导入：政治理论】2027超哥政治理论背诵手册（早自习） b5tg baidu https://pan.baidu.com/s/12d9M5cO36MAR65sRrQGvyQ?pwd=b5tg",
       "sourceTitle": "政治理论】2027超哥政治理论背诵手册（早自习）"
     },
     {
       "id": "r1702",
       "title": "2027小张申论系统课 第24期",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1zZlpb8A2opGZFooYkyC4kw?pwd=mfb8",
-      "code": "mfb8",
+      "url": "https://pan.baidu.com/s/1R9nkNkW3q6QvXoYcSDSEnw?pwd=mbhk",
+      "code": "mbhk",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027小张申论系统课【第24期",
       "sources": [
@@ -29572,15 +29572,15 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027小张申论系统课【第24期 百度批量新增 百度网盘批量导入：2027小张申论系统课【第24期 mfb8 baidu https://pan.baidu.com/s/1zZlpb8A2opGZFooYkyC4kw?pwd=mfb8 2027小张申论系统课 第24期",
+      "searchText": "2027小张申论系统课 第24期 百度批量新增 百度网盘批量导入：2027小张申论系统课【第24期 mbhk baidu https://pan.baidu.com/s/1R9nkNkW3q6QvXoYcSDSEnw?pwd=mbhk",
       "sourceTitle": "2027小张申论系统课【第24期"
     },
     {
       "id": "r1703",
       "title": "2027年时政是条线思维课（小Y在日记）",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1kJrWli848ZrVBsaUsITa8A?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1VLdSqWnd76D_-iFWkqNyIQ?pwd=b5tg",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027年时政是条线思维课（小Y在日记）",
       "sources": [
@@ -29590,14 +29590,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027年时政是条线思维课（小Y在日记） 百度批量新增 百度网盘批量导入：2027年时政是条线思维课（小Y在日记） jhf6 baidu https://pan.baidu.com/s/1kJrWli848ZrVBsaUsITa8A?pwd=jhf6"
+      "searchText": "2027年时政是条线思维课（小Y在日记） 百度批量新增 百度网盘批量导入：2027年时政是条线思维课（小Y在日记） b5tg baidu https://pan.baidu.com/s/1VLdSqWnd76D_-iFWkqNyIQ?pwd=b5tg"
     },
     {
       "id": "r1704",
       "title": "政治理论押题",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/17kvQBSxWAaO4-llOo30MvA?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1YEpcdL2AAW1pWVpK5W2awg?pwd=b5tg",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：政治理论押题",
       "sources": [
@@ -29607,14 +29607,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "政治理论押题 百度批量新增 百度网盘批量导入：政治理论押题 jhf6 baidu https://pan.baidu.com/s/17kvQBSxWAaO4-llOo30MvA?pwd=jhf6"
+      "searchText": "政治理论押题 百度批量新增 百度网盘批量导入：政治理论押题 b5tg baidu https://pan.baidu.com/s/1YEpcdL2AAW1pWVpK5W2awg?pwd=b5tg"
     },
     {
       "id": "r1705",
       "title": "2027陈怀安行测圣经言语理解系统课",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/16NAZ-LdEQSxlS2SEiy23uw?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1NYurXb245mcsKtK4nQpG4g?pwd=b5tg",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027陈怀安行测圣经言语理解系统课",
       "sources": [
@@ -29624,14 +29624,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027陈怀安行测圣经言语理解系统课 百度批量新增 百度网盘批量导入：2027陈怀安行测圣经言语理解系统课 jhf6 baidu https://pan.baidu.com/s/16NAZ-LdEQSxlS2SEiy23uw?pwd=jhf6"
+      "searchText": "2027陈怀安行测圣经言语理解系统课 百度批量新增 百度网盘批量导入：2027陈怀安行测圣经言语理解系统课 b5tg baidu https://pan.baidu.com/s/1NYurXb245mcsKtK4nQpG4g?pwd=b5tg"
     },
     {
       "id": "r1706",
       "title": "2027年杨柳岸申论系统课",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/13rLX_pdg8VCMwFfp4XhMig?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1zpsMHOCXC9hAvyBk7vhfMA?pwd=b5tg",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027年杨柳岸申论系统课",
       "sources": [
@@ -29641,14 +29641,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027年杨柳岸申论系统课 百度批量新增 百度网盘批量导入：2027年杨柳岸申论系统课 jhf6 baidu https://pan.baidu.com/s/13rLX_pdg8VCMwFfp4XhMig?pwd=jhf6"
+      "searchText": "2027年杨柳岸申论系统课 百度批量新增 百度网盘批量导入：2027年杨柳岸申论系统课 b5tg baidu https://pan.baidu.com/s/1zpsMHOCXC9hAvyBk7vhfMA?pwd=b5tg"
     },
     {
       "id": "r1707",
       "title": "2027dudu广东省考申论系统课",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1Cnre1NzKbUUGhTW9uqOoyQ?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1OckhJqidwZ6Dk8yw5tv4rg?pwd=b5tg",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027dudu广东省考申论系统课",
       "sources": [
@@ -29658,14 +29658,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027dudu广东省考申论系统课 百度批量新增 百度网盘批量导入：2027dudu广东省考申论系统课 jhf6 baidu https://pan.baidu.com/s/1Cnre1NzKbUUGhTW9uqOoyQ?pwd=jhf6"
+      "searchText": "2027dudu广东省考申论系统课 百度批量新增 百度网盘批量导入：2027dudu广东省考申论系统课 b5tg baidu https://pan.baidu.com/s/1OckhJqidwZ6Dk8yw5tv4rg?pwd=b5tg"
     },
     {
       "id": "r1708",
       "title": "科学推理合集",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1MSTAGGGQ_Cu3VmHERxixUg?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/12RtvmxY-UJ1Z5a7lZPxw3A?pwd=b5tg",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：科学推理合集",
       "sources": [
@@ -29675,7 +29675,7 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "科学推理合集 百度批量新增 百度网盘批量导入：科学推理合集 jhf6 baidu https://pan.baidu.com/s/1MSTAGGGQ_Cu3VmHERxixUg?pwd=jhf6"
+      "searchText": "科学推理合集 百度批量新增 百度网盘批量导入：科学推理合集 b5tg baidu https://pan.baidu.com/s/12RtvmxY-UJ1Z5a7lZPxw3A?pwd=b5tg"
     },
     {
       "id": "r1709",
@@ -29732,8 +29732,8 @@ window.PAN_SEARCH_DATA = {
       "id": "r1712",
       "title": "2027年袁东申论领跑营冲刺预测班",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1D4ZwFPBPGO8dayFoD9442g?pwd=mfb8",
-      "code": "mfb8",
+      "url": "https://pan.baidu.com/s/1sl8p_ZcNYDQWLLEmOePb3Q?pwd=mbhk",
+      "code": "mbhk",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027年袁东申论领跑营冲刺预测班",
       "sources": [
@@ -29743,14 +29743,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027年袁东申论领跑营冲刺预测班 百度批量新增 百度网盘批量导入：2027年袁东申论领跑营冲刺预测班 mfb8 baidu https://pan.baidu.com/s/1D4ZwFPBPGO8dayFoD9442g?pwd=mfb8"
+      "searchText": "2027年袁东申论领跑营冲刺预测班 百度批量新增 百度网盘批量导入：2027年袁东申论领跑营冲刺预测班 mbhk baidu https://pan.baidu.com/s/1sl8p_ZcNYDQWLLEmOePb3Q?pwd=mbhk"
     },
     {
       "id": "r1713",
       "title": "2027年国省考季袁东申论方法实战班",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1HDlVVj-iIVReLMtpvj7I4g?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/102yx18req8mZkZyPw5k0-Q?pwd=b5tg",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027年国省考季袁东申论方法实战班",
       "sources": [
@@ -29760,14 +29760,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027年国省考季袁东申论方法实战班 百度批量新增 百度网盘批量导入：2027年国省考季袁东申论方法实战班 jhf6 baidu https://pan.baidu.com/s/1HDlVVj-iIVReLMtpvj7I4g?pwd=jhf6"
+      "searchText": "2027年国省考季袁东申论方法实战班 百度批量新增 百度网盘批量导入：2027年国省考季袁东申论方法实战班 b5tg baidu https://pan.baidu.com/s/102yx18req8mZkZyPw5k0-Q?pwd=b5tg"
     },
     {
       "id": "r1714",
       "title": "2027年国省考袁东申论大作文领跑营",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1GgpKzOP4_KE2XbDvLHYFIg?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1Jjm4qpJtkuulbhcidF5V2g?pwd=b5tg",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027年国省考袁东申论大作文领跑营",
       "sources": [
@@ -29777,14 +29777,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027年国省考袁东申论大作文领跑营 百度批量新增 百度网盘批量导入：2027年国省考袁东申论大作文领跑营 jhf6 baidu https://pan.baidu.com/s/1GgpKzOP4_KE2XbDvLHYFIg?pwd=jhf6"
+      "searchText": "2027年国省考袁东申论大作文领跑营 百度批量新增 百度网盘批量导入：2027年国省考袁东申论大作文领跑营 b5tg baidu https://pan.baidu.com/s/1Jjm4qpJtkuulbhcidF5V2g?pwd=b5tg"
     },
     {
       "id": "r1715",
       "title": "2027年袁东申论超大杯刷题提升班(1)",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1nxRe-RyKKJy48oNCxMRq7g?pwd=mfb8",
-      "code": "mfb8",
+      "url": "https://pan.baidu.com/s/1FUYpXad26FJD50_l5v7oVg?pwd=mbhk",
+      "code": "mbhk",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027年袁东申论超大杯刷题提升班(1)",
       "sources": [
@@ -29794,14 +29794,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027年袁东申论超大杯刷题提升班(1) 百度批量新增 百度网盘批量导入：2027年袁东申论超大杯刷题提升班(1) mfb8 baidu https://pan.baidu.com/s/1nxRe-RyKKJy48oNCxMRq7g?pwd=mfb8"
+      "searchText": "2027年袁东申论超大杯刷题提升班(1) 百度批量新增 百度网盘批量导入：2027年袁东申论超大杯刷题提升班(1) mbhk baidu https://pan.baidu.com/s/1FUYpXad26FJD50_l5v7oVg?pwd=mbhk"
     },
     {
       "id": "r1716",
       "title": "2027小张申论系统课 第24期",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1NS1rHaH7TQHkTXx7G54Q6w?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1lwIBlHYXJdU0kLBucomekw?pwd=b5tg",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027小张申论系统课【第24期",
       "sources": [
@@ -29811,15 +29811,15 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027小张申论系统课【第24期 百度批量新增 百度网盘批量导入：2027小张申论系统课【第24期 jhf6 baidu https://pan.baidu.com/s/1NS1rHaH7TQHkTXx7G54Q6w?pwd=jhf6 2027小张申论系统课 第24期",
+      "searchText": "2027小张申论系统课 第24期 百度批量新增 百度网盘批量导入：2027小张申论系统课【第24期 b5tg baidu https://pan.baidu.com/s/1lwIBlHYXJdU0kLBucomekw?pwd=b5tg",
       "sourceTitle": "2027小张申论系统课【第24期"
     },
     {
       "id": "r1717",
       "title": "2027年袁东申论套题实战班(1)",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/114mpR4RLbvLmGzz_2IiP3w?pwd=mfb8",
-      "code": "mfb8",
+      "url": "https://pan.baidu.com/s/1DIdoU2lZTjMLsUeRe1dFcw?pwd=mbhk",
+      "code": "mbhk",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027年袁东申论套题实战班(1)",
       "sources": [
@@ -29829,7 +29829,7 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027年袁东申论套题实战班(1) 百度批量新增 百度网盘批量导入：2027年袁东申论套题实战班(1) mfb8 baidu https://pan.baidu.com/s/114mpR4RLbvLmGzz_2IiP3w?pwd=mfb8"
+      "searchText": "2027年袁东申论套题实战班(1) 百度批量新增 百度网盘批量导入：2027年袁东申论套题实战班(1) mbhk baidu https://pan.baidu.com/s/1DIdoU2lZTjMLsUeRe1dFcw?pwd=mbhk"
     },
     {
       "id": "r1718",
@@ -29852,8 +29852,8 @@ window.PAN_SEARCH_DATA = {
       "id": "r1719",
       "title": "11 2027年小黑政治理论强化500题系列",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1M0EmePfNNrwaNlIOXOH8Aw?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1t1Fz2QZxTAw1UX-_CEwhmg?pwd=b5tg",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：11】2027年小黑政治理论强化500题系列",
       "sources": [
@@ -29863,7 +29863,7 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "11】2027年小黑政治理论强化500题系列 百度批量新增 百度网盘批量导入：11】2027年小黑政治理论强化500题系列 jhf6 baidu https://pan.baidu.com/s/1M0EmePfNNrwaNlIOXOH8Aw?pwd=jhf6 11 2027年小黑政治理论强化500题系列",
+      "searchText": "11 2027年小黑政治理论强化500题系列 百度批量新增 百度网盘批量导入：11】2027年小黑政治理论强化500题系列 b5tg baidu https://pan.baidu.com/s/1t1Fz2QZxTAw1UX-_CEwhmg?pwd=b5tg",
       "sourceTitle": "11】2027年小黑政治理论强化500题系列"
     },
     {
@@ -30068,8 +30068,8 @@ window.PAN_SEARCH_DATA = {
       "id": "r1731",
       "title": "2027四海冯泽政治理论带背",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1q7IUC2prnUUXLof0eeM0Lg?pwd=m5nm",
-      "code": "m5nm",
+      "url": "https://pan.baidu.com/s/19-GZ_aTshI-gBDjmMA2xYw?pwd=ucgt",
+      "code": "ucgt",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027四海冯泽政治理论带背",
       "sources": [
@@ -30079,14 +30079,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027四海冯泽政治理论带背 百度批量新增 百度网盘批量导入：2027四海冯泽政治理论带背 m5nm baidu https://pan.baidu.com/s/1q7IUC2prnUUXLof0eeM0Lg?pwd=m5nm"
+      "searchText": "2027四海冯泽政治理论带背 百度批量新增 百度网盘批量导入：2027四海冯泽政治理论带背 ucgt baidu https://pan.baidu.com/s/19-GZ_aTshI-gBDjmMA2xYw?pwd=ucgt"
     },
     {
       "id": "r1732",
       "title": "2027国考陈老司申论行政执法专项",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/17sGnA4CXdzZ4Y8o_zPuTTA?pwd=mfb8",
-      "code": "mfb8",
+      "url": "https://pan.baidu.com/s/1EkAjV7W2xT2Agp69KSazXQ?pwd=mbhk",
+      "code": "mbhk",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027国考陈老司申论行政执法专项",
       "sources": [
@@ -30096,14 +30096,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027国考陈老司申论行政执法专项 百度批量新增 百度网盘批量导入：2027国考陈老司申论行政执法专项 mfb8 baidu https://pan.baidu.com/s/17sGnA4CXdzZ4Y8o_zPuTTA?pwd=mfb8"
+      "searchText": "2027国考陈老司申论行政执法专项 百度批量新增 百度网盘批量导入：2027国考陈老司申论行政执法专项 mbhk baidu https://pan.baidu.com/s/1EkAjV7W2xT2Agp69KSazXQ?pwd=mbhk"
     },
     {
       "id": "r1733",
       "title": "2027国考陈老司申论行政执法专项",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1Ylb3CEcMvpuwL19YlNmufg?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1Yh2oDvYhqg_74mScFKW_8g?pwd=b5tg",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027国考陈老司申论行政执法专项",
       "sources": [
@@ -30113,14 +30113,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027国考陈老司申论行政执法专项 百度批量新增 百度网盘批量导入：2027国考陈老司申论行政执法专项 jhf6 baidu https://pan.baidu.com/s/1Ylb3CEcMvpuwL19YlNmufg?pwd=jhf6"
+      "searchText": "2027国考陈老司申论行政执法专项 百度批量新增 百度网盘批量导入：2027国考陈老司申论行政执法专项 b5tg baidu https://pan.baidu.com/s/1Yh2oDvYhqg_74mScFKW_8g?pwd=b5tg"
     },
     {
       "id": "r1734",
       "title": "2027公考隔壁班王老师申论速成通关课：“手把手”教你零基础到高分",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1WKmsFmVJT3avM8-LZfGCjQ?pwd=mfb8",
-      "code": "mfb8",
+      "url": "https://pan.baidu.com/s/1cYie390yGVCsN0ZbFpvgGQ?pwd=mbhk",
+      "code": "mbhk",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027公考隔壁班王老师申论速成通关课：“手把手”教你零基础到高分",
       "sources": [
@@ -30130,14 +30130,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027公考隔壁班王老师申论速成通关课：“手把手”教你零基础到高分 百度批量新增 百度网盘批量导入：2027公考隔壁班王老师申论速成通关课：“手把手”教你零基础到高分 mfb8 baidu https://pan.baidu.com/s/1WKmsFmVJT3avM8-LZfGCjQ?pwd=mfb8"
+      "searchText": "2027公考隔壁班王老师申论速成通关课：“手把手”教你零基础到高分 百度批量新增 百度网盘批量导入：2027公考隔壁班王老师申论速成通关课：“手把手”教你零基础到高分 mbhk baidu https://pan.baidu.com/s/1cYie390yGVCsN0ZbFpvgGQ?pwd=mbhk"
     },
     {
       "id": "r1735",
       "title": "2027小张申论系统课 第24期 (1)",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1d_0CreCJAeB6hk45Vpx28w?pwd=mfb8",
-      "code": "mfb8",
+      "url": "https://pan.baidu.com/s/1tIH0iVYk4jOMO21NRPtmLQ?pwd=mbhk",
+      "code": "mbhk",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027小张申论系统课【第24期】(1)",
       "sources": [
@@ -30147,15 +30147,15 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027小张申论系统课【第24期】(1) 百度批量新增 百度网盘批量导入：2027小张申论系统课【第24期】(1) mfb8 baidu https://pan.baidu.com/s/1d_0CreCJAeB6hk45Vpx28w?pwd=mfb8 2027小张申论系统课 第24期 (1)",
+      "searchText": "2027小张申论系统课 第24期 (1) 百度批量新增 百度网盘批量导入：2027小张申论系统课【第24期】(1) mbhk baidu https://pan.baidu.com/s/1tIH0iVYk4jOMO21NRPtmLQ?pwd=mbhk",
       "sourceTitle": "2027小张申论系统课【第24期】(1)"
     },
     {
       "id": "r1736",
       "title": "2026下天晓事业单位综A考前佛脚班",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1YQW_q2Vb8ktlHg2wQZnxYw?pwd=mfb8",
-      "code": "mfb8",
+      "url": "https://pan.baidu.com/s/1GZNMejoxv5w4WRCTQEw6mg?pwd=mbhk",
+      "code": "mbhk",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2026下天晓事业单位综A考前佛脚班",
       "sources": [
@@ -30165,14 +30165,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2026下天晓事业单位综A考前佛脚班 百度批量新增 百度网盘批量导入：2026下天晓事业单位综A考前佛脚班 mfb8 baidu https://pan.baidu.com/s/1YQW_q2Vb8ktlHg2wQZnxYw?pwd=mfb8"
+      "searchText": "2026下天晓事业单位综A考前佛脚班 百度批量新增 百度网盘批量导入：2026下天晓事业单位综A考前佛脚班 mbhk baidu https://pan.baidu.com/s/1GZNMejoxv5w4WRCTQEw6mg?pwd=mbhk"
     },
     {
       "id": "r1737",
       "title": "2027年国省考相丽君申论政治素养刷题班",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1q8jeUec8mYZvZugQb5rg-g?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/196LTWTfchehv_94YTZ5kog?pwd=b5tg",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027年国省考相丽君申论政治素养刷题班",
       "sources": [
@@ -30182,14 +30182,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027年国省考相丽君申论政治素养刷题班 百度批量新增 百度网盘批量导入：2027年国省考相丽君申论政治素养刷题班 jhf6 baidu https://pan.baidu.com/s/1q8jeUec8mYZvZugQb5rg-g?pwd=jhf6"
+      "searchText": "2027年国省考相丽君申论政治素养刷题班 百度批量新增 百度网盘批量导入：2027年国省考相丽君申论政治素养刷题班 b5tg baidu https://pan.baidu.com/s/196LTWTfchehv_94YTZ5kog?pwd=b5tg"
     },
     {
       "id": "r1738",
       "title": "2027国考陈老司申论上岸计划",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/11v3siC4yvcga3NmSzMIxxA?pwd=mfb8",
-      "code": "mfb8",
+      "url": "https://pan.baidu.com/s/1VpoGATwqTfnVIgO8qGaOaA?pwd=mbhk",
+      "code": "mbhk",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027国考陈老司申论上岸计划",
       "sources": [
@@ -30199,14 +30199,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027国考陈老司申论上岸计划 百度批量新增 百度网盘批量导入：2027国考陈老司申论上岸计划 mfb8 baidu https://pan.baidu.com/s/11v3siC4yvcga3NmSzMIxxA?pwd=mfb8"
+      "searchText": "2027国考陈老司申论上岸计划 百度批量新增 百度网盘批量导入：2027国考陈老司申论上岸计划 mbhk baidu https://pan.baidu.com/s/1VpoGATwqTfnVIgO8qGaOaA?pwd=mbhk"
     },
     {
       "id": "r1739",
       "title": "2027国考陈老司申论上岸计划",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1JgTC08IHPHgHNYVdLUCeTQ?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1z4EoXDjUkFjn2-befbVTCA?pwd=b5tg",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027国考陈老司申论上岸计划",
       "sources": [
@@ -30216,14 +30216,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027国考陈老司申论上岸计划 百度批量新增 百度网盘批量导入：2027国考陈老司申论上岸计划 jhf6 baidu https://pan.baidu.com/s/1JgTC08IHPHgHNYVdLUCeTQ?pwd=jhf6"
+      "searchText": "2027国考陈老司申论上岸计划 百度批量新增 百度网盘批量导入：2027国考陈老司申论上岸计划 b5tg baidu https://pan.baidu.com/s/1z4EoXDjUkFjn2-befbVTCA?pwd=b5tg"
     },
     {
       "id": "r1740",
       "title": "2027年袁东申论领跑营冲刺预测班",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/15-gIWVJj8WnbhVOZm2lcOQ?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/168gfyhxJKvTTINxTMCATPw?pwd=b5tg",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027年袁东申论领跑营冲刺预测班",
       "sources": [
@@ -30233,14 +30233,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027年袁东申论领跑营冲刺预测班 百度批量新增 百度网盘批量导入：2027年袁东申论领跑营冲刺预测班 jhf6 baidu https://pan.baidu.com/s/15-gIWVJj8WnbhVOZm2lcOQ?pwd=jhf6"
+      "searchText": "2027年袁东申论领跑营冲刺预测班 百度批量新增 百度网盘批量导入：2027年袁东申论领跑营冲刺预测班 b5tg baidu https://pan.baidu.com/s/168gfyhxJKvTTINxTMCATPw?pwd=b5tg"
     },
     {
       "id": "r1741",
       "title": "2027四海拾伊数量关系刷题课",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1f4-vO-B-DKxzUF3PSfrUjA?pwd=ixpg",
-      "code": "ixpg",
+      "url": "https://pan.baidu.com/s/17Rs7BRoRql1-UwhtK40xVg?pwd=54rr",
+      "code": "54rr",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027四海拾伊数量关系刷题课",
       "sources": [
@@ -30250,14 +30250,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027四海拾伊数量关系刷题课 百度批量新增 百度网盘批量导入：2027四海拾伊数量关系刷题课 ixpg baidu https://pan.baidu.com/s/1f4-vO-B-DKxzUF3PSfrUjA?pwd=ixpg"
+      "searchText": "2027四海拾伊数量关系刷题课 百度批量新增 百度网盘批量导入：2027四海拾伊数量关系刷题课 54rr baidu https://pan.baidu.com/s/17Rs7BRoRql1-UwhtK40xVg?pwd=54rr"
     },
     {
       "id": "r1742",
       "title": "2027四海拾伊数量关系刷题课",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1iCgTf6Mn8QgRfFU1Rcf1Uw?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1jVvun0MpIJ9vS37NY53_iQ?pwd=b5tg",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027四海拾伊数量关系刷题课",
       "sources": [
@@ -30267,14 +30267,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027四海拾伊数量关系刷题课 百度批量新增 百度网盘批量导入：2027四海拾伊数量关系刷题课 jhf6 baidu https://pan.baidu.com/s/1iCgTf6Mn8QgRfFU1Rcf1Uw?pwd=jhf6"
+      "searchText": "2027四海拾伊数量关系刷题课 百度批量新增 百度网盘批量导入：2027四海拾伊数量关系刷题课 b5tg baidu https://pan.baidu.com/s/1jVvun0MpIJ9vS37NY53_iQ?pwd=b5tg"
     },
     {
       "id": "r1743",
       "title": "2027四海拾伊数量基础理论课(1)",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1LCTfQc6rGDKSg1Y4zKhBuw?pwd=ixpg",
-      "code": "ixpg",
+      "url": "https://pan.baidu.com/s/1YKMChY3M3-aQ6MJJF1z8Vw?pwd=54rr",
+      "code": "54rr",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027四海拾伊数量基础理论课(1)",
       "sources": [
@@ -30284,14 +30284,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027四海拾伊数量基础理论课(1) 百度批量新增 百度网盘批量导入：2027四海拾伊数量基础理论课(1) ixpg baidu https://pan.baidu.com/s/1LCTfQc6rGDKSg1Y4zKhBuw?pwd=ixpg"
+      "searchText": "2027四海拾伊数量基础理论课(1) 百度批量新增 百度网盘批量导入：2027四海拾伊数量基础理论课(1) 54rr baidu https://pan.baidu.com/s/1YKMChY3M3-aQ6MJJF1z8Vw?pwd=54rr"
     },
     {
       "id": "r1744",
       "title": "2027上岸村邓健资料分析200题",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1f-FRYk76edP9hHb9agoTwA?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1wunhf-euYi8XgiiwLjctaA?pwd=b5tg",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027上岸村邓健资料分析200题",
       "sources": [
@@ -30301,14 +30301,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027上岸村邓健资料分析200题 百度批量新增 百度网盘批量导入：2027上岸村邓健资料分析200题 jhf6 baidu https://pan.baidu.com/s/1f-FRYk76edP9hHb9agoTwA?pwd=jhf6"
+      "searchText": "2027上岸村邓健资料分析200题 百度批量新增 百度网盘批量导入：2027上岸村邓健资料分析200题 b5tg baidu https://pan.baidu.com/s/1wunhf-euYi8XgiiwLjctaA?pwd=b5tg"
     },
     {
       "id": "r1745",
       "title": "2027行测王山东分王行测实战方法课",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1-4iAzRAEZqFrFvCyC7TnBw?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1PjylhbXSTO1AULyPj19hMg?pwd=b5tg",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027行测王山东分王行测实战方法课",
       "sources": [
@@ -30318,14 +30318,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027行测王山东分王行测实战方法课 百度批量新增 百度网盘批量导入：2027行测王山东分王行测实战方法课 jhf6 baidu https://pan.baidu.com/s/1-4iAzRAEZqFrFvCyC7TnBw?pwd=jhf6"
+      "searchText": "2027行测王山东分王行测实战方法课 百度批量新增 百度网盘批量导入：2027行测王山东分王行测实战方法课 b5tg baidu https://pan.baidu.com/s/1PjylhbXSTO1AULyPj19hMg?pwd=b5tg"
     },
     {
       "id": "r1746",
       "title": "2027超哥政治理论背诵手册 早自习",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1m8bB8BLcl1T4UV5LimLZEg?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1tqM83QMyvoxK3P8iNtmKTQ?pwd=b5tg",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027超哥政治理论背诵手册【早自习",
       "sources": [
@@ -30335,15 +30335,15 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027超哥政治理论背诵手册【早自习 百度批量新增 百度网盘批量导入：2027超哥政治理论背诵手册【早自习 jhf6 baidu https://pan.baidu.com/s/1m8bB8BLcl1T4UV5LimLZEg?pwd=jhf6 2027超哥政治理论背诵手册 早自习",
+      "searchText": "2027超哥政治理论背诵手册 早自习 百度批量新增 百度网盘批量导入：2027超哥政治理论背诵手册【早自习 b5tg baidu https://pan.baidu.com/s/1tqM83QMyvoxK3P8iNtmKTQ?pwd=b5tg",
       "sourceTitle": "2027超哥政治理论背诵手册【早自习"
     },
     {
       "id": "r1747",
       "title": "2027年时政是条线时政课（小Y在日记）",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1_WW7PgICsNbiy0jz3eeaew?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1Jqag0wrgWisExBRUV1ROSw?pwd=b5tg",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027年时政是条线时政课（小Y在日记）",
       "sources": [
@@ -30353,14 +30353,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027年时政是条线时政课（小Y在日记） 百度批量新增 百度网盘批量导入：2027年时政是条线时政课（小Y在日记） jhf6 baidu https://pan.baidu.com/s/1_WW7PgICsNbiy0jz3eeaew?pwd=jhf6"
+      "searchText": "2027年时政是条线时政课（小Y在日记） 百度批量新增 百度网盘批量导入：2027年时政是条线时政课（小Y在日记） b5tg baidu https://pan.baidu.com/s/1Jqag0wrgWisExBRUV1ROSw?pwd=b5tg"
     },
     {
       "id": "r1748",
       "title": "2027杨攀政治理论实战冲刺课",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1n48e0DyoehQekIfNrOdG6g?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1kN4vztIfyygHE5bLyPqrwg?pwd=b5tg",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027杨攀政治理论实战冲刺课",
       "sources": [
@@ -30370,14 +30370,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027杨攀政治理论实战冲刺课 百度批量新增 百度网盘批量导入：2027杨攀政治理论实战冲刺课 jhf6 baidu https://pan.baidu.com/s/1n48e0DyoehQekIfNrOdG6g?pwd=jhf6"
+      "searchText": "2027杨攀政治理论实战冲刺课 百度批量新增 百度网盘批量导入：2027杨攀政治理论实战冲刺课 b5tg baidu https://pan.baidu.com/s/1kN4vztIfyygHE5bLyPqrwg?pwd=b5tg"
     },
     {
       "id": "r1749",
       "title": "2027行测王山东分王政治理论蒙题技巧",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/179ODz74mRc7uDEt8uZF1Dg?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1OTHpFVyD89C_3R3zve-ogg?pwd=b5tg",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027行测王山东分王政治理论蒙题技巧",
       "sources": [
@@ -30387,14 +30387,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027行测王山东分王政治理论蒙题技巧 百度批量新增 百度网盘批量导入：2027行测王山东分王政治理论蒙题技巧 jhf6 baidu https://pan.baidu.com/s/179ODz74mRc7uDEt8uZF1Dg?pwd=jhf6"
+      "searchText": "2027行测王山东分王政治理论蒙题技巧 百度批量新增 百度网盘批量导入：2027行测王山东分王政治理论蒙题技巧 b5tg baidu https://pan.baidu.com/s/1OTHpFVyD89C_3R3zve-ogg?pwd=b5tg"
     },
     {
       "id": "r1750",
       "title": "107 2027邓健资料分析200题",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1-FF8PYXbuyKq9gjWJ1-R2w?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/15CeTcbXAcp397u3lwMvOCw?pwd=b5tg",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：107】2027邓健资料分析200题",
       "sources": [
@@ -30404,15 +30404,15 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "107】2027邓健资料分析200题 百度批量新增 百度网盘批量导入：107】2027邓健资料分析200题 jhf6 baidu https://pan.baidu.com/s/1-FF8PYXbuyKq9gjWJ1-R2w?pwd=jhf6 107 2027邓健资料分析200题",
+      "searchText": "107 2027邓健资料分析200题 百度批量新增 百度网盘批量导入：107】2027邓健资料分析200题 b5tg baidu https://pan.baidu.com/s/15CeTcbXAcp397u3lwMvOCw?pwd=b5tg",
       "sourceTitle": "107】2027邓健资料分析200题"
     },
     {
       "id": "r1751",
       "title": "白鹭国考申论真题讲解",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1U8aaOBg36Ky5__tAX4WdOg?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1mCqkWPzzFn1j3BWg1jlmcQ?pwd=b5tg",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：白鹭国考申论真题讲解",
       "sources": [
@@ -30422,14 +30422,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "白鹭国考申论真题讲解 百度批量新增 百度网盘批量导入：白鹭国考申论真题讲解 jhf6 baidu https://pan.baidu.com/s/1U8aaOBg36Ky5__tAX4WdOg?pwd=jhf6"
+      "searchText": "白鹭国考申论真题讲解 百度批量新增 百度网盘批量导入：白鹭国考申论真题讲解 b5tg baidu https://pan.baidu.com/s/1mCqkWPzzFn1j3BWg1jlmcQ?pwd=b5tg"
     },
     {
       "id": "r1752",
       "title": "2027白鹭申论破题阵突破营2.0",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1S46DZ7RI55jo1MSTMK9j-A?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1whC4hMEGwj5QYi5j8GZJ0g?pwd=b5tg",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：2027白鹭申论破题阵突破营2.0",
       "sources": [
@@ -30439,14 +30439,14 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "2027白鹭申论破题阵突破营2.0 百度批量新增 百度网盘批量导入：2027白鹭申论破题阵突破营2.0 jhf6 baidu https://pan.baidu.com/s/1S46DZ7RI55jo1MSTMK9j-A?pwd=jhf6"
+      "searchText": "2027白鹭申论破题阵突破营2.0 百度批量新增 百度网盘批量导入：2027白鹭申论破题阵突破营2.0 b5tg baidu https://pan.baidu.com/s/1whC4hMEGwj5QYi5j8GZJ0g?pwd=b5tg"
     },
     {
       "id": "r1753",
       "title": "数推 2027仲春之阳数字推理讲练集（理论+刷题）",
       "platform": "baidu",
-      "url": "https://pan.baidu.com/s/1ujHo6gYa3ldvOr9sWRvSLA?pwd=jhf6",
-      "code": "jhf6",
+      "url": "https://pan.baidu.com/s/1hJ0_AKAzmr2PJ0iQlRLj5A?pwd=b5tg",
+      "code": "b5tg",
       "section": "百度批量新增",
       "context": "百度网盘批量导入：数推】2027仲春之阳数字推理讲练集（理论+刷题）",
       "sources": [
@@ -30456,7 +30456,7 @@ window.PAN_SEARCH_DATA = {
           "section": "百度批量新增"
         }
       ],
-      "searchText": "数推】2027仲春之阳数字推理讲练集（理论+刷题） 百度批量新增 百度网盘批量导入：数推】2027仲春之阳数字推理讲练集（理论+刷题） jhf6 baidu https://pan.baidu.com/s/1ujHo6gYa3ldvOr9sWRvSLA?pwd=jhf6 数推 2027仲春之阳数字推理讲练集（理论+刷题）",
+      "searchText": "数推 2027仲春之阳数字推理讲练集（理论+刷题） 百度批量新增 百度网盘批量导入：数推】2027仲春之阳数字推理讲练集（理论+刷题） b5tg baidu https://pan.baidu.com/s/1hJ0_AKAzmr2PJ0iQlRLj5A?pwd=b5tg",
       "sourceTitle": "数推】2027仲春之阳数字推理讲练集（理论+刷题）"
     },
     {
@@ -31133,9 +31133,1952 @@ window.PAN_SEARCH_DATA = {
       "updatedAt": "2026-11-06T01:56:30.753Z",
       "searchText": "申论】2026袁东行政执法终极专项素材 申论 申论】2026袁东行政执法终极专项素材 链接：https://pan.quark.cn/s/0dbaf42f01c6 quark https://pan.quark.cn/s/0dbaf42f01c6 申论 2026袁东行政执法终极专项素材",
       "sourceTitle": "申论】2026袁东行政执法终极专项素材"
+    },
+    {
+      "id": "r1777",
+      "title": "E、留言资料",
+      "platform": "baidu",
+      "url": "https://pan.baidu.com/s/1eNYYHtz87k6WeR1G66-JHQ?pwd=sg7v",
+      "code": "sg7v",
+      "section": "百度批量新增",
+      "context": "百度网盘批量导入：E、留言资料",
+      "sources": [
+        {
+          "file": "admin-bulk-baidu",
+          "line": 58,
+          "section": "百度批量新增"
+        }
+      ],
+      "searchText": "E、留言资料 百度批量新增 百度网盘批量导入：E、留言资料 sg7v baidu https://pan.baidu.com/s/1eNYYHtz87k6WeR1G66-JHQ?pwd=sg7v"
+    },
+    {
+      "id": "r1778",
+      "title": "金融管理局",
+      "platform": "baidu",
+      "url": "https://pan.baidu.com/s/15wFzOtAGJa8IEBbP4GYz7w?pwd=9p45",
+      "code": "9p45",
+      "section": "百度批量新增",
+      "context": "百度网盘批量导入：金融管理局",
+      "sources": [
+        {
+          "file": "admin-bulk-baidu",
+          "line": 378,
+          "section": "百度批量新增"
+        }
+      ],
+      "searchText": "金融管理局 百度批量新增 百度网盘批量导入：金融管理局 9p45 baidu https://pan.baidu.com/s/15wFzOtAGJa8IEBbP4GYz7w?pwd=9p45"
+    },
+    {
+      "id": "r1779",
+      "title": "26国省考押题合集",
+      "platform": "baidu",
+      "url": "https://pan.baidu.com/s/1G8qHxU2mf_xdv_-UITrdQg?pwd=4kau",
+      "code": "4kau",
+      "section": "百度批量新增",
+      "context": "百度网盘批量导入：26国省考押题合集",
+      "sources": [
+        {
+          "file": "admin-bulk-baidu",
+          "line": 1390,
+          "section": "百度批量新增"
+        }
+      ],
+      "searchText": "26国省考押题合集 百度批量新增 百度网盘批量导入：26国省考押题合集 4kau baidu https://pan.baidu.com/s/1G8qHxU2mf_xdv_-UITrdQg?pwd=4kau"
+    },
+    {
+      "id": "r1780",
+      "title": "省考 2000-2025真题pdf",
+      "platform": "baidu",
+      "url": "https://pan.baidu.com/s/1QiZWs7D7nteeJtgWGV19XA?pwd=4kau",
+      "code": "4kau",
+      "section": "百度批量新增",
+      "context": "百度网盘批量导入：省考 2000-2025真题pdf",
+      "sources": [
+        {
+          "file": "admin-bulk-baidu",
+          "line": 1394,
+          "section": "百度批量新增"
+        }
+      ],
+      "searchText": "省考 2000-2025真题pdf 百度批量新增 百度网盘批量导入：省考 2000-2025真题pdf 4kau baidu https://pan.baidu.com/s/1QiZWs7D7nteeJtgWGV19XA?pwd=4kau"
+    },
+    {
+      "id": "r1781",
+      "title": "面试真题",
+      "platform": "baidu",
+      "url": "https://pan.baidu.com/s/1LtYT9knBrAJtpZogIzJcnQ?pwd=4kau",
+      "code": "4kau",
+      "section": "百度批量新增",
+      "context": "百度网盘批量导入：面试真题",
+      "sources": [
+        {
+          "file": "admin-bulk-baidu",
+          "line": 1398,
+          "section": "百度批量新增"
+        }
+      ],
+      "searchText": "面试真题 百度批量新增 百度网盘批量导入：面试真题 4kau baidu https://pan.baidu.com/s/1LtYT9knBrAJtpZogIzJcnQ?pwd=4kau"
+    },
+    {
+      "id": "r1782",
+      "title": "省考申论答案对比",
+      "platform": "baidu",
+      "url": "https://pan.baidu.com/s/1e_YzovXKasfxZWDdJWYUoQ?pwd=4kau",
+      "code": "4kau",
+      "section": "百度批量新增",
+      "context": "百度网盘批量导入：省考申论答案对比",
+      "sources": [
+        {
+          "file": "admin-bulk-baidu",
+          "line": 1402,
+          "section": "百度批量新增"
+        }
+      ],
+      "searchText": "省考申论答案对比 百度批量新增 百度网盘批量导入：省考申论答案对比 4kau baidu https://pan.baidu.com/s/1e_YzovXKasfxZWDdJWYUoQ?pwd=4kau"
+    },
+    {
+      "id": "r1783",
+      "title": "国考 2000-2025真题pdf",
+      "platform": "baidu",
+      "url": "https://pan.baidu.com/s/1aWiQoqYKwViT1mKrQ7jtlA?pwd=4kau",
+      "code": "4kau",
+      "section": "百度批量新增",
+      "context": "百度网盘批量导入：国考 2000-2025真题pdf",
+      "sources": [
+        {
+          "file": "admin-bulk-baidu",
+          "line": 1406,
+          "section": "百度批量新增"
+        }
+      ],
+      "searchText": "国考 2000-2025真题pdf 百度批量新增 百度网盘批量导入：国考 2000-2025真题pdf 4kau baidu https://pan.baidu.com/s/1aWiQoqYKwViT1mKrQ7jtlA?pwd=4kau"
+    },
+    {
+      "id": "r1784",
+      "title": "26考公笔记合集",
+      "platform": "baidu",
+      "url": "https://pan.baidu.com/s/1WS2g6QoLK8P5oBKPML1CcQ?pwd=4kau",
+      "code": "4kau",
+      "section": "百度批量新增",
+      "context": "百度网盘批量导入：26考公笔记合集",
+      "sources": [
+        {
+          "file": "admin-bulk-baidu",
+          "line": 1410,
+          "section": "百度批量新增"
+        }
+      ],
+      "searchText": "26考公笔记合集 百度批量新增 百度网盘批量导入：26考公笔记合集 4kau baidu https://pan.baidu.com/s/1WS2g6QoLK8P5oBKPML1CcQ?pwd=4kau"
     }
   ],
   "updateBatches": [
+    {
+      "id": "baidu-747ed41619b01be954ca41b8",
+      "platform": "baidu",
+      "publishedAt": "2026-11-30T10:16:35.372Z",
+      "entries": [
+        {
+          "title": "财会类",
+          "url": "https://pan.baidu.com/s/1Xb4yHp81qW1jw07IaxIEPg?pwd=kz44",
+          "code": "kz44"
+        },
+        {
+          "title": "国省考名师、模块分类",
+          "url": "https://pan.baidu.com/s/1JYjIFhhkm5uGZxceksL1Hg?pwd=kz44",
+          "code": "kz44"
+        },
+        {
+          "title": "教资教招",
+          "url": "https://pan.baidu.com/s/16hv2lQiWEX8VW1BAn4-dbQ?pwd=kz44",
+          "code": "kz44"
+        },
+        {
+          "title": "事业单位合集",
+          "url": "https://pan.baidu.com/s/1fvl8QR6Y4FYwfPF71Rbyng?pwd=kz44",
+          "code": "kz44"
+        },
+        {
+          "title": "公安、公专",
+          "url": "https://pan.baidu.com/s/1q4iFIXwF9MzhuIHu--MMTA?pwd=kz44",
+          "code": "kz44"
+        },
+        {
+          "title": "三扶一支",
+          "url": "https://pan.baidu.com/s/135T_TnfWqk6JgWGaXuwS4Q?pwd=kz44",
+          "code": "kz44"
+        },
+        {
+          "title": "面试",
+          "url": "https://pan.baidu.com/s/1Z_Y8A3JnG9Q2ZJQbgvq78A?pwd=kz44",
+          "code": "kz44"
+        },
+        {
+          "title": "军队文职",
+          "url": "https://pan.baidu.com/s/1QP7y-IhwDMUAibhgKawlqQ?pwd=kz44",
+          "code": "kz44"
+        },
+        {
+          "title": "2026社会工作者（初中高级）",
+          "url": "https://pan.baidu.com/s/1Oh7S0h8Jt_G9iuV6C_A0lA?pwd=kz44",
+          "code": "kz44"
+        },
+        {
+          "title": "D、成语积累晨读资料",
+          "url": "https://pan.baidu.com/s/19XAXipKOwiHGWgt3Es5m5g?pwd=gvuv",
+          "code": "gvuv"
+        },
+        {
+          "title": "A、2027公考合集",
+          "url": "https://pan.baidu.com/s/1obZOM32GBaPVLOMBUZR3_A?pwd=gvuv",
+          "code": "gvuv"
+        },
+        {
+          "title": "C、考公资料包（笔记题本真题）",
+          "url": "https://pan.baidu.com/s/1OFpbPkfYU_nitKnKoeU8_Q?pwd=gvuv",
+          "code": "gvuv"
+        },
+        {
+          "title": "B、2026公考合集",
+          "url": "https://pan.baidu.com/s/1NhTanmPxPE9BLdWka1Qihg?pwd=gvuv",
+          "code": "gvuv"
+        },
+        {
+          "title": "C、2027申论合集",
+          "url": "https://pan.baidu.com/s/1SZfEjok2i9d2koPUOhwKCA?pwd=sg7v",
+          "code": "sg7v"
+        },
+        {
+          "title": "E、留言资料",
+          "url": "https://pan.baidu.com/s/1eNYYHtz87k6WeR1G66-JHQ?pwd=sg7v",
+          "code": "sg7v"
+        },
+        {
+          "title": "A、2027机构合集（花生、超格、上岸村）",
+          "url": "https://pan.baidu.com/s/1jiQ_BSxSNdtLNTtkMF-F8Q?pwd=sg7v",
+          "code": "sg7v"
+        },
+        {
+          "title": "D、2027时政、公基合集",
+          "url": "https://pan.baidu.com/s/1XZRxB_DMGaOdUVL2SAS-Gw?pwd=sg7v",
+          "code": "sg7v"
+        },
+        {
+          "title": "B、2027行测名师合集",
+          "url": "https://pan.baidu.com/s/1NlXfFL-3TlTGIcodVNhByQ?pwd=sg7v",
+          "code": "sg7v"
+        },
+        {
+          "title": "科推 2027超格科学推理（适用于广东、北京、上海地区）",
+          "url": "https://pan.baidu.com/s/13c6y2F4AjpfRL5F5c9riGw?pwd=jfyg",
+          "code": "jfyg"
+        },
+        {
+          "title": "行测申论 2027超格行测+申论（五合一）酷酷刷刷题营（实战桶）",
+          "url": "https://pan.baidu.com/s/1aIC6IBmDRdR9GB0EfB4EDg?pwd=jfyg",
+          "code": "jfyg"
+        },
+        {
+          "title": "综应D 2027超格全国事业单位全程班D类（职测+综应）",
+          "url": "https://pan.baidu.com/s/1K-88X62j2Ms4w0c6xApIEg?pwd=jfyg",
+          "code": "jfyg"
+        },
+        {
+          "title": "政治常识 2027国省事考小黑政治理论常识全家桶",
+          "url": "https://pan.baidu.com/s/1QSpDUs_P3_RizW8be5z8ug?pwd=jfyg",
+          "code": "jfyg"
+        },
+        {
+          "title": "政治理论 2027超格璐璐马原带背刷题",
+          "url": "https://pan.baidu.com/s/18Al4xrdZBxtmA1SrSNE3Cw?pwd=jfyg",
+          "code": "jfyg"
+        },
+        {
+          "title": "2027国省考季四海公考行测海海刷1期",
+          "url": "https://pan.baidu.com/s/1jRTufDrqkRKMhdH4jixKBA?pwd=jfyg",
+          "code": "jfyg"
+        },
+        {
+          "title": "刷题 花生十三刷题合集",
+          "url": "https://pan.baidu.com/s/193l2X7Wvn001UwoTlSaEDA?pwd=jfyg",
+          "code": "jfyg"
+        },
+        {
+          "title": "H 海绵公考",
+          "url": "https://pan.baidu.com/s/13f7GkPohpPnJz4AmFXYVJg?pwd=jfyg",
+          "code": "jfyg"
+        },
+        {
+          "title": "2027上岸村林凡资料飞升200题",
+          "url": "https://pan.baidu.com/s/1F3YmSXGTC4vuuqa57sOb4Q?pwd=jfyg",
+          "code": "jfyg"
+        },
+        {
+          "title": "2026年四海拾伊15天速算训练营 61&62&63期",
+          "url": "https://pan.baidu.com/s/1b5kx9Da_fVxFRPfTi9y2Eg?pwd=jfyg",
+          "code": "jfyg"
+        },
+        {
+          "title": "王君涛丨27花生十三系统班政治理论听课笔记",
+          "url": "https://pan.baidu.com/s/1Wnj68uXFvA9SvafhfrbFBg?pwd=jfyg",
+          "code": "jfyg"
+        },
+        {
+          "title": "2027四海拾伊资料海海刷复盘(1)",
+          "url": "https://pan.baidu.com/s/1MLEHwAYUuctzFstz8CmF0w?pwd=jfyg",
+          "code": "jfyg"
+        },
+        {
+          "title": "政治理论 2027超哥国省考政治理论刷题课",
+          "url": "https://pan.baidu.com/s/1TtPeAas4vzz_OCE_cEvCDA?pwd=jfyg",
+          "code": "jfyg"
+        },
+        {
+          "title": "行测申论 2027超格行测+申论（六合一）实战公考理论速讲（实战桶）",
+          "url": "https://pan.baidu.com/s/1yHqgBUnCKEQq5eCX8AmiYw?pwd=jfyg",
+          "code": "jfyg"
+        },
+        {
+          "title": "行测申论 2027超格行测+申论（五合一）夸夸刷刷题营（精讲桶）",
+          "url": "https://pan.baidu.com/s/1i_juN5vZpteJ2XvzQV9elw?pwd=jfyg",
+          "code": "jfyg"
+        },
+        {
+          "title": "行测申论 2027超格行测+申论（五合一）超大杯刷题营（精讲桶）",
+          "url": "https://pan.baidu.com/s/1eO87XMpcrFeSKActPdcLdw?pwd=jfyg",
+          "code": "jfyg"
+        },
+        {
+          "title": "2027四海拾伊资料海海刷复盘",
+          "url": "https://pan.baidu.com/s/1CyHH9L_JDTARr8aDQiMe4A?pwd=jfyg",
+          "code": "jfyg"
+        },
+        {
+          "title": "行测申论 2027超格行测+申论（六合一）实战公考疯狂刷2500题（实战桶）",
+          "url": "https://pan.baidu.com/s/1PMYM8OlhO5aNkTHKCsnSGA?pwd=jfyg",
+          "code": "jfyg"
+        },
+        {
+          "title": "2027上岸村兰亭论道综A理论筑基",
+          "url": "https://pan.baidu.com/s/1nS9UMYt-kiOczon8tytLyw?pwd=jfyg",
+          "code": "jfyg"
+        },
+        {
+          "title": "2027四海拾伊数量基础理论课",
+          "url": "https://pan.baidu.com/s/1-nUa_2XW6RiX9CF9dCeThA?pwd=jfyg",
+          "code": "jfyg"
+        },
+        {
+          "title": "2027年刘文超小马哥行测申论360全程班",
+          "url": "https://pan.baidu.com/s/1SFTh9CvWZztKyIdZfbbPow?pwd=jfyg",
+          "code": "jfyg"
+        },
+        {
+          "title": "X 薛睿（MBA大师）",
+          "url": "https://pan.baidu.com/s/1OG_m0xLt7VPu3UiFnnHkSA?pwd=jfyg",
+          "code": "jfyg"
+        },
+        {
+          "title": "综应A 2027年事考超格综A夸夸刷刷题营",
+          "url": "https://pan.baidu.com/s/19qaEw0KjWVSoVjqmKmFDtA?pwd=jfyg",
+          "code": "jfyg"
+        },
+        {
+          "title": "2027上岸村行测5000题",
+          "url": "https://pan.baidu.com/s/1reI3J6hYVqKyrwN1b7m5qA?pwd=jfyg",
+          "code": "jfyg"
+        },
+        {
+          "title": "2027四海龙飞图推海海刷1期复盘",
+          "url": "https://pan.baidu.com/s/1DjXtUdjXcFBow-o6AFEyqg?pwd=jfyg",
+          "code": "jfyg"
+        },
+        {
+          "title": "2027上岸村李陈定义判断方法论",
+          "url": "https://pan.baidu.com/s/1Spv1nVNl1cv-zGdqh0EsVQ?pwd=jfyg",
+          "code": "jfyg"
+        },
+        {
+          "title": "2027国省考季花生十三飞扬系统班",
+          "url": "https://pan.baidu.com/s/1HPlEkcxjPLan_zOkbqG5sA?pwd=jfyg",
+          "code": "jfyg"
+        },
+        {
+          "title": "2027国省事考花生十三行测600题精讲课",
+          "url": "https://pan.baidu.com/s/1xJMBjOsonRQdcJ0qXl4csA?pwd=jfyg",
+          "code": "jfyg"
+        },
+        {
+          "title": "2027国省考季四海公考行测海海刷1期(1)",
+          "url": "https://pan.baidu.com/s/1yEqOpjdIJm7laF_2xuf7VQ?pwd=jfyg",
+          "code": "jfyg"
+        },
+        {
+          "title": "行政执法 2027超格阿萌省考行政执法专业课",
+          "url": "https://pan.baidu.com/s/1U0RX5wpHcARZ5jCHaB2hBA?pwd=jfyg",
+          "code": "jfyg"
+        },
+        {
+          "title": "政治理论 2027超哥政治理论时政热点小锦囊",
+          "url": "https://pan.baidu.com/s/15oRJkKsNCjNKQX77aJd9Dg?pwd=jfyg",
+          "code": "jfyg"
+        },
+        {
+          "title": "行测申论 2027超格行测+申论（六合一）理论实战班（精讲桶）",
+          "url": "https://pan.baidu.com/s/1TQ5xKfsbq2QAIUYuD3PLcQ?pwd=jfyg",
+          "code": "jfyg"
+        },
+        {
+          "title": "2026李铁河南三支一扶全家桶",
+          "url": "https://pan.baidu.com/s/16tv28J15AgAKv1l9QO0uOg?pwd=ucgt",
+          "code": "ucgt"
+        },
+        {
+          "title": "2026李铁全年时政",
+          "url": "https://pan.baidu.com/s/1ex-v13_vgI7lWU4L-lEI4A?pwd=ucgt",
+          "code": "ucgt"
+        },
+        {
+          "title": "政治理论 2027超哥国省考政治理论刷题课",
+          "url": "https://pan.baidu.com/s/1aSPzZkUuEHZ_aJSItSdu6Q?pwd=ucgt",
+          "code": "ucgt"
+        },
+        {
+          "title": "2025年时政讲练班 CG",
+          "url": "https://pan.baidu.com/s/15Oplvg1JRuBVyVp7MhCgOA?pwd=ucgt",
+          "code": "ucgt"
+        },
+        {
+          "title": "2027四海冯泽政治理论带背",
+          "url": "https://pan.baidu.com/s/19-GZ_aTshI-gBDjmMA2xYw?pwd=ucgt",
+          "code": "ucgt"
+        },
+        {
+          "title": "2026年时政讲练班 CG",
+          "url": "https://pan.baidu.com/s/1P0riFWLB6WYTHXFT68Cwgg?pwd=ucgt",
+          "code": "ucgt"
+        },
+        {
+          "title": "2025年千君全年时政",
+          "url": "https://pan.baidu.com/s/13bQUtus4bDWPXE9JVAOdoQ?pwd=ucgt",
+          "code": "ucgt"
+        },
+        {
+          "title": "政治理论 2027超哥政治理论时政热点小锦囊",
+          "url": "https://pan.baidu.com/s/1nYxn213xqB_qHSm0VSkiKg?pwd=ucgt",
+          "code": "ucgt"
+        },
+        {
+          "title": "2026秦明时政热点专项课",
+          "url": "https://pan.baidu.com/s/1E1eTUC5LmwzQ6nRngZ-MUg?pwd=ucgt",
+          "code": "ucgt"
+        },
+        {
+          "title": "2026年晨读",
+          "url": "https://pan.baidu.com/s/1pE8yK6urDfBgJa_sFvFoeg?pwd=ucgt",
+          "code": "ucgt"
+        },
+        {
+          "title": "2026年千君时政月月谈",
+          "url": "https://pan.baidu.com/s/1cUp_NRmjdfgQE4wZ4wd-Mw?pwd=ucgt",
+          "code": "ucgt"
+        },
+        {
+          "title": "2025秦明全年时政",
+          "url": "https://pan.baidu.com/s/1bhiKQm99OU9LCHefo9bDMQ?pwd=ucgt",
+          "code": "ucgt"
+        },
+        {
+          "title": "2027年时政是条线理论课（小Y在日记）",
+          "url": "https://pan.baidu.com/s/1JUGILYI_EnFxeyDVOEn6Ag?pwd=ucgt",
+          "code": "ucgt"
+        },
+        {
+          "title": "2026年马克时政梳理",
+          "url": "https://pan.baidu.com/s/1cmx-YRTCEWUFT9SkSxRnZA?pwd=ucgt",
+          "code": "ucgt"
+        },
+        {
+          "title": "2026年政治理论&全年时政 JS",
+          "url": "https://pan.baidu.com/s/1-RNd5G4tvdmT6hxvqW44Bg?pwd=ucgt",
+          "code": "ucgt"
+        },
+        {
+          "title": "2025李铁全年时政",
+          "url": "https://pan.baidu.com/s/1cnEYECkiLxfp5LOgJusDsA?pwd=ucgt",
+          "code": "ucgt"
+        },
+        {
+          "title": "2026年上岸村张薇公安时政点兵营",
+          "url": "https://pan.baidu.com/s/1pspcOGovG0_aXvDaPJ_QZg?pwd=ucgt",
+          "code": "ucgt"
+        },
+        {
+          "title": "李铁合集",
+          "url": "https://pan.baidu.com/s/1iKF6gACbsXbdDC04fDHhrQ?pwd=ucgt",
+          "code": "ucgt"
+        },
+        {
+          "title": "2027年国省考相丽君申论解题思维趣学营",
+          "url": "https://pan.baidu.com/s/12dJ0ZuSUn-V55YzYPhYvTQ?pwd=mbhk",
+          "code": "mbhk"
+        },
+        {
+          "title": "2027年袁东申论超大杯刷题提升班(1)",
+          "url": "https://pan.baidu.com/s/1FUYpXad26FJD50_l5v7oVg?pwd=mbhk",
+          "code": "mbhk"
+        },
+        {
+          "title": "2027小马哥申论理论+刷题全程班",
+          "url": "https://pan.baidu.com/s/1lnxLwa4HShYvsGovRB66ig?pwd=mbhk",
+          "code": "mbhk"
+        },
+        {
+          "title": "2027国考陈老司申论行政执法专项",
+          "url": "https://pan.baidu.com/s/1EkAjV7W2xT2Agp69KSazXQ?pwd=mbhk",
+          "code": "mbhk"
+        },
+        {
+          "title": "2027小张申论系统课 第24期",
+          "url": "https://pan.baidu.com/s/1R9nkNkW3q6QvXoYcSDSEnw?pwd=mbhk",
+          "code": "mbhk"
+        },
+        {
+          "title": "2027年袁东申论超大杯刷题提升班",
+          "url": "https://pan.baidu.com/s/1ftet2szflUC4Hufkvk-GOA?pwd=mbhk",
+          "code": "mbhk"
+        },
+        {
+          "title": "袁东丨27申论实战班基础课复盘笔记",
+          "url": "https://pan.baidu.com/s/1K_ByjTyID0O6jgFpV5QIEA?pwd=mbhk",
+          "code": "mbhk"
+        },
+        {
+          "title": "2027年袁东申论套题实战班(1)",
+          "url": "https://pan.baidu.com/s/1DIdoU2lZTjMLsUeRe1dFcw?pwd=mbhk",
+          "code": "mbhk"
+        },
+        {
+          "title": "2027年袁东申论套题实战班",
+          "url": "https://pan.baidu.com/s/1VifCNy8i6N4wkuZeKIhX8A?pwd=mbhk",
+          "code": "mbhk"
+        },
+        {
+          "title": "申论 2027站长申论基础班",
+          "url": "https://pan.baidu.com/s/1GJy7t-onaiu2s9Cq9uPPqw?pwd=mbhk",
+          "code": "mbhk"
+        },
+        {
+          "title": "2027李梦圆申论50题精刷营",
+          "url": "https://pan.baidu.com/s/1icZi3-IDNQlPkVOmwuIneA?pwd=mbhk",
+          "code": "mbhk"
+        },
+        {
+          "title": "2027公考隔壁班王老师申论速成通关课：“手把手”教你零基础到高分",
+          "url": "https://pan.baidu.com/s/1cYie390yGVCsN0ZbFpvgGQ?pwd=mbhk",
+          "code": "mbhk"
+        },
+        {
+          "title": "2027国考李小北申论系统班",
+          "url": "https://pan.baidu.com/s/1J-F3HLvzczjDDqH7BXZ-9g?pwd=mbhk",
+          "code": "mbhk"
+        },
+        {
+          "title": "2027 袁东合集",
+          "url": "https://pan.baidu.com/s/19vhwAf-Wnc96HaRVm-9qGQ?pwd=mbhk",
+          "code": "mbhk"
+        },
+        {
+          "title": "2027年国省考袁东申论大作文领跑营",
+          "url": "https://pan.baidu.com/s/1WcWzZsjGPYgwRr-Z_n8lLw?pwd=mbhk",
+          "code": "mbhk"
+        },
+        {
+          "title": "2027上岸村天琦申论高分的规则",
+          "url": "https://pan.baidu.com/s/1MQpC7Gw_zUZBjn1hiu3kCw?pwd=mbhk",
+          "code": "mbhk"
+        },
+        {
+          "title": "2027小张申论系统课 第24期 (1)",
+          "url": "https://pan.baidu.com/s/1tIH0iVYk4jOMO21NRPtmLQ?pwd=mbhk",
+          "code": "mbhk"
+        },
+        {
+          "title": "2026下天晓事业单位综A考前佛脚班",
+          "url": "https://pan.baidu.com/s/1GZNMejoxv5w4WRCTQEw6mg?pwd=mbhk",
+          "code": "mbhk"
+        },
+        {
+          "title": "2027年国省考相丽君申论政治素养刷题班",
+          "url": "https://pan.baidu.com/s/1UfUQbNqfcze1v0pWfzzW2g?pwd=mbhk",
+          "code": "mbhk"
+        },
+        {
+          "title": "B 白鹭",
+          "url": "https://pan.baidu.com/s/1JbeIoGUfGE7Q8Pps2-ebPA?pwd=mbhk",
+          "code": "mbhk"
+        },
+        {
+          "title": "2027国考陈老司申论上岸计划",
+          "url": "https://pan.baidu.com/s/1VpoGATwqTfnVIgO8qGaOaA?pwd=mbhk",
+          "code": "mbhk"
+        },
+        {
+          "title": "2027年国省考季袁东申论方法实战班",
+          "url": "https://pan.baidu.com/s/1ANHwrH_SFm5g73Tfej8dMQ?pwd=mbhk",
+          "code": "mbhk"
+        },
+        {
+          "title": "2027kiwi申论全程班",
+          "url": "https://pan.baidu.com/s/17hbknNkyQ8TglZXZHE6q-w?pwd=mbhk",
+          "code": "mbhk"
+        },
+        {
+          "title": "2027天晓申论理论课",
+          "url": "https://pan.baidu.com/s/1nAH9VJbVLvtObJaKPJyzSA?pwd=mbhk",
+          "code": "mbhk"
+        },
+        {
+          "title": "2027年袁东申论领跑营冲刺预测班",
+          "url": "https://pan.baidu.com/s/1sl8p_ZcNYDQWLLEmOePb3Q?pwd=mbhk",
+          "code": "mbhk"
+        },
+        {
+          "title": "2027白鹭申论扎马步特训营2.0",
+          "url": "https://pan.baidu.com/s/1REaglIL4VdkmUSoC_BvcAQ?pwd=mbhk",
+          "code": "mbhk"
+        },
+        {
+          "title": "金融管理局",
+          "url": "https://pan.baidu.com/s/15wFzOtAGJa8IEBbP4GYz7w?pwd=9p45",
+          "code": "9p45"
+        },
+        {
+          "title": "Y村“小套题”一期",
+          "url": "https://pan.baidu.com/s/1MoCvyUrOOQZ-HX_VgTKlig?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "言语 2027雨菲言语图文带背800词",
+          "url": "https://pan.baidu.com/s/1O6CeQL27XyNM5dPeJjwBoA?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027小P公考国省考数资判系统班",
+          "url": "https://pan.baidu.com/s/176dVJS7WdNIxdxOx2QvrKw?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027薛睿公考一拖五系统课（实战应用指南）",
+          "url": "https://pan.baidu.com/s/1dNsmXxwHFFK6SLu7dpOOEQ?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "Y局政治理论绝技秘籍",
+          "url": "https://pan.baidu.com/s/1dFosnguBHIWlKUssxuNB5w?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027羊圈圈不背成语600词",
+          "url": "https://pan.baidu.com/s/1qB5KLkZBBConDJjJAw1MyQ?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027语句表达千题册",
+          "url": "https://pan.baidu.com/s/1nG6zSdENagMYmq0s0Az4KQ?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027薛睿公考逻辑判断系统课",
+          "url": "https://pan.baidu.com/s/1no178KdEJnRKQYQrXS9VRw?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027四海拾伊数量基础理论课",
+          "url": "https://pan.baidu.com/s/18BA2Fh_DRc15VEA1X_tLtQ?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027类比推理千题册(1)",
+          "url": "https://pan.baidu.com/s/1zXEGBObZjkwhwl8tcNhcjg?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027王永恒资料分析三合一理论体系课",
+          "url": "https://pan.baidu.com/s/1BCgaD6R4rnG_Hq2jL96ITA?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027苏金朋判断推理系统课（图推逻辑类比定义）",
+          "url": "https://pan.baidu.com/s/1eFvkj5ST53dBt9kDeQSFWQ?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027国考大懒猫言语刷题课一期(1)",
+          "url": "https://pan.baidu.com/s/1Hn6MHUVUZNd-5ryE6PvQbQ?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "速算 高照抖音速算直播课",
+          "url": "https://pan.baidu.com/s/1T4wNz_M58AUycM3OiljT7g?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027图形推理千题册",
+          "url": "https://pan.baidu.com/s/1mFnGBX-joPgjcqVSD-En6g?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027薛睿国省事考图形推理24决",
+          "url": "https://pan.baidu.com/s/1gVYsBCm7SHW5rfGZxZHHOw?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027龙飞百大图形推理",
+          "url": "https://pan.baidu.com/s/1oz53Rv0MwbZdUmgSTppB5w?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027逻辑填空千题册",
+          "url": "https://pan.baidu.com/s/1GoOaDJTjQnIcnopfysq5lA?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "小P丨27资料分析理论课笔记",
+          "url": "https://pan.baidu.com/s/16YiP2bqQJL29n64XzJDUgw?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "人民日报（成语积累+逻辑填空）",
+          "url": "https://pan.baidu.com/s/1BvUfb2WV_oZ3SkQhhMfdAg?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027国考大懒猫言语刷题课二期",
+          "url": "https://pan.baidu.com/s/1iPtpIU9fJDUkqBLNSAwCKw?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "Z 朱曦",
+          "url": "https://pan.baidu.com/s/1L9eVxmCCzEWFzQYyuyiRMw?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2026版AJGK图推1000题",
+          "url": "https://pan.baidu.com/s/1Kb3m__UTY8GBOV0vZJ99sw?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027四海拾伊数量关系刷题课",
+          "url": "https://pan.baidu.com/s/17Rs7BRoRql1-UwhtK40xVg?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027陈怀安行测圣经判断推理系统课",
+          "url": "https://pan.baidu.com/s/13dR4yxAGJ_MRKZUFiCnONQ?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027图形推理千题册(1)",
+          "url": "https://pan.baidu.com/s/1DrYEq7TH5-drqoRc_7pfGQ?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027类比推理千题册",
+          "url": "https://pan.baidu.com/s/1EBfS4_bSvNNt67DRxJJjRg?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "言语 2027雨菲言语选词填空大满贯",
+          "url": "https://pan.baidu.com/s/1ytzPWkORefS6-VUjZQM96g?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027岳飞资料分析理论技巧班",
+          "url": "https://pan.baidu.com/s/1jcdRcjDAO10toIszgE2ZVw?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "青青草原“刷题班”三期",
+          "url": "https://pan.baidu.com/s/1N5uc1mev4Tcx9iKkv-a7fw?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027考季大懒猫言语刷刷刷直播课",
+          "url": "https://pan.baidu.com/s/1D7MGZYj2UogI8XC9c4tEPA?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "人民日报每日晨读（逐字稿+押题范文）",
+          "url": "https://pan.baidu.com/s/1v4oHssLCIEWv6-bmANn8RQ?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "人民日报每日精读（笔记+思维导图版）",
+          "url": "https://pan.baidu.com/s/1TnCrtlE1H1Rxc6Mv_a5K7g?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027语句表达千题册(1)",
+          "url": "https://pan.baidu.com/s/1ej83pWT6zBeEfi2GgC-ZRg?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027逻辑填空千题册(1)",
+          "url": "https://pan.baidu.com/s/1X-yrS18WdfBOg9loOexzNQ?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027国省考大懒猫言语理论课",
+          "url": "https://pan.baidu.com/s/18mOTB91lGr2BleRTmlpyBw?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027上岸村章晓铭图形推理1000题",
+          "url": "https://pan.baidu.com/s/1apUUdW2S-YMpPYEhsOvekQ?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "Z 张弓（上岸村）",
+          "url": "https://pan.baidu.com/s/1mxKsw6cATOTeRTAX_nq7VA?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027片段阅读千题册",
+          "url": "https://pan.baidu.com/s/1GhBa_7oYu2zDgM3-q-gx_Q?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2026版AJGK图推1000题(1)",
+          "url": "https://pan.baidu.com/s/1LhcoSVtvQ-N5IqbcsHBLwA?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027公考名师",
+          "url": "https://pan.baidu.com/s/154BEV2yvtlh7QPERDBfprg?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027片段阅读千题册(1)",
+          "url": "https://pan.baidu.com/s/1ZPZ04GFr3ywIjO0goqjfHg?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027薛睿逻辑328判断推理专题强化课",
+          "url": "https://pan.baidu.com/s/1J3s6jTBu801RsBXpCfpIMg?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027陈怀安行测圣经资料分析系统课(1)",
+          "url": "https://pan.baidu.com/s/1_u343goNKqSUE73uqEqrbQ?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027薛睿公考逻辑必刷678题",
+          "url": "https://pan.baidu.com/s/11yyX_oF_lZQIAKl-y1V7AQ?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027陈怀安行测圣经资料分析系统课",
+          "url": "https://pan.baidu.com/s/1YFAZeiRM-G7BUvhT5UQWVA?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027四海拾伊数量基础理论课(1)",
+          "url": "https://pan.baidu.com/s/1YKMChY3M3-aQ6MJJF1z8Vw?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "Y村通关刷题课一期",
+          "url": "https://pan.baidu.com/s/1fWJW92O7YK42Bura4t4WGQ?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "数资 2027牟立志数资夜生活",
+          "url": "https://pan.baidu.com/s/1ptemmW9FYF5145QEv2pwvA?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027逻辑判断千题册",
+          "url": "https://pan.baidu.com/s/1zM4btC7xrpZZD1E9U3vijQ?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "青青草原“刷题班”二期",
+          "url": "https://pan.baidu.com/s/1PJ5ZAxyabvX7bhf341a_gg?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "Y局DY直播视频录播系列（一）",
+          "url": "https://pan.baidu.com/s/1sj8dxmpByIQYOVeYda98yg?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027国考大懒猫言语刷题课一期",
+          "url": "https://pan.baidu.com/s/156Nhi7ZogasCz86BU15JRQ?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027超格系列（夸夸刷超大杯等）",
+          "url": "https://pan.baidu.com/s/16WXCzerK9GBYDXEeWENBeA?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027杨攀政治理论素养课-精读《求是》",
+          "url": "https://pan.baidu.com/s/18qnjlExPs0YSZvE8O69oGw?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027上岸村邓健资料分析200题",
+          "url": "https://pan.baidu.com/s/1wunhf-euYi8XgiiwLjctaA?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "X 薛睿（MBA大师）",
+          "url": "https://pan.baidu.com/s/1OaDrVnCUxEQPqC30ETvKzw?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "政治理论 2027超哥政治理论时政热点小锦囊",
+          "url": "https://pan.baidu.com/s/1YtvR88m154LOmu8Cn9TUNw?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027年国省考相丽君申论解题思维趣学营",
+          "url": "https://pan.baidu.com/s/1B0T4Z3eQicloPsYsriwE7Q?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "政治理论 2027超格璐璐马原带背刷题",
+          "url": "https://pan.baidu.com/s/1q0YQ5umXb5QS5RebUoMxTQ?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027国考陈老司申论上岸计划",
+          "url": "https://pan.baidu.com/s/1z4EoXDjUkFjn2-befbVTCA?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027天晓申论理论课",
+          "url": "https://pan.baidu.com/s/155Y_g7SOJmwfQrNEJ_eIeQ?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027国考齐麟晚自习",
+          "url": "https://pan.baidu.com/s/1aoOqwEJdhHbRc9ndd4HrFQ?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027上岸村兰亭论道综A理论筑基",
+          "url": "https://pan.baidu.com/s/1IuejlCGzcIl0xxypCCeSSw?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027草莓熊广东公考申论全程班",
+          "url": "https://pan.baidu.com/s/1SsAVSmYBXYDwcq7sTYHerQ?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027行测王山东分王行测实战方法课",
+          "url": "https://pan.baidu.com/s/1PjylhbXSTO1AULyPj19hMg?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027年小黑政治理论强化500题系列",
+          "url": "https://pan.baidu.com/s/1t1Fz2QZxTAw1UX-_CEwhmg?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027陈怀安行测圣经言语理解系统课",
+          "url": "https://pan.baidu.com/s/1NYurXb245mcsKtK4nQpG4g?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027超哥政治理论背诵手册 早自习",
+          "url": "https://pan.baidu.com/s/1tqM83QMyvoxK3P8iNtmKTQ?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027kiwi申论全程班",
+          "url": "https://pan.baidu.com/s/1jNkFnkqzhk6VqWS5_UOmdA?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "图推 2027刘义恒图形推理700题",
+          "url": "https://pan.baidu.com/s/176ti2utYzJcw44eby9rabQ?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027国考陈老司申论行政执法专项",
+          "url": "https://pan.baidu.com/s/1Yh2oDvYhqg_74mScFKW_8g?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027年时政是条线时政课（小Y在日记）",
+          "url": "https://pan.baidu.com/s/1Jqag0wrgWisExBRUV1ROSw?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027白鹭申论扎马步特训营2.0",
+          "url": "https://pan.baidu.com/s/1mOPg7uKpo_C3KeBGrBYHuQ?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027年时政是条线理论课（小Y在日记）",
+          "url": "https://pan.baidu.com/s/1hHZwzbqVowscB5MvakXVJw?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027郭熙言语高分“十二技",
+          "url": "https://pan.baidu.com/s/1VifXhlxoYqnztGdscO4oqw?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027杨攀政治理论基础课",
+          "url": "https://pan.baidu.com/s/17HEOR6vYTnjpVIbk69tq_Q?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027年国省考、选调笔试基础通关课 JS",
+          "url": "https://pan.baidu.com/s/1QEGdHcg_FEJcA4hR4MmT-g?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "27年刘义恒刘义恒理论实战课后思维导图",
+          "url": "https://pan.baidu.com/s/1DB49pxMqu7drq80vx8y8bA?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027上岸村王永恒资料分析母题研究",
+          "url": "https://pan.baidu.com/s/1e0M-EFDniqITyJvCPftnRg?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "半月谈＂四节课＂搞定申论",
+          "url": "https://pan.baidu.com/s/1MdlKI_MpTcjQczkpTh2uww?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027考季四海花生十三飞扬套题冲刺1期",
+          "url": "https://pan.baidu.com/s/1dDNXCO2yPaojM15wGsMkKg?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027上岸村天琦申论高分的规则",
+          "url": "https://pan.baidu.com/s/1EFFLxr9SxLjZ4SAZhCCJ-Q?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027上岸村王炎数量关系·讲练大满贯",
+          "url": "https://pan.baidu.com/s/11_88mTnPO1ZoSNICIBwpRQ?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027陈怀安行测小课堂",
+          "url": "https://pan.baidu.com/s/1x_M8-QHY5yflKzp5EC_TTw?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2026年钩不了沉大作文刷题班",
+          "url": "https://pan.baidu.com/s/158VD81JW27zym-_0gePZkQ?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "政治理论 2027超哥政治理论背诵手册（早自习）",
+          "url": "https://pan.baidu.com/s/12d9M5cO36MAR65sRrQGvyQ?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027上岸村李陈定义判断方法论",
+          "url": "https://pan.baidu.com/s/1xkzNVkHhS0mdUxOsQzppjg?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027陈怀安行测圣经判断推理系统课",
+          "url": "https://pan.baidu.com/s/1Oatb7d88l6kp0WDZbHBnsg?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027上岸村张弓言语选词大典",
+          "url": "https://pan.baidu.com/s/1fjaCDCl2Qiz3eifM1tEDkg?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027年杨柳岸申论系统课",
+          "url": "https://pan.baidu.com/s/1zpsMHOCXC9hAvyBk7vhfMA?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027刘义恒行测判断推理-理论实战",
+          "url": "https://pan.baidu.com/s/1tGoEghOnXmNkZnEP6gaUaA?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027国省事考花生十三行测600题精讲课",
+          "url": "https://pan.baidu.com/s/1yLrnQ4H8gmcg8hy47NnKuw?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027年袁东申论超大杯刷题提升班",
+          "url": "https://pan.baidu.com/s/1gEUaUhM4reCLQs9uW4T94Q?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027年刘文超小马哥行测申论360全程班",
+          "url": "https://pan.baidu.com/s/1RjvwG2Hb9RQ0xf6lNyDo9g?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027杨攀政治理论实战冲刺课",
+          "url": "https://pan.baidu.com/s/1kN4vztIfyygHE5bLyPqrwg?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "言语 2027雨菲言语选词填空600题",
+          "url": "https://pan.baidu.com/s/1_32iNC1vu4Vv6-alnP6Ruw?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027小P公考国省考数资判系统班",
+          "url": "https://pan.baidu.com/s/1Nv39iUM9B681iBXHaQbTAg?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027国省考上岸村天琦申论母题爆破班（100题）",
+          "url": "https://pan.baidu.com/s/1IeUei4xlsBYz-FDbQ67ESg?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027四海葛蓉逻辑填空刷题精讲",
+          "url": "https://pan.baidu.com/s/1E5-mhY5ewWkRF6gMPcex-g?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "科学推理合集",
+          "url": "https://pan.baidu.com/s/12RtvmxY-UJ1Z5a7lZPxw3A?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "言语 2027四海柳岩逻辑填空12天带练领读计划",
+          "url": "https://pan.baidu.com/s/10X-KxF-qDfRxzvRFKTMLVw?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027年国省考相丽君申论政治素养刷题班",
+          "url": "https://pan.baidu.com/s/196LTWTfchehv_94YTZ5kog?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027薛睿公考逻辑必刷678题",
+          "url": "https://pan.baidu.com/s/1KHG_0R2wpxotDDSpBOdslQ?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "行政执法 2027超格阿萌省考行政执法专业课",
+          "url": "https://pan.baidu.com/s/1liFDlRg797r4Y4nq1MzXYA?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027李梦圆申论50题精刷营",
+          "url": "https://pan.baidu.com/s/1xTwYhwEhfO7OKUhDpUZ52w?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027岳飞资料分析每日速算练习",
+          "url": "https://pan.baidu.com/s/1MDJrKRNA_2Od7TNbFIo0iw?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027上岸村天琦申论大作文技巧课",
+          "url": "https://pan.baidu.com/s/1ptLQ1MaozicT8PmYyNnGRQ?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027李焕国省事考逻辑判断系统课",
+          "url": "https://pan.baidu.com/s/1S80P28vGmdilVNIV20BuzA?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "政治理论押题",
+          "url": "https://pan.baidu.com/s/1YEpcdL2AAW1pWVpK5W2awg?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027国省考逻辑不楠判断推理理论课",
+          "url": "https://pan.baidu.com/s/1HllYBtQX4KMzurIclSrGVQ?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027年国省考袁东申论大作文领跑营",
+          "url": "https://pan.baidu.com/s/1Jjm4qpJtkuulbhcidF5V2g?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027上岸樱桃园广东申论系统课",
+          "url": "https://pan.baidu.com/s/16XVhlsWJbEVrOsTJhM1r9g?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027年公考薛睿逻辑判断系统课",
+          "url": "https://pan.baidu.com/s/1Dcv0fVRqhgFqWP-1Gz0OEw?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027行测王山东分王政治理论蒙题技巧",
+          "url": "https://pan.baidu.com/s/1OTHpFVyD89C_3R3zve-ogg?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027薛睿国省事考图形推理24决",
+          "url": "https://pan.baidu.com/s/18S5ijX7tR1lrVrm021I9vQ?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027四海龙飞图推海海刷1期复盘",
+          "url": "https://pan.baidu.com/s/1qu7HlQPNAFcdZE6QtExyeA?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027小马哥申论理论+刷题全程班",
+          "url": "https://pan.baidu.com/s/1K6LHsy-VmWaVAoViO5isVg?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027国考大懒猫言语刷题课一期",
+          "url": "https://pan.baidu.com/s/1WSrVJoa9GnrPLAWakDMz5w?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2026半月谈抄出申论80+第三季",
+          "url": "https://pan.baidu.com/s/1sSfW_PVhNUCRQWHrqIuRSQ?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027四海拾伊数量关系刷题课",
+          "url": "https://pan.baidu.com/s/1jVvun0MpIJ9vS37NY53_iQ?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027小张申论系统课 第24期",
+          "url": "https://pan.baidu.com/s/1lwIBlHYXJdU0kLBucomekw?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027李梦圆申论0圆精刷营",
+          "url": "https://pan.baidu.com/s/1pW8YaYBnDp5KUcuaqWs19g?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027国考大懒猫言语刷题课二期",
+          "url": "https://pan.baidu.com/s/1YmdN7dbU-L7SBxz3aFQZmg?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "申论 2027站长申论基础班",
+          "url": "https://pan.baidu.com/s/1pDe_9MtrGWEgVGfj0D5szQ?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027苏金朋判断推理系统课（图推逻辑类比定义）",
+          "url": "https://pan.baidu.com/s/1WDzGRtkLYd0Td_aS8IvgJg?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027国省考季花生十三飞扬系统班",
+          "url": "https://pan.baidu.com/s/167vKGa79-6AaC3l7GOriMQ?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027年江苏名优笔试通关专项课",
+          "url": "https://pan.baidu.com/s/1poDquvh-E5dP7UN3vzjIwQ?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027邓健资料分析200题",
+          "url": "https://pan.baidu.com/s/15CeTcbXAcp397u3lwMvOCw?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027花生十三逻辑判断600题精讲课",
+          "url": "https://pan.baidu.com/s/1itB8Idnj08K6P1mspfK2Nw?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "言语 2027雨菲言语选词填空大满贯",
+          "url": "https://pan.baidu.com/s/1ciaeMFXBeocvK5Y6iIS4bQ?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027年岳飞资料分析理论技巧班",
+          "url": "https://pan.baidu.com/s/1luBd6n5tL5SF4F14MlJGIg?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027考季大懒猫言语刷刷刷直播课",
+          "url": "https://pan.baidu.com/s/1uqqdgPeiv1N_Kd-Ev7bA9g?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027瞪哥院长私人定制上岸班",
+          "url": "https://pan.baidu.com/s/1kbKTdRsLhIcoL6qPu2s2mg?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027上岸村林凡资料分析筑基11层",
+          "url": "https://pan.baidu.com/s/1kVsLcungVSvv7WA_BDU_Bg?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027dudu广东省考申论系统课",
+          "url": "https://pan.baidu.com/s/1OckhJqidwZ6Dk8yw5tv4rg?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027龙飞百大图形推理",
+          "url": "https://pan.baidu.com/s/1PzZJJ8NC91V0-oOsGL_0Ow?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027上岸村黑马言语理解实战500题",
+          "url": "https://pan.baidu.com/s/1gDcks4ilC0m_3L6DKggwHQ?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027国省考大懒猫言语理论课",
+          "url": "https://pan.baidu.com/s/1_pdcEtLDeXEOayEX8s5vdA?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027年袁东申论领跑营冲刺预测班",
+          "url": "https://pan.baidu.com/s/168gfyhxJKvTTINxTMCATPw?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "海绵公考 省考十日速通，李焕&楚香凝&韩超&刘亚男",
+          "url": "https://pan.baidu.com/s/1bLINI1M6fVRNoPj7KGBp0w?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027考季四海公考君涛政治理论专项突破",
+          "url": "https://pan.baidu.com/s/1_4EgrNA4td9GLo3sVJ2GZQ?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027李梦圆申论理筑根基课",
+          "url": "https://pan.baidu.com/s/1q1hn7K5XGPiYbb01x1I4_g?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027薛睿逻辑328判断推理专题强化课",
+          "url": "https://pan.baidu.com/s/1vfA77KW8w_yNW1-9FWOlyQ?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027陈怀安行测圣经资料分析系统课",
+          "url": "https://pan.baidu.com/s/1NPTeNZOlXQJRee7icH1vkQ?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "白鹭国考申论真题讲解",
+          "url": "https://pan.baidu.com/s/1mCqkWPzzFn1j3BWg1jlmcQ?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "Z 朱曦",
+          "url": "https://pan.baidu.com/s/1egRgT3kNACfRJWqOJ4r6fw?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027年时政是条线思维课（小Y在日记）",
+          "url": "https://pan.baidu.com/s/1VLdSqWnd76D_-iFWkqNyIQ?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027年国省考季袁东申论方法实战班",
+          "url": "https://pan.baidu.com/s/102yx18req8mZkZyPw5k0-Q?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027唐宋算经速算思维课",
+          "url": "https://pan.baidu.com/s/1Hf3eyG0W7XjIpY28pcBL_A?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027白鹭申论破题阵突破营2.0",
+          "url": "https://pan.baidu.com/s/1whC4hMEGwj5QYi5j8GZJ0g?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027王永恒资料分析三合一理论体系课",
+          "url": "https://pan.baidu.com/s/1mUGLYXUSP6un0_-YnGwu-Q?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "数推 2027仲春之阳数字推理讲练集（理论+刷题）",
+          "url": "https://pan.baidu.com/s/1hJ0_AKAzmr2PJ0iQlRLj5A?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2026年为民公考国考真题精讲提升冲刺班",
+          "url": "https://pan.baidu.com/s/1RXbpTcY8Y2uAbPi9f3lAvg?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026忧郁牛牛考前冲刺押题全家桶（国考+小联考）",
+          "url": "https://pan.baidu.com/s/1r-FfEkesifCA9DkoV5uJEQ?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年国考大懒猫言语理解理论课",
+          "url": "https://pan.baidu.com/s/13gJ_H4X1dgZbowEGv8BO5g?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年时政是条线冲刺课",
+          "url": "https://pan.baidu.com/s/1UeWAjedMSINDjn4dtsRSDg?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "011 26爱打篮球的公考人资料分析加速度（速算＋理论+专项刷题）",
+          "url": "https://pan.baidu.com/s/1ukC-3wgZYFeehaFtPN0unQ?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "苏金鹏2026数量关系通关课（理论+拔高刷题）",
+          "url": "https://pan.baidu.com/s/1J8S4xs8UuZBa_3fpN-KV9g?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年CG（五合一）行测+申论夸夸刷",
+          "url": "https://pan.baidu.com/s/12hkOb6S5J6goQdjIwfuplw?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026小驴申论笔试系统课",
+          "url": "https://pan.baidu.com/s/17fSvYzNjG258uYOXwB8BRw?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026顾斐宝藏成语800词精讲",
+          "url": "https://pan.baidu.com/s/1KQLZjnDHJVoEFc4gWT7F1w?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年省考花生十三飞扬套题班1期",
+          "url": "https://pan.baidu.com/s/1RKhXuwxbiKEgUWQ1vfcXcg?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "超好运小bud",
+          "url": "https://pan.baidu.com/s/1eqL1mDdvxLoRKAMl8p2qoA?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年白鹭申论破题阵突破营",
+          "url": "https://pan.baidu.com/s/1n9tP3nEoYKMwlGPvbIpf_Q?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026省考袁东申论大作文专项冲刺班",
+          "url": "https://pan.baidu.com/s/1Bw6WkOTzslfJZN4Fjh6Vnw?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年国省事三考大姨夫三合一全家桶",
+          "url": "https://pan.baidu.com/s/1O0FI7X9vP6fxYE7g6owVEw?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年省考飞扬申论分析理解题早课",
+          "url": "https://pan.baidu.com/s/1EmcKP5kGJnr3EWV6BHwjTA?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年超小马省考笔试冲刺加油站",
+          "url": "https://pan.baidu.com/s/1A3_C8oUU3R90EjcMQhq8jg?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年天晓申论套卷刷题课（11套卷）",
+          "url": "https://pan.baidu.com/s/1yaiW56Psw39w9FlspRIN5A?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年超格行测申论（六合一）理论实战班",
+          "url": "https://pan.baidu.com/s/1dw4vKNxfa0sye82X1PZiCw?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年国省考小黑政治理论+常识判断系统班",
+          "url": "https://pan.baidu.com/s/1QwXhlDw1dfMIN-lC4eEe2Q?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026多省联考大宝小宝言语新春焕新刷题班",
+          "url": "https://pan.baidu.com/s/1ueslrwkbp85T6qatUw1Bmw?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026小张申论系统课",
+          "url": "https://pan.baidu.com/s/1ABKttga0hJbRhuvVNs5tqA?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年超哥政治理论背诵手册",
+          "url": "https://pan.baidu.com/s/1NKS-eArpVcEt-XtKKbZPog?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026晨宇言语大神思维体系课",
+          "url": "https://pan.baidu.com/s/1eeJtxNMS7iizMtSLkhpKpg?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年申论系统课：手把手教你零基础到高分 未雨",
+          "url": "https://pan.baidu.com/s/1zYBZBknu0EPaAoxhnqMRzA?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026多省联考大宝小宝言语冲刺绝杀十套卷",
+          "url": "https://pan.baidu.com/s/1w743kLloKazi6aalUsly2Q?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年阿里木江言语系统班",
+          "url": "https://pan.baidu.com/s/1DU4DffFXtxWi21DaVvyoFQ?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年柳岩逻辑填空必刷300题",
+          "url": "https://pan.baidu.com/s/1sWfYCjUlYJ7rHQf_RUw0ZA?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026省考龙飞判断试题精讲定义判断",
+          "url": "https://pan.baidu.com/s/1xOS1CIoRYheKHRdbuZIGKw?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年广东省考政治理论（考点速通）",
+          "url": "https://pan.baidu.com/s/1t41jvst49mbb-HywcgxKGg?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "资料估算拔高9讲+1000道最新五年真题 叽叽喳喳的公考",
+          "url": "https://pan.baidu.com/s/1pVDrwAzG-uzVvi-DacfnYA?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026山东省考备考资料",
+          "url": "https://pan.baidu.com/s/1XXDDoIazxuQSOMSldLFjVw?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026申论系统课 贺冲",
+          "url": "https://pan.baidu.com/s/1KrBLhXkXdgKne5mJ8yGA7g?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年花生十三全科争议题专项解析班",
+          "url": "https://pan.baidu.com/s/1lPGSGWcJb-D47ni3-ssBEg?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年国省考王军涛常识判断理论课",
+          "url": "https://pan.baidu.com/s/1tsxzGS9oWVa4Iyb60YzJnw?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "0001 2026袁东（初心公考）合集",
+          "url": "https://pan.baidu.com/s/1OprC8P_VV9SW9XD-Rb71JA?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026李铁314多省联考政治理论",
+          "url": "https://pan.baidu.com/s/185dNdi8rYchxi3yR07Zy-g?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年天晓申论理论课（新大纲）",
+          "url": "https://pan.baidu.com/s/1AyOA0znoGm8J_HNCm5FfFQ?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026四海逻辑判断600题刷题精讲班",
+          "url": "https://pan.baidu.com/s/1gRhbexS2slmkwnvQdKwg5w?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年龙飞立体图推理论刷题班",
+          "url": "https://pan.baidu.com/s/1EHItbGSDcHBCMR_vt-2Zow?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年花生十三飞扬行测申论套题二期",
+          "url": "https://pan.baidu.com/s/1kimqia_s7pJg1Cg33vMd9w?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年超哥政治理论冲刺大盘点",
+          "url": "https://pan.baidu.com/s/1UPcq-vtB478_Sn6pw5kFKA?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年青菜白玉汤判断推理体系课",
+          "url": "https://pan.baidu.com/s/1eygm_UCIrWu-CCUX6eRZIw?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年省考飞扬申论提出对策题早课",
+          "url": "https://pan.baidu.com/s/1MaxVMx_f1DiR47SFu2MKUw?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年超哥政治理论考前200题",
+          "url": "https://pan.baidu.com/s/1XT4ieFVmbikJut2nzVCi1w?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026龙飞平面图形推理筑基先行班",
+          "url": "https://pan.baidu.com/s/1s51IZK0OkPmQcAMnVCF_NQ?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年CG（五合一）行测+申论超大杯",
+          "url": "https://pan.baidu.com/s/15wRdb27C9i8TrhFgqC9SjQ?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年晨宇言语理解刷题课",
+          "url": "https://pan.baidu.com/s/1VhVIRaAUkVXvgiMBCINMlQ?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年四诗风雅颂言语",
+          "url": "https://pan.baidu.com/s/1DTxjDT29HYLTgei4uhx7PQ?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年国考过了暖冬笔试系统班",
+          "url": "https://pan.baidu.com/s/1zA4Do39tFwyKhZVKTiGIlg?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年上岸村国省考行测申论一卡通",
+          "url": "https://pan.baidu.com/s/1k3LbZdmEi1d0hYrW1mi2UQ?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026江苏省考申论通关班",
+          "url": "https://pan.baidu.com/s/1482ObHbAfTTQa5Ioil6qfw?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年老闻言语百日攻坚",
+          "url": "https://pan.baidu.com/s/1L7DH9E0GcFi0sUDTlR0Fag?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年省考初心行测领跑营理论刷题班",
+          "url": "https://pan.baidu.com/s/14q7MOqeLrtG9sKwbxR-MUg?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026笨鸟国考省考政治理论全家桶",
+          "url": "https://pan.baidu.com/s/11UOmA4xPcpfc3icuU4IMQw?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026厂长资料数量提升班",
+          "url": "https://pan.baidu.com/s/1qAh70CUkLA1oToBt-lWW2A?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年国考李铁政治理论冲刺课",
+          "url": "https://pan.baidu.com/s/1BIKubgdOtbz1p-e9wtd2DQ?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年老夫子申论公文素养课",
+          "url": "https://pan.baidu.com/s/1mEhWF8XnnZWugpce5TDx7A?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年江苏省考考前行测模考课 启禾",
+          "url": "https://pan.baidu.com/s/1-6FdhWE6cbLUfuLnKGAN4A?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年章晓铭硬核图推600题 上岸村",
+          "url": "https://pan.baidu.com/s/1jt_rvLMdW1VaZzZaloCS2A?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "套题班 2026年省考套卷实战班（10套卷）+冲刺点睛课程",
+          "url": "https://pan.baidu.com/s/1cog-gYwLbS0WSMDe91eMHw?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "广东省考名师专属",
+          "url": "https://pan.baidu.com/s/1Ao2S1u1s_61EJ2WbYK_qsQ?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026鸿哥数量旗舰班带刷题",
+          "url": "https://pan.baidu.com/s/1_dkPJiiLZtGejFGJ5jhhFg?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年飞扬申论大作文早课",
+          "url": "https://pan.baidu.com/s/1ygHJypOYVpCyK2YGfWFp1g?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "安徽省公务员考试财会视频课程",
+          "url": "https://pan.baidu.com/s/18mGRLtV6dmNTyIZ194tetg?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年省考CG行测申论超大杯刷题营",
+          "url": "https://pan.baidu.com/s/1oSqy7JNwAaHqmE_v4kuIUw?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "言语 2026省考柳岩逻辑填空刷题7天抢分计划",
+          "url": "https://pan.baidu.com/s/1aSdE50tBhtEcSVFyqA-eMg?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年国考飞扬申论热点梳理",
+          "url": "https://pan.baidu.com/s/1EFOvP96FvaGHua4iOgVDBg?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年国考珂佩申论基础班",
+          "url": "https://pan.baidu.com/s/1RVI5c2O1pJHcqdutpgx2NQ?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年龙飞平面图推500题刷题精讲班",
+          "url": "https://pan.baidu.com/s/18iO4Go7Xc2U4RUKhNwcc0g?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "言语 2026省考柳岩逻辑填空1000高频词闭环突破",
+          "url": "https://pan.baidu.com/s/1pV9fKQQW7S-uhzIt_h3knQ?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026天晓申论套卷批改班 11期",
+          "url": "https://pan.baidu.com/s/1ktRF-35iqew0E6ri4O8_Nw?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "数量关系系统理论课 叽叽喳喳的公考",
+          "url": "https://pan.baidu.com/s/16Dmiw-UQTMCgsS253X_bIw?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年金标尺四川定向乡镇公务员高端班",
+          "url": "https://pan.baidu.com/s/10YVgnohD2gWAIHKwM5auHg?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "新建文件夹",
+          "url": "https://pan.baidu.com/s/1sgCtyd2KzjBEK8wPE0aU9w?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026省考飞扬申论热点梳理",
+          "url": "https://pan.baidu.com/s/1FuP4KRfUVoiK87uSU4QQKA?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年飞扬申论综合题早课",
+          "url": "https://pan.baidu.com/s/1h4WWa9FXfJeS3GSUTYQQEg?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年上岸村王炎数量关系·讲练大满贯",
+          "url": "https://pan.baidu.com/s/1tds0cFjSwYBQgzC72TcLIg?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "政治理论 2026公考大姨夫军涛政治理论系统班",
+          "url": "https://pan.baidu.com/s/1uSmTL3Hn9vMYpia6Ox98TA?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "言语 2026省考&事业编雨菲言语冲刺预测班",
+          "url": "https://pan.baidu.com/s/1cCPSxOoFWjv-ubPim579Pg?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026国考大宝小宝言语刷题答疑课",
+          "url": "https://pan.baidu.com/s/1r-U4a9BYoW8Yh_YHOOF2IQ?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年四海拾伊资料分析600题",
+          "url": "https://pan.baidu.com/s/1GM0yjzRQRgO24JnPqRY_AA?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年江牧云申论十全大补抢分课",
+          "url": "https://pan.baidu.com/s/1_t0JYp0b_lpPylLh8ZzWHg?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "整理资料",
+          "url": "https://pan.baidu.com/s/1Cf_CaHR5e0QyuZ6FtisR4A?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "忧郁牛牛数量刷题",
+          "url": "https://pan.baidu.com/s/1s_FHeB5qw9Qvi4-3YftnjA?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年小黑政治理论常识全家桶",
+          "url": "https://pan.baidu.com/s/1PKQagorl_QVK-cbFASvJZQ?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年陈老司国考申论基础强化",
+          "url": "https://pan.baidu.com/s/1GJrieSmFwrHAnwd5qBbr1w?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026张远山国省考行政执法申论",
+          "url": "https://pan.baidu.com/s/1XX9Edjy_te1iDrlViYUHeA?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "公考冲刺上大分 数量关系冲刺课2026国考省考-叽叽喳喳",
+          "url": "https://pan.baidu.com/s/105gEf1eBv2dse8VohY9_-g?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年小张申论系统课 第22期",
+          "url": "https://pan.baidu.com/s/14uhi2ew-vhYrJecaS_PWDQ?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026AJGK图推视频解析",
+          "url": "https://pan.baidu.com/s/1L_7LWE-ZWZ9mgXAPnueeTA?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年跃跃公考广东行测1：1套题班",
+          "url": "https://pan.baidu.com/s/1Q6RciEVI4ZgPsK7uNMzGjw?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年忧郁牛牛行测训练营",
+          "url": "https://pan.baidu.com/s/1nPMn4KTveak6EnjHuqjJww?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年国考飞扬申论考前冲刺课",
+          "url": "https://pan.baidu.com/s/16AG2td7cqUBN6AjO2K5Qtw?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年小P公考数资判系统班",
+          "url": "https://pan.baidu.com/s/1YeVankBCnU7sO-tdjajkMw?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "人民日报经典素材",
+          "url": "https://pan.baidu.com/s/1kHPoaTKb1FL6XQ7NW0wlAg?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年高照数字推理460题",
+          "url": "https://pan.baidu.com/s/1e2IK-SS9Cw__Lq6ZhHVYnw?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年省考飞扬申论归纳概括题早课",
+          "url": "https://pan.baidu.com/s/1-UhzUMs_biGJieph8KSH9Q?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026站长申论",
+          "url": "https://pan.baidu.com/s/1ccuHl7FldWFmTpFnFa9YSA?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年小黑国省考政治理论考前必刷50题",
+          "url": "https://pan.baidu.com/s/1JLwqigcC1eS8QFxxLylkyA?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "26国省考押题合集",
+          "url": "https://pan.baidu.com/s/1G8qHxU2mf_xdv_-UITrdQg?pwd=4kau",
+          "code": "4kau"
+        },
+        {
+          "title": "省考 2000-2025真题pdf",
+          "url": "https://pan.baidu.com/s/1QiZWs7D7nteeJtgWGV19XA?pwd=4kau",
+          "code": "4kau"
+        },
+        {
+          "title": "面试真题",
+          "url": "https://pan.baidu.com/s/1LtYT9knBrAJtpZogIzJcnQ?pwd=4kau",
+          "code": "4kau"
+        },
+        {
+          "title": "省考申论答案对比",
+          "url": "https://pan.baidu.com/s/1e_YzovXKasfxZWDdJWYUoQ?pwd=4kau",
+          "code": "4kau"
+        },
+        {
+          "title": "国考 2000-2025真题pdf",
+          "url": "https://pan.baidu.com/s/1aWiQoqYKwViT1mKrQ7jtlA?pwd=4kau",
+          "code": "4kau"
+        },
+        {
+          "title": "26考公笔记合集",
+          "url": "https://pan.baidu.com/s/1WS2g6QoLK8P5oBKPML1CcQ?pwd=4kau",
+          "code": "4kau"
+        },
+        {
+          "title": "判断推理笔记",
+          "url": "https://pan.baidu.com/s/1Phc4mDgJ_9UGIIy6HkQuuA?pwd=beyd",
+          "code": "beyd"
+        },
+        {
+          "title": "2027资料包",
+          "url": "https://pan.baidu.com/s/1LpK3qICCPnmqh6t19NBu4g?pwd=beyd",
+          "code": "beyd"
+        },
+        {
+          "title": "数量关系",
+          "url": "https://pan.baidu.com/s/17jX2sECNxEea5hzH8Hrxyw?pwd=beyd",
+          "code": "beyd"
+        },
+        {
+          "title": "资料分析笔记",
+          "url": "https://pan.baidu.com/s/1wLz4BKnyOFq8zH3jZIWHag?pwd=beyd",
+          "code": "beyd"
+        },
+        {
+          "title": "花生十三",
+          "url": "https://pan.baidu.com/s/1eTg1ka7orAIDdDVfp8YY1g?pwd=beyd",
+          "code": "beyd"
+        },
+        {
+          "title": "数量关系笔记",
+          "url": "https://pan.baidu.com/s/1Ej4egjiJvUSNagGTEvDqmA?pwd=beyd",
+          "code": "beyd"
+        },
+        {
+          "title": "言语理解笔记",
+          "url": "https://pan.baidu.com/s/1gvKUkCgGN6V0tS-HtIEugg?pwd=beyd",
+          "code": "beyd"
+        }
+      ]
+    },
     {
       "id": "quark-cf2dc28424408d9dfaa087e4",
       "platform": "quark",
