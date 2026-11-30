@@ -4337,9 +4337,9 @@
     "989e680da66fac5603e100aaaa10879d930b87663461306c4dadfec33d159e23": {
       "category": "others",
       "group": "计算机",
-      "manual": false,
-      "revision": 1,
-      "updatedAt": "2026-11-30T14:31:09.530Z"
+      "manual": true,
+      "revision": 2,
+      "updatedAt": "2026-11-30T14:45:39.368Z"
     },
     "5489120ce57e3a26e7c2a695724b0648ddd9b9472c423876f1ffbdb023c6b132": {
       "category": "civil",
@@ -12217,5 +12217,5 @@
       "updatedAt": "2026-11-30T14:31:09.535Z"
     }
   },
-  "updatedAt": "2026-11-30T14:31:09.535Z"
+  "updatedAt": "2026-11-30T14:45:39.368Z"
 }
