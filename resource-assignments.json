@@ -11301,10 +11301,10 @@
     },
     "da55e88c63b1c213bc56cde50862b746596a62a0578a564b8e6ffe55c15fba80": {
       "category": "civil",
-      "group": "综合资料",
-      "manual": false,
-      "revision": 1,
-      "updatedAt": "2026-11-30T14:31:09.535Z"
+      "group": "行测·职测",
+      "manual": true,
+      "revision": 2,
+      "updatedAt": "2026-11-30T15:22:54.202Z"
     },
     "a2f75e2ad3a8545dbf2b41ef79c562859fbc2b027fb750f70ff0fe028bf3909f": {
       "category": "civil",
@@ -12217,5 +12217,5 @@
       "updatedAt": "2026-11-30T14:31:09.535Z"
     }
   },
-  "updatedAt": "2026-11-30T15:22:36.144Z"
+  "updatedAt": "2026-11-30T15:22:54.202Z"
 }
