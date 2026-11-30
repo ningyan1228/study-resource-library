@@ -6324,10 +6324,10 @@
     },
     "128bd3d121be717f9d77acf47a61808e32292812c7baed51c0cb0856f4dea989": {
       "category": "civil",
-      "group": "行测·职测",
-      "manual": false,
-      "revision": 1,
-      "updatedAt": "2026-11-30T14:31:09.531Z"
+      "group": "申论",
+      "manual": true,
+      "revision": 2,
+      "updatedAt": "2026-11-30T14:56:26.278Z"
     },
     "0d8eb7b3a8996e23f0b7d06fb8156cefc38026d8a12612735c5d9df982d944fd": {
       "category": "civil",
@@ -12217,5 +12217,5 @@
       "updatedAt": "2026-11-30T14:31:09.535Z"
     }
   },
-  "updatedAt": "2026-11-30T14:45:39.368Z"
+  "updatedAt": "2026-11-30T14:56:26.278Z"
 }
