@@ -267,3 +267,33 @@
 @layer literary-room {
  @media(min-width:901px){body.ink-master figure.ink-mountain-motto{top:95px!important;width:240px!important}}
 }
+/* Dark ink palette: readable text and paper-backed illustrated controls. */
+@layer literary-room {
+ html body.ink-master:not(.theme-light) #top .hero-copy>p,
+ html body.ink-master:not(.theme-light) .ink-more-services>summary span,
+ html body.ink-master:not(.theme-light) .ink-more-services .companion-heading p,
+ html body.ink-master:not(.theme-light) .ink-more-services .countdown-list :is(span,small),
+ html body.ink-master:not(.theme-light) .ink-more-services .featured-item>span,
+ html body.ink-master:not(.theme-light) .ink-more-services .checkin-bar-message,
+ html body.ink-master:not(.theme-light) .ink-more-services .checkin-bar-message small{color:#d5d8cd!important}
+ html body.ink-master:not(.theme-light) .ink-mountain-motto-art{filter:invert(.9) grayscale(1)!important}
+ html body.ink-master:not(.theme-light) figure.ink-mountain-motto{opacity:1!important}
+ html body.ink-master:not(.theme-light) .ink-mountain-motto figcaption{color:#eef0e6!important;text-shadow:none!important}
+ html body.ink-master:not(.theme-light) #top .hero-copy #heroSearchButton,
+ html body.ink-master:not(.theme-light) #top .hero-copy #heroSearchButton:hover,
+ html body.ink-master:not(.theme-light) #focusPrimary{background-color:#eee9dc!important;color:#252a22!important;text-shadow:none!important;filter:none!important}
+ html body.ink-master:not(.theme-light) .ink-focus-settings-body{background:#30382f!important;color:#eef0e6!important;border-color:#777e6c!important}
+ html body.ink-master:not(.theme-light) .ink-focus-settings-body :is(label,p,small,summary),
+ html body.ink-master:not(.theme-light) .ink-focus-settings-body button{color:#e1e5d8!important;text-shadow:none!important}
+ html body.ink-master:not(.theme-light) .ink-focus-settings-body select{background:#222a23!important;color:#eef0e6!important;border:1px solid #818974!important}
+ html body.ink-master:not(.theme-light) .ink-focus-settings-body button{background:#3e493b!important;border-color:#818974!important}
+ html body.ink-master:not(.theme-light) .ink-focus-settings-body button:disabled{color:#b5bcad!important;background:#30382f!important;opacity:.65!important}
+ html body.ink-master:not(.theme-light) .ink-more-services .quick-entry-icon{filter:invert(.85) grayscale(1)}
+ html body.ink-master:not(.theme-light) .ink-more-services :is(h2,strong,a,button){color:#eef0e6!important}
+}
+@layer literary-room {
+ html body.ink-master:not(.theme-light) #top .hero-copy>p::first-line{color:#d5d8cd!important}
+ html body.ink-master:not(.theme-light) #top .hero-copy #heroSearchButton,html body.ink-master:not(.theme-light) #top .hero-copy #heroSearchButton:hover{background:#eee9dc url('assets/ink-koi-transparent.webp') left center / auto 100% no-repeat!important;color:#252a22!important}
+ html body.ink-master:not(.theme-light) #disclaimer :is(p,a,small){color:#cdd2c4!important}
+ @media(max-width:900px){html body.ink-master:not(.theme-light) #top .hero-copy #heroSearchButton,html body.ink-master:not(.theme-light) #top .hero-copy #heroSearchButton:hover{background-size:86px auto!important}}
+}
