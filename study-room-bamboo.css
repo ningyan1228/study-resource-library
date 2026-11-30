@@ -40,3 +40,6 @@ body{background-repeat:no-repeat}
 .task-edit-actions{text-align:right;margin-top:4px}.task-edit-actions button{font-size:13px;border:0;border-bottom:1px solid #a79978;border-radius:0;background:none;padding:2px 0;color:#626c42}
 .task-editor{margin:10px 0;padding:10px;border:1px solid #b4a886;background:#faf4e9e0;border-radius:4px}.task-editor[hidden]{display:none}.task-editor label{display:block;font-size:14px}.task-editor input{width:100%;box-sizing:border-box;margin:6px 0 8px;padding:7px 9px;border:1px solid #aa9d7e;border-radius:4px;background:#fffaf0;font:inherit;font-size:16px;color:#293019}.task-editor>div{display:flex;gap:8px}.task-editor button{padding:3px 14px;font-size:14px}.task-editor small{display:block;color:#9b3e29;font-size:13px;margin-top:4px}
 .classroom-seat .seat-task{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+
+/* Custom duration shares the existing compact preset row. */
+.timer-presets{grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.timer-presets button{font-size:16px}.timer-presets button:disabled{opacity:.65}#durationMinutes{width:100%;padding:10px 12px;border:1px solid #a79a73;border-radius:5px;background:#fff9eb;color:#293019;font:inherit}#durationMinutes:focus-visible{outline:2px solid #8a9165;outline-offset:2px}

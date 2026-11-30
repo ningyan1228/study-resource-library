@@ -7,7 +7,7 @@
   <title>上岸自习室｜学习资源库</title>
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
   
-  <link rel="stylesheet" href="study-room-bamboo.css?v=20261130-tasks2" />
+  <link rel="stylesheet" href="study-room-bamboo.css?v=20261130-duration1" />
 <link rel="stylesheet" href="typography.css?v=20261129-wenkai" />
 <link rel="stylesheet" href="study-sundial.css?v=20261130-cinnabar5" />
 <link rel="stylesheet" href="study-settlement.css?v=20261130-1" />
@@ -33,7 +33,7 @@
         <section class="room-card focus-card" aria-labelledby="focusTitle">
           <div class="card-heading"><div><small>FOCUS DESK</small><h2 id="focusTitle">我的专注桌</h2></div><span id="todayFocusCount">今日 0 次</span></div>
           <button id="focusSummary" class="focus-summary-link" type="button">今日小结 · 导出卡片</button><div class="timer-face" aria-live="polite"><time id="pomodoroTime">25:00</time><span id="pomodoroStatus">准备开始</span></div>
-          <div class="timer-presets" role="group" aria-label="专注时长"><button type="button" data-minutes="25" class="is-active">25 分钟</button><button type="button" data-minutes="45">45 分钟</button><button type="button" data-minutes="60">60 分钟</button></div>
+          <div class="timer-presets" role="group" aria-label="专注时长"><button type="button" data-minutes="25" class="is-active">25 分钟</button><button type="button" data-minutes="45">45 分钟</button><button type="button" data-minutes="60">60 分钟</button><button id="customDuration" type="button">自定义</button></div>
           <label class="field-label">选择座位：<select id="studySeat"><option value="">暂不入座</option></select></label><label class="field-label">学习任务：<select id="studyTask"><optgroup label="行测四大板块"><option>言语理解</option><option>资料分析</option><option>数量关系</option><option>判断推理</option></optgroup><optgroup label="考公综合"><option>申论</option><option>时政</option><option>公基</option><option>刷题</option><option>晚自习</option></optgroup><optgroup label="其他"><option>面试</option><option>整理资料</option><option>安静自习</option></optgroup></select></label>
           <div class="task-edit-actions"><button id="editStudyTask" type="button">自定义 / 编辑学习内容</button></div><div id="taskEditor" class="task-editor" hidden><label for="customStudyTask">本馆学习内容</label><input id="customStudyTask" type="text" maxlength="32" placeholder="例如：背诵专业课第三章" /><div><button id="saveStudyTask" type="button">保存</button><button id="cancelStudyTask" type="button">取消</button></div><small id="taskEditError" role="status"></small></div><div class="timer-actions"><button id="pomodoroStart" type="button" class="primary">开始专注</button><button id="pomodoroReset" type="button" class="quiet">重置</button></div>
           <p class="room-hint">计时与完成次数只保存在你的当前浏览器。</p>
@@ -54,10 +54,11 @@
     </section>
     <footer class="room-footer"><span>保持专注，慢慢上岸。</span></footer>
   </main>
+  <dialog id="durationDialog" class="study-settlement" aria-labelledby="durationTitle"><h2 id="durationTitle">自定义专注时长</h2><form id="durationForm"><p><label for="durationMinutes">分钟（1–240）</label></p><input id="durationMinutes" type="number" min="1" max="240" step="1" required inputmode="numeric" value="90" /><p>应用后将从所选时长重新计时。</p><p id="durationError" role="status"></p><div class="settlement-actions"><button type="submit">应用时长</button><button id="cancelDuration" type="button">取消</button></div></form></dialog>
   <script>window.STUDY_RESOURCE_API_BASE = "https://study-resource-api.gjsx.uno";</script>
   <script src="focus-study-card.js?v=20261130-settlement1"></script>
 <script src="study-settlement.js?v=20261130-1"></script>
-<script src="study-room.js?v=20261130-settlement1"></script>
+<script src="study-room.js?v=20261130-duration1"></script>
   <script src="study-sundial.js?v=20261130-1"></script>
 </body>
 </html>

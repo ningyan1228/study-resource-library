@@ -66,6 +66,7 @@
   function renderTimer() {
     const minutes = String(Math.floor(remaining / 60)).padStart(2, "0"), seconds = String(remaining % 60).padStart(2, "0");
     el.time.textContent = `${minutes}:${seconds}`;
+    document.querySelectorAll("[data-minutes], #customDuration").forEach(button => { button.disabled = running; });
     el.status.textContent = running ? "正在专注中" : resting ? "休息中 · 座位保留" : "准备开始";
     el.start.textContent = running ? "暂停" : remaining === duration ? "开始专注" : "继续专注";
     document.title = running ? `${minutes}:${seconds}｜上岸自习室` : "上岸自习室｜学习资源库";
@@ -87,8 +88,28 @@
   document.querySelectorAll("[data-minutes]").forEach(button => button.addEventListener("click", () => {
     if (running) return;
     duration = Number(button.dataset.minutes) * 60; remaining = duration;
+    $("#customDuration").classList.remove("is-active");
     document.querySelectorAll("[data-minutes]").forEach(item => item.classList.toggle("is-active", item === button)); renderTimer();
   }));
+  const durationDialog = $("#durationDialog"), durationInput = $("#durationMinutes");
+  $("#customDuration").addEventListener("click", () => {
+    if (running) return;
+    const savedMinutes = storage.get("study-room-custom-minutes-v1", 90);
+    durationInput.value = Number.isInteger(savedMinutes) && savedMinutes >= 1 && savedMinutes <= 240 ? savedMinutes : 90;
+    $("#durationError").textContent = ""; durationDialog.showModal(); durationInput.focus(); durationInput.select();
+  });
+  $("#cancelDuration").addEventListener("click", () => durationDialog.close());
+  durationDialog.addEventListener("close", () => $("#customDuration").focus());
+  $("#durationForm").addEventListener("submit", event => {
+    event.preventDefault();
+    const minutes = Number(durationInput.value);
+    if (running || !Number.isInteger(minutes) || minutes < 1 || minutes > 240) { $("#durationError").textContent = "请输入 1–240 的整数分钟。"; return; }
+    duration = minutes * 60; remaining = duration;
+    storage.set("study-room-custom-minutes-v1", minutes);
+    document.querySelectorAll("[data-minutes]").forEach(button => button.classList.remove("is-active"));
+    $("#customDuration").textContent = minutes + " 分钟"; $("#customDuration").classList.add("is-active");
+    renderTimer(); durationDialog.close();
+  });
   function renderRooms() {
     const focused = document.activeElement?.dataset?.room;
     el.halls.replaceChildren();
