@@ -1312,10 +1312,10 @@
     },
     "6183485b8c342f42a7853e255c6c8f5e40a8538951ad33ec9bc70aa71dec28f2": {
       "category": "civil",
-      "group": "综合资料",
-      "manual": false,
-      "revision": 1,
-      "updatedAt": "2026-11-30T14:31:09.528Z"
+      "group": "真题·模考复盘",
+      "manual": true,
+      "revision": 2,
+      "updatedAt": "2026-11-30T15:26:45.923Z"
     },
     "b67d4841ee8883b066255e86607e505891e852544fbf9ef4227bdaa280627bd5": {
       "category": "civil",
@@ -12217,5 +12217,5 @@
       "updatedAt": "2026-11-30T14:31:09.535Z"
     }
   },
-  "updatedAt": "2026-11-30T15:26:17.087Z"
+  "updatedAt": "2026-11-30T15:26:45.923Z"
 }
