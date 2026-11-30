@@ -297,3 +297,12 @@
  html body.ink-master:not(.theme-light) #disclaimer :is(p,a,small){color:#cdd2c4!important}
  @media(max-width:900px){html body.ink-master:not(.theme-light) #top .hero-copy #heroSearchButton,html body.ink-master:not(.theme-light) #top .hero-copy #heroSearchButton:hover{background-size:86px auto!important}}
 }
+@layer literary-room {
+ body.ink-master #top a.study-room-entry{display:block!important;text-decoration:none!important;color:var(--ink)!important;cursor:pointer;transition:transform .18s ease,outline-color .18s ease;outline:1px solid transparent;outline-offset:-1px}
+ body.ink-master #top a.study-room-entry:hover{transform:translateY(-3px)!important;outline-color:#92977c88}
+ body.ink-master #top a.study-room-entry:focus-visible{outline:3px solid #a53c30;outline-offset:3px}
+ body.ink-master #top a.study-room-entry #focusCompanionTitle{font-size:22px!important;line-height:1.5!important}
+ body.ink-master #top a.study-room-entry .study-room-invitation{display:block!important;font-size:16px!important;line-height:1.8!important;margin:22px 0 8px!important;position:relative;z-index:1}
+ body.ink-master #top a.study-room-entry .study-room-entry-swing{display:block;width:150px;height:100px;object-fit:contain;object-position:left center;mix-blend-mode:multiply;margin:4px 0 0}
+ @media(prefers-reduced-motion:reduce){body.ink-master #top a.study-room-entry{transition:none}}
+}

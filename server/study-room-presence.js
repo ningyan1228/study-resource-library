@@ -6,7 +6,7 @@ const EXPAND_AT = 29;
 const TTL_MS = 120000;
 const TYPES = { gk: "公考", ky: "考研", zh: "综合" };
 const EXAMS = new Set(["公务员", "事业单位", "教招教资", "考研", "其他"]);
-const STAGES = new Set(["起步", "基础", "强化", "冲刺", "面试"]);
+const STAGES = new Set(["起步", "基础", "强化", "冲刺", "面试", "复试"]);
 const TASKS = new Set(["言语理解", "资料分析", "数量关系", "判断推理", "申论", "时政", "公基", "刷题", "晚自习", "面试", "整理资料", "安静自习"]);
 const REGIONS = new Set(["未选择", "北京", "天津", "河北", "山西", "内蒙古", "辽宁", "吉林", "黑龙江", "上海", "江苏", "浙江", "安徽", "福建", "江西", "山东", "河南", "湖北", "湖南", "广东", "广西", "海南", "重庆", "四川", "贵州", "云南", "西藏", "陕西", "甘肃", "青海", "宁夏", "新疆"]);
 function parseRoom(value = "gk") {
@@ -16,6 +16,12 @@ function parseRoom(value = "gk") {
   return { id: String(value), type: match[1], number };
 }
 function roomId(type, number) { return number === 1 ? type : `${type}-${number}`; }
+function normalizeTask(value) {
+  if (typeof value !== "string") return "安静自习";
+  const text = value.replace(/[\u0000-\u001f\u007f-\u009f\u202a-\u202e\u2066-\u2069]/g, " ").replace(/\s+/g, " ").trim();
+  if ([...text].length > 32) throw new Error("学习内容最多 32 个字");
+  return text || "安静自习";
+}
 function roomName(room) {
   const names = ["", "", "二", "三", "四", "五", "六", "七", "八", "九", "十"];
   return TYPES[room.type] + (room.number === 1 ? "" : names[room.number] || String(room.number)) + "馆";
@@ -62,7 +68,7 @@ module.exports = function createStudyRoomPresence({ now = Date.now } = {}) {
       examType: EXAMS.has(raw.examType) ? raw.examType : "公务员",
       stage: STAGES.has(raw.stage) ? raw.stage : "基础",
       region: REGIONS.has(raw.region) ? raw.region : "未选择",
-      task: TASKS.has(raw.task) ? raw.task : "安静自习",
+      task: normalizeTask(raw.task),
       activityState: ["focus", "break", "idle"].includes(raw.activityState) ? raw.activityState : raw.task && raw.task !== "安静自习" ? "focus" : "idle"
     };
   }
@@ -73,7 +79,8 @@ module.exports = function createStudyRoomPresence({ now = Date.now } = {}) {
     const selected = rooms.find(room => room.id === requested.id) || rooms.find(room => room.id === requested.type);
     const occupants = [...people.values()].filter(person => person.roomId === selected.id);
     const others = occupants.filter(person => person.id !== view.id);
-    const taskCounts = Object.fromEntries([...TASKS].map(task => [task, occupants.filter(person => person.task === task).length]));
+    const taskCounts = Object.assign(Object.create(null), Object.fromEntries([...TASKS].map(task => [task, 0])));
+    for (const person of occupants) taskCounts[person.task] = (taskCounts[person.task] || 0) + 1;
     return {
       roomId: selected.id, roomName: selected.name, rooms, capacity: CAPACITY,
       onlineCount: occupants.length, totalOnlineCount: people.size, taskCounts,

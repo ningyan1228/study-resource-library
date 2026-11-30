@@ -15,19 +15,51 @@
   let rooms = baseRooms, seats = [], currentRequest = null, mutating = false, refreshQueued = false;
   const el = { time: $("#pomodoroTime"), status: $("#pomodoroStatus"), start: $("#pomodoroStart"), reset: $("#pomodoroReset"), task: $("#studyTask"), exam: $("#examType"), stage: $("#studyStage"), region: $("#studyRegion"), connection: $("#roomConnection"), seats: $("#classroomSeats"), seatNote: $("#seatSelectionNote"), seat: $("#studySeat"), halls: $("#studyRoomHalls") };
   const fields = [[el.task, "task"], [el.exam, "examType"], [el.stage, "stage"], [el.region, "region"]];
+  const taskKey = "study-room-tasks-v1";
+  const rememberedTasks = storage.get(taskKey, {});
+  const taskMemory = rememberedTasks && typeof rememberedTasks === "object" ? rememberedTasks : {};
+  const taskSets = {
+    gk: [["行测四大板块", ["言语理解", "资料分析", "数量关系", "判断推理"]], ["考公综合", ["申论", "时政", "公基", "刷题", "晚自习", "面试", "整理资料", "安静自习"]]],
+    ky: [["考研公共课", ["考研政治", "英语一", "英语二", "数学一", "数学二", "数学三"]], ["专业与复试", ["专业课一", "专业课二", "专业课背诵", "真题练习", "复试专业课", "复试英语", "整理笔记"]]],
+    zh: [["通用学习", ["自主学习", "阅读", "写作", "外语学习", "课程学习", "作业练习", "技能学习", "整理笔记"]]]
+  };
+  const taskFamily = roomId => roomId.split("-")[0];
+  const taskDefault = family => family === "gk" ? "刷题" : taskSets[family][0][1][0];
+  if (!taskMemory[taskFamily(profile.roomId)]) taskMemory[taskFamily(profile.roomId)] = { value: taskFamily(profile.roomId) === "gk" ? profile.task : taskDefault(taskFamily(profile.roomId)) };
+  profile.task = taskMemory[taskFamily(profile.roomId)].value || taskDefault(taskFamily(profile.roomId));
+  function renderTaskOptions() {
+    const family = taskFamily(profile.roomId), presets = taskSets[family];
+    el.task.replaceChildren();
+    for (const [name, values] of presets) { const group = document.createElement("optgroup"); group.label = name; values.forEach(value => group.append(new Option(value, value))); el.task.append(group); }
+    const custom = taskMemory[family]?.custom;
+    const extra = new Set([custom, profile.task].filter(value => value && !presets.some(([, values]) => values.includes(value))));
+    if (extra.size) { const group = document.createElement("optgroup"); group.label = "我的学习内容"; extra.forEach(value => group.append(new Option(value, value))); el.task.append(group); }
+    const stage = profile.stage === "面试" && family === "ky" ? "复试" : profile.stage === "复试" && family !== "ky" ? "面试" : profile.stage;
+    el.stage.replaceChildren(...["起步", "基础", "强化", "冲刺", family === "ky" ? "复试" : "面试"].map(value => new Option(value, value)));
+    profile.stage = stage;
+  }
   const activity = () => running ? "focus" : resting ? "break" : "idle";
   const labelForSeat = id => { const index = Number(String(id).split("-seat-").pop()) - 1; return `${String.fromCharCode(65 + Math.floor(index / 6))}${index % 6 + 1}`; };
   const escape = text => String(text).replace(/[&<>"']/g, char => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[char]);
   function updateText(id, value) { const node = $(id); if (node) node.textContent = String(value); }
-  function syncFields() { fields.forEach(([node, key]) => { node.value = profile[key]; }); el.seat.value = profile.seatId; }
+  function syncFields() { renderTaskOptions(); fields.forEach(([node, key]) => { node.value = profile[key]; }); el.seat.value = profile.seatId; }
   function setBusy() {
     el.halls.setAttribute("aria-busy", String(mutating));
     fields.forEach(([node]) => { node.disabled = mutating; }); el.seat.disabled = mutating;
+    $("#editStudyTask").disabled = mutating; $("#saveStudyTask").disabled = mutating;
     el.halls.querySelectorAll("button").forEach(button => { button.disabled = mutating; });
     el.seats.querySelectorAll("button").forEach(button => { button.disabled = mutating || button.dataset.occupied === "true"; });
   }
   fields.forEach(([node, key]) => node.addEventListener("change", () => changeProfile({ [key]: node.value })));
   el.seat.addEventListener("change", () => changeProfile({ seatId: el.seat.value }));
+  $("#editStudyTask").addEventListener("click", () => { $("#customStudyTask").value = profile.task; $("#taskEditor").hidden = false; $("#taskEditError").textContent = ""; $("#customStudyTask").focus(); });
+  $("#cancelStudyTask").addEventListener("click", () => { $("#taskEditor").hidden = true; $("#editStudyTask").focus(); });
+  $("#saveStudyTask").addEventListener("click", async () => {
+    const value = $("#customStudyTask").value.replace(/\s+/g, " ").trim();
+    if (!value || [...value].length > 32) { $("#taskEditError").textContent = "请填写 1–32 个字的学习内容。"; return; }
+    if (await changeProfile({ task: value })) { taskMemory[taskFamily(profile.roomId)].custom = value; storage.set(taskKey, taskMemory); $("#taskEditor").hidden = true; syncFields(); $("#editStudyTask").focus(); }
+  });
+  $("#customStudyTask").addEventListener("keydown", event => { if (event.key === "Enter" && !event.isComposing) { event.preventDefault(); $("#saveStudyTask").click(); } if (event.key === "Escape") $("#cancelStudyTask").click(); });
   function todayKey() { return new Date().toLocaleDateString("sv-SE", { timeZone: "Asia/Shanghai" }); }
   function focusCount() { return Number(storage.get(focusKey, {})[todayKey()] || 0); }
   function renderFocusCount() { updateText("#todayFocusCount", `今日 ${focusCount()} 次`); }
@@ -95,6 +127,7 @@
   function accept(data, next) {
     if (!Array.isArray(data.rooms) || !Array.isArray(data.seats) || !validRoom(data.roomId)) throw new Error("自习室正在更新，请稍后刷新");
     profile = { ...next, roomId: data.roomId, seatId: data.roomId === next.roomId ? next.seatId : "" };
+    taskMemory[taskFamily(profile.roomId)] = { ...taskMemory[taskFamily(profile.roomId)], value: profile.task }; storage.set(taskKey, taskMemory);
     storage.set(roomKey, profile); rooms = data.rooms; seats = data.seats;
     updateText("#studyRoomOnline", data.onlineCount ?? 0); updateText("#allRoomsOnline", data.totalOnlineCount ?? 0); updateText("#classroomOnline", data.onlineCount ?? 0);
     updateText("#matchExam", data.match?.sameExam ?? 0); updateText("#matchStage", data.match?.sameStage ?? 0); updateText("#matchRegion", data.match?.sameRegion ?? 0);
@@ -130,8 +163,18 @@
   async function changeProfile(patch) {
     if (mutating) return;
     mutating = true; setBusy();
-    try { if (currentRequest) await currentRequest; await send({ ...profile, ...patch }); }
-    catch (error) { showError(error); syncFields(); }
+    try {
+      if (currentRequest) await currentRequest;
+      if (patch.roomId) {
+        const family = taskFamily(patch.roomId);
+        patch.task = taskMemory[family]?.value || taskDefault(family);
+        patch.examType = family === "ky" ? "考研" : family === "gk" && profile.examType === "考研" ? "公务员" : family === "zh" ? "其他" : profile.examType;
+        patch.stage = family === "ky" && profile.stage === "面试" ? "复试" : family !== "ky" && profile.stage === "复试" ? "面试" : profile.stage;
+        $("#taskEditor").hidden = true;
+      }
+      await send({ ...profile, ...patch }); return true;
+    }
+    catch (error) { showError(error); syncFields(); return false; }
     finally { mutating = false; setBusy(); flushRefresh(); }
   }
   document.addEventListener("visibilitychange", () => { if (!document.hidden) reportPresence(); });

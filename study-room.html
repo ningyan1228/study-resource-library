@@ -7,8 +7,9 @@
   <title>上岸自习室｜学习资源库</title>
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
   
-  <link rel="stylesheet" href="study-room-bamboo.css?v=20261130-halls1" />
+  <link rel="stylesheet" href="study-room-bamboo.css?v=20261130-tasks2" />
 <link rel="stylesheet" href="typography.css?v=20261129-wenkai" />
+<link rel="stylesheet" href="study-sundial.css?v=20261130-1" />
 </head>
 <body class="bamboo-room">
   <main class="room-shell">
@@ -21,6 +22,7 @@
     <section class="room-scene" aria-label="匿名线上自习室">
       <div class="scene-copy"><h2>坐下，专心做完眼前这一件事。</h2><span id="roomConnection" role="status">正在连接自习室…</span></div>
       <div class="online-badge"><span class="people-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="16" cy="10" r="4"/><path d="M8 27v-4a8 8 0 0 1 16 0v4ZM7 15a4 4 0 1 1 3-7M25 15a4 4 0 1 0-3-7M6 17a7 7 0 0 0-4 6v3h4M26 17a7 7 0 0 1 4 6v3h-4"/></svg></span><strong id="studyRoomOnline">0</strong><span>位同学正在自习</span><small class="all-rooms-count">全馆共 <b id="allRoomsOnline">0</b> 人</small></div>
+      <figure id="studySundial" class="study-sundial" aria-label="本地时间日晷"><div class="sundial-face" aria-hidden="true"><img src="assets/study-sundial.webp" width="480" height="480" alt="" /><svg class="sundial-shadow-layer" viewBox="0 0 220 220"><path class="sundial-shadow" d="M110 110 L101 57 A54 54 0 0 1 119 57 Z" /></svg><svg class="sundial-labels" viewBox="0 0 220 220"></svg></div><figcaption><time></time></figcaption></figure>
       <div class="scene-inscription" aria-hidden="true">静心笃学<span>书院</span></div>
     </section>
 
@@ -32,7 +34,7 @@
           <div class="timer-face" aria-live="polite"><time id="pomodoroTime">25:00</time><span id="pomodoroStatus">准备开始</span></div>
           <div class="timer-presets" role="group" aria-label="专注时长"><button type="button" data-minutes="25" class="is-active">25 分钟</button><button type="button" data-minutes="45">45 分钟</button><button type="button" data-minutes="60">60 分钟</button></div>
           <label class="field-label">选择座位：<select id="studySeat"><option value="">暂不入座</option></select></label><label class="field-label">学习任务：<select id="studyTask"><optgroup label="行测四大板块"><option>言语理解</option><option>资料分析</option><option>数量关系</option><option>判断推理</option></optgroup><optgroup label="考公综合"><option>申论</option><option>时政</option><option>公基</option><option>刷题</option><option>晚自习</option></optgroup><optgroup label="其他"><option>面试</option><option>整理资料</option><option>安静自习</option></optgroup></select></label>
-          <div class="timer-actions"><button id="pomodoroStart" type="button" class="primary">开始专注</button><button id="pomodoroReset" type="button" class="quiet">重置</button></div>
+          <div class="task-edit-actions"><button id="editStudyTask" type="button">自定义 / 编辑学习内容</button></div><div id="taskEditor" class="task-editor" hidden><label for="customStudyTask">本馆学习内容</label><input id="customStudyTask" type="text" maxlength="32" placeholder="例如：背诵专业课第三章" /><div><button id="saveStudyTask" type="button">保存</button><button id="cancelStudyTask" type="button">取消</button></div><small id="taskEditError" role="status"></small></div><div class="timer-actions"><button id="pomodoroStart" type="button" class="primary">开始专注</button><button id="pomodoroReset" type="button" class="quiet">重置</button></div>
           <p class="room-hint">计时与完成次数只保存在你的当前浏览器。</p>
         </section>
         <section class="room-card partner-card" aria-labelledby="partnerTitle">
@@ -52,6 +54,7 @@
     <footer class="room-footer"><span>保持专注，慢慢上岸。</span></footer>
   </main>
   <script>window.STUDY_RESOURCE_API_BASE = "https://study-resource-api.gjsx.uno";</script>
-  <script src="study-room.js?v=20261130-halls1"></script>
+  <script src="study-room.js?v=20261130-tasks2"></script>
+  <script src="study-sundial.js?v=20261130-1"></script>
 </body>
 </html>
