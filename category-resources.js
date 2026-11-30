@@ -1,5 +1,5 @@
 (async () => {
-  const $ = id => document.getElementById(id), version = '20261130-list3';
+  const $ = id => document.getElementById(id), version = '20261130-ownership4';
   document.body.classList.add('civil-category');
   const section = window.RESOURCE_CATALOG.find(s => s.id === new URLSearchParams(location.search).get('id'));
   if (!section || section.id === 'start') return;
@@ -21,21 +21,22 @@
     const open=link('打开资料 ↗',item.url);open.className='entry-open';actions.append(open);
     const b=node('button','复制链接','entry-copy');b.type='button';b.onclick=()=>copy(item.url,'链接');actions.append(b);
     if(item.platform==='baidu') {const code=node('button',item.code?'复制提取码':'未提供提取码','entry-copy');code.type='button';code.disabled=!item.code;code.title=item.code?'提取码：'+item.code:'原数据未提供提取码';code.onclick=()=>copy(item.code,'提取码');actions.append(code);}
-    li.append(h,actions);return li;
+    li.append(h,actions);if(item.id&&window.CategoryEditor)window.CategoryEditor.attach(li,item);return li;
   }
   const original=node('details',null,'category-source civil-original');original.id='civilOriginalDirectory';original.append(node('summary','飞书目录入口（原版）'));
   const oldList=node('ul',null,'resource-list');section.items.forEach(i=>oldList.append(row(i)));original.append(oldList);document.querySelector('.category-source').before(original);
   const load = src => new Promise((resolve,reject)=>{const s=node('script');s.src=src+'?v='+version;s.onload=resolve;s.onerror=reject;document.head.append(s);});
   const api=window.STUDY_RESOURCE_API_BASE || 'https://study-resource-api.gjsx.uno';
-  async function fetchJson(path) {const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),8000);try{const r=await fetch(api+path,{signal:controller.signal});if(!r.ok)throw Error(r.status);return await r.json();}finally{clearTimeout(timer);}}
+  async function fetchJson(path) {const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),15000);try{const r=await fetch(api+path,{signal:controller.signal});if(!r.ok)throw Error(r.status);return await r.json();}finally{clearTimeout(timer);}}
   try {
-    const [, , extras, health] = await Promise.all([load('civil-resource-rules.js').then(()=>load('resource-category-rules.js')),load('pan-search-data.js'),fetchJson('/api/pan-links').catch(()=>null),fetchJson('/api/link-health').catch(()=>null)]);
-    const rules=window.ResourceCategoryRules;
-    if(!Array.isArray(window.PAN_SEARCH_DATA?.items))throw Error('missing data');
-    const {categories,audit}=rules.collect(window.PAN_SEARCH_DATA.items,extras?.items||[],health?.hiddenUrls||[]);
-    const items=categories[section.id]; window.categoryResourceAudit=audit;
-    const syncNote=extras && health ? '' : ' · 在线更新暂未同步';
-    $('sourceNote').textContent=`本页接入搜索库 pan-search-data.js，并合并后台增量及失效链接记录；当前展示 ${items.length} 条网盘资源。按标题关键词优先、原分类辅助归类，每条资源仅归属一个分类页。${syncNote}`;
+    const snapshot=await fetchJson('/api/resource-categories');
+    if(!snapshot.ok||!snapshot.categories||!snapshot.groups)throw Error('missing assignments');
+    const rules={groups:snapshot.groups};let items=snapshot.categories[section.id];window.categoryResourceAudit=snapshot.audit;
+    const syncNote='';
+    $('sourceNote').textContent=`本页接入搜索库，并使用已保存的归属；当前展示 ${items.length} 条网盘资源。人工归属不会被自动重算覆盖。`;
+    let editorToken='';try{const fragment=new URLSearchParams(location.hash.slice(1));if(fragment.has('category-edit')){sessionStorage.setItem('category-editor-session',fragment.get('category-edit'));history.replaceState(null,'',location.pathname+location.search);}editorToken=sessionStorage.getItem('category-editor-session')||'';}catch{}
+    if(editorToken){await load('category-editor.js');const authorized=await window.CategoryEditor.authorize({api,token:editorToken,groups:snapshot.groups,labels:snapshot.labels,onSaved:result=>{items=result.categories[section.id];items.forEach(i=>facetCache.set(i,facets(i)));window.categoryResourceAudit=result.audit;$('sourceNote').textContent=`本页使用已保存的归属，当前展示 ${items.length} 条网盘资源。人工归属不会被自动重算覆盖。`;if(!items.some(i=>i.group===expanded))expanded=rules.groups[section.id].find(g=>items.some(i=>i.group===g));render();}});if(!authorized){try{sessionStorage.removeItem('category-editor-session');}catch{}}
+    }
     const notes=document.querySelectorAll('.category-source:not(.civil-original) p');
     if(notes[1])notes[1].textContent='保留原始标题、链接及已有提取码，不补写简介或逐条更新时间；文档标题中的年份沿用原名称。';
     const normalize=s=>String(s).normalize('NFKC').toLowerCase();

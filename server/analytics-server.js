@@ -34,6 +34,13 @@ const ALLOWED_ORIGINS = new Set(
 
 fs.mkdirSync(DATA_DIR, { recursive: true });
 const studyRooms = require("./study-room-presence")({ dataDir: DATA_DIR });
+const categoryFrontendOrigin = 'https://study.202510319.xyz';
+const categorySessions = require('./category-editor-auth')(ADMIN_TOKEN, categoryFrontendOrigin);
+const categoryOwnership = require('./category-ownership-store')({
+  readPool: async () => { const {panData}=await readGitHubPanSearchDataFile();return {items:panData.items,extra:readExtraLinks(),hidden:getHiddenLinkUrls(readStats())}; },
+  readDocument: async () => {const config=assertGitHubConfig();const file=await githubRequest(`/repos/${config.owner}/${config.repo}/contents/resource-assignments.json?ref=${encodeURIComponent(config.branch)}`);return {sha:file.sha,doc:JSON.parse(await readGitHubFileContent(file))};},
+  commitDocument: async (doc,sha,message) => {const config=assertGitHubConfig();const result=await githubRequest(`/repos/${config.owner}/${config.repo}/contents/resource-assignments.json`,{method:'PUT',body:JSON.stringify({message,branch:config.branch,sha,content:Buffer.from(JSON.stringify(doc,null,2)+'\n').toString('base64')})});return {sha:result.content.sha,commitUrl:result.commit.html_url};}
+});
 const resourceRequests = require("./resource-requests")(DATA_DIR);
 const studyCheckins = require("./study-checkins")(DATA_DIR);
 const baiduSurvey = require("./baidu-survey")(DATA_DIR);
@@ -602,7 +609,7 @@ async function githubRequest(pathname, options = {}) {
   }
 
   if (!response.ok) {
-    throw new Error(data?.message || text || `GitHub HTTP ${response.status}`);
+    throw Object.assign(new Error(data?.message || text || `GitHub HTTP ${response.status}`), { status: response.status });
   }
   return data;
 }
@@ -2483,6 +2490,8 @@ function renderAdminPage(stats, token, notice = {}, resourceSummary = null) {
     </section>
 
     <nav class="admin-nav" aria-label="后台分区导航">
+      <a href="/admin/categories">分类管理</a>
+      <a href="/admin/categories/unmapped">未映射队列</a>
       <a href="#overview" data-tab="overview">概览</a>
       <a href="#announcement" data-tab="announcement">公告栏</a>
       <a href="#shore-letter" data-tab="shore-letter">上岸信笺</a>
@@ -2678,6 +2687,31 @@ const server = http.createServer(async (req, res) => {
 
   const url = new URL(req.url || "/", `http://${req.headers.host}`);
 
+
+  const categoryAdmin = () => isAdminToken(getRequestToken(req,url));
+  const categoryAuthorized = () => categoryAdmin() || categorySessions.verify(String(req.headers.authorization||'').replace(/^Bearer\s+/i,''),req.headers.origin);
+  if (url.pathname === '/api/resource-categories' && req.method === 'GET') {
+    try {const snapshot=await categoryOwnership.snapshot();const {items,...publicData}=snapshot;return send(res,req,200,{ok:true,...publicData},{'Cache-Control':'no-store'});}catch(_){return send(res,req,503,{ok:false,error:'归属库暂不可用，请稍后重试'},{'Cache-Control':'no-store'});}
+  }
+  if (url.pathname === '/api/category-session' && req.method === 'GET') return send(res,req,categoryAuthorized()?200:403,{ok:categoryAuthorized()},{'Cache-Control':'no-store'});
+  if (url.pathname === '/api/admin/categories' && ['GET','POST'].includes(req.method)) {
+    if(!categoryAuthorized())return send(res,req,403,{ok:false,error:'管理员会话已失效，请重新登录'},{'Cache-Control':'no-store'});
+    if(req.method==='POST' && (!String(req.headers['content-type']||'').startsWith('application/json') || (req.headers.origin && req.headers.origin!==categoryFrontendOrigin && req.headers.origin!==`https://${req.headers.host}` && req.headers.origin!==`http://${req.headers.host}`)))return send(res,req,403,{ok:false,error:'不允许的请求来源'});
+    try{if(req.method==='GET')return send(res,req,200,{ok:true,...await categoryOwnership.snapshot()},{'Cache-Control':'no-store'});
+      const body=JSON.parse(await readBody(req));if(body.action==='automatic'&&!categoryAdmin())return send(res,req,403,{ok:false,error:'请在后台重算自动归属'});
+      return send(res,req,200,await categoryOwnership.save(body,body.action==='automatic'),{'Cache-Control':'no-store'});
+    }catch(error){const status=[400,404,409,422].includes(error.status)?error.status:503;return send(res,req,status,{ok:false,error:status===503?'保存未完成，请稍后重试（不会覆盖现有归属）':error.message},{'Cache-Control':'no-store'});}
+  }
+  if(url.pathname==='/admin/categories/open' && req.method==='GET'){
+    if(!categoryAdmin())return sendHtml(res,req,403,renderAdminLogin('请先登录后台，再进入前台编辑'));
+    const category=url.searchParams.get('category');if(!require('./category-ownership-core').labels[category])return send(res,req,400,{ok:false,error:'分类无效'});
+    res.writeHead(302,{'Location':categoryFrontendOrigin+'/category.html?id='+category+'#category-edit='+categorySessions.issue(),'Cache-Control':'no-store','Referrer-Policy':'no-referrer'});return res.end();
+  }
+  if(['/admin/categories','/admin/categories/unmapped'].includes(url.pathname)&&req.method==='GET'){
+    if(!categoryAdmin())return sendHtml(res,req,403,renderAdminLogin('请先登录后台'));
+    return sendHtml(res,req,200,fs.readFileSync(path.join(__dirname,'category-manager.html'),'utf8'),{'Cache-Control':'no-store','Referrer-Policy':'no-referrer'});
+  }
+  if(url.pathname==='/category-editor.js'&&req.method==='GET'){res.writeHead(200,{'Content-Type':'text/javascript; charset=utf-8','Cache-Control':'no-store'});return res.end(fs.readFileSync(path.join(__dirname,'category-editor.js')));}
   if (url.pathname === '/api/baidu-survey' && ['GET', 'POST'].includes(req.method)) {
     if (req.headers.origin && !ALLOWED_ORIGINS.has(req.headers.origin)) return send(res, req, 403, { ok: false }, { 'Cache-Control': 'no-store' });
     try {

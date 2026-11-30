@@ -8,6 +8,7 @@ COPY update-batches.js ./update-batches.js
 COPY resource-title.js ./resource-title.js
 COPY study-room-presence.js ./study-room-presence.js
 COPY study-room-community.js ./study-room-community.js
+COPY category-ownership-core.js category-ownership-store.js category-auto-rules.js civil-resource-rules.js category-editor-auth.js category-editor.js category-manager.html ./
 RUN mkdir -p /app/data
 EXPOSE 3000
 CMD ["node", "server.js"]
