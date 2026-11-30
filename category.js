@@ -26,9 +26,9 @@
     if (item.id === section.id) node.setAttribute('aria-current', 'page');
     $('categoryNav').append(node);
   }
-  if (section.id === 'civil') {
+  if (section.id !== 'start') {
     $('resultCount').textContent = '正在加载网盘资源…';
-    const script = document.createElement('script'); script.src = 'civil-category.js?v=20261130-civil1';
+    const script = document.createElement('script'); script.src = 'category-resources.js?v=20261130-categories2';
     script.onerror = () => { $('resultCount').textContent = '资源加载失败，请刷新重试，或打开上方飞书原版目录。'; };
     document.head.append(script); return;
   }
