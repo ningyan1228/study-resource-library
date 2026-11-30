@@ -1,5 +1,5 @@
 (async () => {
-  const $ = id => document.getElementById(id), version = '20261130-ownership4';
+  const $ = id => document.getElementById(id), version = '20261130-ownership5';
   document.body.classList.add('civil-category');
   const section = window.RESOURCE_CATALOG.find(s => s.id === new URLSearchParams(location.search).get('id'));
   if (!section || section.id === 'start') return;
@@ -27,7 +27,7 @@
   const oldList=node('ul',null,'resource-list');section.items.forEach(i=>oldList.append(row(i)));original.append(oldList);document.querySelector('.category-source').before(original);
   const load = src => new Promise((resolve,reject)=>{const s=node('script');s.src=src+'?v='+version;s.onload=resolve;s.onerror=reject;document.head.append(s);});
   const api=window.STUDY_RESOURCE_API_BASE || 'https://study-resource-api.gjsx.uno';
-  async function fetchJson(path) {const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),15000);try{const r=await fetch(api+path,{signal:controller.signal});if(!r.ok)throw Error(r.status);return await r.json();}finally{clearTimeout(timer);}}
+  async function fetchJson(path) {const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),30000);try{const r=await fetch(api+path,{signal:controller.signal});if(!r.ok)throw Error(r.status);return await r.json();}finally{clearTimeout(timer);}}
   try {
     const snapshot=await fetchJson('/api/resource-categories');
     if(!snapshot.ok||!snapshot.categories||!snapshot.groups)throw Error('missing assignments');

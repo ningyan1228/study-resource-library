@@ -2691,7 +2691,7 @@ const server = http.createServer(async (req, res) => {
   const categoryAdmin = () => isAdminToken(getRequestToken(req,url));
   const categoryAuthorized = () => categoryAdmin() || categorySessions.verify(String(req.headers.authorization||'').replace(/^Bearer\s+/i,''),req.headers.origin);
   if (url.pathname === '/api/resource-categories' && req.method === 'GET') {
-    try {const snapshot=await categoryOwnership.snapshot();const {items,...publicData}=snapshot;return send(res,req,200,{ok:true,...publicData},{'Cache-Control':'no-store'});}catch(_){return send(res,req,503,{ok:false,error:'归属库暂不可用，请稍后重试'},{'Cache-Control':'no-store'});}
+    try {const snapshot=await categoryOwnership.snapshot();const {items,...publicData}=snapshot;publicData.categories=Object.fromEntries(Object.entries(snapshot.categories).map(([id,rows])=>[id,rows.map(({id,title,url,platform,source,code,category,group,assignment})=>({id,title,url,platform,source,code,category,group,assignment}))]));const payload={ok:true,...publicData};if(/\bgzip\b/.test(req.headers['accept-encoding']||'')){setCors(req,res);res.writeHead(200,{'Content-Type':'application/json; charset=utf-8','Content-Encoding':'gzip','Cache-Control':'no-store','Vary':'Origin, Accept-Encoding'});return res.end(require('zlib').gzipSync(JSON.stringify(payload)));}return send(res,req,200,payload,{'Cache-Control':'no-store'});}catch(_){return send(res,req,503,{ok:false,error:'归属库暂不可用，请稍后重试'},{'Cache-Control':'no-store'});}
   }
   if (url.pathname === '/api/category-session' && req.method === 'GET') return send(res,req,categoryAuthorized()?200:403,{ok:categoryAuthorized()},{'Cache-Control':'no-store'});
   if (url.pathname === '/api/admin/categories' && ['GET','POST'].includes(req.method)) {
