@@ -48,7 +48,7 @@
     fields.forEach(([node]) => { node.disabled = mutating; }); el.seat.disabled = mutating;
     $("#editStudyTask").disabled = mutating; $("#saveStudyTask").disabled = mutating;
     el.halls.querySelectorAll("button").forEach(button => { button.disabled = mutating; });
-    el.seats.querySelectorAll("button").forEach(button => { button.disabled = mutating || button.dataset.occupied === "true"; });
+    el.seats.querySelectorAll("button").forEach(button => { button.disabled = mutating; });
   }
   fields.forEach(([node, key]) => node.addEventListener("change", () => changeProfile({ [key]: node.value })));
   el.seat.addEventListener("change", () => changeProfile({ seatId: el.seat.value }));
@@ -89,7 +89,7 @@
     if (running) return;
     duration = Number(button.dataset.minutes) * 60; remaining = duration;
     $("#customDuration").classList.remove("is-active");
-    document.querySelectorAll("[data-minutes]").forEach(item => item.classList.toggle("is-active", item === button)); renderTimer();
+    document.querySelectorAll("[data-minutes]").forEach(item => item.classList.toggle("is-active", item === button)); renderTimer(); renderSeats(); reportPresence();
   }));
   const durationDialog = $("#durationDialog"), durationInput = $("#durationMinutes");
   $("#customDuration").addEventListener("click", () => {
@@ -108,7 +108,7 @@
     storage.set("study-room-custom-minutes-v1", minutes);
     document.querySelectorAll("[data-minutes]").forEach(button => button.classList.remove("is-active"));
     $("#customDuration").textContent = minutes + " 分钟"; $("#customDuration").classList.add("is-active");
-    renderTimer(); durationDialog.close();
+    renderTimer(); renderSeats(); reportPresence(); durationDialog.close();
   });
   function renderRooms() {
     const focused = document.activeElement?.dataset?.room;
@@ -125,6 +125,25 @@
     }
     updateText("#currentRoomName", rooms.find(room => room.id === profile.roomId)?.name || "公考馆"); setBusy();
   }
+  let seatsReceivedAt = performance.now();
+  function updateSeatProgress() {
+    const elapsed = Math.max(0, (performance.now() - seatsReceivedAt) / 1000);
+    for (const seat of seats) {
+      const mine = seat.seatId === profile.seatId;
+      const state = mine ? activity() : seat.activityState;
+      const info = mine ? { durationSeconds: duration, remainingSeconds: remaining } : seat.progress;
+      const node = el.seats.querySelector('[data-seat="' + seat.seatId + '"] .seat-progress');
+      if (!node) continue;
+      node.hidden = !info || state === 'idle';
+      if (node.hidden) continue;
+      const left = Math.max(0, Math.ceil(info.remainingSeconds - (!mine && state === 'focus' ? elapsed : 0)));
+      const label = state === 'break' ? '休息中' : left ? Math.floor(left / 60) + ':' + String(left % 60).padStart(2, '0') : '待同步';
+      node.style.setProperty('--progress', Math.min(1, Math.max(0, 1 - left / info.durationSeconds)) * 360 + 'deg');
+      node.querySelector('small').textContent = label;
+      node.setAttribute('aria-label', state === 'break' ? '休息中，座位保留' : '本轮剩余 ' + label);
+      node.title = node.getAttribute('aria-label');
+    }
+  }
   function renderSeats() {
     const occupied = new Map(seats.map(person => [person.seatId, person]));
     const focused = document.activeElement?.dataset?.seat;
@@ -136,34 +155,48 @@
       const id = `${profile.roomId}-seat-${index + 1}`, person = occupied.get(id), mine = Boolean(person && profile.seatId === id);
       const onBreak = Boolean(person && (mine ? activity() === "break" : person.activityState === "break"));
       const status = onBreak ? "休息中" : mine ? "我的座位" : person ? person.task === "安静自习" ? "自习中" : `${person.task}中` : "空座";
-      return `<button type="button" class="classroom-seat ${person ? "is-occupied" : ""} ${mine ? "is-mine" : ""} ${onBreak ? "is-resting" : ""}" data-seat="${id}" data-occupied="${Boolean(person && !mine)}" aria-label="${labelForSeat(id)} 座位，${escape(status)}${mine ? "，我的座位" : ""}" ${person && !mine ? "disabled" : ""}><span class="seat-number">${labelForSeat(id)}</span><span class="seat-person"></span><span class="seat-task">${escape(status)}</span></button>`;
+      return `<button type="button" class="classroom-seat ${person ? "is-occupied" : ""} ${mine ? "is-mine" : ""} ${onBreak ? "is-resting" : ""}" data-seat="${id}" data-occupied="${Boolean(person && !mine)}" aria-label="${labelForSeat(id)} 座位，${escape(status)}${mine ? "，我的座位" : person ? "，点击送灯笼" : ""}" title="${person && !mine ? "点一下，为同学送一盏灯" : "选择座位"}"><span class="seat-number">${labelForSeat(id)}</span><span class="seat-person"></span><span class="seat-task">${escape(status)}</span><span class="seat-progress" hidden><i aria-hidden="true"></i><small></small></span></button>`;
     }).join("");
     el.seats.querySelectorAll("[data-seat]").forEach(button => {
-      button.addEventListener("click", () => changeProfile({ seatId: button.dataset.seat }));
+      button.addEventListener("click", () => button.dataset.occupied === "true" ? sendApplause(button.dataset.seat) : changeProfile({ seatId: button.dataset.seat }));
       if (focused === button.dataset.seat) button.focus({ preventScroll: true });
     });
     if (!el.seatNote.classList.contains("is-error")) el.seatNote.textContent = profile.seatId ? `你已入座 ${labelForSeat(profile.seatId)}${resting ? " · 休息中，座位保留" : ""}；离开页面 2 分钟后座位会自动释放。` : "请选择一个空座入座；离开页面 2 分钟后座位会自动释放。";
-    setBusy();
+    updateSeatProgress(); setBusy();
   }
   function accept(data, next) {
     if (!Array.isArray(data.rooms) || !Array.isArray(data.seats) || !validRoom(data.roomId)) throw new Error("自习室正在更新，请稍后刷新");
     profile = { ...next, roomId: data.roomId, seatId: data.roomId === next.roomId ? next.seatId : "" };
     taskMemory[taskFamily(profile.roomId)] = { ...taskMemory[taskFamily(profile.roomId)], value: profile.task }; storage.set(taskKey, taskMemory);
-    storage.set(roomKey, profile); rooms = data.rooms; seats = data.seats;
+    storage.set(roomKey, profile); rooms = data.rooms; seats = data.seats; seatsReceivedAt = performance.now();
     updateText("#studyRoomOnline", data.onlineCount ?? 0); updateText("#allRoomsOnline", data.totalOnlineCount ?? 0); updateText("#classroomOnline", data.onlineCount ?? 0);
     updateText("#matchExam", data.match?.sameExam ?? 0); updateText("#matchStage", data.match?.sameStage ?? 0); updateText("#matchRegion", data.match?.sameRegion ?? 0);
     updateText("#matchNote", "仅匹配当前馆内的同学，不展示个人身份或联系方式。");
     el.seatNote.classList.remove("is-error"); renderRooms(); renderSeats(); syncFields();
     el.connection.textContent = `${data.roomName}已连接 · 仅统计活跃匿名座位`;
+    window.studyCommunity?.update(data, profile.seatId);
   }
   async function send(next) {
     const controller = new AbortController(); const timeout = setTimeout(() => controller.abort(), 12000);
     try {
-      const payload = { visitorId: next.id, roomId: next.roomId, examType: next.examType, stage: next.stage, region: next.region, task: running ? next.task : "安静自习", seatId: next.seatId, activityState: activity() };
+      const payload = { visitorId: next.id, roomId: next.roomId, examType: next.examType, stage: next.stage, region: next.region, task: running ? next.task : "安静自习", seatId: next.seatId, activityState: activity(), durationSeconds: duration, remainingSeconds: remaining };
       const response = await fetch(`${apiBase}/api/study-room/presence`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(payload), signal: controller.signal });
       const data = await response.json(); if (!response.ok || !data.ok) { const error = new Error(data.error || "连接失败"); error.code = data.code; throw error; }
       accept(data, next); return true;
     } finally { clearTimeout(timeout); }
+  }
+  let applausePending = false;
+  async function sendApplause(seatId) {
+    if (applausePending) return;
+    if (!profile.seatId) { window.studyCommunity?.toast('先选个空座，再为同馆同学送一盏灯。'); return; }
+    applausePending = true;
+    const controller = new AbortController(), timeout = setTimeout(() => controller.abort(), 10000);
+    try {
+      const response = await fetch(apiBase + '/api/study-room/applause', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ visitorId: profile.id, seatId }), signal: controller.signal });
+      const data = await response.json(); if (!response.ok || !data.ok) throw new Error(data.error || '灯笼暂未送达，请稍后重试。');
+      window.studyCommunity?.flash(data.seatId, data.applause, false); window.studyCommunity?.toast('小灯笼已送达，陪你一起继续学。');
+    } catch (error) { window.studyCommunity?.toast(error.name === 'AbortError' ? '连接超时，请稍后再送。' : error.message); }
+    finally { clearTimeout(timeout); applausePending = false; }
   }
   function showError(error) {
     el.connection.textContent = "自习室暂时未同步，番茄钟仍可正常使用";
@@ -199,6 +232,7 @@
     finally { mutating = false; setBusy(); flushRefresh(); }
   }
   document.addEventListener("visibilitychange", () => { if (!document.hidden) reportPresence(); });
-  window.setInterval(reportPresence, 45000);
+  window.setInterval(reportPresence, 15000);
+  window.setInterval(updateSeatProgress, 1000);
   syncFields(); renderRooms(); renderSeats(); renderFocusCount(); renderTimer(); reportPresence();
 })();

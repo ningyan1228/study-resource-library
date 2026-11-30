@@ -10,7 +10,7 @@ const freePort=async()=>{const s=http.createServer();await new Promise(r=>s.list
  await new Promise((resolve,reject)=>{const timeout=setTimeout(()=>reject(Error('backend startup timeout')),10000);backend.once('error',reject);backend.stdout.on('data',b=>{if(String(b).includes('listening')){clearTimeout(timeout);resolve()}})});
  const post=async body=>{const r=await fetch(api+'/api/study-room/presence',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});assert.equal(r.headers.get('cache-control'),'no-store');return {status:r.status,...await r.json()}};
  const snapshot=async(roomId='gk')=>(await (await fetch(api+'/api/study-room/presence?roomId='+roomId)).json());
- for(let i=1;i<=28;i++)assert.equal((await post({visitorId:`ui-gk-person-${i}`,roomId:'gk',seatId:`gk-seat-${i}`,examType:'公务员',stage:'基础',region:'浙江',task:'刷题',activityState:'focus'})).status,200);
+ for(let i=1;i<=28;i++)assert.equal((await post({visitorId:`ui-gk-person-${i}`,roomId:'gk',seatId:`gk-seat-${i}`,examType:'公务员',stage:'基础',region:'浙江',task:'刷题',activityState:'focus',durationSeconds:5400,remainingSeconds:2700})).status,200);
  await post({visitorId:'ui-ky-person-1',roomId:'ky',seatId:'ky-seat-1',examType:'考研',stage:'基础',region:'浙江'});
  assert.equal((await snapshot()).rooms.length,3);assert.equal((await snapshot()).totalOnlineCount,29);
  assert.equal((await post({visitorId:'ui-invalid-person',roomId:'ky',seatId:'gk-seat-1'})).status,400);
@@ -20,7 +20,7 @@ const freePort=async()=>{const s=http.createServer();await new Promise(r=>s.list
  const p=await browser.newPage({viewport:{width:1536,height:1100}});const errors=[];p.on('pageerror',e=>errors.push(e.message));p.on('dialog',d=>d.dismiss());
  await p.addInitScript(()=>localStorage.setItem('study-room-profile-v2',JSON.stringify({id:'ui-current-person',examType:'公务员',stage:'基础',region:'浙江',task:'刷题',roomId:'gk',seatId:''})));
  await p.goto(origin+'/study-room.html');await p.waitForFunction(()=>document.querySelector('#studyRoomOnline').textContent==='28');
- assert.equal(await p.locator('[data-room]').count(),3);assert.equal(await p.locator('.classroom-seat').count(),36);assert.equal(await p.locator('#matchExam').innerText(),'28');
+ assert.equal(await p.locator('[data-seat="gk-seat-1"] .seat-progress').isVisible(),true);assert.match(await p.locator('[data-seat="gk-seat-1"] .seat-progress small').innerText(),/^4[45]:/);await p.screenshot({path:path.join(output,'seat-progress.png'),fullPage:true});assert.equal(await p.locator('[data-room]').count(),3);assert.equal(await p.locator('.classroom-seat').count(),36);assert.equal(await p.locator('#matchExam').innerText(),'28');
  await p.locator('[data-seat="gk-seat-29"]').click();await p.waitForSelector('[data-room="gk-2"]');
  assert.equal(await p.locator('#studyRoomOnline').innerText(),'29');assert.equal(await p.locator('#allRoomsOnline').innerText(),'30');
  assert.equal(await p.locator('[data-room="gk-2"] span').innerText(),'公考二馆');
@@ -29,7 +29,7 @@ const freePort=async()=>{const s=http.createServer();await new Promise(r=>s.list
  await p.waitForFunction(async api=>(await (await fetch(api+'/api/study-room/presence?roomId=gk')).json()).seats.find(s=>s.seatId==='gk-seat-29')?.activityState==='break',api);
  const timer=await p.locator('#pomodoroTime').innerText();
  await p.locator('[data-room="ky"]').click();await p.waitForFunction(()=>document.querySelector('#currentRoomName').textContent==='考研馆');
- assert.equal(await p.locator('#pomodoroTime').innerText(),timer);assert.equal(await p.locator('#studyRoomOnline').innerText(),'1');assert.equal(await p.locator('#matchExam').innerText(),'1');assert.equal(await p.locator('.is-mine').count(),0);assert.equal(await p.locator('[data-seat="ky-seat-1"]').isDisabled(),true);
+ assert.equal(await p.locator('#pomodoroTime').innerText(),timer);assert.equal(await p.locator('#studyRoomOnline').innerText(),'1');assert.equal(await p.locator('#matchExam').innerText(),'1');assert.equal(await p.locator('.is-mine').count(),0);assert.equal(await p.locator('[data-seat="ky-seat-1"]').getAttribute('data-occupied'),'true');
  assert.equal((await snapshot('gk')).onlineCount,28);await p.locator('[data-seat="ky-seat-2"]').click();await p.waitForSelector('.is-mine.is-resting');assert.equal(await p.locator('#studyRoomOnline').innerText(),'2');
  await p.locator('#pomodoroStart').click();await p.waitForFunction(()=>!document.querySelector('.is-mine').classList.contains('is-resting'));
  // A slow heartbeat must finish before a hall change, without dragging the user back.

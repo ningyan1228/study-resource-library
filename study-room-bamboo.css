@@ -43,3 +43,5 @@ body{background-repeat:no-repeat}
 
 /* Custom duration shares the existing compact preset row. */
 .timer-presets{grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.timer-presets button{font-size:16px}.timer-presets button:disabled{opacity:.65}#durationMinutes{width:100%;padding:10px 12px;border:1px solid #a79a73;border-radius:5px;background:#fff9eb;color:#293019;font:inherit}#durationMinutes:focus-visible{outline:2px solid #8a9165;outline-offset:2px}
+
+.seat-progress{display:flex;align-items:center;justify-content:center;gap:4px;line-height:1;font-variant-numeric:tabular-nums}.seat-progress[hidden]{display:none}.seat-progress i{display:block;width:14px;height:14px;flex:none;border-radius:50%;background:conic-gradient(currentColor var(--progress,0deg),#8a8d6340 0);mask:radial-gradient(circle,transparent 48%,#000 53%);-webkit-mask:radial-gradient(circle,transparent 48%,#000 53%)}.seat-progress small{font:11px/1.1 Georgia,serif}.classroom-seat:has(.seat-progress:not([hidden])) .seat-number{font-size:23px}.classroom-seat:has(.seat-progress:not([hidden])) .seat-task{font-size:13px;line-height:1.2;margin-bottom:3px}

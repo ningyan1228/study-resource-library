@@ -1,0 +1,31 @@
+const assert = require('node:assert/strict'), fs = require('node:fs'), os = require('node:os'), path = require('node:path');
+const create = require('../server/study-room-presence');
+const dataDir = fs.mkdtempSync(path.join(os.tmpdir(), 'study-community-'));
+let now = Date.parse('2026-11-30T23:59:30+08:00');
+let store = create({ now: () => now, dataDir });
+const person = (id, seat = 1, extra = {}) => ({ visitorId: 'test-community-' + id, roomId: 'gk', seatId: 'gk-seat-' + seat, activityState: 'focus', durationSeconds: 5400, remainingSeconds: 5400, ...extra });
+store.refresh(person('a')); now += 60000;
+assert.equal(store.snapshot().community.totalSeconds, 30, 'split at Beijing midnight');
+assert.equal(store.snapshot().community.totalSeconds, 30, 'snapshots do not double count');
+store.refresh(person('a', 1, { activityState: 'break', remainingSeconds: 5340 })); now += 60000;
+assert.equal(store.snapshot().community.totalSeconds, 30, 'break does not accrue');
+store = create({ now: () => now, dataDir });
+assert.equal(store.snapshot().community.totalSeconds, 30, 'survives server restart');
+store.refresh(person('a')); store.refresh(person('b', 2));
+const gift = store.applaud({ visitorId: 'test-community-a', seatId: 'gk-seat-2' });
+assert(gift.applause.id);
+assert.equal(store.snapshot().seats[1].applause.id, gift.applause.id);
+assert.throws(() => store.applaud({ visitorId: 'test-community-a', seatId: 'gk-seat-2' }), /过一会儿/);
+assert.throws(() => store.applaud({ visitorId: 'test-community-a', seatId: 'gk-seat-1' }), /同馆/);
+store.refresh(person('c', 1, { roomId: 'ky', seatId: 'ky-seat-1' }));
+assert.throws(() => store.applaud({ visitorId: 'test-community-a', seatId: 'ky-seat-1' }), /同馆/);
+assert.throws(() => store.applaud({ visitorId: 'not-seated', seatId: 'gk-seat-2' }), /先入座/);
+now += 130000;
+assert.equal(store.snapshot().community.totalSeconds, 390, 'only 120 seconds credited per disconnected seat');
+assert.equal(store.snapshot().seats.length, 0);
+// Ten people in each base hall, 20 minutes each, reach ten collective hours.
+store = create({ now: () => now });
+for (const room of ['gk','ky','zh']) for (let i=1;i<=10;i++) store.refresh(person(room+i,i,{roomId:room,seatId:room+'-seat-'+i}));
+for(let minute=0;minute<20;minute++) { now += 60000; for(const room of ['gk','ky','zh']) for(let i=1;i<=10;i++) store.refresh(person(room+i,i,{roomId:room,seatId:room+'-seat-'+i,remainingSeconds:5400-(minute+1)*60})); }
+assert.equal(store.snapshot().community.totalSeconds,36000); assert.equal(store.snapshot().community.lit,true);
+console.log('PASS community: day boundary, no duplicates, paused/offline cap, persistence, anonymous gifts, cooldowns, cross-hall rejection, 10-hour goal');

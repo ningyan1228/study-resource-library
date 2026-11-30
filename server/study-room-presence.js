@@ -27,11 +27,16 @@ function roomName(room) {
   return TYPES[room.type] + (room.number === 1 ? "" : names[room.number] || String(room.number)) + "馆";
 }
 
-module.exports = function createStudyRoomPresence({ now = Date.now } = {}) {
+module.exports = function createStudyRoomPresence({ now = Date.now, dataDir } = {}) {
   const people = new Map();
+  const community = require("./study-room-community")({ now, dataDir });
+  const applauseCooldowns = new Map();
+  let applauseSequence = 0;
   const openingLeases = new Map();
   function prune() {
+    community.accrue(people);
     const time = now();
+    for (const [key, until] of applauseCooldowns) if (until <= time) applauseCooldowns.delete(key);
     for (const [id, person] of people) if (time - person.lastSeen > TTL_MS) people.delete(id);
   }
   function halls() {
@@ -69,6 +74,7 @@ module.exports = function createStudyRoomPresence({ now = Date.now } = {}) {
       stage: STAGES.has(raw.stage) ? raw.stage : "基础",
       region: REGIONS.has(raw.region) ? raw.region : "未选择",
       task: normalizeTask(raw.task),
+      progress: Number.isInteger(raw.durationSeconds) && raw.durationSeconds >= 60 && raw.durationSeconds <= 14400 && Number.isFinite(raw.remainingSeconds) && raw.remainingSeconds >= 0 && raw.remainingSeconds <= raw.durationSeconds ? { durationSeconds: raw.durationSeconds, remainingSeconds: Math.ceil(raw.remainingSeconds) } : null,
       activityState: ["focus", "break", "idle"].includes(raw.activityState) ? raw.activityState : raw.task && raw.task !== "安静自习" ? "focus" : "idle"
     };
   }
@@ -83,12 +89,13 @@ module.exports = function createStudyRoomPresence({ now = Date.now } = {}) {
     for (const person of occupants) taskCounts[person.task] = (taskCounts[person.task] || 0) + 1;
     return {
       roomId: selected.id, roomName: selected.name, rooms, capacity: CAPACITY,
+      community: community.snapshot(),
       onlineCount: occupants.length, totalOnlineCount: people.size, taskCounts,
       match: { sameExam: others.filter(person => person.examType === view.examType).length,
         sameStage: others.filter(person => person.stage === view.stage).length,
         sameRegion: view.region && view.region !== "未选择" ? others.filter(person => person.region === view.region).length : 0,
         hasRegion: Boolean(view.region && view.region !== "未选择") },
-      seats: occupants.map(person => ({ seatId: view.legacy ? person.seatId.replace(/^gk-/, "") : person.seatId, task: person.task, activityState: person.activityState })),
+      seats: occupants.map(person => ({ seatId: view.legacy ? person.seatId.replace(/^gk-/, "") : person.seatId, task: person.task, activityState: person.activityState, applause: person.applause && now() - person.applause.at < 60000 ? person.applause : null, progress: person.progress ? { durationSeconds: person.progress.durationSeconds, remainingSeconds: Math.max(0, person.progress.remainingSeconds - (person.activityState === "focus" ? Math.floor((now() - person.lastSeen) / 1000) : 0)) } : null })),
       updatedAt: new Date(now()).toISOString()
     };
   }
@@ -102,9 +109,20 @@ module.exports = function createStudyRoomPresence({ now = Date.now } = {}) {
       const occupied = [...people.values()].find(person => person.id !== next.id && person.seatId === next.seatId);
       if (occupied) { const error = new Error("这个座位刚刚被其他同学选走了，请换一个空座。"); error.code = "SEAT_TAKEN"; throw error; }
       // Validation completes before replacing the old seat, so failed moves keep it intact.
-      people.set(next.id, { ...next, lastSeen: now() });
+      people.set(next.id, { ...next, applause: people.get(next.id)?.applause, lastSeen: now(), accruedAt: now() });
     } else people.delete(next.id);
     return snapshot(next);
   }
-  return { refresh, snapshot };
+  function applaud(raw) {
+    prune();
+    const sender = people.get(String(raw?.visitorId || ''));
+    const target = [...people.values()].find(person => person.seatId === raw?.seatId);
+    if (!sender || !target || sender.id === target.id || sender.roomId !== target.roomId) throw new Error('请先入座，再给同馆同学送灯笼。');
+    const senderKey = 'sender:' + sender.id, pairKey = sender.id + ':' + target.id, targetKey = 'target:' + target.id;
+    if (applauseCooldowns.has(senderKey) || applauseCooldowns.has(pairKey) || applauseCooldowns.has(targetKey)) throw new Error('灯笼已送到，过一会儿再为同学加油吧。');
+    applauseCooldowns.set(senderKey, now() + 30000); applauseCooldowns.set(pairKey, now() + 600000); applauseCooldowns.set(targetKey, now() + 10000);
+    target.applause = { id: String(++applauseSequence) + '-' + now(), at: now() };
+    return { seatId: target.seatId, applause: target.applause };
+  }
+  return { refresh, snapshot, applaud };
 };

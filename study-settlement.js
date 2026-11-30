@@ -15,7 +15,7 @@
   const dialog = document.createElement('dialog');
   dialog.className = 'study-settlement';
   dialog.setAttribute('aria-labelledby', 'settlementTitle');
-  dialog.innerHTML = '<h2 id="settlementTitle">这一轮，辛苦了</h2><p id="settlementTask"></p><div class="settlement-stats"><p>本轮专注<strong id="settlementRound"></strong></p><p>今日累计<strong id="settlementTotal"></strong></p></div><p id="settlementNote" role="status"></p><div class="settlement-actions"><button id="settlementExport" type="button">生成学习卡片</button><button id="settlementClose" type="button">休息一下</button></div>';
+  dialog.innerHTML = '<h2 id="settlementTitle">这一轮，辛苦了</h2><p id="settlementTask"></p><div class="settlement-stats"><p>本轮专注<strong id="settlementRound"></strong></p><p>今日累计<strong id="settlementTotal"></strong></p></div><div id="pineconeReward" class="pinecone-reward" hidden></div><p id="settlementNote" role="status"></p><div class="settlement-actions"><button id="settlementExport" type="button">生成学习卡片</button><button id="settlementClose" type="button">休息一下</button></div>';
   document.body.append(dialog);
   const node = id => document.getElementById(id);
   node('settlementClose').onclick = () => dialog.close();
@@ -28,6 +28,7 @@
   };
   function show(round, saved = true) {
     latest = summary();
+    node("pineconeReward").hidden = true;
     node('settlementTitle').textContent = round ? '这一轮，辛苦了' : '今日专注小结';
     node('settlementTask').textContent = round ? round.subject : '保持专注，慢慢上岸。';
     node('settlementRound').textContent = round ? `${round.ms / 60000} 分钟` : '—';
@@ -41,6 +42,7 @@
       memory = [...entries(), round]; let saved = true;
       try { localStorage.setItem(key, JSON.stringify(memory)); } catch { saved = false; unsaved = true; }
       show(round, saved);
+      window.dispatchEvent(new CustomEvent("study-round-complete", { detail: { records: memory } }));
     },
     show: () => show(null, !unsaved)
   };

@@ -1,4 +1,3 @@
-const studyRooms = require("./study-room-presence")();
 const { cleanTitle } = require("./resource-title");
 const http = require("http");
 const fs = require("fs");
@@ -34,6 +33,7 @@ const ALLOWED_ORIGINS = new Set(
 );
 
 fs.mkdirSync(DATA_DIR, { recursive: true });
+const studyRooms = require("./study-room-presence")({ dataDir: DATA_DIR });
 const resourceRequests = require("./resource-requests")(DATA_DIR);
 const studyCheckins = require("./study-checkins")(DATA_DIR);
 
@@ -2773,6 +2773,12 @@ const server = http.createServer(async (req, res) => {
     } catch (error) {
       return send(res, req, 400, { ok: false, error: error.message || "陪学人数连接失败" }, { "Cache-Control": "no-store" });
     }
+  }
+  if (req.method === "POST" && url.pathname === "/api/study-room/applause") {
+    try {
+      const result = studyRooms.applaud(JSON.parse(await readBody(req) || "{}"));
+      return send(res, req, 200, { ok: true, ...result }, { "Cache-Control": "no-store" });
+    } catch (error) { return send(res, req, 400, { ok: false, error: error.message }, { "Cache-Control": "no-store" }); }
   }
   if (req.method === "POST" && url.pathname === "/api/study-room/presence") {
     try {

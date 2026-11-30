@@ -6,6 +6,7 @@ COPY study-checkins.js ./study-checkins.js
 COPY update-batches.js ./update-batches.js
 COPY resource-title.js ./resource-title.js
 COPY study-room-presence.js ./study-room-presence.js
+COPY study-room-community.js ./study-room-community.js
 RUN mkdir -p /app/data
 EXPOSE 3000
 CMD ["node", "server.js"]
