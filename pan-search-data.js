@@ -1,5 +1,5 @@
 window.PAN_SEARCH_DATA = {
-  "generatedAt": "2026-11-30T10:16:35.375Z",
+  "generatedAt": "2026-11-30T10:22:48.558Z",
   "sourceDir": "F:/DeskTop/网盘链接.txt; C:/Users/zhiwu/.codex/attachments/5fe01c05-d295-45d7-93b9-e083ff9e2f7e/pasted-text.txt; F:/DeskTop/国省考电子资料/百度网盘链接.txt",
   "missingSources": [],
   "totals": {
@@ -10,8 +10,8 @@ window.PAN_SEARCH_DATA = {
     },
     "unique": {
       "quark": 1151,
-      "baidu": 627,
-      "total": 1778
+      "baidu": 628,
+      "total": 1779
     },
     "duplicate": {
       "quark": 0,
@@ -31269,9 +31269,1833 @@ window.PAN_SEARCH_DATA = {
         }
       ],
       "searchText": "26考公笔记合集 百度批量新增 百度网盘批量导入：26考公笔记合集 4kau baidu https://pan.baidu.com/s/1WS2g6QoLK8P5oBKPML1CcQ?pwd=4kau"
+    },
+    {
+      "id": "r1785",
+      "title": "2027国省考季花生十三行测600题精讲课",
+      "platform": "baidu",
+      "url": "https://pan.baidu.com/s/1xJMBjOsonRQdcJ0qXl4csA?pwd=jfyg",
+      "code": "jfyg",
+      "section": "百度批量新增",
+      "context": "百度网盘批量导入：2027国省考季花生十三行测600题精讲课",
+      "sources": [
+        {
+          "file": "admin-bulk-baidu",
+          "line": 182,
+          "section": "百度批量新增"
+        }
+      ],
+      "searchText": "2027国省考季花生十三行测600题精讲课 百度批量新增 百度网盘批量导入：2027国省考季花生十三行测600题精讲课 jfyg baidu https://pan.baidu.com/s/1xJMBjOsonRQdcJ0qXl4csA?pwd=jfyg"
     }
   ],
   "updateBatches": [
+    {
+      "id": "baidu-bfe16020e6e8bcf2b83e38db",
+      "platform": "baidu",
+      "publishedAt": "2026-11-30T10:22:48.558Z",
+      "entries": [
+        {
+          "title": "财会类",
+          "url": "https://pan.baidu.com/s/1Xb4yHp81qW1jw07IaxIEPg?pwd=kz44",
+          "code": "kz44"
+        },
+        {
+          "title": "国省考名师、模块分类",
+          "url": "https://pan.baidu.com/s/1JYjIFhhkm5uGZxceksL1Hg?pwd=kz44",
+          "code": "kz44"
+        },
+        {
+          "title": "教资教招",
+          "url": "https://pan.baidu.com/s/16hv2lQiWEX8VW1BAn4-dbQ?pwd=kz44",
+          "code": "kz44"
+        },
+        {
+          "title": "事业单位合集",
+          "url": "https://pan.baidu.com/s/1fvl8QR6Y4FYwfPF71Rbyng?pwd=kz44",
+          "code": "kz44"
+        },
+        {
+          "title": "公安、公专",
+          "url": "https://pan.baidu.com/s/1q4iFIXwF9MzhuIHu--MMTA?pwd=kz44",
+          "code": "kz44"
+        },
+        {
+          "title": "三扶一支",
+          "url": "https://pan.baidu.com/s/135T_TnfWqk6JgWGaXuwS4Q?pwd=kz44",
+          "code": "kz44"
+        },
+        {
+          "title": "面试",
+          "url": "https://pan.baidu.com/s/1Z_Y8A3JnG9Q2ZJQbgvq78A?pwd=kz44",
+          "code": "kz44"
+        },
+        {
+          "title": "军队文职",
+          "url": "https://pan.baidu.com/s/1QP7y-IhwDMUAibhgKawlqQ?pwd=kz44",
+          "code": "kz44"
+        },
+        {
+          "title": "2026社会工作者（初中高级）",
+          "url": "https://pan.baidu.com/s/1Oh7S0h8Jt_G9iuV6C_A0lA?pwd=kz44",
+          "code": "kz44"
+        },
+        {
+          "title": "D、成语积累晨读资料",
+          "url": "https://pan.baidu.com/s/19XAXipKOwiHGWgt3Es5m5g?pwd=gvuv",
+          "code": "gvuv"
+        },
+        {
+          "title": "A、2027公考合集",
+          "url": "https://pan.baidu.com/s/1obZOM32GBaPVLOMBUZR3_A?pwd=gvuv",
+          "code": "gvuv"
+        },
+        {
+          "title": "C、考公资料包（笔记题本真题）",
+          "url": "https://pan.baidu.com/s/1OFpbPkfYU_nitKnKoeU8_Q?pwd=gvuv",
+          "code": "gvuv"
+        },
+        {
+          "title": "B、2026公考合集",
+          "url": "https://pan.baidu.com/s/1NhTanmPxPE9BLdWka1Qihg?pwd=gvuv",
+          "code": "gvuv"
+        },
+        {
+          "title": "C、2027申论合集",
+          "url": "https://pan.baidu.com/s/1SZfEjok2i9d2koPUOhwKCA?pwd=sg7v",
+          "code": "sg7v"
+        },
+        {
+          "title": "E、留言资料",
+          "url": "https://pan.baidu.com/s/1eNYYHtz87k6WeR1G66-JHQ?pwd=sg7v",
+          "code": "sg7v"
+        },
+        {
+          "title": "A、2027机构合集（花生、超格、上岸村）",
+          "url": "https://pan.baidu.com/s/1jiQ_BSxSNdtLNTtkMF-F8Q?pwd=sg7v",
+          "code": "sg7v"
+        },
+        {
+          "title": "D、2027时政、公基合集",
+          "url": "https://pan.baidu.com/s/1XZRxB_DMGaOdUVL2SAS-Gw?pwd=sg7v",
+          "code": "sg7v"
+        },
+        {
+          "title": "B、2027行测名师合集",
+          "url": "https://pan.baidu.com/s/1NlXfFL-3TlTGIcodVNhByQ?pwd=sg7v",
+          "code": "sg7v"
+        },
+        {
+          "title": "科推 2027超格科学推理（适用于广东、北京、上海地区）",
+          "url": "https://pan.baidu.com/s/13c6y2F4AjpfRL5F5c9riGw?pwd=jfyg",
+          "code": "jfyg"
+        },
+        {
+          "title": "行测申论 2027超格行测+申论（五合一）酷酷刷刷题营（实战桶）",
+          "url": "https://pan.baidu.com/s/1aIC6IBmDRdR9GB0EfB4EDg?pwd=jfyg",
+          "code": "jfyg"
+        },
+        {
+          "title": "综应D 2027超格全国事业单位全程班D类（职测+综应）",
+          "url": "https://pan.baidu.com/s/1K-88X62j2Ms4w0c6xApIEg?pwd=jfyg",
+          "code": "jfyg"
+        },
+        {
+          "title": "政治常识 2027国省事考小黑政治理论常识全家桶",
+          "url": "https://pan.baidu.com/s/1QSpDUs_P3_RizW8be5z8ug?pwd=jfyg",
+          "code": "jfyg"
+        },
+        {
+          "title": "政治理论 2027超格璐璐马原带背刷题",
+          "url": "https://pan.baidu.com/s/18Al4xrdZBxtmA1SrSNE3Cw?pwd=jfyg",
+          "code": "jfyg"
+        },
+        {
+          "title": "2027国省考季四海公考行测海海刷1期",
+          "url": "https://pan.baidu.com/s/1jRTufDrqkRKMhdH4jixKBA?pwd=jfyg",
+          "code": "jfyg"
+        },
+        {
+          "title": "刷题 花生十三刷题合集",
+          "url": "https://pan.baidu.com/s/193l2X7Wvn001UwoTlSaEDA?pwd=jfyg",
+          "code": "jfyg"
+        },
+        {
+          "title": "H 海绵公考",
+          "url": "https://pan.baidu.com/s/13f7GkPohpPnJz4AmFXYVJg?pwd=jfyg",
+          "code": "jfyg"
+        },
+        {
+          "title": "2027上岸村林凡资料飞升200题",
+          "url": "https://pan.baidu.com/s/1F3YmSXGTC4vuuqa57sOb4Q?pwd=jfyg",
+          "code": "jfyg"
+        },
+        {
+          "title": "2026年四海拾伊15天速算训练营 61&62&63期",
+          "url": "https://pan.baidu.com/s/1b5kx9Da_fVxFRPfTi9y2Eg?pwd=jfyg",
+          "code": "jfyg"
+        },
+        {
+          "title": "王君涛丨27花生十三系统班政治理论听课笔记",
+          "url": "https://pan.baidu.com/s/1Wnj68uXFvA9SvafhfrbFBg?pwd=jfyg",
+          "code": "jfyg"
+        },
+        {
+          "title": "2027四海拾伊资料海海刷复盘(1)",
+          "url": "https://pan.baidu.com/s/1MLEHwAYUuctzFstz8CmF0w?pwd=jfyg",
+          "code": "jfyg"
+        },
+        {
+          "title": "政治理论 2027超哥国省考政治理论刷题课",
+          "url": "https://pan.baidu.com/s/1TtPeAas4vzz_OCE_cEvCDA?pwd=jfyg",
+          "code": "jfyg"
+        },
+        {
+          "title": "行测申论 2027超格行测+申论（六合一）实战公考理论速讲（实战桶）",
+          "url": "https://pan.baidu.com/s/1yHqgBUnCKEQq5eCX8AmiYw?pwd=jfyg",
+          "code": "jfyg"
+        },
+        {
+          "title": "行测申论 2027超格行测+申论（五合一）夸夸刷刷题营（精讲桶）",
+          "url": "https://pan.baidu.com/s/1i_juN5vZpteJ2XvzQV9elw?pwd=jfyg",
+          "code": "jfyg"
+        },
+        {
+          "title": "行测申论 2027超格行测+申论（五合一）超大杯刷题营（精讲桶）",
+          "url": "https://pan.baidu.com/s/1eO87XMpcrFeSKActPdcLdw?pwd=jfyg",
+          "code": "jfyg"
+        },
+        {
+          "title": "2027四海拾伊资料海海刷复盘",
+          "url": "https://pan.baidu.com/s/1CyHH9L_JDTARr8aDQiMe4A?pwd=jfyg",
+          "code": "jfyg"
+        },
+        {
+          "title": "行测申论 2027超格行测+申论（六合一）实战公考疯狂刷2500题（实战桶）",
+          "url": "https://pan.baidu.com/s/1PMYM8OlhO5aNkTHKCsnSGA?pwd=jfyg",
+          "code": "jfyg"
+        },
+        {
+          "title": "2027上岸村兰亭论道综A理论筑基",
+          "url": "https://pan.baidu.com/s/1nS9UMYt-kiOczon8tytLyw?pwd=jfyg",
+          "code": "jfyg"
+        },
+        {
+          "title": "2027四海拾伊数量基础理论课",
+          "url": "https://pan.baidu.com/s/1-nUa_2XW6RiX9CF9dCeThA?pwd=jfyg",
+          "code": "jfyg"
+        },
+        {
+          "title": "2027年刘文超小马哥行测申论360全程班",
+          "url": "https://pan.baidu.com/s/1SFTh9CvWZztKyIdZfbbPow?pwd=jfyg",
+          "code": "jfyg"
+        },
+        {
+          "title": "X 薛睿（MBA大师）",
+          "url": "https://pan.baidu.com/s/1OG_m0xLt7VPu3UiFnnHkSA?pwd=jfyg",
+          "code": "jfyg"
+        },
+        {
+          "title": "综应A 2027年事考超格综A夸夸刷刷题营",
+          "url": "https://pan.baidu.com/s/19qaEw0KjWVSoVjqmKmFDtA?pwd=jfyg",
+          "code": "jfyg"
+        },
+        {
+          "title": "2027上岸村行测5000题",
+          "url": "https://pan.baidu.com/s/1reI3J6hYVqKyrwN1b7m5qA?pwd=jfyg",
+          "code": "jfyg"
+        },
+        {
+          "title": "2027四海龙飞图推海海刷1期复盘",
+          "url": "https://pan.baidu.com/s/1DjXtUdjXcFBow-o6AFEyqg?pwd=jfyg",
+          "code": "jfyg"
+        },
+        {
+          "title": "2027上岸村李陈定义判断方法论",
+          "url": "https://pan.baidu.com/s/1Spv1nVNl1cv-zGdqh0EsVQ?pwd=jfyg",
+          "code": "jfyg"
+        },
+        {
+          "title": "2027国省考季花生十三飞扬系统班",
+          "url": "https://pan.baidu.com/s/1HPlEkcxjPLan_zOkbqG5sA?pwd=jfyg",
+          "code": "jfyg"
+        },
+        {
+          "title": "2027国省考季花生十三行测600题精讲课",
+          "url": "https://pan.baidu.com/s/1xJMBjOsonRQdcJ0qXl4csA?pwd=jfyg",
+          "code": "jfyg"
+        },
+        {
+          "title": "2027国省考季四海公考行测海海刷1期(1)",
+          "url": "https://pan.baidu.com/s/1yEqOpjdIJm7laF_2xuf7VQ?pwd=jfyg",
+          "code": "jfyg"
+        },
+        {
+          "title": "行政执法 2027超格阿萌省考行政执法专业课",
+          "url": "https://pan.baidu.com/s/1U0RX5wpHcARZ5jCHaB2hBA?pwd=jfyg",
+          "code": "jfyg"
+        },
+        {
+          "title": "政治理论 2027超哥政治理论时政热点小锦囊",
+          "url": "https://pan.baidu.com/s/15oRJkKsNCjNKQX77aJd9Dg?pwd=jfyg",
+          "code": "jfyg"
+        },
+        {
+          "title": "行测申论 2027超格行测+申论（六合一）理论实战班（精讲桶）",
+          "url": "https://pan.baidu.com/s/1TQ5xKfsbq2QAIUYuD3PLcQ?pwd=jfyg",
+          "code": "jfyg"
+        },
+        {
+          "title": "2026李铁河南三支一扶全家桶",
+          "url": "https://pan.baidu.com/s/16tv28J15AgAKv1l9QO0uOg?pwd=ucgt",
+          "code": "ucgt"
+        },
+        {
+          "title": "2026李铁全年时政",
+          "url": "https://pan.baidu.com/s/1ex-v13_vgI7lWU4L-lEI4A?pwd=ucgt",
+          "code": "ucgt"
+        },
+        {
+          "title": "政治理论 2027超哥国省考政治理论刷题课",
+          "url": "https://pan.baidu.com/s/1aSPzZkUuEHZ_aJSItSdu6Q?pwd=ucgt",
+          "code": "ucgt"
+        },
+        {
+          "title": "2025年时政讲练班 CG",
+          "url": "https://pan.baidu.com/s/15Oplvg1JRuBVyVp7MhCgOA?pwd=ucgt",
+          "code": "ucgt"
+        },
+        {
+          "title": "2027四海冯泽政治理论带背",
+          "url": "https://pan.baidu.com/s/19-GZ_aTshI-gBDjmMA2xYw?pwd=ucgt",
+          "code": "ucgt"
+        },
+        {
+          "title": "2026年时政讲练班 CG",
+          "url": "https://pan.baidu.com/s/1P0riFWLB6WYTHXFT68Cwgg?pwd=ucgt",
+          "code": "ucgt"
+        },
+        {
+          "title": "2025年千君全年时政",
+          "url": "https://pan.baidu.com/s/13bQUtus4bDWPXE9JVAOdoQ?pwd=ucgt",
+          "code": "ucgt"
+        },
+        {
+          "title": "政治理论 2027超哥政治理论时政热点小锦囊",
+          "url": "https://pan.baidu.com/s/1nYxn213xqB_qHSm0VSkiKg?pwd=ucgt",
+          "code": "ucgt"
+        },
+        {
+          "title": "2026秦明时政热点专项课",
+          "url": "https://pan.baidu.com/s/1E1eTUC5LmwzQ6nRngZ-MUg?pwd=ucgt",
+          "code": "ucgt"
+        },
+        {
+          "title": "2026年晨读",
+          "url": "https://pan.baidu.com/s/1pE8yK6urDfBgJa_sFvFoeg?pwd=ucgt",
+          "code": "ucgt"
+        },
+        {
+          "title": "2026年千君时政月月谈",
+          "url": "https://pan.baidu.com/s/1cUp_NRmjdfgQE4wZ4wd-Mw?pwd=ucgt",
+          "code": "ucgt"
+        },
+        {
+          "title": "2025秦明全年时政",
+          "url": "https://pan.baidu.com/s/1bhiKQm99OU9LCHefo9bDMQ?pwd=ucgt",
+          "code": "ucgt"
+        },
+        {
+          "title": "2027年时政是条线理论课（小Y在日记）",
+          "url": "https://pan.baidu.com/s/1JUGILYI_EnFxeyDVOEn6Ag?pwd=ucgt",
+          "code": "ucgt"
+        },
+        {
+          "title": "2026年马克时政梳理",
+          "url": "https://pan.baidu.com/s/1cmx-YRTCEWUFT9SkSxRnZA?pwd=ucgt",
+          "code": "ucgt"
+        },
+        {
+          "title": "2026年政治理论&全年时政 JS",
+          "url": "https://pan.baidu.com/s/1-RNd5G4tvdmT6hxvqW44Bg?pwd=ucgt",
+          "code": "ucgt"
+        },
+        {
+          "title": "2025李铁全年时政",
+          "url": "https://pan.baidu.com/s/1cnEYECkiLxfp5LOgJusDsA?pwd=ucgt",
+          "code": "ucgt"
+        },
+        {
+          "title": "2026年上岸村张薇公安时政点兵营",
+          "url": "https://pan.baidu.com/s/1pspcOGovG0_aXvDaPJ_QZg?pwd=ucgt",
+          "code": "ucgt"
+        },
+        {
+          "title": "李铁合集",
+          "url": "https://pan.baidu.com/s/1iKF6gACbsXbdDC04fDHhrQ?pwd=ucgt",
+          "code": "ucgt"
+        },
+        {
+          "title": "2027年国省考相丽君申论解题思维趣学营",
+          "url": "https://pan.baidu.com/s/12dJ0ZuSUn-V55YzYPhYvTQ?pwd=mbhk",
+          "code": "mbhk"
+        },
+        {
+          "title": "2027年袁东申论超大杯刷题提升班(1)",
+          "url": "https://pan.baidu.com/s/1FUYpXad26FJD50_l5v7oVg?pwd=mbhk",
+          "code": "mbhk"
+        },
+        {
+          "title": "2027小马哥申论理论+刷题全程班",
+          "url": "https://pan.baidu.com/s/1lnxLwa4HShYvsGovRB66ig?pwd=mbhk",
+          "code": "mbhk"
+        },
+        {
+          "title": "2027国考陈老司申论行政执法专项",
+          "url": "https://pan.baidu.com/s/1EkAjV7W2xT2Agp69KSazXQ?pwd=mbhk",
+          "code": "mbhk"
+        },
+        {
+          "title": "2027小张申论系统课 第24期",
+          "url": "https://pan.baidu.com/s/1R9nkNkW3q6QvXoYcSDSEnw?pwd=mbhk",
+          "code": "mbhk"
+        },
+        {
+          "title": "2027年袁东申论超大杯刷题提升班",
+          "url": "https://pan.baidu.com/s/1ftet2szflUC4Hufkvk-GOA?pwd=mbhk",
+          "code": "mbhk"
+        },
+        {
+          "title": "袁东丨27申论实战班基础课复盘笔记",
+          "url": "https://pan.baidu.com/s/1K_ByjTyID0O6jgFpV5QIEA?pwd=mbhk",
+          "code": "mbhk"
+        },
+        {
+          "title": "2027年袁东申论套题实战班(1)",
+          "url": "https://pan.baidu.com/s/1DIdoU2lZTjMLsUeRe1dFcw?pwd=mbhk",
+          "code": "mbhk"
+        },
+        {
+          "title": "2027年袁东申论套题实战班",
+          "url": "https://pan.baidu.com/s/1VifCNy8i6N4wkuZeKIhX8A?pwd=mbhk",
+          "code": "mbhk"
+        },
+        {
+          "title": "申论 2027站长申论基础班",
+          "url": "https://pan.baidu.com/s/1GJy7t-onaiu2s9Cq9uPPqw?pwd=mbhk",
+          "code": "mbhk"
+        },
+        {
+          "title": "2027李梦圆申论50题精刷营",
+          "url": "https://pan.baidu.com/s/1icZi3-IDNQlPkVOmwuIneA?pwd=mbhk",
+          "code": "mbhk"
+        },
+        {
+          "title": "2027公考隔壁班王老师申论速成通关课：“手把手”教你零基础到高分",
+          "url": "https://pan.baidu.com/s/1cYie390yGVCsN0ZbFpvgGQ?pwd=mbhk",
+          "code": "mbhk"
+        },
+        {
+          "title": "2027国考李小北申论系统班",
+          "url": "https://pan.baidu.com/s/1J-F3HLvzczjDDqH7BXZ-9g?pwd=mbhk",
+          "code": "mbhk"
+        },
+        {
+          "title": "2027 袁东合集",
+          "url": "https://pan.baidu.com/s/19vhwAf-Wnc96HaRVm-9qGQ?pwd=mbhk",
+          "code": "mbhk"
+        },
+        {
+          "title": "2027年国省考袁东申论大作文领跑营",
+          "url": "https://pan.baidu.com/s/1WcWzZsjGPYgwRr-Z_n8lLw?pwd=mbhk",
+          "code": "mbhk"
+        },
+        {
+          "title": "2027上岸村天琦申论高分的规则",
+          "url": "https://pan.baidu.com/s/1MQpC7Gw_zUZBjn1hiu3kCw?pwd=mbhk",
+          "code": "mbhk"
+        },
+        {
+          "title": "2027小张申论系统课 第24期 (1)",
+          "url": "https://pan.baidu.com/s/1tIH0iVYk4jOMO21NRPtmLQ?pwd=mbhk",
+          "code": "mbhk"
+        },
+        {
+          "title": "2026下天晓事业单位综A考前佛脚班",
+          "url": "https://pan.baidu.com/s/1GZNMejoxv5w4WRCTQEw6mg?pwd=mbhk",
+          "code": "mbhk"
+        },
+        {
+          "title": "2027年国省考相丽君申论政治素养刷题班",
+          "url": "https://pan.baidu.com/s/1UfUQbNqfcze1v0pWfzzW2g?pwd=mbhk",
+          "code": "mbhk"
+        },
+        {
+          "title": "B 白鹭",
+          "url": "https://pan.baidu.com/s/1JbeIoGUfGE7Q8Pps2-ebPA?pwd=mbhk",
+          "code": "mbhk"
+        },
+        {
+          "title": "2027国考陈老司申论上岸计划",
+          "url": "https://pan.baidu.com/s/1VpoGATwqTfnVIgO8qGaOaA?pwd=mbhk",
+          "code": "mbhk"
+        },
+        {
+          "title": "2027年国省考季袁东申论方法实战班",
+          "url": "https://pan.baidu.com/s/1ANHwrH_SFm5g73Tfej8dMQ?pwd=mbhk",
+          "code": "mbhk"
+        },
+        {
+          "title": "2027kiwi申论全程班",
+          "url": "https://pan.baidu.com/s/17hbknNkyQ8TglZXZHE6q-w?pwd=mbhk",
+          "code": "mbhk"
+        },
+        {
+          "title": "2027天晓申论理论课",
+          "url": "https://pan.baidu.com/s/1nAH9VJbVLvtObJaKPJyzSA?pwd=mbhk",
+          "code": "mbhk"
+        },
+        {
+          "title": "2027年袁东申论领跑营冲刺预测班",
+          "url": "https://pan.baidu.com/s/1sl8p_ZcNYDQWLLEmOePb3Q?pwd=mbhk",
+          "code": "mbhk"
+        },
+        {
+          "title": "2027白鹭申论扎马步特训营2.0",
+          "url": "https://pan.baidu.com/s/1REaglIL4VdkmUSoC_BvcAQ?pwd=mbhk",
+          "code": "mbhk"
+        },
+        {
+          "title": "金融管理局",
+          "url": "https://pan.baidu.com/s/15wFzOtAGJa8IEBbP4GYz7w?pwd=9p45",
+          "code": "9p45"
+        },
+        {
+          "title": "Y村“小套题”一期",
+          "url": "https://pan.baidu.com/s/1MoCvyUrOOQZ-HX_VgTKlig?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "言语 2027雨菲言语图文带背800词",
+          "url": "https://pan.baidu.com/s/1O6CeQL27XyNM5dPeJjwBoA?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027小P公考国省考数资判系统班",
+          "url": "https://pan.baidu.com/s/176dVJS7WdNIxdxOx2QvrKw?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027薛睿公考一拖五系统课（实战应用指南）",
+          "url": "https://pan.baidu.com/s/1dNsmXxwHFFK6SLu7dpOOEQ?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "Y局政治理论绝技秘籍",
+          "url": "https://pan.baidu.com/s/1dFosnguBHIWlKUssxuNB5w?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027羊圈圈不背成语600词",
+          "url": "https://pan.baidu.com/s/1qB5KLkZBBConDJjJAw1MyQ?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027语句表达千题册",
+          "url": "https://pan.baidu.com/s/1nG6zSdENagMYmq0s0Az4KQ?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027薛睿公考逻辑判断系统课",
+          "url": "https://pan.baidu.com/s/1no178KdEJnRKQYQrXS9VRw?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027四海拾伊数量基础理论课",
+          "url": "https://pan.baidu.com/s/18BA2Fh_DRc15VEA1X_tLtQ?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027类比推理千题册(1)",
+          "url": "https://pan.baidu.com/s/1zXEGBObZjkwhwl8tcNhcjg?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027王永恒资料分析三合一理论体系课",
+          "url": "https://pan.baidu.com/s/1BCgaD6R4rnG_Hq2jL96ITA?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027苏金朋判断推理系统课（图推逻辑类比定义）",
+          "url": "https://pan.baidu.com/s/1eFvkj5ST53dBt9kDeQSFWQ?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027国考大懒猫言语刷题课一期(1)",
+          "url": "https://pan.baidu.com/s/1Hn6MHUVUZNd-5ryE6PvQbQ?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "速算 高照抖音速算直播课",
+          "url": "https://pan.baidu.com/s/1T4wNz_M58AUycM3OiljT7g?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027图形推理千题册",
+          "url": "https://pan.baidu.com/s/1mFnGBX-joPgjcqVSD-En6g?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027薛睿国省事考图形推理24决",
+          "url": "https://pan.baidu.com/s/1gVYsBCm7SHW5rfGZxZHHOw?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027龙飞百大图形推理",
+          "url": "https://pan.baidu.com/s/1oz53Rv0MwbZdUmgSTppB5w?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027逻辑填空千题册",
+          "url": "https://pan.baidu.com/s/1GoOaDJTjQnIcnopfysq5lA?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "小P丨27资料分析理论课笔记",
+          "url": "https://pan.baidu.com/s/16YiP2bqQJL29n64XzJDUgw?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "人民日报（成语积累+逻辑填空）",
+          "url": "https://pan.baidu.com/s/1BvUfb2WV_oZ3SkQhhMfdAg?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027国考大懒猫言语刷题课二期",
+          "url": "https://pan.baidu.com/s/1iPtpIU9fJDUkqBLNSAwCKw?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "Z 朱曦",
+          "url": "https://pan.baidu.com/s/1L9eVxmCCzEWFzQYyuyiRMw?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2026版AJGK图推1000题",
+          "url": "https://pan.baidu.com/s/1Kb3m__UTY8GBOV0vZJ99sw?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027四海拾伊数量关系刷题课",
+          "url": "https://pan.baidu.com/s/17Rs7BRoRql1-UwhtK40xVg?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027陈怀安行测圣经判断推理系统课",
+          "url": "https://pan.baidu.com/s/13dR4yxAGJ_MRKZUFiCnONQ?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027图形推理千题册(1)",
+          "url": "https://pan.baidu.com/s/1DrYEq7TH5-drqoRc_7pfGQ?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027类比推理千题册",
+          "url": "https://pan.baidu.com/s/1EBfS4_bSvNNt67DRxJJjRg?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "言语 2027雨菲言语选词填空大满贯",
+          "url": "https://pan.baidu.com/s/1ytzPWkORefS6-VUjZQM96g?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027岳飞资料分析理论技巧班",
+          "url": "https://pan.baidu.com/s/1jcdRcjDAO10toIszgE2ZVw?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "青青草原“刷题班”三期",
+          "url": "https://pan.baidu.com/s/1N5uc1mev4Tcx9iKkv-a7fw?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027考季大懒猫言语刷刷刷直播课",
+          "url": "https://pan.baidu.com/s/1D7MGZYj2UogI8XC9c4tEPA?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "人民日报每日晨读（逐字稿+押题范文）",
+          "url": "https://pan.baidu.com/s/1v4oHssLCIEWv6-bmANn8RQ?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "人民日报每日精读（笔记+思维导图版）",
+          "url": "https://pan.baidu.com/s/1TnCrtlE1H1Rxc6Mv_a5K7g?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027语句表达千题册(1)",
+          "url": "https://pan.baidu.com/s/1ej83pWT6zBeEfi2GgC-ZRg?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027逻辑填空千题册(1)",
+          "url": "https://pan.baidu.com/s/1X-yrS18WdfBOg9loOexzNQ?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027国省考大懒猫言语理论课",
+          "url": "https://pan.baidu.com/s/18mOTB91lGr2BleRTmlpyBw?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027上岸村章晓铭图形推理1000题",
+          "url": "https://pan.baidu.com/s/1apUUdW2S-YMpPYEhsOvekQ?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "Z 张弓（上岸村）",
+          "url": "https://pan.baidu.com/s/1mxKsw6cATOTeRTAX_nq7VA?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027片段阅读千题册",
+          "url": "https://pan.baidu.com/s/1GhBa_7oYu2zDgM3-q-gx_Q?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2026版AJGK图推1000题(1)",
+          "url": "https://pan.baidu.com/s/1LhcoSVtvQ-N5IqbcsHBLwA?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027公考名师",
+          "url": "https://pan.baidu.com/s/154BEV2yvtlh7QPERDBfprg?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027片段阅读千题册(1)",
+          "url": "https://pan.baidu.com/s/1ZPZ04GFr3ywIjO0goqjfHg?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027薛睿逻辑328判断推理专题强化课",
+          "url": "https://pan.baidu.com/s/1J3s6jTBu801RsBXpCfpIMg?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027陈怀安行测圣经资料分析系统课(1)",
+          "url": "https://pan.baidu.com/s/1_u343goNKqSUE73uqEqrbQ?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027薛睿公考逻辑必刷678题",
+          "url": "https://pan.baidu.com/s/11yyX_oF_lZQIAKl-y1V7AQ?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027陈怀安行测圣经资料分析系统课",
+          "url": "https://pan.baidu.com/s/1YFAZeiRM-G7BUvhT5UQWVA?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027四海拾伊数量基础理论课(1)",
+          "url": "https://pan.baidu.com/s/1YKMChY3M3-aQ6MJJF1z8Vw?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "Y村通关刷题课一期",
+          "url": "https://pan.baidu.com/s/1fWJW92O7YK42Bura4t4WGQ?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "数资 2027牟立志数资夜生活",
+          "url": "https://pan.baidu.com/s/1ptemmW9FYF5145QEv2pwvA?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027逻辑判断千题册",
+          "url": "https://pan.baidu.com/s/1zM4btC7xrpZZD1E9U3vijQ?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "青青草原“刷题班”二期",
+          "url": "https://pan.baidu.com/s/1PJ5ZAxyabvX7bhf341a_gg?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "Y局DY直播视频录播系列（一）",
+          "url": "https://pan.baidu.com/s/1sj8dxmpByIQYOVeYda98yg?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027国考大懒猫言语刷题课一期",
+          "url": "https://pan.baidu.com/s/156Nhi7ZogasCz86BU15JRQ?pwd=54rr",
+          "code": "54rr"
+        },
+        {
+          "title": "2027超格系列（夸夸刷超大杯等）",
+          "url": "https://pan.baidu.com/s/16WXCzerK9GBYDXEeWENBeA?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027杨攀政治理论素养课-精读《求是》",
+          "url": "https://pan.baidu.com/s/18qnjlExPs0YSZvE8O69oGw?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027上岸村邓健资料分析200题",
+          "url": "https://pan.baidu.com/s/1wunhf-euYi8XgiiwLjctaA?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "X 薛睿（MBA大师）",
+          "url": "https://pan.baidu.com/s/1OaDrVnCUxEQPqC30ETvKzw?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "政治理论 2027超哥政治理论时政热点小锦囊",
+          "url": "https://pan.baidu.com/s/1YtvR88m154LOmu8Cn9TUNw?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027年国省考相丽君申论解题思维趣学营",
+          "url": "https://pan.baidu.com/s/1B0T4Z3eQicloPsYsriwE7Q?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "政治理论 2027超格璐璐马原带背刷题",
+          "url": "https://pan.baidu.com/s/1q0YQ5umXb5QS5RebUoMxTQ?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027国考陈老司申论上岸计划",
+          "url": "https://pan.baidu.com/s/1z4EoXDjUkFjn2-befbVTCA?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027天晓申论理论课",
+          "url": "https://pan.baidu.com/s/155Y_g7SOJmwfQrNEJ_eIeQ?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027国考齐麟晚自习",
+          "url": "https://pan.baidu.com/s/1aoOqwEJdhHbRc9ndd4HrFQ?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027上岸村兰亭论道综A理论筑基",
+          "url": "https://pan.baidu.com/s/1IuejlCGzcIl0xxypCCeSSw?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027草莓熊广东公考申论全程班",
+          "url": "https://pan.baidu.com/s/1SsAVSmYBXYDwcq7sTYHerQ?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027行测王山东分王行测实战方法课",
+          "url": "https://pan.baidu.com/s/1PjylhbXSTO1AULyPj19hMg?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027年小黑政治理论强化500题系列",
+          "url": "https://pan.baidu.com/s/1t1Fz2QZxTAw1UX-_CEwhmg?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027陈怀安行测圣经言语理解系统课",
+          "url": "https://pan.baidu.com/s/1NYurXb245mcsKtK4nQpG4g?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027超哥政治理论背诵手册 早自习",
+          "url": "https://pan.baidu.com/s/1tqM83QMyvoxK3P8iNtmKTQ?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027kiwi申论全程班",
+          "url": "https://pan.baidu.com/s/1jNkFnkqzhk6VqWS5_UOmdA?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "图推 2027刘义恒图形推理700题",
+          "url": "https://pan.baidu.com/s/176ti2utYzJcw44eby9rabQ?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027国考陈老司申论行政执法专项",
+          "url": "https://pan.baidu.com/s/1Yh2oDvYhqg_74mScFKW_8g?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027年时政是条线时政课（小Y在日记）",
+          "url": "https://pan.baidu.com/s/1Jqag0wrgWisExBRUV1ROSw?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027白鹭申论扎马步特训营2.0",
+          "url": "https://pan.baidu.com/s/1mOPg7uKpo_C3KeBGrBYHuQ?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027年时政是条线理论课（小Y在日记）",
+          "url": "https://pan.baidu.com/s/1hHZwzbqVowscB5MvakXVJw?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027郭熙言语高分“十二技",
+          "url": "https://pan.baidu.com/s/1VifXhlxoYqnztGdscO4oqw?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027杨攀政治理论基础课",
+          "url": "https://pan.baidu.com/s/17HEOR6vYTnjpVIbk69tq_Q?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027年国省考、选调笔试基础通关课 JS",
+          "url": "https://pan.baidu.com/s/1QEGdHcg_FEJcA4hR4MmT-g?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "27年刘义恒刘义恒理论实战课后思维导图",
+          "url": "https://pan.baidu.com/s/1DB49pxMqu7drq80vx8y8bA?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027上岸村王永恒资料分析母题研究",
+          "url": "https://pan.baidu.com/s/1e0M-EFDniqITyJvCPftnRg?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "半月谈＂四节课＂搞定申论",
+          "url": "https://pan.baidu.com/s/1MdlKI_MpTcjQczkpTh2uww?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027考季四海花生十三飞扬套题冲刺1期",
+          "url": "https://pan.baidu.com/s/1dDNXCO2yPaojM15wGsMkKg?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027上岸村天琦申论高分的规则",
+          "url": "https://pan.baidu.com/s/1EFFLxr9SxLjZ4SAZhCCJ-Q?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027上岸村王炎数量关系·讲练大满贯",
+          "url": "https://pan.baidu.com/s/11_88mTnPO1ZoSNICIBwpRQ?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027陈怀安行测小课堂",
+          "url": "https://pan.baidu.com/s/1x_M8-QHY5yflKzp5EC_TTw?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2026年钩不了沉大作文刷题班",
+          "url": "https://pan.baidu.com/s/158VD81JW27zym-_0gePZkQ?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "政治理论 2027超哥政治理论背诵手册（早自习）",
+          "url": "https://pan.baidu.com/s/12d9M5cO36MAR65sRrQGvyQ?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027上岸村李陈定义判断方法论",
+          "url": "https://pan.baidu.com/s/1xkzNVkHhS0mdUxOsQzppjg?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027陈怀安行测圣经判断推理系统课",
+          "url": "https://pan.baidu.com/s/1Oatb7d88l6kp0WDZbHBnsg?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027上岸村张弓言语选词大典",
+          "url": "https://pan.baidu.com/s/1fjaCDCl2Qiz3eifM1tEDkg?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027年杨柳岸申论系统课",
+          "url": "https://pan.baidu.com/s/1zpsMHOCXC9hAvyBk7vhfMA?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027刘义恒行测判断推理-理论实战",
+          "url": "https://pan.baidu.com/s/1tGoEghOnXmNkZnEP6gaUaA?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027国省事考花生十三行测600题精讲课",
+          "url": "https://pan.baidu.com/s/1yLrnQ4H8gmcg8hy47NnKuw?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027年袁东申论超大杯刷题提升班",
+          "url": "https://pan.baidu.com/s/1gEUaUhM4reCLQs9uW4T94Q?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027年刘文超小马哥行测申论360全程班",
+          "url": "https://pan.baidu.com/s/1RjvwG2Hb9RQ0xf6lNyDo9g?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027杨攀政治理论实战冲刺课",
+          "url": "https://pan.baidu.com/s/1kN4vztIfyygHE5bLyPqrwg?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "言语 2027雨菲言语选词填空600题",
+          "url": "https://pan.baidu.com/s/1_32iNC1vu4Vv6-alnP6Ruw?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027小P公考国省考数资判系统班",
+          "url": "https://pan.baidu.com/s/1Nv39iUM9B681iBXHaQbTAg?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027国省考上岸村天琦申论母题爆破班（100题）",
+          "url": "https://pan.baidu.com/s/1IeUei4xlsBYz-FDbQ67ESg?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027四海葛蓉逻辑填空刷题精讲",
+          "url": "https://pan.baidu.com/s/1E5-mhY5ewWkRF6gMPcex-g?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "科学推理合集",
+          "url": "https://pan.baidu.com/s/12RtvmxY-UJ1Z5a7lZPxw3A?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "言语 2027四海柳岩逻辑填空12天带练领读计划",
+          "url": "https://pan.baidu.com/s/10X-KxF-qDfRxzvRFKTMLVw?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027年国省考相丽君申论政治素养刷题班",
+          "url": "https://pan.baidu.com/s/196LTWTfchehv_94YTZ5kog?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027薛睿公考逻辑必刷678题",
+          "url": "https://pan.baidu.com/s/1KHG_0R2wpxotDDSpBOdslQ?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "行政执法 2027超格阿萌省考行政执法专业课",
+          "url": "https://pan.baidu.com/s/1liFDlRg797r4Y4nq1MzXYA?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027李梦圆申论50题精刷营",
+          "url": "https://pan.baidu.com/s/1xTwYhwEhfO7OKUhDpUZ52w?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027岳飞资料分析每日速算练习",
+          "url": "https://pan.baidu.com/s/1MDJrKRNA_2Od7TNbFIo0iw?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027上岸村天琦申论大作文技巧课",
+          "url": "https://pan.baidu.com/s/1ptLQ1MaozicT8PmYyNnGRQ?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027李焕国省事考逻辑判断系统课",
+          "url": "https://pan.baidu.com/s/1S80P28vGmdilVNIV20BuzA?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "政治理论押题",
+          "url": "https://pan.baidu.com/s/1YEpcdL2AAW1pWVpK5W2awg?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027国省考逻辑不楠判断推理理论课",
+          "url": "https://pan.baidu.com/s/1HllYBtQX4KMzurIclSrGVQ?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027年国省考袁东申论大作文领跑营",
+          "url": "https://pan.baidu.com/s/1Jjm4qpJtkuulbhcidF5V2g?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027上岸樱桃园广东申论系统课",
+          "url": "https://pan.baidu.com/s/16XVhlsWJbEVrOsTJhM1r9g?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027年公考薛睿逻辑判断系统课",
+          "url": "https://pan.baidu.com/s/1Dcv0fVRqhgFqWP-1Gz0OEw?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027行测王山东分王政治理论蒙题技巧",
+          "url": "https://pan.baidu.com/s/1OTHpFVyD89C_3R3zve-ogg?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027薛睿国省事考图形推理24决",
+          "url": "https://pan.baidu.com/s/18S5ijX7tR1lrVrm021I9vQ?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027四海龙飞图推海海刷1期复盘",
+          "url": "https://pan.baidu.com/s/1qu7HlQPNAFcdZE6QtExyeA?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027小马哥申论理论+刷题全程班",
+          "url": "https://pan.baidu.com/s/1K6LHsy-VmWaVAoViO5isVg?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027国考大懒猫言语刷题课一期",
+          "url": "https://pan.baidu.com/s/1WSrVJoa9GnrPLAWakDMz5w?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2026半月谈抄出申论80+第三季",
+          "url": "https://pan.baidu.com/s/1sSfW_PVhNUCRQWHrqIuRSQ?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027四海拾伊数量关系刷题课",
+          "url": "https://pan.baidu.com/s/1jVvun0MpIJ9vS37NY53_iQ?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027小张申论系统课 第24期",
+          "url": "https://pan.baidu.com/s/1lwIBlHYXJdU0kLBucomekw?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027李梦圆申论0圆精刷营",
+          "url": "https://pan.baidu.com/s/1pW8YaYBnDp5KUcuaqWs19g?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027国考大懒猫言语刷题课二期",
+          "url": "https://pan.baidu.com/s/1YmdN7dbU-L7SBxz3aFQZmg?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "申论 2027站长申论基础班",
+          "url": "https://pan.baidu.com/s/1pDe_9MtrGWEgVGfj0D5szQ?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027苏金朋判断推理系统课（图推逻辑类比定义）",
+          "url": "https://pan.baidu.com/s/1WDzGRtkLYd0Td_aS8IvgJg?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027国省考季花生十三飞扬系统班",
+          "url": "https://pan.baidu.com/s/167vKGa79-6AaC3l7GOriMQ?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027年江苏名优笔试通关专项课",
+          "url": "https://pan.baidu.com/s/1poDquvh-E5dP7UN3vzjIwQ?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027邓健资料分析200题",
+          "url": "https://pan.baidu.com/s/15CeTcbXAcp397u3lwMvOCw?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027花生十三逻辑判断600题精讲课",
+          "url": "https://pan.baidu.com/s/1itB8Idnj08K6P1mspfK2Nw?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "言语 2027雨菲言语选词填空大满贯",
+          "url": "https://pan.baidu.com/s/1ciaeMFXBeocvK5Y6iIS4bQ?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027年岳飞资料分析理论技巧班",
+          "url": "https://pan.baidu.com/s/1luBd6n5tL5SF4F14MlJGIg?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027考季大懒猫言语刷刷刷直播课",
+          "url": "https://pan.baidu.com/s/1uqqdgPeiv1N_Kd-Ev7bA9g?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027瞪哥院长私人定制上岸班",
+          "url": "https://pan.baidu.com/s/1kbKTdRsLhIcoL6qPu2s2mg?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027上岸村林凡资料分析筑基11层",
+          "url": "https://pan.baidu.com/s/1kVsLcungVSvv7WA_BDU_Bg?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027dudu广东省考申论系统课",
+          "url": "https://pan.baidu.com/s/1OckhJqidwZ6Dk8yw5tv4rg?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027龙飞百大图形推理",
+          "url": "https://pan.baidu.com/s/1PzZJJ8NC91V0-oOsGL_0Ow?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027上岸村黑马言语理解实战500题",
+          "url": "https://pan.baidu.com/s/1gDcks4ilC0m_3L6DKggwHQ?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027国省考大懒猫言语理论课",
+          "url": "https://pan.baidu.com/s/1_pdcEtLDeXEOayEX8s5vdA?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027年袁东申论领跑营冲刺预测班",
+          "url": "https://pan.baidu.com/s/168gfyhxJKvTTINxTMCATPw?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "海绵公考 省考十日速通，李焕&楚香凝&韩超&刘亚男",
+          "url": "https://pan.baidu.com/s/1bLINI1M6fVRNoPj7KGBp0w?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027考季四海公考君涛政治理论专项突破",
+          "url": "https://pan.baidu.com/s/1_4EgrNA4td9GLo3sVJ2GZQ?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027李梦圆申论理筑根基课",
+          "url": "https://pan.baidu.com/s/1q1hn7K5XGPiYbb01x1I4_g?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027薛睿逻辑328判断推理专题强化课",
+          "url": "https://pan.baidu.com/s/1vfA77KW8w_yNW1-9FWOlyQ?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027陈怀安行测圣经资料分析系统课",
+          "url": "https://pan.baidu.com/s/1NPTeNZOlXQJRee7icH1vkQ?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "白鹭国考申论真题讲解",
+          "url": "https://pan.baidu.com/s/1mCqkWPzzFn1j3BWg1jlmcQ?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "Z 朱曦",
+          "url": "https://pan.baidu.com/s/1egRgT3kNACfRJWqOJ4r6fw?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027年时政是条线思维课（小Y在日记）",
+          "url": "https://pan.baidu.com/s/1VLdSqWnd76D_-iFWkqNyIQ?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027年国省考季袁东申论方法实战班",
+          "url": "https://pan.baidu.com/s/102yx18req8mZkZyPw5k0-Q?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027唐宋算经速算思维课",
+          "url": "https://pan.baidu.com/s/1Hf3eyG0W7XjIpY28pcBL_A?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027白鹭申论破题阵突破营2.0",
+          "url": "https://pan.baidu.com/s/1whC4hMEGwj5QYi5j8GZJ0g?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2027王永恒资料分析三合一理论体系课",
+          "url": "https://pan.baidu.com/s/1mUGLYXUSP6un0_-YnGwu-Q?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "数推 2027仲春之阳数字推理讲练集（理论+刷题）",
+          "url": "https://pan.baidu.com/s/1hJ0_AKAzmr2PJ0iQlRLj5A?pwd=b5tg",
+          "code": "b5tg"
+        },
+        {
+          "title": "2026年为民公考国考真题精讲提升冲刺班",
+          "url": "https://pan.baidu.com/s/1RXbpTcY8Y2uAbPi9f3lAvg?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026忧郁牛牛考前冲刺押题全家桶（国考+小联考）",
+          "url": "https://pan.baidu.com/s/1r-FfEkesifCA9DkoV5uJEQ?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年国考大懒猫言语理解理论课",
+          "url": "https://pan.baidu.com/s/13gJ_H4X1dgZbowEGv8BO5g?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年时政是条线冲刺课",
+          "url": "https://pan.baidu.com/s/1UeWAjedMSINDjn4dtsRSDg?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "011 26爱打篮球的公考人资料分析加速度（速算＋理论+专项刷题）",
+          "url": "https://pan.baidu.com/s/1ukC-3wgZYFeehaFtPN0unQ?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "苏金鹏2026数量关系通关课（理论+拔高刷题）",
+          "url": "https://pan.baidu.com/s/1J8S4xs8UuZBa_3fpN-KV9g?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年CG（五合一）行测+申论夸夸刷",
+          "url": "https://pan.baidu.com/s/12hkOb6S5J6goQdjIwfuplw?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026小驴申论笔试系统课",
+          "url": "https://pan.baidu.com/s/17fSvYzNjG258uYOXwB8BRw?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026顾斐宝藏成语800词精讲",
+          "url": "https://pan.baidu.com/s/1KQLZjnDHJVoEFc4gWT7F1w?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年省考花生十三飞扬套题班1期",
+          "url": "https://pan.baidu.com/s/1RKhXuwxbiKEgUWQ1vfcXcg?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "超好运小bud",
+          "url": "https://pan.baidu.com/s/1eqL1mDdvxLoRKAMl8p2qoA?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年白鹭申论破题阵突破营",
+          "url": "https://pan.baidu.com/s/1n9tP3nEoYKMwlGPvbIpf_Q?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026省考袁东申论大作文专项冲刺班",
+          "url": "https://pan.baidu.com/s/1Bw6WkOTzslfJZN4Fjh6Vnw?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年国省事三考大姨夫三合一全家桶",
+          "url": "https://pan.baidu.com/s/1O0FI7X9vP6fxYE7g6owVEw?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年省考飞扬申论分析理解题早课",
+          "url": "https://pan.baidu.com/s/1EmcKP5kGJnr3EWV6BHwjTA?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年超小马省考笔试冲刺加油站",
+          "url": "https://pan.baidu.com/s/1A3_C8oUU3R90EjcMQhq8jg?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年天晓申论套卷刷题课（11套卷）",
+          "url": "https://pan.baidu.com/s/1yaiW56Psw39w9FlspRIN5A?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年超格行测申论（六合一）理论实战班",
+          "url": "https://pan.baidu.com/s/1dw4vKNxfa0sye82X1PZiCw?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年国省考小黑政治理论+常识判断系统班",
+          "url": "https://pan.baidu.com/s/1QwXhlDw1dfMIN-lC4eEe2Q?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026多省联考大宝小宝言语新春焕新刷题班",
+          "url": "https://pan.baidu.com/s/1ueslrwkbp85T6qatUw1Bmw?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026小张申论系统课",
+          "url": "https://pan.baidu.com/s/1ABKttga0hJbRhuvVNs5tqA?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年超哥政治理论背诵手册",
+          "url": "https://pan.baidu.com/s/1NKS-eArpVcEt-XtKKbZPog?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026晨宇言语大神思维体系课",
+          "url": "https://pan.baidu.com/s/1eeJtxNMS7iizMtSLkhpKpg?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年申论系统课：手把手教你零基础到高分 未雨",
+          "url": "https://pan.baidu.com/s/1zYBZBknu0EPaAoxhnqMRzA?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026多省联考大宝小宝言语冲刺绝杀十套卷",
+          "url": "https://pan.baidu.com/s/1w743kLloKazi6aalUsly2Q?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年阿里木江言语系统班",
+          "url": "https://pan.baidu.com/s/1DU4DffFXtxWi21DaVvyoFQ?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年柳岩逻辑填空必刷300题",
+          "url": "https://pan.baidu.com/s/1sWfYCjUlYJ7rHQf_RUw0ZA?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026省考龙飞判断试题精讲定义判断",
+          "url": "https://pan.baidu.com/s/1xOS1CIoRYheKHRdbuZIGKw?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年广东省考政治理论（考点速通）",
+          "url": "https://pan.baidu.com/s/1t41jvst49mbb-HywcgxKGg?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "资料估算拔高9讲+1000道最新五年真题 叽叽喳喳的公考",
+          "url": "https://pan.baidu.com/s/1pVDrwAzG-uzVvi-DacfnYA?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026山东省考备考资料",
+          "url": "https://pan.baidu.com/s/1XXDDoIazxuQSOMSldLFjVw?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026申论系统课 贺冲",
+          "url": "https://pan.baidu.com/s/1KrBLhXkXdgKne5mJ8yGA7g?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年花生十三全科争议题专项解析班",
+          "url": "https://pan.baidu.com/s/1lPGSGWcJb-D47ni3-ssBEg?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年国省考王军涛常识判断理论课",
+          "url": "https://pan.baidu.com/s/1tsxzGS9oWVa4Iyb60YzJnw?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "0001 2026袁东（初心公考）合集",
+          "url": "https://pan.baidu.com/s/1OprC8P_VV9SW9XD-Rb71JA?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026李铁314多省联考政治理论",
+          "url": "https://pan.baidu.com/s/185dNdi8rYchxi3yR07Zy-g?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年天晓申论理论课（新大纲）",
+          "url": "https://pan.baidu.com/s/1AyOA0znoGm8J_HNCm5FfFQ?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026四海逻辑判断600题刷题精讲班",
+          "url": "https://pan.baidu.com/s/1gRhbexS2slmkwnvQdKwg5w?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年龙飞立体图推理论刷题班",
+          "url": "https://pan.baidu.com/s/1EHItbGSDcHBCMR_vt-2Zow?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年花生十三飞扬行测申论套题二期",
+          "url": "https://pan.baidu.com/s/1kimqia_s7pJg1Cg33vMd9w?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年超哥政治理论冲刺大盘点",
+          "url": "https://pan.baidu.com/s/1UPcq-vtB478_Sn6pw5kFKA?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年青菜白玉汤判断推理体系课",
+          "url": "https://pan.baidu.com/s/1eygm_UCIrWu-CCUX6eRZIw?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年省考飞扬申论提出对策题早课",
+          "url": "https://pan.baidu.com/s/1MaxVMx_f1DiR47SFu2MKUw?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年超哥政治理论考前200题",
+          "url": "https://pan.baidu.com/s/1XT4ieFVmbikJut2nzVCi1w?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026龙飞平面图形推理筑基先行班",
+          "url": "https://pan.baidu.com/s/1s51IZK0OkPmQcAMnVCF_NQ?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年CG（五合一）行测+申论超大杯",
+          "url": "https://pan.baidu.com/s/15wRdb27C9i8TrhFgqC9SjQ?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年晨宇言语理解刷题课",
+          "url": "https://pan.baidu.com/s/1VhVIRaAUkVXvgiMBCINMlQ?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年四诗风雅颂言语",
+          "url": "https://pan.baidu.com/s/1DTxjDT29HYLTgei4uhx7PQ?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年国考过了暖冬笔试系统班",
+          "url": "https://pan.baidu.com/s/1zA4Do39tFwyKhZVKTiGIlg?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年上岸村国省考行测申论一卡通",
+          "url": "https://pan.baidu.com/s/1k3LbZdmEi1d0hYrW1mi2UQ?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026江苏省考申论通关班",
+          "url": "https://pan.baidu.com/s/1482ObHbAfTTQa5Ioil6qfw?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年老闻言语百日攻坚",
+          "url": "https://pan.baidu.com/s/1L7DH9E0GcFi0sUDTlR0Fag?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年省考初心行测领跑营理论刷题班",
+          "url": "https://pan.baidu.com/s/14q7MOqeLrtG9sKwbxR-MUg?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026笨鸟国考省考政治理论全家桶",
+          "url": "https://pan.baidu.com/s/11UOmA4xPcpfc3icuU4IMQw?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026厂长资料数量提升班",
+          "url": "https://pan.baidu.com/s/1qAh70CUkLA1oToBt-lWW2A?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年国考李铁政治理论冲刺课",
+          "url": "https://pan.baidu.com/s/1BIKubgdOtbz1p-e9wtd2DQ?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年老夫子申论公文素养课",
+          "url": "https://pan.baidu.com/s/1mEhWF8XnnZWugpce5TDx7A?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年江苏省考考前行测模考课 启禾",
+          "url": "https://pan.baidu.com/s/1-6FdhWE6cbLUfuLnKGAN4A?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年章晓铭硬核图推600题 上岸村",
+          "url": "https://pan.baidu.com/s/1jt_rvLMdW1VaZzZaloCS2A?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "套题班 2026年省考套卷实战班（10套卷）+冲刺点睛课程",
+          "url": "https://pan.baidu.com/s/1cog-gYwLbS0WSMDe91eMHw?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "广东省考名师专属",
+          "url": "https://pan.baidu.com/s/1Ao2S1u1s_61EJ2WbYK_qsQ?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026鸿哥数量旗舰班带刷题",
+          "url": "https://pan.baidu.com/s/1_dkPJiiLZtGejFGJ5jhhFg?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年飞扬申论大作文早课",
+          "url": "https://pan.baidu.com/s/1ygHJypOYVpCyK2YGfWFp1g?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "安徽省公务员考试财会视频课程",
+          "url": "https://pan.baidu.com/s/18mGRLtV6dmNTyIZ194tetg?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年省考CG行测申论超大杯刷题营",
+          "url": "https://pan.baidu.com/s/1oSqy7JNwAaHqmE_v4kuIUw?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "言语 2026省考柳岩逻辑填空刷题7天抢分计划",
+          "url": "https://pan.baidu.com/s/1aSdE50tBhtEcSVFyqA-eMg?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年国考飞扬申论热点梳理",
+          "url": "https://pan.baidu.com/s/1EFOvP96FvaGHua4iOgVDBg?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年国考珂佩申论基础班",
+          "url": "https://pan.baidu.com/s/1RVI5c2O1pJHcqdutpgx2NQ?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年龙飞平面图推500题刷题精讲班",
+          "url": "https://pan.baidu.com/s/18iO4Go7Xc2U4RUKhNwcc0g?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "言语 2026省考柳岩逻辑填空1000高频词闭环突破",
+          "url": "https://pan.baidu.com/s/1pV9fKQQW7S-uhzIt_h3knQ?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026天晓申论套卷批改班 11期",
+          "url": "https://pan.baidu.com/s/1ktRF-35iqew0E6ri4O8_Nw?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "数量关系系统理论课 叽叽喳喳的公考",
+          "url": "https://pan.baidu.com/s/16Dmiw-UQTMCgsS253X_bIw?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年金标尺四川定向乡镇公务员高端班",
+          "url": "https://pan.baidu.com/s/10YVgnohD2gWAIHKwM5auHg?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "新建文件夹",
+          "url": "https://pan.baidu.com/s/1sgCtyd2KzjBEK8wPE0aU9w?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026省考飞扬申论热点梳理",
+          "url": "https://pan.baidu.com/s/1FuP4KRfUVoiK87uSU4QQKA?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年飞扬申论综合题早课",
+          "url": "https://pan.baidu.com/s/1h4WWa9FXfJeS3GSUTYQQEg?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年上岸村王炎数量关系·讲练大满贯",
+          "url": "https://pan.baidu.com/s/1tds0cFjSwYBQgzC72TcLIg?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "政治理论 2026公考大姨夫军涛政治理论系统班",
+          "url": "https://pan.baidu.com/s/1uSmTL3Hn9vMYpia6Ox98TA?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "言语 2026省考&事业编雨菲言语冲刺预测班",
+          "url": "https://pan.baidu.com/s/1cCPSxOoFWjv-ubPim579Pg?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026国考大宝小宝言语刷题答疑课",
+          "url": "https://pan.baidu.com/s/1r-U4a9BYoW8Yh_YHOOF2IQ?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年四海拾伊资料分析600题",
+          "url": "https://pan.baidu.com/s/1GM0yjzRQRgO24JnPqRY_AA?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年江牧云申论十全大补抢分课",
+          "url": "https://pan.baidu.com/s/1_t0JYp0b_lpPylLh8ZzWHg?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "整理资料",
+          "url": "https://pan.baidu.com/s/1Cf_CaHR5e0QyuZ6FtisR4A?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "忧郁牛牛数量刷题",
+          "url": "https://pan.baidu.com/s/1s_FHeB5qw9Qvi4-3YftnjA?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年小黑政治理论常识全家桶",
+          "url": "https://pan.baidu.com/s/1PKQagorl_QVK-cbFASvJZQ?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年陈老司国考申论基础强化",
+          "url": "https://pan.baidu.com/s/1GJrieSmFwrHAnwd5qBbr1w?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026张远山国省考行政执法申论",
+          "url": "https://pan.baidu.com/s/1XX9Edjy_te1iDrlViYUHeA?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "公考冲刺上大分 数量关系冲刺课2026国考省考-叽叽喳喳",
+          "url": "https://pan.baidu.com/s/105gEf1eBv2dse8VohY9_-g?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年小张申论系统课 第22期",
+          "url": "https://pan.baidu.com/s/14uhi2ew-vhYrJecaS_PWDQ?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026AJGK图推视频解析",
+          "url": "https://pan.baidu.com/s/1L_7LWE-ZWZ9mgXAPnueeTA?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年跃跃公考广东行测1：1套题班",
+          "url": "https://pan.baidu.com/s/1Q6RciEVI4ZgPsK7uNMzGjw?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年忧郁牛牛行测训练营",
+          "url": "https://pan.baidu.com/s/1nPMn4KTveak6EnjHuqjJww?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年国考飞扬申论考前冲刺课",
+          "url": "https://pan.baidu.com/s/16AG2td7cqUBN6AjO2K5Qtw?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年小P公考数资判系统班",
+          "url": "https://pan.baidu.com/s/1YeVankBCnU7sO-tdjajkMw?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "人民日报经典素材",
+          "url": "https://pan.baidu.com/s/1kHPoaTKb1FL6XQ7NW0wlAg?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年高照数字推理460题",
+          "url": "https://pan.baidu.com/s/1e2IK-SS9Cw__Lq6ZhHVYnw?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年省考飞扬申论归纳概括题早课",
+          "url": "https://pan.baidu.com/s/1-UhzUMs_biGJieph8KSH9Q?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026站长申论",
+          "url": "https://pan.baidu.com/s/1ccuHl7FldWFmTpFnFa9YSA?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "2026年小黑国省考政治理论考前必刷50题",
+          "url": "https://pan.baidu.com/s/1JLwqigcC1eS8QFxxLylkyA?pwd=ysgi",
+          "code": "ysgi"
+        },
+        {
+          "title": "26国省考押题合集",
+          "url": "https://pan.baidu.com/s/1G8qHxU2mf_xdv_-UITrdQg?pwd=4kau",
+          "code": "4kau"
+        },
+        {
+          "title": "省考 2000-2025真题pdf",
+          "url": "https://pan.baidu.com/s/1QiZWs7D7nteeJtgWGV19XA?pwd=4kau",
+          "code": "4kau"
+        },
+        {
+          "title": "面试真题",
+          "url": "https://pan.baidu.com/s/1LtYT9knBrAJtpZogIzJcnQ?pwd=4kau",
+          "code": "4kau"
+        },
+        {
+          "title": "省考申论答案对比",
+          "url": "https://pan.baidu.com/s/1e_YzovXKasfxZWDdJWYUoQ?pwd=4kau",
+          "code": "4kau"
+        },
+        {
+          "title": "国考 2000-2025真题pdf",
+          "url": "https://pan.baidu.com/s/1aWiQoqYKwViT1mKrQ7jtlA?pwd=4kau",
+          "code": "4kau"
+        },
+        {
+          "title": "26考公笔记合集",
+          "url": "https://pan.baidu.com/s/1WS2g6QoLK8P5oBKPML1CcQ?pwd=4kau",
+          "code": "4kau"
+        },
+        {
+          "title": "判断推理笔记",
+          "url": "https://pan.baidu.com/s/1Phc4mDgJ_9UGIIy6HkQuuA?pwd=beyd",
+          "code": "beyd"
+        },
+        {
+          "title": "2027资料包",
+          "url": "https://pan.baidu.com/s/1LpK3qICCPnmqh6t19NBu4g?pwd=beyd",
+          "code": "beyd"
+        },
+        {
+          "title": "数量关系",
+          "url": "https://pan.baidu.com/s/17jX2sECNxEea5hzH8Hrxyw?pwd=beyd",
+          "code": "beyd"
+        },
+        {
+          "title": "资料分析笔记",
+          "url": "https://pan.baidu.com/s/1wLz4BKnyOFq8zH3jZIWHag?pwd=beyd",
+          "code": "beyd"
+        },
+        {
+          "title": "花生十三",
+          "url": "https://pan.baidu.com/s/1eTg1ka7orAIDdDVfp8YY1g?pwd=beyd",
+          "code": "beyd"
+        },
+        {
+          "title": "数量关系笔记",
+          "url": "https://pan.baidu.com/s/1Ej4egjiJvUSNagGTEvDqmA?pwd=beyd",
+          "code": "beyd"
+        },
+        {
+          "title": "言语理解笔记",
+          "url": "https://pan.baidu.com/s/1gvKUkCgGN6V0tS-HtIEugg?pwd=beyd",
+          "code": "beyd"
+        }
+      ]
+    },
     {
       "id": "baidu-747ed41619b01be954ca41b8",
       "platform": "baidu",
