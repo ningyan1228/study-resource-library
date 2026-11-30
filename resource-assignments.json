@@ -8907,10 +8907,10 @@
     },
     "969c6f78abf76f6607d0e92eebcd4c3f0e146d71489049cfca563584d019e4b8": {
       "category": "civil",
-      "group": "真题·模考复盘",
-      "manual": false,
-      "revision": 1,
-      "updatedAt": "2026-11-30T14:31:09.533Z"
+      "group": "申论",
+      "manual": true,
+      "revision": 2,
+      "updatedAt": "2026-11-30T15:30:44.434Z"
     },
     "fdb2ec8d129f4226606c983d147af6379ba5f2027eb1ea811ad8572951eff162": {
       "category": "civil",
@@ -12217,5 +12217,5 @@
       "updatedAt": "2026-11-30T14:31:09.535Z"
     }
   },
-  "updatedAt": "2026-11-30T15:30:14.594Z"
+  "updatedAt": "2026-11-30T15:30:44.434Z"
 }
