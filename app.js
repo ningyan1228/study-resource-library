@@ -1,6 +1,6 @@
 const resources = window.RESOURCE_CATALOG;
 const quickNames = ["学习资料使用指南", "资料保存教程演示"];
-const hotSearchTerms = ["国考面试", "面试", "申论", "行测", "花生十三", "事业单位", "教资", "袁东"];
+const hotSearchTerms = ["国考面试", "省考", "面试", "申论", "行测", "花生十三", "事业单位", "教资", "袁东"];
 const featuredNames = ["飞书总目录", "公考类资料大合集", "2027名师 行测、职测、申论模块分类", "2026名师 行测、职测、申论模块分类", "事业单位", "公考面试", "教师招聘、教师资格 特岗 教师面试", "资料保存教程演示"];
 const quickEntryTitles = ["飞书总目录", "公考类资料大合集", "教师招聘、教师资格 特岗 教师面试", "资料保存教程演示"];
 const quickEntryCopy = {
@@ -1277,7 +1277,7 @@ function buildSearchDiscovery(query) {
   const tokens = panSearchTokens(query), escape = panSearchEscapeHtml;
   const matched = tokens.length ? panSearchData.items.filter(item => panSearchItemMatches(item, tokens)) : panSearchData.items;
   const verified = matched.filter(item => getSearchAvailability(item) === 2).length;
-  if (!tokens.length) return '<div class="search-idle"><div class="search-idle-terms"><span>热门</span><button type="button" data-exam-answer>国考答案</button>' + ['国考面试','申论','行测'].map(term=>'<button type="button" data-suggest="'+escape(term)+'">'+escape(term)+'</button>').join('') + '</div><div class="search-idle-meta"><span>'+matched.length.toLocaleString('zh-CN')+' 个网盘链接</span>'+'</div></div>';
+  if (!tokens.length) return '<div class="search-idle"><div class="search-idle-terms"><span>热门</span><button type="button" data-exam-answer>国考答案</button>' + ['国考面试','省考','申论','行测'].map(term=>'<button type="button" data-suggest="'+escape(term)+'">'+escape(term)+'</button>').join('') + '</div><div class="search-idle-meta"><span>'+matched.length.toLocaleString('zh-CN')+' 个网盘链接</span>'+'</div></div>';
   const categories = new Map();
   matched.forEach(item=>{const name=item.section||'';if(!name||/批量|后台|未分类|server|admin/i.test(name))return;categories.set(name,(categories.get(name)||0)+1);});
   const suggestions=getSearchSuggestionItems(query).slice(0,4);
