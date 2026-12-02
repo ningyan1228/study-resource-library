@@ -766,7 +766,7 @@ html body.has-static-wallpaper .site-static-background-transition {
 <link rel="stylesheet" href="squirrel-menu.css?v=20261129" />
 <link rel="stylesheet" href="search-literary.css?v=20261129" />
 <link rel="stylesheet" href="literary-site.css?v=20261129-compact150" />
-<link rel="stylesheet" href="ink-master.css?v=20261202-home" /><link rel="stylesheet" href="baidu-survey.css?v=20261130-frame2" /><script defer src="baidu-survey.js?v=20261130"></script></head>
+<link rel="stylesheet" href="ink-master.css?v=20261202-notice" /><link rel="stylesheet" href="baidu-survey.css?v=20261130-frame2" /><script defer src="baidu-survey.js?v=20261130"></script></head>
   <body class="theme-light has-static-wallpaper home-clarity">
     <div class="site-static-background" aria-hidden="true"></div>
     <div id="appShell" class="app-shell">
@@ -1000,7 +1000,7 @@ html body.has-static-wallpaper .site-static-background-transition {
           panel.classList.add("has-site-notice");
           panel.classList.toggle("notice-maintenance", tone === "maintenance");
           panel.classList.toggle("notice-recovered", tone === "recovered");
-          copy.innerHTML = "<span>" + labels[tone] + "</span><strong>" + escapeHtml(notice.title || "资料库公告") + '</strong><span class="notice-reading-actions"><button type="button" class="notice-read-full">查看完整公告 ↗</button></span>';
+          copy.innerHTML = "<span>" + labels[tone] + "</span><strong>" + escapeHtml(notice.title || "资料库公告") + '</strong><span class="notice-reading-actions"><button type="button" class="notice-read-full" aria-label="查看完整公告">查看 ↗</button></span>';
         };
         fetch(base + "/api/site-notice", { headers: { Accept: "application/json" } })
           .then(function (response) { return response.ok ? response.json() : null; })
@@ -1008,7 +1008,7 @@ html body.has-static-wallpaper .site-static-background-transition {
           .catch(function () {});
       })();
     </script>    <script defer src="pan-search-data.js?v=20261129-guokao-answers"></script>
-    <script defer src="resource-actions.js?v=20261009-2"></script><script defer src="presence-client.js?v=20261202-home"></script><script defer src="resource-catalog.js?v=20261130-category1"></script><script defer src="app.js?v=20261202-home"></script><script defer src="resource-requests.js?v=20261009-progress-2"></script><script defer src="focus-study-card.js?v=20261101-speed"></script><script defer src="study-checkins.js?v=20261129-total"></script>
+    <script defer src="resource-actions.js?v=20261009-2"></script><script defer src="presence-client.js?v=20261202-home"></script><script defer src="resource-catalog.js?v=20261130-category1"></script><script defer src="app.js?v=20261202-notice"></script><script defer src="resource-requests.js?v=20261009-progress-2"></script><script defer src="focus-study-card.js?v=20261101-speed"></script><script defer src="study-checkins.js?v=20261129-total"></script>
     <script defer src="update-history.js?v=20261027-1"></script>
   </body>
 </html>

@@ -423,3 +423,74 @@
     .ink-master #top .drift-reader-controls button { min-width: 44px !important; height: 44px !important; }
   }
 }
+@layer literary-room {
+  .ink-master #top .hero-live-panel.has-site-notice {
+    display: grid !important;
+    grid-template-columns: auto minmax(0, 1fr) max-content;
+    grid-template-rows: max-content max-content;
+    row-gap: 3px;
+    height: auto !important;
+    max-height: none !important;
+    align-items: center;
+    column-gap: 8px;
+    padding: 6px 12px !important;
+    background: transparent !important;
+  }
+  .ink-master #top .has-site-notice > p { display: contents !important; }
+  .ink-master #top .has-site-notice > p > * { grid-row: 2; }
+  .ink-master #top .has-site-notice .hero-live-header,
+  .ink-master #top .has-site-notice .notice-reading-actions {
+    grid-column: 3;
+    justify-self: center;
+  }
+  .ink-master #top .has-site-notice .hero-live-header {
+    grid-row: 1;
+    margin: 0 !important;
+  }
+  .ink-master #top .has-site-notice .notice-read-full {
+    background: transparent !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    padding: 3px 8px !important;
+    min-height: 28px !important;
+  }
+  .ink-master #top .has-site-notice .notice-read-full:hover { text-decoration: underline; }
+
+  @media (min-width: 901px) {
+    .ink-master #top .hero-copy .search-box { anchor-name: --home-search; }
+    .ink-master #top .ink-stage > .hero-live-panel.has-site-notice {
+      margin-bottom: 64px !important;
+    }
+    @supports (top: anchor(--home-search center)) {
+      .ink-master #top .ink-stage > .hero-live-panel.has-site-notice {
+        position: absolute !important;
+        inset-inline: 0;
+        top: anchor(--home-search center);
+        translate: 0 -50%;
+        margin-block: 0 !important;
+        min-height: 36px !important;
+        grid-template-rows: 0 auto;
+        row-gap: 0;
+      }
+      .ink-master #top .has-site-notice .hero-live-header {
+        align-self: end;
+      }
+    }
+  }
+}
+@layer literary-room {
+  @media (max-width: 900px) {
+    html body.ink-master #top .hero-live-panel.has-site-notice {
+      grid-template-rows: 18px minmax(32px, auto) !important;
+      min-height: 66px !important;
+    }
+    html body.ink-master #top .has-site-notice .notice-reading-actions {
+      grid-row: 2 !important;
+      align-self: center;
+      display: flex !important;
+      align-items: center;
+      padding: 0 !important;
+      transform: none !important;
+    }
+  }
+}
