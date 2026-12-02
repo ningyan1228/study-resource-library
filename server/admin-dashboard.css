@@ -10,3 +10,38 @@
 @media(max-width:700px){.overview-board{padding:16px;margin-top:16px}.ov-heading{display:block}.ov-updated{text-align:left;margin-top:12px}.ov-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.ov-kpi{padding:14px 10px}.ov-kpi:nth-child(3n){border-right:1px solid #e4eaf3}.ov-kpi:nth-child(2n){border-right:0}.ov-kpi:nth-child(4){border-bottom:1px solid #e4eaf3}.ov-kpi>strong{font-size:27px}.ov-grid{grid-template-columns:1fr;gap:12px}.ov-card{grid-column:auto;padding:14px}.ov-trend>header{flex-direction:column}.ov-trend-summary{gap:12px;flex-wrap:wrap}.ov-platform-content{flex-direction:row;gap:20px}.ov-donut{width:116px;height:116px;flex:none;padding:12px}.ov-donut strong{font-size:24px}.ov-platform-labels{min-width:0}.ov-platform-labels small{display:block;margin:3px 0 0;text-align:right}.ov-category-row{grid-template-columns:84px minmax(0,1fr) 40px;font-size:12px}.ov-feedback-number{margin-top:15px}.ov-footer{display:block}.ov-footer span{display:block;margin-top:6px}}
 
 .ov-trend-plot{overflow-x:auto;scrollbar-width:thin}@media(max-width:700px){.ov-trend-svg{min-width:560px}}
+/* Search insights: quiet calendar and paired demand rankings. */
+#insights .search-calendar{padding:24px;background:#fff;border:1px solid #e0e7f0;border-radius:18px;box-shadow:none}
+#insights .calendar-title-icon{background:#edf2ff;color:#4569cf;box-shadow:none;border-radius:12px}
+#insights .calendar-eyebrow{color:#8895ab;font-size:10px;letter-spacing:.14em}
+#insights .calendar-max{background:#f6f8fc;border:0;border-radius:12px;box-shadow:none}
+#insights .calendar-max strong{color:#4569cf}
+#insights .search-calendar-legend{background:#f7f9fc;border-radius:8px;margin:18px 0 12px;color:#667790}
+#insights .search-calendar-grid,#insights .search-calendar-weekdays{gap:8px}
+#insights .search-calendar-day{min-height:68px;border-radius:10px;box-shadow:none;padding:10px 12px;background:#f8fafc;border:1px solid #edf1f6}
+#insights .search-calendar-day.has-data{background:linear-gradient(120deg,rgba(86,119,216,calc(.08 + var(--search-level) * .19)),#f3f6ff);border-color:#d2dcef;box-shadow:none}
+#insights .search-calendar-day.has-data strong{color:#365cb6}
+#insights .search-calendar-day.is-today{border:2px solid #5378d4;background:#edf2ff;box-shadow:0 0 0 3px #f4f7ff;color:#365cb6}
+#insights .search-calendar-day.is-today strong,#insights .search-calendar-day.is-today small{color:#365cb6}
+#insights .search-calendar-day.is-future,#insights .search-calendar-day.is-before-record{background:#fafbfd;border:1px solid #f0f3f7;color:#91a0b3}
+#insights .search-calendar-day.is-future strong,#insights .search-calendar-day.is-before-record strong{color:#c9d2df;font-size:16px}
+#insights .search-calendar-day:hover{transform:none;box-shadow:0 2px 9px #2538580d}
+#insights .search-calendar-note{flex-wrap:wrap;color:#8290a5!important}
+.search-ranking{--rank-accent:#567bd5;--rank-wash:#eef3ff;overflow:hidden}
+.search-ranking.is-unmatched{--rank-accent:#b78342;--rank-wash:#fbf4e9}
+.search-ranking header{padding:22px 24px;align-items:center;border-bottom:1px solid #edf0f5}
+.search-ranking .ranking-kicker{display:block;color:var(--rank-accent);font-size:11px;letter-spacing:.12em;font-weight:700;margin-bottom:6px}
+.search-ranking header h2{font-size:20px}
+.search-ranking header p{font-size:12px;color:#8491a5;margin:6px 0 0}
+.search-ranking header>small{background:var(--rank-wash);color:var(--rank-accent);border-radius:7px;padding:6px 9px;font-size:11px;white-space:nowrap}
+.search-ranking .list{padding:8px 24px 16px;max-height:590px;overflow-y:auto;scrollbar-width:thin;scrollbar-color:#dce3ee transparent}
+.search-ranking .visual-rank-row{background:transparent;box-shadow:none;border:0;border-bottom:1px solid #edf0f5;border-radius:0;margin:0;padding:15px 0;gap:14px;align-items:center}
+.search-ranking .rank{width:27px;height:27px;min-width:27px;border-radius:8px;background:#f3f5f9;color:#8c99ad;font-size:13px}
+.search-ranking .visual-rank-row:nth-child(-n+3) .rank{background:var(--rank-wash);color:var(--rank-accent)}
+.search-ranking .stat-main{min-width:0;position:relative;padding-bottom:12px}
+.search-ranking .stat-main:after{content:'';position:absolute;bottom:0;left:0;width:100%;height:4px;border-radius:3px;background:linear-gradient(to right,var(--rank-accent) var(--rank-fill),#f1f4f8 var(--rank-fill));opacity:.65}
+.search-ranking .stat-main strong{font-size:14px;font-weight:650;overflow-wrap:anywhere}
+.search-ranking .stat-main p{font-size:11px;line-height:1.6;color:#8a97a9;margin:5px 0 0}
+.search-ranking .count{background:none;color:var(--rank-accent);font-size:20px;min-width:56px;text-align:right;padding:0;font-variant-numeric:tabular-nums;box-shadow:none}
+.search-ranking .count small{display:block;font-size:10px;color:#94a0b1;font-weight:400;margin-top:3px}
+@media(max-width:640px){#insights .search-calendar{padding:12px}#insights .search-calendar-grid,#insights .search-calendar-weekdays{gap:4px}#insights .search-calendar-day{padding:7px 4px;min-height:52px;border-radius:7px}#insights .search-calendar-day strong{font-size:16px}.search-ranking header{padding:18px 16px}.search-ranking .list{padding:4px 16px 12px;max-height:460px}.search-ranking .visual-rank-row{gap:9px}.search-ranking header p{font-size:11px}.search-ranking .count{min-width:43px;font-size:18px}}

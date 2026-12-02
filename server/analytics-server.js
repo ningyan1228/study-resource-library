@@ -2002,14 +2002,14 @@ function renderRows(rows, options = {}) {
       if (item.text) meta.push(item.text);
       if (item.query) meta.push(`搜索词：${item.query}`);
       return `
-        <article class="stat-row">
+        <article class="stat-row${options.visual ? ' visual-rank-row' : ''}"${options.visual ? ` style="--rank-fill:${Math.max(0, Math.min(100, Number(item.count) / Math.max(1, ...rows.map(row => Number(row.count) || 0)) * 100))}%"` : ''}>
           <div class="rank">${index + 1}</div>
           <div class="stat-main">
             <strong>${escapeHtml(item.label)}</strong>
             ${meta.length ? `<p>${escapeHtml(meta.join(" · "))}</p>` : ""}
             ${item.href ? `<a href="${escapeHtml(item.href)}" target="_blank" rel="noopener noreferrer">打开链接</a>` : ""}
           </div>
-          <span class="count">${item.count}</span>
+          <span class="count">${item.count}${options.visual ? '<small>次搜索</small>' : ''}</span>
         </article>
       `;
     })
@@ -2554,8 +2554,8 @@ function renderAdminPage(stats, token, notice = {}, resourceSummary = null, owne
         ${renderSearchPeriodCard(searchPeriod)}
       </div>
       <section class="grid">
-        <section class="panel"><header><h2>热门搜索</h2><small>Top 30</small></header><div class="list">${renderRows(searches)}</div></section>
-        <section class="panel"><header><h2>无结果搜索</h2><small>用来补资料</small></header><div class="list">${renderRows(noResults)}</div></section>
+        <section class="panel search-ranking"><header><div><span class="ranking-kicker">搜索热度</span><h2>热门搜索</h2><p>大家正在关注的学习内容</p></div><small>TOP 30</small></header><div class="list">${renderRows(searches, {visual:true})}</div></section>
+        <section class="panel search-ranking is-unmatched"><header><div><span class="ranking-kicker">资料需求</span><h2>无结果搜索</h2><p>从未命中的关键词，发现补充方向</p></div><small>待补充线索</small></header><div class="list">${renderRows(noResults, {visual:true})}</div></section>
         <section class="panel wide"><header><h2>资源点击排行榜</h2><small>用户真实点击入口</small></header><div class="list">${renderRows(clicks)}</div></section>
         <section class="panel"><header><h2>复制链接排行</h2><small>Top 30</small></header><div class="list">${renderRows(copies)}</div></section>
       </section>
