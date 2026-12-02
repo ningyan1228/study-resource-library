@@ -2470,13 +2470,14 @@ function renderAdminPage(stats, token, notice = {}, resourceSummary = null) {
   .bulk-noop{margin:14px 0;padding:12px 14px;border:1px solid #f0cc8a;border-radius:14px;background:#fff8e8;color:#8a5b12;font-size:13px;font-weight:750;line-height:1.6}
   @media(max-width:960px){.replace-actions{align-items:stretch}.replace-form button.remove-link{width:100%}}
 </style>
+<style>${fs.readFileSync(path.join(__dirname, 'admin-dashboard.css'), 'utf8')}</style>
 </head>
 <body data-default-tab="${escapeHtml(adminDefaultTab)}" data-scroll-target="${escapeHtml(adminScrollTarget)}">
   <main class="wrap">
     <section class="hero" id="top">
       <div>
-        <h1>学习资源库统计后台</h1>
-        <p>按分区管理新增资料、失效反馈和数据洞察；默认只显示概览，避免后台变成长卷轴。</p>
+        <h1>学习资源库 · 管理工作台</h1>
+        <p>管理资料、处理反馈，了解用户真实需求。</p>
         <p>最后更新：${escapeHtml(formatTime(stats.updatedAt))}</p>
       </div>
       <div class="actions">
@@ -2489,20 +2490,7 @@ function renderAdminPage(stats, token, notice = {}, resourceSummary = null) {
       ${cards.map(([label,count]) => `<div class="metric"><span>${escapeHtml(label)}</span><strong>${count}</strong></div>`).join("")}
     </section>
 
-    <nav class="admin-nav" aria-label="后台分区导航">
-      <a href="/admin/categories">分类管理</a>
-      <a href="/admin/categories/unmapped">未映射队列</a>
-      <a href="#overview" data-tab="overview">概览</a>
-      <a href="#announcement" data-tab="announcement">公告栏</a>
-      <a href="#shore-letter" data-tab="shore-letter">上岸信笺</a>
-      <a href="#drift-bottles" data-tab="drift">漂流瓶审核${pendingDriftBottleCount ? `（${pendingDriftBottleCount}）` : ""}</a>
-      <a href="#resource-requests" data-tab="requests">求资料登记</a>
-      <a href="#study-checkins" data-tab="checkins">共学打卡</a>
-      <a href="#supplement" data-tab="supplement">补充资料</a>
-      <a href="#broken-links" data-tab="broken">失效反馈</a>
-      <a href="#insights" data-tab="insights">数据洞察</a>
-
-    </nav>
+    <nav class="admin-nav" aria-label="后台分区导航"><div class="admin-nav-brand">学<span>资源库管理<small>工作台</small></span></div><span class="nav-group-label">工作台</span><a href="#overview" data-tab="overview">概览</a><a href="#insights" data-tab="insights">数据洞察</a><span class="nav-group-label">资源维护</span><a href="/admin/categories">分类管理</a><a href="/admin/categories/unmapped">未映射队列</a><a href="#supplement" data-tab="supplement">补充资料</a><a href="#broken-links" data-tab="broken">失效反馈</a><span class="nav-group-label">内容与互动</span><a href="#announcement" data-tab="announcement">公告栏</a><a href="#shore-letter" data-tab="shore-letter">上岸信笺</a><a href="#drift-bottles" data-tab="drift">漂流瓶审核${pendingDriftBottleCount ? `（${pendingDriftBottleCount}）` : ""}</a><a href="#resource-requests" data-tab="requests">求资料登记</a><a href="#study-checkins" data-tab="checkins">共学打卡</a><a class="nav-site" href="https://study.202510319.xyz/" target="_blank" rel="noopener">打开前台 ↗</a></nav>
 
     <section class="admin-section" id="overview" data-section="overview">
       <div class="section-lead">
@@ -2609,8 +2597,8 @@ function renderAdminPage(stats, token, notice = {}, resourceSummary = null) {
     </section>
 
     <section class="admin-section" id="insights" data-section="insights">
+      <div class="section-lead"><div><h2>数据洞察</h2><p>用户需求、搜索趋势与资源使用情况。</p></div></div>
       ${baiduSurvey.render()}
-      <div class="section-lead"><div><h2>数据洞察</h2><p>搜索、无结果、点击和复制排行集中放在这里，避免默认页面过长。</p></div></div>
       <div class="summary-grid" style="margin-bottom:16px">
         ${renderSearchPeriodCard(searchPeriod)}
       </div>
