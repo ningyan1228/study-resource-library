@@ -16473,18 +16473,18 @@
       "updatedAt": "2026-12-02T13:17:15.630Z"
     },
     "85492e12a78f300149a71cefdedf9af366d66867fdb7e2ed88b2d6ab50e8e74c": {
-      "category": "law",
-      "group": "综合资料",
+      "category": "civil",
+      "group": "申论",
       "manual": false,
-      "revision": 1,
-      "updatedAt": "2026-12-02T13:17:15.630Z"
+      "revision": 2,
+      "updatedAt": "2026-12-02T13:20:28.549Z"
     },
     "1c084372a7e5440c7d454832c13576c729ea95282d6c3d2d274796841c4fadf1": {
-      "category": "law",
-      "group": "综合资料",
+      "category": "civil",
+      "group": "申论",
       "manual": false,
-      "revision": 1,
-      "updatedAt": "2026-12-02T13:17:15.630Z"
+      "revision": 2,
+      "updatedAt": "2026-12-02T13:20:28.549Z"
     },
     "ec42ae86977736e171d152474d5903b58763ad59fb0ee60348038f21f789bc9c": {
       "category": "civil",
@@ -22885,11 +22885,11 @@
       "updatedAt": "2026-12-02T13:17:15.630Z"
     },
     "82098fe26aab6974d549a2d92925dc8c3be301e203b9183926624ec3f14ba6de": {
-      "category": "others",
-      "group": "计算机",
+      "category": "teacher",
+      "group": "教资",
       "manual": false,
-      "revision": 1,
-      "updatedAt": "2026-12-02T13:17:15.630Z"
+      "revision": 2,
+      "updatedAt": "2026-12-02T13:20:28.549Z"
     },
     "e3183fa0cebc0ce80d2fba97f418ed06fcf18a5694da023960e994938372646c": {
       "category": "teacher",
