@@ -1924,7 +1924,7 @@ function send(res, req, status, data, headers = {}) {
 
 function sendHtml(res, req, status, html, headers = {}) {
   setCors(req, res);
-  res.writeHead(status, { "Content-Type": "text/html; charset=utf-8", ...headers });
+  res.writeHead(status, { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store", ...headers });
   res.end(html);
 }
 
@@ -2166,18 +2166,14 @@ function summarizePanSearchData(panData) {
   };
 }
 
-async function getGitHubResourceSummary() {
+async function getGitHubResourceSummary(fresh = false) {
   const now = Date.now();
-  if (githubResourceSummaryCache && now - githubResourceSummaryCache.cachedAt < 5 * 60 * 1000) {
+  if (!fresh && githubResourceSummaryCache && now - githubResourceSummaryCache.cachedAt < 5 * 60 * 1000) {
     return githubResourceSummaryCache.value;
   }
 
   try {
-    const config = assertGitHubConfig();
-    const ghPath = encodeGitHubPath(config.dataPath);
-    const fileData = await githubRequest(`/repos/${config.owner}/${config.repo}/contents/${ghPath}?ref=${encodeURIComponent(config.branch)}`);
-    const content = await readGitHubFileContent(fileData);
-    const panData = extractPanSearchData(content);
+    const { panData } = await readGitHubPanSearchDataFile();
     const summary = summarizePanSearchData(panData);
     githubResourceSummaryCache = { cachedAt: now, value: summary };
     return summary;
@@ -2411,7 +2407,7 @@ function renderDriftBottleReview(bottles, notice = {}) {
       ${notice.drift === "approved" ? '<p class="hint" style="color:#047857"><strong>已通过公开，首页将在下一次读取时展示。</strong></p>' : notice.drift === "deleted" ? '<p class="hint" style="color:#b91c1c"><strong>该漂流瓶已删除，不会公开展示。</strong></p>' : ""}
     </section>`;
 }
-function renderAdminPage(stats, token, notice = {}, resourceSummary = null) {
+function renderAdminPage(stats, token, notice = {}, resourceSummary = null, ownership = null) {
   const searches = entryList(stats.searches, 30);
   const noResults = entryList(stats.noResults, 30);
   const clicks = entryList(stats.clicks, 40);
@@ -2486,57 +2482,12 @@ function renderAdminPage(stats, token, notice = {}, resourceSummary = null) {
       </div>
     </section>
 
-    <section class="metrics" aria-label="关键统计">
-      ${cards.map(([label,count]) => `<div class="metric"><span>${escapeHtml(label)}</span><strong>${count}</strong></div>`).join("")}
-    </section>
+
 
     <nav class="admin-nav" aria-label="后台分区导航"><div class="admin-nav-brand">学<span>资源库管理<small>工作台</small></span></div><span class="nav-group-label">工作台</span><a href="#overview" data-tab="overview">概览</a><a href="#insights" data-tab="insights">数据洞察</a><span class="nav-group-label">资源维护</span><a href="/admin/categories">分类管理</a><a href="/admin/categories/unmapped">未映射队列</a><a href="#supplement" data-tab="supplement">补充资料</a><a href="#broken-links" data-tab="broken">失效反馈</a><span class="nav-group-label">内容与互动</span><a href="#announcement" data-tab="announcement">公告栏</a><a href="#shore-letter" data-tab="shore-letter">上岸信笺</a><a href="#drift-bottles" data-tab="drift">漂流瓶审核${pendingDriftBottleCount ? `（${pendingDriftBottleCount}）` : ""}</a><a href="#resource-requests" data-tab="requests">求资料登记</a><a href="#study-checkins" data-tab="checkins">共学打卡</a><a class="nav-site" href="https://study.202510319.xyz/" target="_blank" rel="noopener">打开前台 ↗</a></nav>
 
     <section class="admin-section" id="overview" data-section="overview">
-      <div class="section-lead">
-        <div><h2>概览</h2><p>这里只放最关键的状态和少量摘要，需要操作时切换到对应分区。</p></div>
-      </div>
-      <div class="summary-grid">
-        <section class="summary-card">
-          <h3>待处理事项</h3>
-          <p>当前有 <strong>${unresolvedBroken.length}</strong> 条未处理失效反馈，后台新增资料 <strong>${extraLinks.length}</strong> 条，GitHub 同步配置 <strong>${githubConfigured ? "已配置" : "未配置"}</strong>。</p>
-          <div class="quick-stats">
-            <div class="quick-stat"><span>失效反馈总数</span><strong>${brokenLinks.length}</strong></div>
-            <div class="quick-stat"><span>已处理反馈</span><strong>${resolvedBroken.length}</strong></div>
-            <div class="quick-stat"><span>今日新增库</span><strong>${extraLinks.length}</strong></div>
-          </div>
-        </section>
-        <section class="summary-card">
-          <h3>快速入口</h3>
-          <p>少量补链走“补充资料”，用户反馈打不开走“失效反馈”，搜索热词和点击排行在“数据洞察”。</p>
-          <div class="actions" style="margin-top:14px">
-            <a class="btn" href="#broken-links">处理失效反馈</a>
-            <a class="btn secondary" href="#supplement">补充资料</a>
-            <a class="btn secondary" href="#insights">看数据洞察</a>
-          </div>
-        </section>
-        ${renderSearchPeriodCard(searchPeriod)}
-      </div>
-      <section class="viz-grid" aria-label="资源数据可视化">
-        <article class="viz-card" id="resource-total">
-          <h3>资源平台占比</h3>
-          <div class="viz-number"><strong>${resourceOk ? resourceTotal : "-"}</strong><span>GitHub 资源</span></div>
-          ${renderPlatformChart(resourceSummary)}
-          <p class="viz-sub">${resourceOk ? `数据来自 GitHub ${escapeHtml(GITHUB_DATA_PATH)}，缓存 5 分钟。` : "GitHub 数据读取失败时仅影响资源图表，不影响后台其它功能。"}</p>
-        </article>
-        <article class="viz-card" id="category-chart">
-          <h3>分类数量 Top</h3>
-          <div class="viz-number"><strong>${resourceOk ? categoryTotal : "-"}</strong><span>个分类</span></div>
-          ${renderCategoryChart(resourceSummary)}
-        </article>
-        <article class="viz-card" id="feedback-chart">
-          <h3>反馈处理状态</h3>
-          <div class="viz-number"><strong>${brokenLinks.length}</strong><span>条反馈</span></div>
-          ${renderFeedbackChart(unresolvedBroken.length, resolvedBroken.length)}
-          <p class="viz-sub">搜索 ${searchTotal} 次，点击 ${clickTotal} 次，复制 ${copyTotal} 次，无结果 ${noResultTotal} 次。</p>
-        </article>
-      </section>
-      <section class="panel" style="margin-top:16px"><header><h2>最近待处理失效反馈</h2><small>最多 5 条</small></header><div class="list">${overviewBroken.length ? overviewBroken.map((item, index) => `<article class="stat-row broken-row"><div class="rank">${index + 1}</div><div class="stat-main"><strong>${escapeHtml(item.title || item.url || "未命名资源")}</strong><p>${escapeHtml([item.platform, item.query ? `搜索词：${item.query}` : "", formatTime(item.ts)].filter(Boolean).join(" · "))}</p>${item.url ? `<a href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">打开原链接检查</a>` : ""}</div></article>`).join("") : `<div class="empty">暂无待处理失效反馈</div>`}</div></section>
+      ${require('./admin-overview')({stats,resources:resourceSummary,ownership,period:searchPeriod,online:getSitePresenceSnapshot().onlineCount,studying:studyRooms.snapshot().totalOnlineCount,pendingDrift:pendingDriftBottleCount,extra:extraLinks.length})}
     </section>
 
     <section class="admin-section" id="announcement" data-section="announcement">
@@ -2655,11 +2606,7 @@ function renderAdminPage(stats, token, notice = {}, resourceSummary = null) {
           brokenAlert.querySelector(".btn:not(.secondary)")?.addEventListener("click", dismissAlert);
         } catch (_) {}
       }      scrollToDefaultTarget();
-      var refreshTimer;
-      function refreshAdmin() { if (!document.hidden) window.location.reload(); }
-      function scheduleAdminRefresh() { clearTimeout(refreshTimer); if (!document.hidden) refreshTimer = setTimeout(refreshAdmin, 300000); }
-      document.addEventListener("visibilitychange", function () { if (document.hidden) clearTimeout(refreshTimer); else refreshAdmin(); });
-      scheduleAdminRefresh();
+      // Keep the admin page stable while editing; refresh is manual.
     })();
   </script>
 </body>
@@ -2685,7 +2632,7 @@ const server = http.createServer(async (req, res) => {
   if (url.pathname === '/api/admin/categories' && ['GET','POST'].includes(req.method)) {
     if(!categoryAuthorized())return send(res,req,403,{ok:false,error:'管理员会话已失效，请重新登录'},{'Cache-Control':'no-store'});
     if(req.method==='POST' && (!String(req.headers['content-type']||'').startsWith('application/json') || (req.headers.origin && req.headers.origin!==categoryFrontendOrigin && req.headers.origin!==`https://${req.headers.host}` && req.headers.origin!==`http://${req.headers.host}`)))return send(res,req,403,{ok:false,error:'不允许的请求来源'});
-    try{if(req.method==='GET')return send(res,req,200,{ok:true,...await categoryOwnership.snapshot()},{'Cache-Control':'no-store'});
+    try{if(req.method==='GET')return send(res,req,200,{ok:true,...await categoryOwnership.snapshot(true)},{'Cache-Control':'no-store'});
       const body=JSON.parse(await readBody(req));if(body.action==='automatic'&&!categoryAdmin())return send(res,req,403,{ok:false,error:'请在后台重算自动归属'});
       return send(res,req,200,await categoryOwnership.save(body,body.action==='automatic'),{'Cache-Control':'no-store'});
     }catch(error){const status=[400,404,409,422].includes(error.status)?error.status:503;return send(res,req,status,{ok:false,error:status===503?'保存未完成，请稍后重试（不会覆盖现有归属）':error.message},{'Cache-Control':'no-store'});}
@@ -3190,7 +3137,7 @@ const server = http.createServer(async (req, res) => {
       return sendHtml(res, req, token ? 403 : 200, renderAdminLogin(token ? "TOKEN 不正确" : ""));
     }
     const stats = readStats();
-    const resourceSummary = await getGitHubResourceSummary();
+    const [resourceSummary, ownership] = await Promise.all([getGitHubResourceSummary(true), categoryOwnership.snapshot(true).catch(() => null)]);
     return sendHtml(res, req, 200, renderAdminPage(stats, token, {
       requestFilter: url.searchParams.get("requestFilter") || "pending",
       requestSaved: url.searchParams.get("requestSaved") === "1",
@@ -3207,7 +3154,7 @@ const server = http.createServer(async (req, res) => {
       replaceCommit: url.searchParams.get("commit") || "",
       healthStatus: url.searchParams.get("health") || "",
       healthMessage: url.searchParams.get("health") ? (url.searchParams.get("message") || "") : ""
-    }, resourceSummary), adminCookieHeader(token) ? { "Set-Cookie": adminCookieHeader(token) } : {});
+    }, resourceSummary, ownership), adminCookieHeader(token) ? { "Set-Cookie": adminCookieHeader(token) } : {});
   }
 
   if (req.method === "GET" && url.pathname === "/api/stats") {
