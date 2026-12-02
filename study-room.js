@@ -12,6 +12,13 @@
   if (/^seat-(?:[1-9]|[12]\d|3[0-6])$/.test(profile.seatId)) { profile.roomId = "gk"; profile.seatId = `gk-${profile.seatId}`; }
   if (!String(profile.seatId).startsWith(`${profile.roomId}-seat-`)) profile.seatId = "";
   let duration = 25 * 60, remaining = duration, running = false, resting = false, timer = 0;
+  let deadline = 0;
+  function syncClock() {
+    if (!running) return;
+    remaining = Math.max(0, Math.ceil((deadline - Date.now()) / 1000));
+    if (!remaining) finishFocus();
+  }
+  function tick() { syncClock(); renderTimer(); updateSeatProgress(); }
   let rooms = baseRooms, seats = [], currentRequest = null, mutating = false, refreshQueued = false;
   const el = { time: $("#pomodoroTime"), status: $("#pomodoroStatus"), start: $("#pomodoroStart"), reset: $("#pomodoroReset"), task: $("#studyTask"), exam: $("#examType"), stage: $("#studyStage"), region: $("#studyRegion"), connection: $("#roomConnection"), seats: $("#classroomSeats"), seatNote: $("#seatSelectionNote"), seat: $("#studySeat"), halls: $("#studyRoomHalls") };
   const fields = [[el.task, "task"], [el.exam, "examType"], [el.stage, "stage"], [el.region, "region"]];
@@ -78,8 +85,11 @@
     window.studySettlement.complete(duration, profile.task);
   }
   function toggleTimer() {
+    const wasRunning = running;
+    syncClock();
+    if (wasRunning && !running) return;
     running = !running; resting = !running;
-    if (running) timer = window.setInterval(() => { remaining -= 1; if (remaining <= 0) finishFocus(); else renderTimer(); }, 1000);
+    if (running) { deadline = Date.now() + remaining * 1000; timer = window.setInterval(tick, 250); }
     else clearInterval(timer);
     renderTimer(); renderSeats(); reportPresence();
   }
@@ -173,14 +183,15 @@
     updateText("#matchExam", data.match?.sameExam ?? 0); updateText("#matchStage", data.match?.sameStage ?? 0); updateText("#matchRegion", data.match?.sameRegion ?? 0);
     updateText("#matchNote", "仅匹配当前馆内的同学，不展示个人身份或联系方式。");
     el.seatNote.classList.remove("is-error"); renderRooms(); renderSeats(); syncFields();
-    el.connection.textContent = `${data.roomName}已连接 · 仅统计活跃匿名座位`;
+    el.connection.textContent = `${data.roomName}已连接 · 每 3 秒同步 · 仅统计活跃匿名座位`;
     window.studyCommunity?.update(data, profile.seatId);
   }
   async function send(next) {
+    syncClock();
     const controller = new AbortController(); const timeout = setTimeout(() => controller.abort(), 12000);
     try {
       const payload = { visitorId: next.id, roomId: next.roomId, examType: next.examType, stage: next.stage, region: next.region, task: running ? next.task : "安静自习", seatId: next.seatId, activityState: activity(), durationSeconds: duration, remainingSeconds: remaining };
-      const response = await fetch(`${apiBase}/api/study-room/presence`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(payload), signal: controller.signal });
+      const response = await fetch(`${apiBase}/api/study-room/presence`, { method: "POST", cache: "no-store", headers: { "Content-Type": "application/json" }, body: JSON.stringify(payload), signal: controller.signal });
       const data = await response.json(); if (!response.ok || !data.ok) { const error = new Error(data.error || "连接失败"); error.code = data.code; throw error; }
       accept(data, next); return true;
     } finally { clearTimeout(timeout); }
@@ -231,8 +242,10 @@
     catch (error) { showError(error); syncFields(); return false; }
     finally { mutating = false; setBusy(); flushRefresh(); }
   }
-  document.addEventListener("visibilitychange", () => { if (!document.hidden) reportPresence(); });
-  window.setInterval(reportPresence, 15000);
-  window.setInterval(updateSeatProgress, 1000);
+  document.addEventListener("visibilitychange", () => { if (!document.hidden) { tick(); reportPresence(); } });
+  window.addEventListener("online", () => { tick(); reportPresence(); });
+  window.addEventListener("pageshow", event => { if (event.persisted) { tick(); reportPresence(); } });
+  window.setInterval(reportPresence, 3000);
+  window.setInterval(() => { if (!running) updateSeatProgress(); }, 1000);
   syncFields(); renderRooms(); renderSeats(); renderFocusCount(); renderTimer(); reportPresence();
 })();
