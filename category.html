@@ -8,9 +8,9 @@
   <title>分类资料｜学习资源库</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
   <link rel="stylesheet" href="typography.css?v=20261129-wenkai" />
-  <link rel="stylesheet" href="category.css?v=20261130-panfilter6" />
+  <link rel="stylesheet" href="category.css?v=20261202-sort" />
   <script defer src="resource-catalog.js?v=20261130-category1"></script>
-  <script defer src="category.js?v=20261130-panfilter6"></script>
+  <script defer src="category.js?v=20261202-sort"></script>
 </head>
 <body>
   <div class="category-shell">
@@ -25,7 +25,23 @@
         <form id="categorySearch" action="index.html" method="get"><label for="categoryQuery">搜索资料</label><div class="search-controls"><input id="categoryQuery" type="search" name="q" maxlength="200" placeholder="输入科目、老师或资料名称" autocomplete="off" /><button type="submit" class="ink-button">搜索</button></div></form>
         <div class="search-help"><span>先查本页目录，没有匹配时自动进入全站搜索。</span><a id="globalSearch" href="index.html#searchInput">去全站搜索 →</a></div>
       </section>
-      <div class="directory-toolbar"><p id="resultCount" role="status"></p><button id="clearQuery" type="button" hidden>清空搜索</button></div>
+      <div class="directory-toolbar">
+        <p id="resultCount" role="status"></p>
+        <div class="directory-actions">
+          <button id="clearQuery" type="button" hidden>清空搜索</button>
+          <label id="categorySortControl" class="category-sort" hidden>排序
+            <select id="categorySort" aria-describedby="categorySortStatus">
+              <option value="default">默认顺序</option>
+              <option value="available">最新可用 / 已验证</option>
+              <option value="relevance" disabled>相关</option>
+              <option value="title">标题 A–Z</option>
+              <option value="hot">热度（点击榜）</option>
+              <option value="updated">最新</option>
+            </select>
+          </label>
+        </div>
+        <p id="categorySortStatus" role="status"></p>
+      </div>
       <nav id="groupNav" class="group-nav" aria-label="本页科目分组"></nav>
       <div id="categoryEntries"></div>
       <section id="categoryEmpty" class="category-empty" hidden><h2>本页目录暂无匹配</h2><p>更多老师、课程和网盘资料可以在全站搜索中查找。</p><a id="emptySearch" class="ink-button" href="index.html">带关键词去全站搜索 →</a></section>
@@ -35,6 +51,12 @@
     <footer>少一点翻找，多一点专注。<a href="study-room.html">去上岸自习室 →</a></footer>
   </div>
   <p id="copyStatus" class="copy-status" role="status" hidden></p>
+  <dialog id="categoryShareDialog" class="category-share-dialog" aria-labelledby="categoryShareTitle">
+    <h2 id="categoryShareTitle">复制分享文案</h2>
+    <label for="categoryShareText">请选中以下文案手动复制</label>
+    <textarea id="categoryShareText" readonly rows="5"></textarea>
+    <form method="dialog"><button class="entry-copy">关闭</button></form>
+  </dialog>
 </body>
 </html>
 

@@ -1,5 +1,5 @@
 (async () => {
-  const $ = id => document.getElementById(id), version = '20261130-panfilter6';
+  const $ = id => document.getElementById(id), version = '20261202-sort';
   document.body.classList.add('civil-category');
   const section = window.RESOURCE_CATALOG.find(s => s.id === new URLSearchParams(location.search).get('id'));
   if (!section || section.id === 'start') return;
@@ -10,10 +10,55 @@
   const node = (tag, text, cls) => { const n=document.createElement(tag); if(text) n.textContent=text; if(cls)n.className=cls; return n; };
   const link = (text,url) => { const n=node('a',text); n.href=url; if(/^https?:/.test(url)){n.target='_blank';n.rel='noopener noreferrer';}return n; };
   let toast;
+  function notify(message) {
+    $('copyStatus').textContent = message;
+    $('copyStatus').hidden = false;
+    clearTimeout(toast);
+    toast = setTimeout(() => $('copyStatus').hidden = true, 4500);
+  }
   async function copy(value,label) {
-    try { await navigator.clipboard.writeText(value); $('copyStatus').textContent=label+'已复制'; }
-    catch { $('copyStatus').textContent='复制未获允许，请手动复制：'+value; }
-    $('copyStatus').hidden=false; clearTimeout(toast);toast=setTimeout(()=>$('copyStatus').hidden=true,4500);
+    try { await navigator.clipboard.writeText(value); notify(label+'已复制'); }
+    catch { notify('复制未获允许，请手动复制：'+value); }
+  }
+  async function share(item) {
+    const text = ['资料名称：' + item.title, '网盘链接：' + item.url];
+    if (item.code) text.push('提取码：' + item.code);
+    const value = text.join('\n');
+    try {
+      await navigator.clipboard.writeText(value);
+      notify('分享文案已复制');
+    } catch {
+      const input = $('categoryShareText');
+      input.value = value;
+      $('categoryShareDialog').showModal();
+      input.select();
+    }
+  }
+  const pendingReports = new Set();
+  const sentReports = new Set();
+  async function reportBroken(item, button) {
+    if (pendingReports.has(item.url) || sentReports.has(item.url)) return;
+    if (!confirm('请先打开网盘核实。确认网盘提示链接失效后，再提交反馈。')) return;
+    pendingReports.add(item.url);
+    button.disabled = true;
+    try {
+      const payload = { title: item.title, url: item.url, platform: item.platform, query: input.value.trim() };
+      const response = await fetch(api + '/api/events', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ type: 'broken_link', payload, page: location.origin + location.pathname + location.search, ts: Date.now() })
+      });
+      const data = await response.json();
+      if (!response.ok || !data.ok) throw Error(data.error || '提交失败，请重试。');
+      sentReports.add(item.url);
+      button.textContent = '已反馈';
+      notify('反馈已保存，将核查并补充链接。');
+    } catch (error) {
+      notify(error.message || '提交失败，请重试。');
+    } finally {
+      pendingReports.delete(item.url);
+      button.disabled = sentReports.has(item.url);
+    }
   }
   function row(item) {
     const li=node('li',null,'resource-entry'),h=node('h3');h.append(link(item.title,item.url));
@@ -21,6 +66,21 @@
     const open=link('打开资料 ↗',item.url);open.className='entry-open';actions.append(open);
     const b=node('button','复制链接','entry-copy');b.type='button';b.onclick=()=>copy(item.url,'链接');actions.append(b);
     if(item.platform==='baidu') {const code=node('button',item.code?'复制提取码':'未提供提取码','entry-copy');code.type='button';code.disabled=!item.code;code.title=item.code?'提取码：'+item.code:'原数据未提供提取码';code.onclick=()=>copy(item.code,'提取码');actions.append(code);}
+    if (item.platform === 'baidu' || item.platform === 'quark') {
+      const menu = node('details', null, 'category-entry-menu');
+      menu.name = 'category-entry-actions';
+      const trigger = node('summary', '⋯'); trigger.setAttribute('aria-label', '更多资料操作');
+      const options = node('div', null, 'category-entry-options');
+      const report = node('button', sentReports.has(item.url) ? '已反馈' : '反馈失效');
+      report.type = 'button'; report.disabled = sentReports.has(item.url);
+      report.onclick = () => { menu.open = false; trigger.focus(); reportBroken(item, report); };
+      const copyShare = node('button', '复制分享文案'); copyShare.type = 'button';
+      copyShare.onclick = () => { menu.open = false; trigger.focus(); share(item); };
+      menu.addEventListener('keydown', event => {
+        if (event.key === 'Escape' && menu.open) { menu.open = false; trigger.focus(); }
+      });
+      options.append(report, copyShare); menu.append(trigger, options); actions.append(menu);
+    }
     li.append(h,actions);if(item.id&&window.CategoryEditor)window.CategoryEditor.attach(li,item);return li;
   }
   const original=node('details',null,'category-source civil-original');original.id='civilOriginalDirectory';original.append(node('summary','飞书目录入口（原版）'));
@@ -43,13 +103,137 @@
     const matched=()=>{const tokens=normalize(input.value).trim().split(/\s+/).filter(Boolean);return items.filter(i=>tokens.every(t=>normalize(i.title+' '+i.group+' '+i.source).includes(t)));};
     const searchUrl=()=>'index.html?q='+encodeURIComponent(input.value.trim().slice(0,200));
 
+    const sort = $('categorySort');
+    const sortStatus = $('categorySortStatus');
+    const titleOrder = new Intl.Collator('zh-CN-u-co-pinyin', { numeric: true, sensitivity: 'base' });
+    const clickCounts = new Map();
+    const updatedTimes = new Map();
+    const healthByUrl = new Map();
+    const careByUrl = new Map();
+    const loadedSortData = new Set();
+    let sortMode = 'default';
+    let localSortRequest = 0;
+
+    function resourceKey(value) {
+      try {
+        const url = new URL(value);
+        url.hash = '';
+        return url.href.replace(/\/$/, '');
+      } catch {
+        return '';
+      }
+    }
+
+    function rememberUpdate(item) {
+      const time = Date.parse(item.updatedAt);
+      const key = resourceKey(item.url);
+      if (key && Number.isFinite(time)) updatedTimes.set(key, Math.max(time, updatedTimes.get(key) ?? -Infinity));
+    }
+
+    async function loadSortData(mode) {
+      if (loadedSortData.has(mode)) return;
+      if (mode === 'hot' || mode === 'available') {
+        const data = await fetchJson('/api/public-insights');
+        if (!Array.isArray(data.ranking)) throw Error('missing ranking');
+        for (const entry of data.ranking) {
+          const key = resourceKey(entry.url);
+          if (key) clickCounts.set(key, Math.max(Number(entry.count) || 0, clickCounts.get(key) || 0));
+        }
+        loadedSortData.add('hot');
+        if (mode === 'hot') return;
+        for (const entry of data.linkCare || []) {
+          const key = resourceKey(entry.status === 'recovered' ? entry.replacementUrl : entry.url);
+          if (key && careByUrl.get(key) !== 'pending') careByUrl.set(key, entry.status);
+        }
+        const health = await fetchJson('/api/link-health');
+        if (!Array.isArray(health.items)) throw Error('missing health results');
+        for (const entry of health.items) {
+          const key = resourceKey(entry.url);
+          if (key) healthByUrl.set(key, entry.status);
+        }
+        await loadSortData('updated');
+      } else {
+        // Use the resource's own update date. Group edits do not change it.
+        const [library, extras] = await Promise.allSettled([
+          window.PAN_SEARCH_DATA ? Promise.resolve() : load('pan-search-data.js'),
+          fetchJson('/api/pan-links')
+        ]);
+        const storedItems = window.PAN_SEARCH_DATA?.items;
+        if (library.status === 'fulfilled' && Array.isArray(storedItems)) storedItems.forEach(rememberUpdate);
+        if (extras.status === 'fulfilled' && Array.isArray(extras.value.items)) extras.value.items.forEach(rememberUpdate);
+        if (!Array.isArray(storedItems)) throw Error('missing library dates');
+        if (extras.status !== 'fulfilled') return;
+      }
+      loadedSortData.add(mode);
+    }
+
+    sort.addEventListener('change', async () => {
+      const request = ++localSortRequest;
+      const mode = sort.value;
+      sortStatus.textContent = '';
+      if (['hot', 'updated', 'available'].includes(mode)) {
+        sortStatus.textContent = '正在读取排序数据…';
+        try {
+          await loadSortData(mode);
+        } catch {
+          if (request !== localSortRequest) return;
+          sort.value = sortMode;
+          sortStatus.textContent = '排序数据暂不可用，请稍后再试。';
+          return;
+        }
+        if (request !== localSortRequest) return;
+        if (mode === 'hot') sortStatus.textContent = '全站点击榜内的资料优先，其余沿用默认顺序。';
+        if (mode === 'available') sortStatus.textContent = '已验证的资料优先，同档按更新日期排序，待核查链接靠后。';
+        if (mode === 'updated') sortStatus.textContent = loadedSortData.has(mode)
+            ? '按资料库记录的更新日期排序，未记录日期的排在后面。'
+            : '已按主资料库日期排序，后台新增资料的日期暂未读取。';
+      }
+      sortMode = mode;
+      sort.value = mode;
+      render();
+    });
+
+    function availability(item, key) {
+      const care = careByUrl.get(key);
+      const health = healthByUrl.get(key);
+      if (health === 'hidden' || health === 'suspected' || care === 'pending' || sentReports.has(item.url)) return -1;
+      if (health === 'healthy' && item.platform !== 'quark') return 2;
+      return care === 'recovered' ? 1 : 0;
+    }
+
+    function relevance(item, query, terms) {
+      const title = normalize(item.title);
+      if (title === query) return 1000;
+      let score = title.startsWith(query) ? 100 : title.includes(query) ? 50 : 0;
+      for (const term of terms) if (title.includes(term)) score += 2;
+      return score;
+    }
+
+    function compareResources(a, b, query, terms) {
+      if (sortMode === 'title') return titleOrder.compare(a.title, b.title);
+      if (sortMode === 'relevance') return relevance(b, query, terms) - relevance(a, query, terms);
+      const aKey = resourceKey(a.url);
+      const bKey = resourceKey(b.url);
+      if (sortMode === 'hot') return (clickCounts.get(bKey) || 0) - (clickCounts.get(aKey) || 0);
+      if (sortMode === 'available') {
+        const difference = availability(b, bKey) - availability(a, aKey);
+        if (difference) return difference;
+      }
+      const time = (item, key) => updatedTimes.get(key) ?? (Date.parse(item.updatedAt) || 0);
+      return time(b, bKey) - time(a, aKey);
+    }
+
     const large=items.length>60, filters=new Map();
     let expanded=rules.groups[section.id].find(g=>items.some(i=>i.group===g));
     function facets(item){const t=item.title.normalize('NFKC');const years=[...t.matchAll(/20[0-9]{2}/g)].map(m=>+m[0]);const year=years.includes(2027)?'2027':years.includes(2026)?'2026':years.length?'更早':'未标年份';
       const type=/真题/.test(t)?'真题':/笔记|讲义/.test(t)?'笔记':/合集|全家桶|套装|汇总/.test(t)?'合集':/课程|网课|精讲|全程班|系统班|刷题班|训练营|直播|录播|课/.test(t)?'课程':'其他';return {year,type,platform:item.platform==='baidu'?'百度':'夸克'};}
     const facetCache=new Map(items.map(i=>[i,facets(i)]));
     function render(){
-      const searching=!!input.value.trim(),found=matched();$('categoryEntries').replaceChildren();$('groupNav').replaceChildren();
+      const query = normalize(input.value).trim();
+      const terms = query.split(/\s+/).filter(Boolean);
+      const searching=!!query,found=matched();$('categoryEntries').replaceChildren();$('groupNav').replaceChildren();
+      sort.querySelector('[value="relevance"]').disabled = !searching;
+      if (!searching && sortMode === 'relevance') { sortMode = 'default'; sort.value = 'default'; }
       $('resultCount').textContent=(searching?`本页匹配 ${found.length} 条网盘资源`:`共 ${items.length} 条网盘资源 · 可直接打开`)+syncNote;
       $('categoryEmpty').hidden=found.length>0;$('clearQuery').hidden=!input.value;
       $('globalSearch').href=searchUrl();$('emptySearch').href=searchUrl();
@@ -76,6 +260,7 @@
             controls.append(line);
           }
           const selected=entries.filter(i=>['year','type','platform'].every(d=>state[d]==='全部'||facetCache.get(i)[d]===state[d]));
+          if (sortMode !== 'default') selected.sort((a, b) => compareResources(a, b, query, terms));
           results.textContent=`筛选结果 ${selected.length} / ${entries.length} 条`;let shown=0;
           function next(){const size=large?50:selected.length;selected.slice(shown,shown+size).forEach(i=>{const li=row(i);li.querySelector('h3 a').title=i.title;list.append(li);});shown=Math.min(shown+size,selected.length);more.textContent=`再显示 50 条（已显示 ${shown}/${selected.length}）`;more.hidden=shown>=selected.length;}
           more.onclick=next;next();if(!selected.length)list.append(node('li','当前筛选暂无资源，请切换或重置筛选。','filter-empty'));
@@ -86,6 +271,6 @@
     }
     input.addEventListener('input',e=>{if(!e.isComposing)render();});input.addEventListener('compositionend',render);
     $('categorySearch').addEventListener('submit',e=>{e.preventDefault();render();if(input.value.trim()&&!matched().length)location.assign(searchUrl());else $('categoryEntries').scrollIntoView({block:'start'});});
-    $('clearQuery').onclick=()=>{input.value='';render();input.focus();};submit.disabled=false;render();document.body.dataset.civilReady='true';document.body.dataset.resourcesReady='true';
+    $('clearQuery').onclick=()=>{input.value='';render();input.focus();};submit.disabled=false;$('categorySortControl').hidden=false;render();document.body.dataset.civilReady='true';document.body.dataset.resourcesReady='true';
   } catch { $('resultCount').textContent='网盘资源加载失败，请刷新重试；仍可使用全站搜索或飞书原版目录。';submit.disabled=false; }
 })();
