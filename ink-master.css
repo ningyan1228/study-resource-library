@@ -494,3 +494,11 @@
     }
   }
 }
+/* Search results must not squeeze the reading cards into a fixed-height row. */
+@layer literary-room {
+  @media(min-width:901px){
+    .ink-master.ink-filtered .ink-stage{grid-template-rows:minmax(390px,max-content) auto auto}
+  }
+  html body.ink-master #top .reading-corner{height:auto!important;min-height:min-content!important;align-items:stretch!important}
+  html body.ink-master #top .reading-corner > :is(.daily-learning-sign,.drift-bottle-board){min-height:max-content!important;grid-template-rows:max-content max-content max-content;align-self:start}
+}
