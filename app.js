@@ -108,7 +108,7 @@ function startSitePresence() {
 
   const render = (data) => {
     const count = Math.max(0, Number(data?.onlineCount || 0));
-    online.textContent = `${count} 人在线`;
+    online.textContent = `当前 ${count} 人在线`;
   };
 
   const refresh = async () => {

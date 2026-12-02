@@ -28,7 +28,7 @@
     const site = document.querySelector('#siteGlobalOnline'), peers = document.querySelector('#focusPresence');
     const known = lastSnapshot && Date.now() - receivedAt >= 0 && Date.now() - receivedAt <= snapshotMaxAge;
     const state = fresh && known ? 'fresh' : 'reconnecting';
-    if (site) site.textContent = fresh && known ? `${lastSnapshot.onlineCount} 人在线` : "人数更新中…";
+    if (site) site.textContent = fresh && known ? `当前 ${lastSnapshot.onlineCount} 人在线` : "人数更新中…";
     if (peers) peers.textContent = fresh && known && lastSnapshot.focusCount > 0 ? `此刻 ${lastSnapshot.focusCount} 人一起专注` : "按自己的节奏，安心学习";
     for (const element of [site, peers].filter(Boolean)) {
       element.dataset.presenceState = state;

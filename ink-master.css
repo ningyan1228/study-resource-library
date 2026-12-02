@@ -331,3 +331,95 @@
 }
 
 @layer literary-room {html body.ink-master:not(.theme-light) #resourceSections::before{background-color:#343a33;background-blend-mode:multiply;mix-blend-mode:normal}.ink-card-art,html body.ink-master #resourceSections::before{mask-image:linear-gradient(to right,transparent,#000 8%,#000 92%,transparent),linear-gradient(to bottom,transparent,#000 8%,#000 92%,transparent);mask-composite:intersect}}
+@layer literary-room {
+  @media (min-width: 901px) {
+    .ink-master:not(.ink-filtered) .ink-stage {
+      grid-template-rows: minmax(clamp(350px, 26vw, 399px), max-content) auto auto;
+    }
+    .ink-master:not(.ink-filtered) .ink-stage > .hero-copy {
+      padding-bottom: 28px !important;
+    }
+  }
+  @media (max-width: 900px) {
+    .ink-master #overview.ink-directory { padding-top: 20px !important; }
+  }
+  .ink-category-copy small { text-wrap: balance; }
+  .ink-master .study-room-action {
+    position: relative;
+    display: inline-block;
+    padding: 5px 0;
+    border-bottom: 1px solid currentColor;
+    font-weight: 700;
+  }
+  .ink-master #top .hero-live-panel .hero-live-header {
+    position: static !important;
+    display: flex !important;
+    justify-content: flex-end !important;
+    padding: 0 !important;
+    background: transparent !important;
+  }
+  .ink-master #top .hero-live-panel > p > strong { display: block !important; }
+  .ink-master #top .hero-live-status {
+    font-size: 12px !important;
+    font-weight: normal;
+    color: var(--ink-2) !important;
+  }
+
+  html body.ink-master #top .reading-corner > :is(.daily-learning-sign, .drift-bottle-board) {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-rows: auto auto auto;
+    align-content: start;
+    align-items: center;
+    gap: 5px 12px !important;
+    padding: 14px 22px 12px clamp(86px, 8vw, 124px) !important;
+    height: auto !important;
+  }
+  .ink-master #top .reading-corner :is(.companion-heading, .companion-heading > div, #driftBottleTrack) {
+    display: contents !important;
+  }
+  .ink-master #top .reading-corner h2 {
+    grid-column: 1 / -1;
+    grid-row: 1;
+    margin: 0 !important;
+    line-height: 1.45 !important;
+  }
+  .ink-master #top .reading-corner :is(#dailyLearningSign, .drift-reader-quote) {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    align-self: start;
+    margin: 0 !important;
+    padding: 0 !important;
+    max-width: none !important;
+    line-height: 1.55 !important;
+    font-size: 15px !important;
+  }
+  .ink-master #top .reading-corner :is(.exam-letter-entry, #leaveDriftBottle, .drift-reader-controls) {
+    grid-row: 3;
+    position: static !important;
+    justify-self: start;
+  }
+  .ink-master #top .reading-corner :is(#leaveDriftBottle, .exam-letter-entry) {
+    grid-column: 1;
+    min-height: 36px !important;
+    padding: 2px 6px !important;
+    font-size: 14px !important;
+    color: var(--ink) !important;
+    border: 0 !important;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+  .ink-master #top .reading-corner .drift-reader-controls { grid-column: 2; }
+  .ink-master #top .drift-reader-controls button {
+    min-width: 38px !important;
+    height: 36px !important;
+    font-size: 17px !important;
+  }
+  @media (max-width: 700px) {
+    html body.ink-master #top .reading-corner > :is(.daily-learning-sign, .drift-bottle-board) {
+      padding: 14px 16px 12px 70px !important;
+    }
+    .ink-master #top .reading-corner :is(.ink-art-plum, .ink-art-boat) { width: 72px; }
+    .ink-master #top .drift-reader-controls button { min-width: 44px !important; height: 44px !important; }
+  }
+}

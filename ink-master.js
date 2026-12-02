@@ -20,9 +20,9 @@
  const legal=$('#disclaimer');if(legal)main.append(legal);
  const obs=new MutationObserver(()=>document.body.classList.toggle('ink-filtered',!directory.querySelector('#overview')));obs.observe(directory,{childList:true});
  window.renderInkOverview=sections=>{
- const descriptions=['全站资源总览，快速查找','国考省考，一站备考','教师招聘 · 教师资格备考','法考资料 · 课程 · 题库','各类书籍，拓展阅读','考研资料 · 经验 · 复习规划','初中高级 · 注会等资料','各类考试，分类查阅','纪录片 · 公开课 · 精选影视'];
+ const descriptions=['按分类浏览全部资源','国考省考，一站备考','教师招聘 · 教师资格备考','法考资料 · 课程 · 题库','各类书籍，拓展阅读','资料 · 经验 · 规划','初中高级 · 注会等资料','各类考试，分类查阅','纪录片 · 公开课'];
  const esc=x=>String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
- return `<section class="section-block overview-block ink-directory" id="overview" data-section="overview"><header class="ink-directory-heading"><span aria-hidden="true">藏</span><h2>资料目录</h2><i aria-hidden="true"></i></header><div class="overview-grid">${sections.map((s,i)=>`<a class="ink-directory-item" href="category.html?id=${encodeURIComponent(s.id)}"><span class="ink-category-icon icon-${i}" aria-hidden="true"></span><span class="ink-category-copy"><strong>${esc(s.title)}</strong><small>${descriptions[i]||esc(s.description)}</small></span><span class="ink-category-arrow" aria-hidden="true">→</span></a>`).join('')}</div></section>`;
+ return `<section class="section-block overview-block ink-directory" id="overview" data-section="overview"><header class="ink-directory-heading"><span aria-hidden="true">藏</span><h2>资料目录</h2><i aria-hidden="true"></i></header><div class="overview-grid">${sections.map((s,i)=>`<a class="ink-directory-item" href="category.html?id=${encodeURIComponent(s.id)}"><span class="ink-category-icon icon-${i}" aria-hidden="true"></span><span class="ink-category-copy"><strong>${esc(s.id === 'start' ? '全部资料' : s.title)}</strong><small>${descriptions[i]||esc(s.description)}</small></span><span class="ink-category-arrow" aria-hidden="true">→</span></a>`).join('')}</div></section>`;
  };
  document.documentElement.classList.remove('ink-layout-pending');
 })();
