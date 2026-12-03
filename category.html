@@ -8,9 +8,9 @@
   <title>分类资料｜学习资源库</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
   <link rel="stylesheet" href="typography.css?v=20261129-wenkai" />
-  <link rel="stylesheet" href="category.css?v=20261203-browse" />
+  <link rel="stylesheet" href="category.css?v=20261203-search-filters" />
   <script defer src="resource-catalog.js?v=20261130-category1"></script>
-  <script defer src="category.js?v=20261203-browse"></script>
+  <script defer src="category.js?v=20261203-search-filters"></script>
 </head>
 <body>
   <div class="category-shell">
@@ -42,9 +42,18 @@
         </div>
         <p id="categorySortStatus" role="status"></p>
       </div>
+      <section id="categorySearchFilters" class="category-search-filters" aria-label="筛选搜索结果" hidden>
+        <div id="searchFilterChoices"></div>
+        <div id="searchFilterSelection" class="search-filter-selection" hidden>
+          <span class="filter-label">已选</span>
+          <div id="searchFilterTags" class="search-filter-tags"></div>
+          <button id="clearSearchFilters" class="search-filter-clear" type="button">清空筛选</button>
+        </div>
+      </section>
       <nav id="groupNav" class="group-nav" aria-label="本页科目分组"></nav>
       <div id="categoryEntries"></div>
       <section id="categoryEmpty" class="category-empty" hidden><h2>本页目录暂无匹配</h2><p>更多老师、课程和网盘资料可以在全站搜索中查找。</p><a id="emptySearch" class="ink-button" href="index.html">带关键词去全站搜索 →</a></section>
+      <section id="categoryFilterEmpty" class="category-empty" hidden><h2>没有同时符合这些条件的资料</h2><p>试试移除一个已选条件，或清空筛选后再看。</p></section>
       <details class="category-source"><summary>资料来源与日期说明</summary><p id="sourceNote"></p><p>这里保留原始标题和链接，不补写单条资料简介。现有入口没有可核实的最后编辑日期，因此不显示更新时间；文档标题中的年份沿用原名称。</p><p>飞书原版目录继续保留。需要查找具体老师、课程或网盘链接，可使用全站搜索。</p></details>
       <noscript><p>请启用 JavaScript 查看分类条目，也可直接打开上方的飞书原版目录。</p></noscript>
     </main>

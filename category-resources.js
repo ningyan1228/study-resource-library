@@ -1,5 +1,5 @@
 (async () => {
-  const $ = id => document.getElementById(id), version = '20261203-browse';
+  const $ = id => document.getElementById(id), version = '20261203-search-filters';
   document.body.classList.add('civil-category');
   const section = window.RESOURCE_CATALOG.find(s => s.id === new URLSearchParams(location.search).get('id'));
   if (!section || section.id === 'start') return;
@@ -277,7 +277,16 @@
     let expanded = restore && (restore.expanded === null || knownGroup(restore.expanded)) ? restore.expanded : firstGroup;
     const restoreGroups = entries => new Map(Array.isArray(entries) ? entries.filter(entry => Array.isArray(entry) && knownGroup(entry[0])) : []);
     const filters = restoreGroups(restore?.filters);
-    const searchFilters = restoreGroups(restore?.searchFilters);
+    const dimensions = [
+      ['year', '年份', ['2027', '2026', '更早', '未标年份']],
+      ['type', '类型', ['课程', '笔记', '真题', '合集', '其他']],
+      ['platform', '网盘', ['夸克', '百度']]
+    ];
+    const allFacets = () => Object.fromEntries(dimensions.map(([key]) => [key, '全部']));
+    const searchFilters = allFacets();
+    for (const [key, , values] of dimensions) {
+      if (values.includes(restore?.searchFacets?.[key])) searchFilters[key] = restore.searchFacets[key];
+    }
     const visibleCounts = restoreGroups(restore?.visibleCounts);
     let previousQuery = normalize(input.value).trim();
     const entriesRoot = $('categoryEntries');
@@ -293,7 +302,7 @@
       try {
         sessionStorage.setItem(browseKey, JSON.stringify({
           category: section.id, query: input.value, sort: sortMode, expanded,
-          filters: [...filters], searchFilters: [...searchFilters], visibleCounts: [...visibleCounts],
+          filters: [...filters], searchFacets: searchFilters, visibleCounts: [...visibleCounts],
           anchor, scrollY
         }));
       } catch { /* Browsing still works if session storage is unavailable. */ }
@@ -320,19 +329,94 @@
     function facets(item){const t=item.title.normalize('NFKC');const years=[...t.matchAll(/20[0-9]{2}/g)].map(m=>+m[0]);const year=years.includes(2027)?'2027':years.includes(2026)?'2026':years.length?'更早':'未标年份';
       const type=/真题/.test(t)?'真题':/笔记|讲义/.test(t)?'笔记':/合集|全家桶|套装|汇总/.test(t)?'合集':/课程|网课|精讲|全程班|系统班|刷题班|训练营|直播|录播|课/.test(t)?'课程':'其他';return {year,type,platform:item.platform==='baidu'?'百度':'夸克'};}
     const facetCache=new Map(items.map(i=>[i,facets(i)]));
+
+    function matchesFacets(item, state, except) {
+      const current = facetCache.get(item);
+      return dimensions.every(([key]) => key === except || state[key] === '全部' || state[key] === current[key]);
+    }
+
+    function renderFacetControls(container, entries, state, onChange, showSingleValue = false) {
+      container.replaceChildren();
+      for (const [key, label, values] of dimensions) {
+        const available = values.filter(value => state[key] === value || entries.some(item => facetCache.get(item)[key] === value));
+        if (available.length < (showSingleValue ? 1 : 2)) continue;
+        const line = node('div', null, 'filter-line');
+        line.setAttribute('role', 'group');
+        line.setAttribute('aria-label', label);
+        line.append(node('span', label, 'filter-label'));
+        const compatible = entries.filter(item => matchesFacets(item, state, key));
+        for (const value of ['全部', ...available]) {
+          const count = value === '全部' ? compatible.length : compatible.filter(item => facetCache.get(item)[key] === value).length;
+          const chip = node('button', value + ' ' + count, 'filter-chip');
+          chip.type = 'button';
+          chip.dataset.dimension = key;
+          chip.dataset.value = value;
+          chip.setAttribute('aria-pressed', String(state[key] === value));
+          chip.onclick = () => onChange(key, value);
+          line.append(chip);
+        }
+        container.append(line);
+      }
+    }
+
+    function changeSearchFilter(key, value) {
+      if (searchFilters[key] === value) return;
+      searchFilters[key] = value;
+      visibleCounts.clear();
+      render();
+      const chip = $('searchFilterChoices').querySelector(`[data-dimension="${key}"][data-value="${value}"]`);
+      (chip || input).focus({ preventScroll: true });
+    }
+
+    function renderSearchFilters(keywordMatches, searching) {
+      const active = dimensions.filter(([key]) => searchFilters[key] !== '全部');
+      $('categorySearchFilters').hidden = !searching || (!keywordMatches.length && !active.length);
+      if (!searching) return;
+      renderFacetControls($('searchFilterChoices'), keywordMatches, searchFilters, changeSearchFilter, true);
+      const tags = $('searchFilterTags');
+      tags.replaceChildren();
+      for (const [key, label] of active) {
+        const value = searchFilters[key];
+        const remove = node('button', value + ' ×', 'search-filter-tag');
+        remove.type = 'button';
+        remove.setAttribute('aria-label', `取消${label}：${value}`);
+        remove.onclick = () => changeSearchFilter(key, '全部');
+        tags.append(remove);
+      }
+      $('searchFilterSelection').hidden = active.length === 0;
+    }
+
+    $('clearSearchFilters').onclick = () => {
+      Object.assign(searchFilters, allFacets());
+      visibleCounts.clear();
+      render();
+      ($('searchFilterChoices').querySelector('button') || input).focus({ preventScroll: true });
+    };
+
     function render(){
       const query = normalize(input.value).trim();
       if (query !== previousQuery) {
-        searchFilters.clear();
+        if (!query) Object.assign(searchFilters, allFacets());
         visibleCounts.clear();
         previousQuery = query;
       }
       const terms = query.split(/\s+/).filter(Boolean);
-      const searching=!!query,found=matched();$('categoryEntries').replaceChildren();$('groupNav').replaceChildren();
+      const searching = !!query;
+      const keywordMatches = matched();
+      const found = searching ? keywordMatches.filter(item => matchesFacets(item, searchFilters)) : keywordMatches;
+      entriesRoot.replaceChildren();
+      $('groupNav').replaceChildren();
+      renderSearchFilters(keywordMatches, searching);
       sort.querySelector('[value="relevance"]').disabled = !searching;
       if (!searching && sortMode === 'relevance') { sortMode = 'default'; sort.value = 'default'; }
-      $('resultCount').textContent=(searching?`本页匹配 ${found.length} 条网盘资源`:`共 ${items.length} 条网盘资源 · 可直接打开`)+syncNote;
-      $('categoryEmpty').hidden=found.length>0;$('clearQuery').hidden=!input.value;
+      const hasSearchFilters = searching && dimensions.some(([key]) => searchFilters[key] !== '全部');
+      $('resultCount').textContent = (hasSearchFilters
+        ? `筛选结果 ${found.length} / ${keywordMatches.length} 条`
+        : searching ? `本页匹配 ${found.length} 条网盘资源` : `共 ${items.length} 条网盘资源 · 可直接打开`) + syncNote;
+      $('categoryEmpty').hidden = keywordMatches.length > 0;
+      $('categoryFilterEmpty').hidden = !keywordMatches.length || found.length > 0;
+      $('groupNav').hidden = !found.length;
+      $('clearQuery').hidden = !input.value;
       $('globalSearch').href=searchUrl();$('emptySearch').href=searchUrl();
       rules.groups[section.id].forEach((name,index)=>{
         const entries=found.filter(i=>i.group===name);if(!entries.length)return;
@@ -344,20 +428,21 @@
         function jump(){if(!searching&&large)expanded=name;render();requestAnimationFrame(()=>$(group.id).scrollIntoView({block:'start'}));}
         nav.onclick=e=>{e.preventDefault();jump();};toggle.onclick=()=>{if(searching||!large)return;expanded=open?null:name;render();requestAnimationFrame(()=>{if(!open)$(group.id).scrollIntoView({block:'start'});$(group.id).querySelector('button').focus({preventScroll:true});});};
         if(!large||searching)toggle.setAttribute('aria-disabled','true');
-        const activeFilters = searching ? searchFilters : filters;
-        const state = activeFilters.get(name) || { year: '全部', type: '全部', platform: '全部' };
+        const state = filters.get(name) || allFacets();
         const controls=node('div',null,'group-filters'),results=node('p',null,'group-result');results.setAttribute('role','status');
         const list=node('ul',null,'resource-list'),more=node('button',null,'entry-copy civil-more');more.type='button';
         function update(){
-          controls.replaceChildren();list.replaceChildren();
-          for(const [dimension,label,values] of [['year','年份',['2027','2026','更早','未标年份']],['type','类型',['课程','笔记','真题','合集','其他']],['platform','网盘',['夸克','百度']]]){
-            const available=values.filter(v=>entries.some(i=>facetCache.get(i)[dimension]===v));if(available.length<2)continue;
-            const line=node('div',null,'filter-line');line.setAttribute('role','group');line.setAttribute('aria-label',label);line.append(node('span',label,'filter-label'));
-            for(const value of ['全部',...available]){const count=entries.filter(i=>(value==='全部'||facetCache.get(i)[dimension]===value)&&(['year','type','platform'].filter(d=>d!==dimension).every(d=>state[d]==='全部'||facetCache.get(i)[d]===state[d]))).length;
-              const chip=node('button',value+' '+count,'filter-chip');chip.type='button';chip.dataset.dimension=dimension;chip.dataset.value=value;chip.setAttribute('aria-pressed',String(state[dimension]===value));chip.onclick=()=>{state[dimension]=value;activeFilters.set(name,state);visibleCounts.delete(name);update();controls.querySelector(`[data-dimension="${dimension}"][data-value="${value}"]`)?.focus({preventScroll:true});};line.append(chip);}
-            controls.append(line);
+          list.replaceChildren();
+          if (!searching) {
+            renderFacetControls(controls, entries, state, (key, value) => {
+              state[key] = value;
+              filters.set(name, state);
+              visibleCounts.delete(name);
+              update();
+              controls.querySelector(`[data-dimension="${key}"][data-value="${value}"]`)?.focus({ preventScroll: true });
+            });
           }
-          const selected=entries.filter(i=>['year','type','platform'].every(d=>state[d]==='全部'||facetCache.get(i)[d]===state[d]));
+          const selected = searching ? [...entries] : entries.filter(item => matchesFacets(item, state));
           if (sortMode !== 'default') selected.sort((a, b) => compareResources(a, b, query, terms));
           results.textContent=`筛选结果 ${selected.length} / ${entries.length} 条`;let shown=0;
           function appendRows(amount) {
@@ -379,12 +464,17 @@
           appendRows(large ? Math.max(50, Number(visibleCounts.get(name)) || 0) : selected.length);
           if(!selected.length)list.append(node('li','当前筛选暂无资源，请切换或重置筛选。','filter-empty'));
         }
-        if(open){body.append(controls,results,list,more);update();}
+        if(open){if(!searching)body.append(controls,results);body.append(list,more);update();}
         $('categoryEntries').append(group);$('groupNav').append(nav);
       });
     }
     input.addEventListener('input',e=>{if(!e.isComposing)render();});input.addEventListener('compositionend',render);
-    $('categorySearch').addEventListener('submit',e=>{e.preventDefault();render();if(input.value.trim()&&!matched().length)location.assign(searchUrl());else $('categoryEntries').scrollIntoView({block:'start'});});
+    $('categorySearch').addEventListener('submit', e => {
+      e.preventDefault();
+      render();
+      if (input.value.trim() && !matched().length) location.assign(searchUrl());
+      else (input.value.trim() ? $('resultCount') : entriesRoot).scrollIntoView({ block: 'start' });
+    });
     $('clearQuery').onclick=()=>{input.value='';render();input.focus();};
     if (restore?.sort && [...sort.options].some(option => option.value === restore.sort)) await selectSort(restore.sort);
     submit.disabled = false;

@@ -85,3 +85,33 @@
   .civil-category #categoryEntries .entry-heading { display: block; }
   .entry-evidence { display: inline-block; margin-top: 2px; }
 }
+
+.category-search-filters {
+  margin: 0 0 12px;
+  padding: 8px 12px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: #fffaf144;
+}
+.category-search-filters .filter-label { min-width: 2em; }
+.search-filter-selection, .search-filter-tags {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px 8px;
+}
+.search-filter-selection { border-top: 1px solid var(--line); margin-top: 10px; padding-top: 8px; }
+.search-filter-tag, .search-filter-clear {
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  padding: 3px 9px;
+  min-height: 34px;
+  background: #e7e6d9;
+  color: var(--ink);
+  font-size: 14px;
+}
+.search-filter-clear { background: transparent; color: var(--red); }
+@media (max-width: 700px) {
+  .category-search-filters { padding: 6px 8px; }
+  .search-filter-tag, .search-filter-clear { min-height: 44px; }
+}
