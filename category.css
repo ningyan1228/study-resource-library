@@ -63,3 +63,25 @@
   .category-entry-menu summary { min-width: 36px; min-height: 44px; }
   .category-entry-options button { min-height: 44px; }
 }
+
+.civil-category #categoryEntries .entry-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+  min-width: 0;
+}
+.civil-category #categoryEntries .entry-heading h3 { flex: 0 1 auto; }
+.entry-evidence {
+  flex: none;
+  white-space: nowrap;
+  color: var(--muted);
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}
+.entry-evidence.is-verified { color: var(--green); background: #e7e6d9; padding: 1px 6px; border-radius: 3px; }
+.entry-evidence.is-pending { color: var(--red); }
+@media (max-width: 700px) {
+  .civil-category #categoryEntries .entry-heading { display: block; }
+  .entry-evidence { display: inline-block; margin-top: 2px; }
+}
