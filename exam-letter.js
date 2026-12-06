@@ -1,7 +1,7 @@
 (() => {
   const autoOpenUntil = Date.parse('2026-12-13T23:00:00+08:00');
   const autoOpenDelay = 3000;
-  const autoCloseDelay = 3000;
+  const autoCloseDelay = 9000;
   const dialog = document.createElement('dialog');
   dialog.id = 'examLetter';
   dialog.setAttribute('aria-labelledby', 'examLetterTitle');
