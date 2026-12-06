@@ -23695,7 +23695,14 @@
       "manual": false,
       "revision": 1,
       "updatedAt": "2026-12-02T13:17:15.630Z"
+    },
+    "d985ad5799c92c9bd4c9c333999d57c2189a2653f1efc3d1eb1eb6a31cc2d71a": {
+      "category": "civil",
+      "group": "真题·模考复盘",
+      "manual": true,
+      "revision": 1,
+      "updatedAt": "2026-12-06T14:44:22.118Z"
     }
   },
-  "updatedAt": "2026-11-30T15:32:42.163Z"
+  "updatedAt": "2026-12-06T14:44:22.118Z"
 }
