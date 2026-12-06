@@ -1277,7 +1277,7 @@ function buildSearchDiscovery(query) {
   const tokens = panSearchTokens(query), escape = panSearchEscapeHtml;
   const matched = tokens.length ? panSearchData.items.filter(item => panSearchItemMatches(item, tokens)) : panSearchData.items;
   const verified = matched.filter(item => getSearchAvailability(item) === 2).length;
-  if (!tokens.length) return '<div class="search-idle"><div class="search-idle-terms"><span>热门</span><button type="button" data-exam-answer>国考答案</button>' + ['国考面试','省考','申论','行测'].map(term=>'<button type="button" data-suggest="'+escape(term)+'">'+escape(term)+'</button>').join('') + '</div><div class="search-idle-meta"><span>'+matched.length.toLocaleString('zh-CN')+' 个网盘链接</span>'+'</div></div>';
+  if (!tokens.length) return '<div class="search-idle"><div class="search-idle-terms"><span>热门</span><button type="button" data-exam-answer>省考答案</button>' + ['国考面试','省考','申论','行测'].map(term=>'<button type="button" data-suggest="'+escape(term)+'">'+escape(term)+'</button>').join('') + '</div><div class="search-idle-meta"><span>'+matched.length.toLocaleString('zh-CN')+' 个网盘链接</span>'+'</div></div>';
   const categories = new Map();
   matched.forEach(item=>{const name=item.section||'';if(!name||/批量|后台|未分类|server|admin/i.test(name))return;categories.set(name,(categories.get(name)||0)+1);});
   const suggestions=getSearchSuggestionItems(query).slice(0,4);
