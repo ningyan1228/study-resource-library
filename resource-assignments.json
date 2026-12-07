@@ -23723,7 +23723,14 @@
       "manual": true,
       "revision": 1,
       "updatedAt": "2026-12-07T08:09:45.360Z"
+    },
+    "da92580416fafa83c06c8a046781d47ac2f530e6bc931b52aff6627ff991a6a6": {
+      "category": "teacher",
+      "group": "教招",
+      "manual": true,
+      "revision": 1,
+      "updatedAt": "2026-12-07T08:09:49.096Z"
     }
   },
-  "updatedAt": "2026-12-07T08:09:45.360Z"
+  "updatedAt": "2026-12-07T08:09:49.096Z"
 }
