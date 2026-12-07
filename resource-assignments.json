@@ -23709,7 +23709,14 @@
       "manual": true,
       "revision": 1,
       "updatedAt": "2026-12-06T14:44:26.805Z"
+    },
+    "325ac24dbfa92e183575270168919d62a15c6e813d393f9967ae75007bcf2eb1": {
+      "category": "civil",
+      "group": "综合资料",
+      "manual": true,
+      "revision": 1,
+      "updatedAt": "2026-12-07T08:02:46.213Z"
     }
   },
-  "updatedAt": "2026-12-06T14:44:26.805Z"
+  "updatedAt": "2026-12-07T08:02:46.213Z"
 }
