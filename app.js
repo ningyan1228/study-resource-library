@@ -2449,6 +2449,42 @@ function bindResourceSquirrel() {
   });
 }
 
+// Match the study room's completed rounds and Beijing calendar day.
+function bindFocusNote() {
+  const label = document.getElementById("focusNoteText");
+  const action = document.getElementById("focusNoteAction");
+  if (!label || !action) return;
+  const invitation = label.textContent, enter = action.textContent;
+  const key = "study-room-sessions-v1";
+  let rollover;
+  function refresh() {
+    clearTimeout(rollover);
+    const now = new Date();
+    const day = now.toLocaleDateString("sv-SE", { timeZone: "Asia/Shanghai" });
+    let rounds = 0, totalMs = 0;
+    try {
+      const records = JSON.parse(localStorage.getItem(key) || "[]");
+      if (Array.isArray(records)) {
+        for (const record of records) {
+          if (record?.date !== day || typeof record.subject !== "string" ||
+              !Number.isFinite(record.ms) || record.ms <= 0) continue;
+          rounds++;
+          totalMs += record.ms;
+        }
+      }
+    } catch { /* The invitation works without local storage. */ }
+    label.textContent = rounds ? `今日已专注 ${Math.round(totalMs / 60000)} 分钟 · ${rounds} 轮` : invitation;
+    action.textContent = rounds ? "继续自习" : enter;
+    const elapsedToday = (now.getTime() + 8 * 3600000) % 86400000;
+    rollover = setTimeout(refresh, 86400000 - elapsedToday + 100);
+  }
+  refresh();
+  window.addEventListener("storage", e => { if (e.key === key || e.key === null) refresh(); });
+  window.addEventListener("pageshow", e => { if (e.persisted) refresh(); });
+  document.addEventListener("visibilitychange", () => { if (!document.hidden) refresh(); });
+}
+
+bindFocusNote();
 renderStudyCompanion();
 bindDriftBottleBoard();
 bindPeerSearchPulse();
