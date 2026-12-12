@@ -3,20 +3,36 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="theme-color" content="#f5f1e9" />
+  <meta name="theme-color" content="#fcf9f2" />
+  <link rel="preconnect" href="https://study-resource-api.gjsx.uno" crossorigin />
   <meta name="description" content="按分类浏览学习资料，保留飞书原版目录，支持全站搜索。" />
   <title>分类资料｜学习资源库</title>
-  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png?v=20261203-seal" />
-  <link rel="icon" type="image/svg+xml" sizes="any" href="assets/favicon.svg?v=20261203-seal" />
-    <script>try { document.documentElement.dataset.theme = localStorage.getItem("studyResourceTheme") === "dark" ? "dark" : "light"; } catch {}</script>
-    <link rel="preload" as="image" href="assets/shanshui-scroll.webp" />
-    <link rel="stylesheet" href="typography.css?v=20261129-wenkai" />
+  <link rel="icon" type="image/svg+xml" href="assets/window-desk/book.svg" />
+    <script>
+      (() => {
+        const root = document.documentElement;
+        let scene = "day";
+        try {
+          if (localStorage.getItem("studyWindowDay") === "autumn") scene = "autumn";
+          if (localStorage.getItem("studyResourceTheme") === "dark") scene = "night";
+        } catch {}
+        root.dataset.theme = scene === "night" ? "dark" : "light";
+        root.dataset.view = scene;
+        const hero = document.createElement("link");
+        hero.rel = "preload"; hero.as = "image"; hero.fetchPriority = "high";
+        hero.href = "assets/window-desk/" + scene + (matchMedia("(max-width:700px)").matches ? "-small" : "") + ".avif";
+        document.head.append(hero);
+      })();
+    </script>
     <link rel="stylesheet" href="shanshui.css?v=20261212-shanshui" />
     <script defer src="resource-catalog.js?v=20261130-category1"></script>
-    <script defer src="shanshui.js?v=20261212-shanshui"></script>
+    <script defer src="shanshui.js?v=20261212-all2"></script>
     <link rel="stylesheet" href="scroll-catalog.css?v=20261212-shanshui" />
     <link rel="stylesheet" href="scroll-results.css?v=20261212-shanshui" />
     <link rel="stylesheet" href="scroll-dialogs.css?v=20261212-shanshui" />
+    <link rel="stylesheet" href="window-desk.css?v=20261212-all2" />
+    <link rel="stylesheet" href="window-inside.css?v=20261212-all2" />
+    <script defer src="window-desk.js?v=20261212-all2"></script>
   <script defer src="category.js?v=20261203-search-filters"></script>
 </head>
 <body class="catalog-page">
@@ -26,6 +42,11 @@
       <header class="category-hero">
         <div><p class="category-eyebrow"><a href="index.html#overview">资料目录</a>　/　分类浏览</p><h1 id="categoryTitle">分类资料</h1><p id="categoryDescription"></p></div>
         <div class="original-entry"><a id="originalDirectory" class="ink-button" href="https://di0occkvoyb.feishu.cn/wiki/MNt9w7LfeiXi5Xkvj0gcOo8Cnfs" target="_blank" rel="noopener noreferrer">飞书原版目录 ↗</a><small id="originalNote"></small></div>
+        <div class="view-picker" role="group" aria-label="窗边风景">
+          <button type="button" data-view="day" aria-pressed="true">晴窗</button>
+          <button type="button" data-view="autumn" aria-pressed="false">秋日</button>
+          <button type="button" data-view="night" aria-pressed="false">雨夜</button>
+        </div>
       </header>
       <nav id="categoryNav" class="category-nav glass" aria-label="资料分类"></nav>
       <section class="category-search paper-panel" aria-label="查找资料">

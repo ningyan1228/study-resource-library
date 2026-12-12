@@ -13,17 +13,20 @@
   --surface-soft:#ffa67212;--shadow:0 4px 16px #0001;
 }
 body{font-family:"PingFang SC","Microsoft YaHei",sans-serif}
-.window-home::before,.window-home::after{content:none!important;background:none!important}
+body::before,body::after{content:none!important;background:none!important}
 .page-width{width:min(1260px,100% - var(--edge)*2)}
 .masthead{background:var(--paper)}
 .wordmark{font-family:var(--display);font-size:23px;letter-spacing:.035em;gap:7px}
 .warm-logo{width:43px;height:43px;background:url(assets/window-desk/icons.avif) 0 0/300% auto;mix-blend-mode:multiply}
 .masthead .glass,.masthead .glass:hover{box-shadow:none;background:transparent;border:0;backdrop-filter:none}
+.masthead .return-home{color:var(--pine);font-size:14px}
 #sectionNav{gap:clamp(4px,.67vw,12px)}
 .nav-link,.more-nav summary,.nav-tools .collection{font-size:15px}
 .nav-link,.more-nav summary{padding-inline:clamp(10px,1.12vw,19px)}
-.nav-link[aria-current]{position:relative;background:none;color:var(--seal);box-shadow:none;font-weight:bold}
-.nav-link[aria-current]::after{
+.nav-link[aria-current],.more-nav:not([open]):has(.nav-choice[aria-current]:not(.small-screen-link)) summary{
+  position:relative;background:none;color:var(--seal);box-shadow:none;font-weight:bold
+}
+.nav-link[aria-current]::after,.more-nav:not([open]):has(.nav-choice[aria-current]:not(.small-screen-link)) summary span::before{
   position:absolute;content:"";width:27px;height:4px;bottom:1px;left:50%;transform:translateX(-50%) rotate(-4deg);
   border-radius:90% 45% 75% 36%;background:#e98b52
 }
@@ -166,6 +169,27 @@ body{font-family:"PingFang SC","Microsoft YaHei",sans-serif}
   .frontispiece{padding-inline:11px}.bar-inner,.nav-tools{gap:2px}.wordmark{font-size:17px}
   .directory-link strong{font-size:13px}.search-icon{display:none}
 }
+/* Shared controls, results, notices and forms. */
+.window-home .ink-mountain-motto blockquote{font:600 21px/1.65 var(--display)}
+body .notice-reader-body::after{display:none;background:none}
+body dialog::backdrop,body #examLetter::backdrop,body #baiduSurvey::backdrop,
+.shore-letter-modal,.section-modal,.search-welcome-modal{background:#241a1366}
+body dialog h2,.section-modal-card h2,.shore-letter-card h2,.pan-search-header h2{font-family:var(--display)}
+body dialog :is(.study-card-heading button,.settlement-actions button:not(:first-child),.update-history-tabs button:not([aria-pressed=true])){
+  background:var(--surface-soft);color:var(--ink-2);border-color:var(--line)
+}
+body dialog.squirrel-study-card-dialog,body dialog.study-settlement{background:var(--paper-raised);color:var(--ink);border-color:var(--line)}
+body dialog :is(.pinecone-reward,.settlement-note,.settlement-body,.settlement-summary,.settlement-summary small){color:var(--ink-2)}
+body :is(.entry-open,.entry-copy,.pan-result-actions>a,.pan-result-actions>button,.search-more-actions summary,.category-entry-menu summary,.editorial-browse,.editorial-request,.search-load-more){border-radius:11px}
+body :is(.group-nav a,.filter-chip,.search-filter-chip,.pan-clear-button,.search-filter-tag){border-radius:10px}
+body :is(.group-nav a[aria-current],.filter-chip[aria-pressed=true],.search-filter-chip.is-active){background:var(--jade);color:#fffaf1}
+body :is(.entry-open,.pan-result-actions>a,.primary){box-shadow:none}
+body .result-main h4,body .resource-entry h3{font-weight:500}
+body :is(.result-row,.resource-entry):last-child{border-bottom:0}
+body :is(.result-row,.resource-entry):hover{background:color-mix(in srgb,var(--surface-soft) 50%,transparent)}
+body :is(.category-share-dialog,.study-settlement) textarea{background:var(--paper);color:var(--ink)}
+body :is(.search-control-bar,.directory-toolbar) select{border-radius:10px;background-color:var(--paper-raised)}
+body :is(.result-row,.resource-entry,.search-control-bar,.group-toggle,.category-search) button:focus-visible{outline-color:var(--pine)}
 .notice-strip.glass{
   min-height:65px;padding:10px 12px;font-size:14px;border:0;
   background:none;backdrop-filter:none;box-shadow:none

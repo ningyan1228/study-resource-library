@@ -1,0 +1,211 @@
+/* The same desk light runs through the catalogue and study halls. */
+.bamboo-room{--scene:url(assets/window-desk/room-day.avif)}
+[data-view=autumn] .bamboo-room{--scene:url(assets/window-desk/room-autumn.avif)}
+[data-theme=dark] .bamboo-room{--scene:url(assets/window-desk/room-night.avif)}
+.room-scene,.category-hero{
+  position:relative;isolation:isolate;max-width:none;
+  min-height:clamp(222px,18.6vw,269px);padding:23px 3.85%;
+  display:flex;flex-direction:column;align-items:flex-start;justify-content:center;
+  gap:0;flex-wrap:nowrap;background:var(--wash);border-radius:22px;
+}
+.room-scene::before,.category-hero::before{
+  content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;border-radius:inherit;
+  background:var(--scene) right 55% / 75% auto no-repeat;
+  mask-image:linear-gradient(90deg,transparent 25%,#0004 36%,black 62%);
+}
+.room-scene::before{background-position:right 68%;background-size:max(76%,720px) auto}
+.scene-copy,.online-badge,.category-hero>div:not(.view-picker){max-width:54%}
+.scene-copy h1,#categoryTitle{
+  font:700 clamp(36px,3.2vw,46px)/1.24 var(--display);letter-spacing:.035em;margin:4px 0 7px;
+}
+.scene-copy p,#categoryDescription{font-size:16px;letter-spacing:.02em;color:var(--ink-2);max-width:none}
+.scene-copy p{margin-bottom:17px}
+.category-eyebrow{font-size:13px;font-weight:500;letter-spacing:.02em}
+.category-eyebrow a:hover,.original-entry a:hover,.search-help a:hover{color:var(--seal)}
+.original-entry{gap:12px;margin-top:15px}
+.original-entry a{font-weight:500;font-size:14px}
+.original-entry small{font-size:13px}
+.view-picker{top:15px;right:15px;bottom:auto}
+#roomConnection{font-size:13px;max-width:none}
+.online-badge{margin-top:4px;font-size:15px;gap:6px}
+.online-badge strong{color:var(--pine);font-variant-numeric:tabular-nums}
+.online-badge small{color:var(--ink-2);margin-left:5px}
+.people-icon{color:var(--pine)}
+.hall-navigation,.category-nav{
+  border:1px solid var(--line);box-shadow:var(--shadow);background:var(--panel);backdrop-filter:none;
+  border-radius:16px;padding:7px;gap:4px;margin-top:16px;
+}
+.category-nav{display:grid;grid-template-columns:repeat(9,auto);justify-content:stretch}
+.category-nav a,.hall-tabs button{
+  border-radius:11px;padding:9px 10px;text-align:center;font-size:15px;
+  display:flex;align-items:center;justify-content:center;gap:7px;
+}
+.category-nav a[aria-current],.hall-tabs .is-active{box-shadow:none;color:#fffaf5}
+.category-nav a::before{
+  content:"";width:29px;aspect-ratio:1;flex:none;background:url(assets/window-desk/icons.avif) 0 0/300% 300% no-repeat;
+  mix-blend-mode:multiply;
+}
+.category-nav a:nth-child(2)::before{background-position:50% 0}
+.category-nav a:nth-child(3)::before{background-position:100% 0}
+.category-nav a:nth-child(4)::before{background-position:0 50%}
+.category-nav a:nth-child(5)::before{background-position:50% 50%}
+.category-nav a:nth-child(6)::before{background-position:100% 50%}
+.category-nav a:nth-child(7)::before{background-position:0 100%}
+.category-nav a:nth-child(8)::before{background-position:50% 100%}
+.category-nav a:nth-child(9)::before{background-position:100% 100%}
+[data-theme=dark] .category-nav a::before,.category-nav a[aria-current]::before{
+  mix-blend-mode:normal;border-radius:27%;filter:sepia(.14) brightness(.96);
+}
+.category-search{margin-top:16px;padding:17px 22px}
+.category-search label,.resource-group h2,.card-heading h2,.classroom-board h2{font:700 23px/1.4 var(--display);letter-spacing:.02em}
+.category-search .search-box{background:var(--paper);box-shadow:none;border:1px solid var(--line-strong)}
+.category-search .search-box:focus-within{box-shadow:0 0 0 2px var(--seal)}
+.search-help{margin:10px 4px 0 114px;font-size:13px}
+.directory-toolbar{margin:22px 0 6px}
+#resultCount{font-size:17px}
+.group-nav{box-shadow:none;gap:7px;padding-block:10px}
+.group-nav a{background:var(--paper-raised);border:1px solid var(--line)}
+.group-toggle small,.resource-group h2 small{font-family:"PingFang SC","Microsoft YaHei",sans-serif}
+.category-shell .resource-group{margin-top:10px}
+.category-shell .entry-actions a:hover{filter:brightness(1.08)}
+.category-empty,.resource-group,.category-search-filters{background:var(--panel)}
+.group-filters .filter-chip{font-size:14px}
+.filter-line{gap:8px}
+.filter-label{font-weight:500}
+.resource-entry h3 a{line-height:1.7}
+.category-source p,.entry-evidence{line-height:1.85}
+/* Halls, seating and focus controls */
+.hall-tabs{gap:6px}
+.hall-tabs button{padding-inline:24px;font-weight:500}
+.hall-tabs small{font-size:13px;font-variant-numeric:tabular-nums}
+.hall-navigation p{padding-right:13px}
+.study-community{margin:14px 0;box-shadow:var(--shadow);border-radius:16px}
+.study-community .community-meter span{background:#ca713c}
+.study-community .academy-lantern{border-color:#b48a56;color:#9c7040}
+.study-community small,.pinecone-copy small{color:var(--muted)}
+.classroom-layout,.classroom-side{gap:17px}
+.classroom-hall,.room-card{box-shadow:var(--shadow)}
+.classroom-board>span{background:var(--surface-soft);border-radius:8px;padding:4px 10px;font-size:13px}
+.classroom-board h2{font-size:22px}
+.classroom-legend{margin:15px 0 19px}
+.classroom-seat,.classroom-legend .empty{
+  background:var(--paper);border:1px solid var(--line-strong)
+}
+.classroom-seat{min-height:76px;gap:4px;transition:transform .17s,background-color .17s,border-color .17s}
+.seat-number{font:600 19px/1.17 system-ui,sans-serif;font-variant-numeric:tabular-nums;letter-spacing:.025em}
+.seat-task{color:var(--muted);font-size:12px}
+.classroom-seat.is-occupied .seat-task,.classroom-seat.is-mine .seat-task{color:inherit}
+.classroom-seat.is-occupied,.classroom-legend .busy{background:#526747;color:#fffcf0;border-color:transparent}
+.classroom-seat.is-resting,.classroom-legend .resting{background:#f6deb2;color:#604428;border-color:#ae773e60}
+.classroom-seat.is-mine,.classroom-seat.is-mine:not(.is-resting):hover,.classroom-legend .mine{background:var(--jade);color:#fffdf6;border-color:transparent}
+.classroom-seat.is-mine.is-resting{border:2px solid #ffcd81}
+[data-theme=dark] .classroom-seat.is-mine,[data-theme=dark] .classroom-seat.is-mine:not(.is-resting):hover,[data-theme=dark] .classroom-legend .mine{background:#ffb679;color:#372012}
+[data-theme=dark] .classroom-seat.is-occupied:not(.is-mine,.is-resting),[data-theme=dark] .classroom-legend .busy{background:#a6c79f;color:#172e22}
+[data-theme=dark] .classroom-seat.is-resting:not(.is-mine),[data-theme=dark] .classroom-legend .resting{background:#62523e;color:#ffebcd}
+.room-card select{border-radius:10px;background-color:var(--paper);max-width:100%}
+.focus-summary-link,.task-edit-actions button{font-size:13px}
+.timer-face{padding:7px 0 17px;background:none}
+.timer-face time{font:600 clamp(54px,4.9vw,68px)/1.16 system-ui,sans-serif;font-variant-numeric:tabular-nums;letter-spacing:-.025em;color:var(--pine)}
+.timer-face span{display:block;margin-top:5px}
+.timer-presets button,.timer-actions button,.task-editor button,#drumToggle{border-radius:11px}
+.timer-presets button{min-height:40px;white-space:nowrap}
+.timer-actions .primary{background:var(--jade)}
+.timer-actions .primary:hover{filter:brightness(1.08)}
+.field-label,.profile-fields label{font-size:14px}
+.task-editor button:first-child{color:var(--pine);border-color:var(--pine)}
+.classroom-hall .seat-selection-note,.room-hint{line-height:1.8}
+.squirrel-carrier{background-image:url(assets/window-desk/study.avif);background-size:190% auto;background-position:96% 93%;border-radius:50%}
+.squirrel-study-card-dialog .study-card-heading button{background:var(--surface-soft);border-color:var(--line);color:var(--ink-2)}
+@media(hover:hover){
+  .classroom-seat:not(.is-occupied):hover{background:var(--surface-soft);box-shadow:0 0 0 1px var(--seal)}
+  .group-nav a:hover,.filter-chip:not([aria-pressed=true]):hover{color:var(--pine);border-color:var(--line-strong)}
+  .group-nav a[aria-current]:hover{color:#fff}
+}
+@media(max-width:1200px){
+  .category-nav a{padding:8px 5px;gap:5px;font-size:14px}
+  .category-nav a::before{width:24px}
+  .classroom-layout{gap:13px}.classroom-hall,.room-card{padding:18px}
+  .classroom-seats{gap:8px}
+}
+@media(max-width:1020px){
+  .category-nav{grid-template-columns:repeat(9,auto)}
+  .category-nav a::before{display:none}
+  .category-nav a{padding-inline:2px}
+  .room-scene::before{background-size:cover;background-position:48% 65%}
+  .category-hero::before{background-size:92% auto}
+  .hall-tabs button{padding-inline:16px}
+  .room-scene,.category-hero{padding-inline:3.5%}
+  .scene-copy,.online-badge,.category-hero>div:not(.view-picker){max-width:56%}
+  .scene-copy p,#categoryDescription{font-size:14px}
+  .original-entry{gap:6px}
+  .classroom-seat{min-height:68px}
+  .seat-number{font-size:17px}
+  .online-badge{font-size:14px}
+}
+@media(min-width:701px) and (max-width:830px){
+  .category-nav a{font-size:13px}
+  .category-nav{gap:2px;padding:5px}
+  .category-hero::before{background-size:cover}
+}
+@media(max-width:700px){
+  .bamboo-room{--scene:url(assets/window-desk/room-day-small.avif)}
+  [data-view=autumn] .bamboo-room{--scene:url(assets/window-desk/room-autumn-small.avif)}
+  [data-theme=dark] .bamboo-room{--scene:url(assets/window-desk/room-night-small.avif)}
+  .room-scene,.category-hero{
+    min-height:0;padding:16px;border-radius:17px;display:block;
+    --photo:clamp(142px,35vw,185px)
+  }
+  .room-scene::before,.category-hero::before{
+    inset:0 0 auto;height:var(--photo);background-size:cover;background-position:78% 53%;
+    mask-image:linear-gradient(black 0%,black 69%,transparent 100%)
+  }
+  .category-hero::before{background-position:80% 57%}
+  .room-scene::after,.category-hero::after{
+    content:"";pointer-events:none;position:absolute;inset:0;z-index:-1;border-radius:inherit;
+    background:linear-gradient(90deg,var(--wash),color-mix(in srgb,var(--wash) 89%,transparent) 29%,transparent 62%);
+  }
+  .view-picker{top:10px;left:12px;bottom:auto;right:auto;background:#463327a8}
+  .scene-copy,.online-badge,.category-hero>div:not(.view-picker){max-width:none}
+  .scene-copy,.category-hero>div:first-child{padding-top:calc(var(--photo) - 97px)}
+  .category-eyebrow{display:none}
+  .scene-copy h1,#categoryTitle{font-size:clamp(24px,6.5vw,30px);letter-spacing:0;margin:1px 0 0;line-height:1.26;min-height:65px;max-width:51%;text-wrap:balance}
+  .scene-copy p,#categoryDescription{font-size:13px;margin:0;letter-spacing:0}
+  .scene-copy p{margin-bottom:7px}
+  #roomConnection{font-size:11px;max-width:none}
+  .online-badge{font-size:13px;gap:4px;margin-top:3px}
+  .online-badge strong{font-size:18px}
+  .online-badge small{font-size:12px}
+  .people-icon svg{width:17px;height:17px}
+  .original-entry{margin-top:7px}
+  .original-entry a{font-size:13px}
+  .category-nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;padding:6px;margin-top:11px}
+  .category-nav a{font-size:14px;padding:8px 2px;min-height:39px}
+  .category-search{padding:13px;margin-top:11px}
+  .search-help{margin:9px 0 0;font-size:12px}
+  .directory-toolbar{gap:8px;margin:17px 0 2px}
+  #resultCount{font-size:15px}.group-toggle,.resource-group h2{font-size:19px}
+  .filter-line{gap:6px}.group-filters .filter-chip{font-size:13px}
+  .resource-entry h3{font-size:16px}
+  .hall-navigation{margin-top:11px;gap:3px;padding:6px}
+  .hall-tabs{gap:2px}.hall-tabs button{font-size:14px;gap:4px;padding:9px 2px}
+  .hall-tabs small{font-size:11px}.hall-navigation p{padding-right:0;font-size:11px}
+  .jump-desk{font-size:12px}
+  .study-community{padding:13px;gap:6px 10px;margin:11px 0}
+  .classroom-hall{padding:14px 10px}
+  .classroom-board>span{padding:3px 7px;font-size:12px}
+  .classroom-board h2{font-size:18px}.classroom-legend{gap:10px;margin:12px 0}
+  .classroom-seats{gap:5px}.classroom-seat{min-height:57px;gap:3px;border-radius:9px}
+  .seat-task{font-size:11px}
+  .room-card{padding:16px}.timer-presets button{font-size:13px}
+}
+@media(max-width:375px){
+  .room-scene,.category-hero{padding:13px}
+  .scene-copy h1,#categoryTitle{font-size:22px}
+  .category-nav a{font-size:13px}
+  .hall-tabs button{gap:0;padding:4px}
+  .classroom-legend{gap:7px;font-size:11px}
+  .classroom-hall{padding-inline:8px}
+  .classroom-seats{gap:4px}
+  .classroom-seat.is-mine .seat-task{max-width:100%;font-size:10px;letter-spacing:-.025em;white-space:normal;text-wrap:balance}
+  .timer-presets{gap:4px}
+}

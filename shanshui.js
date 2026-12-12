@@ -29,7 +29,7 @@
     return a;
   };
   bar.innerHTML = `<div class="page-width bar-inner">
-    <a class="wordmark" href="index.html"><img src="assets/favicon.svg" alt="" width="40" height="40"><strong>学习资源库</strong></a>
+    <a class="wordmark" href="index.html"><span class="warm-logo" aria-hidden="true"></span><strong>学习资源库</strong></a>
     <nav id="sectionNav" class="glass" aria-label="主导航">
       <details class="more-nav"><summary aria-label="更多分类"><span>更多分类</span>${menu}</summary>
         <div class="popup-menu"></div>
@@ -49,7 +49,6 @@
     toggle.setAttribute("aria-pressed", String(dark));
     toggle.title = dark ? "切换浅色" : "切换深色";
     toggle.innerHTML = dark ? sun : moon;
-    document.querySelector('meta[name="theme-color"]')?.setAttribute("content", dark ? "#142522" : "#f8f5eb");
   }
   theme(root.dataset.theme === "dark");
   toggle.addEventListener("click", () => {
