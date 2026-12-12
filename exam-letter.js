@@ -1,7 +1,4 @@
 (() => {
-  const autoOpenUntil = Date.parse('2026-12-13T23:00:00+08:00');
-  const autoOpenDelay = 3000;
-  const autoCloseDelay = 9000;
   const dialog = document.createElement('dialog');
   dialog.id = 'examLetter';
   dialog.setAttribute('aria-labelledby', 'examLetterTitle');
@@ -30,25 +27,13 @@
     </form>`;
   document.body.append(dialog);
   let returnFocus;
-  let shownOnThisVisit = false;
-  let autoCloseTimer;
-  const open = () => {
-    if (dialog.open) return;
+  document.addEventListener('click', event => {
+    if (dialog.open || !event.target.closest('[data-exam-answer]')) return;
     returnFocus = document.activeElement;
     dialog.showModal();
-    shownOnThisVisit = true;
-  };
+  });
   dialog.addEventListener('close', () => {
-    clearTimeout(autoCloseTimer);
     returnFocus?.focus?.();
   });
   dialog.addEventListener('click', e => { if (e.target === dialog) dialog.close(); });
-  document.addEventListener('click', event => { if(event.target.closest('[data-exam-answer]')) open(); });
-  const attempt = () => {
-    if (shownOnThisVisit || Date.now() >= autoOpenUntil) return;
-    if (document.hidden || document.querySelector('dialog[open], .shore-letter-modal:not(.is-hidden)')) { setTimeout(attempt, 1500); return; }
-    open();
-    autoCloseTimer = setTimeout(() => dialog.close(), autoCloseDelay);
-  };
-  if (Date.now() < autoOpenUntil) setTimeout(attempt, autoOpenDelay);
 })();
