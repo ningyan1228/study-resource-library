@@ -8,22 +8,28 @@
   <title>分类资料｜学习资源库</title>
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png?v=20261203-seal" />
   <link rel="icon" type="image/svg+xml" sizes="any" href="assets/favicon.svg?v=20261203-seal" />
-  <link rel="stylesheet" href="typography.css?v=20261129-wenkai" />
-  <link rel="stylesheet" href="category.css?v=20261203-search-filters" />
-  <script defer src="resource-catalog.js?v=20261130-category1"></script>
+    <script>try { document.documentElement.dataset.theme = localStorage.getItem("studyResourceTheme") === "dark" ? "dark" : "light"; } catch {}</script>
+    <link rel="preload" as="image" href="assets/shanshui-scroll.webp" />
+    <link rel="stylesheet" href="typography.css?v=20261129-wenkai" />
+    <link rel="stylesheet" href="shanshui.css?v=20261212-shanshui" />
+    <script defer src="resource-catalog.js?v=20261130-category1"></script>
+    <script defer src="shanshui.js?v=20261212-shanshui"></script>
+    <link rel="stylesheet" href="scroll-catalog.css?v=20261212-shanshui" />
+    <link rel="stylesheet" href="scroll-results.css?v=20261212-shanshui" />
+    <link rel="stylesheet" href="scroll-dialogs.css?v=20261212-shanshui" />
   <script defer src="category.js?v=20261203-search-filters"></script>
 </head>
-<body>
-  <div class="category-shell">
-    <header class="category-topbar"><a class="category-brand" href="index.html"><span>学</span> 学习资源库</a><a class="back-home" href="index.html">← 返回首页</a></header>
+<body class="catalog-page">
+  <header class="masthead"><a href="index.html">学习资源库</a></header>
+  <div class="category-shell page-width">
     <main>
       <header class="category-hero">
-        <div><p class="category-eyebrow">循类寻书 · 静心向学</p><h1 id="categoryTitle">分类资料</h1><p id="categoryDescription"></p></div>
+        <div><p class="category-eyebrow"><a href="index.html#overview">资料目录</a>　/　分类浏览</p><h1 id="categoryTitle">分类资料</h1><p id="categoryDescription"></p></div>
         <div class="original-entry"><a id="originalDirectory" class="ink-button" href="https://di0occkvoyb.feishu.cn/wiki/MNt9w7LfeiXi5Xkvj0gcOo8Cnfs" target="_blank" rel="noopener noreferrer">飞书原版目录 ↗</a><small id="originalNote"></small></div>
       </header>
-      <nav id="categoryNav" class="category-nav" aria-label="资料分类"></nav>
-      <section class="category-search" aria-label="查找资料">
-        <form id="categorySearch" action="index.html" method="get"><label for="categoryQuery">搜索资料</label><div class="search-controls"><input id="categoryQuery" type="search" name="q" maxlength="200" placeholder="输入科目、老师或资料名称" autocomplete="off" /><button type="submit" class="ink-button">搜索</button></div></form>
+      <nav id="categoryNav" class="category-nav glass" aria-label="资料分类"></nav>
+      <section class="category-search paper-panel" aria-label="查找资料">
+        <form id="categorySearch" action="index.html" method="get"><label for="categoryQuery">搜索资料</label><div class="search-controls search-box"><input id="categoryQuery" type="search" name="q" maxlength="200" placeholder="输入科目、老师或资料名称" autocomplete="off" /><button type="submit" class="ink-button">搜索</button></div></form>
         <div class="search-help"><span>先查本页目录，没有匹配时自动进入全站搜索。</span><a id="globalSearch" href="index.html#searchInput">去全站搜索 →</a></div>
       </section>
       <div class="directory-toolbar">
@@ -69,4 +75,3 @@
   </dialog>
 </body>
 </html>
-

@@ -3,54 +3,18 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f7f5ed" />
     <title>学习资源库</title>
     <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png?v=20261203-seal" />
     <link rel="icon" type="image/svg+xml" sizes="any" href="assets/favicon.svg?v=20261203-seal" />
     <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
     <link rel="preconnect" href="https://study-resource-api.gjsx.uno" crossorigin />
-    <style>
-      /* Hold the source layout until the ink composition is ready. */
-      html.ink-layout-pending #top { visibility: hidden !important; }
-      html.visual-loading,
-      html.visual-loading body { background: #dfe8e8 !important; }
-      html.visual-loading .app-shell { visibility: visible !important; opacity: 1 !important; }
-      html.visual-loading body > :not(.app-shell) { visibility: hidden !important; }
-      .app-shell { transition: opacity 160ms ease; }
-      @media (prefers-reduced-motion: reduce) { .app-shell { transition: none; } }
-    </style>
-    <script>
-      (function () {
-        var root = document.documentElement;
-        root.classList.add("visual-loading", "ink-layout-pending");
-        window.revealFinalTheme = function () {
-          /* CSS can finish before old linked assets and theme state settle.
-             Mark it ready only; visibility is released by the window load gate. */
-          root.classList.add("final-theme-ready");
-        };
-        window.releaseAppShell = function () {
-          var reveal = function () {
-            var shell = document.getElementById("appShell");
-            if (!shell) {
-              document.addEventListener("DOMContentLoaded", reveal, { once: true });
-              return;
-            }
-            requestAnimationFrame(function () {
-              requestAnimationFrame(function () {
-                shell.style.removeProperty("display");
-                root.classList.remove("visual-loading");
-                root.classList.add("visual-ready");
-              });
-            });
-          };
-          reveal();
-        };
-        if (document.readyState === "loading") {
-          document.addEventListener("DOMContentLoaded", window.releaseAppShell, { once: true });
-        } else {
-          window.releaseAppShell();
-        }
-      })();
-    </script>
+    <script>try { document.documentElement.dataset.theme = localStorage.getItem("studyResourceTheme") === "dark" ? "dark" : "light"; } catch {}</script>
+    <link rel="preload" as="image" href="assets/shanshui-scroll.webp" />
+    <link rel="stylesheet" href="typography.css?v=20261129-wenkai" />
+    <link rel="stylesheet" href="shanshui.css?v=20261212-shanshui" />
+    <script defer src="resource-catalog.js?v=20261130-category1"></script>
+    <script defer src="shanshui.js?v=20261212-shanshui"></script>
     <script>
       if ("serviceWorker" in navigator) {
         window.addEventListener("load", function () {
@@ -62,813 +26,60 @@
         });
       }
     </script>
-    
-    
-    <link rel="stylesheet" href="styles.css?v=20261009-focus-count-motto" />
     <link rel="stylesheet" href="resource-requests.css?v=20261009-progress-1" />
     <link rel="stylesheet" href="resource-actions.css?v=20261009-2" />
     <link rel="stylesheet" href="update-history.css?v=20261027-1" />
-    <link id="finalThemeStylesheet" rel="stylesheet" href="final-theme.css?v=20261009-hero-glass" />
-    <style>
-      html body .main .hero-visual.hero-visual-notice-only {
-        grid-template-rows: auto minmax(0, 1fr) !important;
-        align-content: start !important;
-      }
-      html body .main .hero-visual.hero-visual-notice-only > .hero-live-panel {
-        align-self: start !important;
-      }
-      html body .main .resource-squirrel-stage {
-        position: relative;
-        display: flex;
-        min-height: clamp(210px, 27vw, 420px);
-        align-items: flex-end;
-        justify-content: flex-end;
-        overflow: visible;
-        isolation: isolate;
-      }
-      html body .main .resource-squirrel-stage::before {
-        position: absolute;
-        z-index: -1;
-        right: 3%;
-        bottom: 6%;
-        width: min(72%, 390px);
-        aspect-ratio: 1;
-        border-radius: 50%;
-        background: radial-gradient(circle, rgba(251, 213, 118, .30), rgba(94, 145, 126, .12) 46%, transparent 72%);
-        content: "";
-        filter: blur(8px);
-      }
-      /* A few quiet bookmarks remain in the field while the mascot is asleep.
-         They are deliberately light, local-only and never form a large panel. */
-      html body .main .resource-squirrel-trails {
-        position: absolute;
-        z-index: 1;
-        inset: 0;
-        margin: 0;
-        opacity: 0;
-        pointer-events: none;
-        transition: opacity 420ms ease;
-      }
-      html body.is-resource-squirrel-resting .main .resource-squirrel-trails { opacity: 1; pointer-events: auto; }
-      html body .main .squirrel-trail-note {
-        position: absolute;
-        display: grid;
-        gap: 4px;
-        width: min(188px, 29%);
-        min-height: 58px;
-        padding: 10px 13px 9px;
-        border: 1px solid rgba(255, 252, 237, .82);
-        border-radius: 15px 15px 15px 4px;
-        color: #285344;
-        background: linear-gradient(138deg, rgba(255, 252, 236, .88), rgba(242, 239, 213, .73));
-        box-shadow: 0 9px 18px rgba(18, 64, 46, .14), inset 0 1px 0 rgba(255, 255, 255, .78);
-        font: inherit;
-        line-height: 1.2;
-        text-align: left;
-        transform: translateY(12px) rotate(-2.5deg);
-        transition: transform 480ms cubic-bezier(.18, .9, .25, 1), box-shadow 180ms ease;
-      }
-      html body.is-resource-squirrel-resting .main .squirrel-trail-note { transform: translateY(0) rotate(-2.5deg); }
-      html body .main .squirrel-trail-note small { color: #668278; font-size: 10px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
-      html body .main .squirrel-trail-note strong { overflow: hidden; color: #255546; font-size: 12px; font-weight: 760; text-overflow: ellipsis; white-space: nowrap; }
-      html body .main .squirrel-trail-note--resume { top: 16%; left: 8%; cursor: pointer; }
-      html body .main .squirrel-trail-note--resume span { display: flex; justify-content: space-between; color: #16755e; font-size: 11px; font-weight: 800; }
-      html body .main .squirrel-trail-note--resume:hover:not(:disabled) { box-shadow: 0 13px 24px rgba(18, 64, 46, .20), inset 0 1px 0 rgba(255, 255, 255, .84); transform: translateY(-3px) rotate(-2.5deg); }
-      html body .main .squirrel-trail-note--resume:disabled { cursor: default; opacity: .74; }
-      html body .main .squirrel-trail-note--today { top: 41%; right: 8%; width: min(160px, 25%); border-radius: 5px 15px 15px 15px; transform: translateY(12px) rotate(2.5deg); }
-      html body.is-resource-squirrel-resting .main .squirrel-trail-note--today { transform: translateY(0) rotate(2.5deg); }
-      html body .main .squirrel-trail-note--nest { bottom: 10%; left: 31%; width: min(178px, 27%); background: linear-gradient(138deg, rgba(236, 249, 232, .82), rgba(217, 238, 210, .68)); transform: translateY(12px) rotate(-.8deg); }
-      html body.is-resource-squirrel-resting .main .squirrel-trail-note--nest { transform: translateY(0) rotate(-.8deg); }
-      html body .main .resource-squirrel-toggle {
-        position: relative;
-        z-index: 2;
-        display: grid;
-        width: clamp(158px, 25vw, 330px);
-        margin: 0 clamp(12px, 2vw, 34px) clamp(4px, 1vw, 18px) 0;
-        padding: 0;
-        border: 0;
-        background: transparent;
-        cursor: pointer;
-        -webkit-tap-highlight-color: transparent;
-        -webkit-touch-callout: none;
-        touch-action: pan-y;
-        user-select: none;
-        transform: translateX(calc(clamp(40px, 8vw, 150px) + var(--squirrel-drag-x, 0px)));
-        transition: transform 420ms cubic-bezier(.22, .8, .28, 1);
-      }
-      html body .main .resource-squirrel-toggle.is-squirrel-dragging { cursor: grabbing; transition: none; }
-      html body .main .resource-squirrel-toggle:focus { outline: none; }
-      html body .main .resource-squirrel-toggle:focus-visible {
-        outline: 3px solid rgba(25, 118, 96, .72);
-        outline-offset: 6px;
-        border-radius: 28px;
-      }
-      html body .main .resource-squirrel-sprite {
-        grid-area: 1 / 1;
-        width: 100%;
-        aspect-ratio: 443 / 532;
-        position: relative;
-        display: block;
-        background: url("assets/archive-squirrel-actions-v1-optimized.webp?v=20261101") 0 0 / 400% 200% no-repeat;
-        filter: drop-shadow(0 18px 22px rgba(16, 56, 49, .18));
-        transform-origin: 52% 86%;
-        animation: squirrel-idle 4.2s ease-in-out infinite;
-        transition: opacity 150ms ease, transform 250ms ease;
-        will-change: transform;
-      }
-      /* A full illustration is only revealed for the click reaction.  Keeping
-         it out of normal flow preserves the helper's stable responsive height. */
-      html body .main .resource-squirrel-laugh {
-        position: absolute;
-        right: -7%;
-        bottom: 2%;
-        z-index: 1;
-        display: block;
-        width: 126%;
-        aspect-ratio: 3 / 2;
-        opacity: 0;
-        pointer-events: none;
-        background: url("assets/archive-squirrel-laugh-v1.png?v=20260913-laugh") center / contain no-repeat;
-        filter: drop-shadow(0 15px 19px rgba(16, 56, 49, .18));
-        transform: translateY(15px) rotate(-2deg) scale(.94);
-        transition: opacity 160ms ease, transform 260ms ease;
-      }
-      html body .main .resource-squirrel-nest {
-        position: absolute;
-        z-index: 1;
-        right: -39%;
-        bottom: -3%;
-        display: block;
-        width: 158%;
-        aspect-ratio: 3 / 2;
-        opacity: 0;
-        pointer-events: none;
-        background: url("assets/archive-squirrel-book-nest-v1.png?v=20260913-nest") center / contain no-repeat;
-        filter: drop-shadow(0 14px 18px rgba(16, 56, 49, .16));
-        transform: translateY(16px) scale(.94);
-        transition: opacity 460ms ease, transform 620ms cubic-bezier(.22, .8, .28, 1);
-      }
-      /* The sleeping book nest is a page-corner rest state, not a hero card.
-         It sits outside the draggable squirrel so fixed positioning stays true
-         to the viewport on every device. */
-      html body .resource-squirrel-nest-dock {
-        position: fixed;
-        z-index: 12;
-        right: clamp(12px, 2.2vw, 30px);
-        bottom: max(14px, env(safe-area-inset-bottom));
-        display: block;
-        width: clamp(146px, 14vw, 216px);
-        aspect-ratio: 3 / 2;
-        opacity: 0;
-        pointer-events: none;
-        background: url("assets/archive-squirrel-tree-hollow-nest-v2.png?v=20260913-clean-tree-hollow") center / contain no-repeat;
-        /* Match the standing mascot's light caramel coat; the original sleep
-           pose rendered too red against the green forest wallpaper. */
-        filter: saturate(.86) brightness(1.06) drop-shadow(0 13px 19px rgba(16, 56, 49, .22));
-        transform: translateY(28px) scale(.94);
-        transform-origin: right bottom;
-        transition: opacity 360ms ease, transform 660ms cubic-bezier(.18, .9, .25, 1);
-        will-change: opacity, transform;
-        cursor: default;
-        -webkit-tap-highlight-color: transparent;
-      }
-      html body.is-resource-squirrel-resting .resource-squirrel-nest-dock { opacity: 1; pointer-events: auto; cursor: pointer; transform: translateY(0) scale(1); }
-      html body .main .resource-squirrel-callout {
-        position: absolute;
-        z-index: 3;
-        top: 18%;
-        left: -8%;
-        display: grid;
-        gap: 3px;
-        min-width: 138px;
-        padding: 11px 13px;
-        border: 1px solid rgba(255, 255, 255, .76);
-        border-radius: 16px 16px 16px 4px;
-        color: #31534b;
-        background: rgba(255, 253, 246, .80);
-        box-shadow: 0 10px 26px rgba(27, 68, 57, .12), inset 0 1px 0 rgba(255, 255, 255, .84);
-        backdrop-filter: blur(12px) saturate(120%);
-        text-align: left;
-        animation: squirrel-greeting-arrive 520ms 260ms cubic-bezier(.22, .8, .28, 1) both;
-      }
-      html body .main .resource-squirrel-callout strong { font-size: 14px; font-weight: 750; }
-      html body .main .resource-squirrel-callout small { color: #6f8078; font-size: 11px; }
-      html body .main .resource-squirrel-toggle:hover .resource-squirrel-sprite { animation-play-state: paused; transform: translateY(-5px) rotate(-1deg) scale(1.02); }
-      html body .main .resource-squirrel-panel {
-        position: fixed;
-        z-index: 40;
-        top: 12px;
-        left: 12px;
-        right: auto;
-        bottom: auto;
-        isolation: isolate;
-        width: min(208px, calc(100vw - 24px));
-        padding: 25px 20px 20px;
-        border: 0;
-        border-radius: 0;
-        color: #24483f;
-        /* Four overlapping soft lobes make the speech bubble read as a cloud,
-           rather than a rounded rectangular dialog. */
-        background:
-          radial-gradient(ellipse 31% 31% at 18% 43%, rgba(250, 253, 247, .97) 98%, transparent 100%),
-          radial-gradient(ellipse 32% 36% at 45% 25%, rgba(250, 253, 247, .97) 98%, transparent 100%),
-          radial-gradient(ellipse 33% 32% at 78% 42%, rgba(250, 253, 247, .97) 98%, transparent 100%),
-          radial-gradient(ellipse 57% 48% at 50% 72%, rgba(250, 253, 247, .97) 98%, transparent 100%);
-        box-shadow: none;
-        filter: drop-shadow(0 13px 22px rgba(19, 59, 50, .18));
-        backdrop-filter: blur(18px) saturate(130%);
-      }
-      /* Cloud lobes and a small speech tail: attached to the squirrel without
-         allowing the menu to climb back into the announcement above. */
-      html body .main .resource-squirrel-panel::before { position: absolute; z-index: -1; left: -9px; bottom: 36px; width: 24px; height: 24px; border-radius: 7px 2px 7px 2px; background: rgba(250, 253, 247, .97); content: ""; transform: rotate(45deg); }
-      html body .main .resource-squirrel-panel::after { display: none; content: none; }
-      html body .main .resource-squirrel-panel[data-squirrel-panel-side="left"]::before { right: -9px; left: auto; transform: rotate(-45deg); }
-      html body .main .resource-squirrel-panel[hidden] { display: none !important; }
-      html body .main .resource-squirrel-panel h2 { margin: 0; font-size: 14px; }
-      html body .main .resource-squirrel-panel p { margin: 4px 0 10px; color: #6c7b74; font-size: 11px; line-height: 1.42; }
-      html body .main .resource-squirrel-actions { display: grid; gap: 6px; }
-      html body .main .resource-squirrel-actions :is(button, a) {
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        min-height: 35px;
-        padding: 0 13px;
-        border: 1px solid rgba(41, 106, 88, .18);
-        border-radius: 11px;
-        color: #285a4d;
-        background: rgba(255, 255, 255, .62);
-        font: inherit;
-        font-size: 11px;
-        font-weight: 680;
-        text-decoration: none;
-        cursor: pointer;
-      }
-      html body .main .resource-squirrel-actions :is(button, a):first-child { border-color: transparent; border-radius: 999px; color: #fff; background: #187660; }
-      html body .main .resource-squirrel-close {
-        position: absolute;
-        top: 7px;
-        right: 8px;
-        display: grid;
-        width: 22px;
-        height: 22px;
-        padding: 0;
-        border: 0;
-        border-radius: 50%;
-        color: #6d7d76;
-        background: rgba(33, 84, 70, .08);
-        cursor: pointer;
-        place-items: center;
-      }
-      @keyframes squirrel-greeting-arrive { from { opacity: 0; transform: translateY(9px) scale(.97); } to { opacity: 1; transform: translateY(0) scale(1); } }
-      @keyframes squirrel-idle { 0%, 100% { transform: translateY(0) rotate(0deg); } 38% { transform: translateY(-4px) rotate(-.7deg); } 55% { transform: translateY(-2px) rotate(.4deg); } }
-      @keyframes squirrel-action-pop { 0% { opacity: .72; transform: translateY(4px) scale(.965); } 52% { opacity: 1; transform: translateY(-8px) scale(1.025); } 100% { opacity: 1; transform: translateY(0) scale(1); } }
-      @keyframes squirrel-laugh-arrive { 0% { opacity: 0; transform: translateY(16px) rotate(-5deg) scale(.91); } 40% { opacity: 1; transform: translateY(-7px) rotate(1.5deg) scale(1.025); } 67% { transform: translateY(-2px) rotate(-1.5deg) scale(.995); } 100% { opacity: 1; transform: translateY(0) rotate(0deg) scale(1); } }
-      @keyframes squirrel-nest-breathe { 0%, 100% { transform: translateY(0) scale(1); } 50% { transform: translateY(-3px) scale(1.012); } }
-      @keyframes squirrel-walk-right { 0%, 47% { background-position: 0 0; transform: translateY(-4px) rotate(-1.2deg) scale(1.01); } 48%, 100% { background-position: 66.666% 0; transform: translateY(1px) rotate(1.1deg) scale(.995); } }
-      @keyframes squirrel-walk-left { 0%, 47% { background-position: 0 0; transform: scaleX(-1) translateY(-4px) rotate(-1.2deg) scale(1.01); } 48%, 100% { background-position: 66.666% 0; transform: scaleX(-1) translateY(1px) rotate(1.1deg) scale(.995); } }
-      html body .main .resource-squirrel-toggle[data-squirrel-motion="greeting"] .resource-squirrel-sprite { background-position: 33.333% 0; animation: squirrel-action-pop 900ms cubic-bezier(.22, .8, .28, 1) both; }
-      html body .main .resource-squirrel-toggle[data-squirrel-motion="hover"] .resource-squirrel-sprite { background-position: 66.666% 0; animation: squirrel-action-pop 640ms cubic-bezier(.22, .8, .28, 1) both; }
-      html body .main .resource-squirrel-toggle[data-squirrel-motion="open"] .resource-squirrel-sprite { background-position: 100% 0; animation: squirrel-action-pop 900ms cubic-bezier(.22, .8, .28, 1) both; }
-      html body .main .resource-squirrel-toggle[data-squirrel-motion="search"] .resource-squirrel-sprite { background-position: 0 100%; animation: squirrel-action-pop 900ms ease-in-out both; }
-      html body .main .resource-squirrel-toggle[data-squirrel-motion="found"] .resource-squirrel-sprite { background-position: 33.333% 100%; animation: squirrel-action-pop 900ms cubic-bezier(.2, .9, .3, 1) both; }
-      html body .main .resource-squirrel-toggle[data-squirrel-motion="empty"] .resource-squirrel-sprite { background-position: 66.666% 100%; animation: squirrel-action-pop 900ms ease-in-out both; }
-      html body .main .resource-squirrel-toggle[data-squirrel-motion="late-night"] .resource-squirrel-sprite { background-position: 100% 100%; animation: squirrel-action-pop 1050ms ease-in-out both; }
-      html body .main .resource-squirrel-toggle[data-squirrel-motion="laugh"] .resource-squirrel-sprite { opacity: 0; transform: translateY(6px) scale(.96); animation: none; }
-      html body .main .resource-squirrel-toggle[data-squirrel-motion="laugh"] .resource-squirrel-laugh { opacity: 1; animation: squirrel-laugh-arrive 1050ms cubic-bezier(.22, .8, .28, 1) both; }
-      html body .main .resource-squirrel-toggle[data-squirrel-motion="nest"] .resource-squirrel-sprite { opacity: 0; transform: translateY(9px) scale(.94); animation: none; }
-      html body .main .resource-squirrel-toggle[data-squirrel-motion="nest"] .resource-squirrel-nest { opacity: 1; animation: squirrel-nest-breathe 4.8s ease-in-out infinite; }
-      html body .main .resource-squirrel-toggle[data-squirrel-motion="nest"] .resource-squirrel-callout { opacity: 0; transform: translateY(7px) scale(.96); animation: none; }
-      html body .main .resource-squirrel-toggle[data-squirrel-walk="right"] .resource-squirrel-sprite { background-position: 0 0; animation: squirrel-walk-right 430ms steps(1, end) infinite; }
-      html body .main .resource-squirrel-toggle[data-squirrel-walk="left"] .resource-squirrel-sprite { background-position: 0 0; animation: squirrel-walk-left 430ms steps(1, end) infinite; }
-      /* The gallery squirrels are intentionally decorative: they only surface
-         at the bottom of their own section and never receive pointer events. */
-      html body .main .section-block:has(.squirrel-gallery-stop) { overflow: hidden !important; }
-      html body .main .squirrel-gallery-stop {
-        position: relative;
-        height: clamp(110px, 10vw, 152px);
-        margin: 0 clamp(16px, 3vw, 38px);
-        pointer-events: none;
-      }
-      html body .main .squirrel-gallery-stop::before {
-        position: absolute;
-        right: 3%;
-        bottom: 10px;
-        width: clamp(96px, 12vw, 150px);
-        height: 18px;
-        border-radius: 50%;
-        opacity: 0;
-        background: radial-gradient(ellipse, rgba(20, 65, 48, .22), transparent 68%);
-        content: "";
-        filter: blur(5px);
-        transform: scale(.72);
-        transition: opacity 380ms ease, transform 620ms cubic-bezier(.22, .8, .28, 1);
-      }
-      html body .main .squirrel-gallery-mascot {
-        position: absolute;
-        right: 0;
-        bottom: -8px;
-        display: block;
-        width: clamp(130px, 14vw, 190px);
-        height: clamp(130px, 14vw, 190px);
-        opacity: 0;
-        background: center bottom / contain no-repeat;
-        filter: drop-shadow(0 11px 13px rgba(20, 67, 49, .18));
-        transform: translateY(52px) rotate(2deg) scale(.95);
-        transform-origin: 70% 100%;
-        transition: opacity 340ms ease, transform 760ms cubic-bezier(.18, .9, .24, 1);
-        will-change: transform, opacity;
-      }
-      html body .main .squirrel-gallery-stop--civil .squirrel-gallery-mascot { background-image: url("assets/archive-squirrel-tour-civil-v1.png?v=20260913-tour"); }
-      html body .main .squirrel-gallery-stop--teacher .squirrel-gallery-mascot { background-image: url("assets/archive-squirrel-tour-teacher-v2.png?v=20260913-alpha"); }
-      html body .main .squirrel-gallery-stop--books .squirrel-gallery-mascot { background-image: url("assets/archive-squirrel-tour-books-v2.png?v=20260913-alpha"); }
-      html body .main .squirrel-gallery-stop.is-squirrel-gallery-visible::before { opacity: 1; transform: scale(1); }
-      html body .main .squirrel-gallery-stop.is-squirrel-gallery-visible .squirrel-gallery-mascot { opacity: 1; transform: translateY(0) rotate(0deg) scale(1); }
-      @media (max-width: 600px) {
-        html body .main .resource-squirrel-toggle { margin-right: 8px; margin-bottom: 0; transform: translateX(calc(28px + var(--squirrel-drag-x, 0px))); }
-        html body .main .resource-squirrel-callout { top: 7%; left: -42%; min-width: 118px; padding: 8px 10px; }
-        html body .main .resource-squirrel-callout strong { font-size: 12px; }
-        html body .main .resource-squirrel-callout small { font-size: 10px; }
-        html body .main .resource-squirrel-panel { width: min(208px, calc(100vw - 20px)); }
-        html body .main .squirrel-trail-note { width: min(154px, 44%); min-height: 52px; padding: 8px 10px; }
-        html body .main .squirrel-trail-note strong { font-size: 11px; }
-        html body .main .squirrel-trail-note--resume { top: 10%; left: 5%; }
-        html body .main .squirrel-trail-note--today { top: 39%; right: 5%; width: min(136px, 39%); }
-        html body .main .squirrel-trail-note--nest { bottom: 8%; left: 21%; width: min(150px, 42%); }
-        html body .resource-squirrel-nest-dock { right: 8px; bottom: max(9px, env(safe-area-inset-bottom)); width: 132px; }
-        html body .main .squirrel-gallery-stop { height: 96px; margin: 0 12px; }
-        html body .main .squirrel-gallery-stop::before { right: 0; bottom: 7px; width: 92px; }
-        html body .main .squirrel-gallery-mascot { right: -2px; bottom: -5px; width: 126px; height: 126px; }
-      }
-      /* Small screens often rasterise stacked backdrop filters as a soft image.
-         Use an opaque-enough reading surface and the device's native CJK font. */
-      @media (max-width: 900px) {
-        html body {
-          -webkit-font-smoothing: auto;
-          font-family: system-ui, -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
-        }
-        html body.theme-light .topbar,
-        html body.theme-light .main :is(.hero-copy, .hero-live-panel, .search-panel, .hero-stats, .quick-panel, .featured-panel, .section-block, .notice, .resource-card) {
-          -webkit-backdrop-filter: none !important;
-          backdrop-filter: none !important;
-          background: rgba(244, 249, 248, .92) !important;
-          text-shadow: none !important;
-        }
-        html body.theme-light .main :is(.hero-copy, .hero-live-panel, .search-panel, .quick-panel, .featured-panel, .section-block, .notice, .resource-card) :is(p, span, strong, b, small, input) {
-          color: #26463f !important;
-          opacity: 1 !important;
-          text-shadow: none !important;
-        }
-        html body.theme-light .main .hero-copy > p:not(.hero-blessing) {
-          color: #36534c !important;
-          font-size: max(16px, 1.7vw) !important;
-          font-weight: 650 !important;
-          line-height: 1.72 !important;
-        }
-        html body.theme-light .main .hero-copy .eyebrow,
-        html body.theme-light .main .hero-copy .hero-blessing,
-        html body.theme-light .main .hero-live-panel :is(p, strong, small),
-        html body.theme-light .main .hero-live-services :is(b, small) {
-          font-weight: 700 !important;
-        }
-        html body.theme-light .main .hero-live-panel p,
-        html body.theme-light .main .hero-live-services small,
-        html body.theme-light .main .hot-search-label,
-        html body.theme-light .main .searching-label {
-          font-size: max(13px, 1.45vw) !important;
-          line-height: 1.55 !important;
-        }
-        html body:not(.theme-light) .topbar,
-        html body:not(.theme-light) .main :is(.hero-copy, .hero-live-panel, .search-panel, .hero-stats, .quick-panel, .featured-panel, .section-block, .notice, .resource-card) {
-          -webkit-backdrop-filter: none !important;
-          backdrop-filter: none !important;
-          background: #102e2d !important;
-          text-shadow: none !important;
-        }
-        html body:not(.theme-light) .main .hero-copy h1,
-        html body:not(.theme-light) .main :is(.hero-copy, .hero-live-panel, .search-panel, .quick-panel, .featured-panel, .section-block, .notice, .resource-card) :is(p, span, strong, b, small) {
-          color: #f2fbf6 !important;
-          opacity: 1 !important;
-          text-shadow: none !important;
-        }
-        html body:not(.theme-light) .main .hero-copy > p:not(.hero-blessing) {
-          color: #d9eee4 !important;
-          font-size: max(16px, 1.7vw) !important;
-          font-weight: 650 !important;
-          line-height: 1.72 !important;
-        }
-        html body:not(.theme-light) .main .hero-copy .hero-blessing { color: #ffd061 !important; font-weight: 750 !important; }
-        html body:not(.theme-light) .main .hero-live-panel p,
-        html body:not(.theme-light) .main .hero-live-services small,
-        html body:not(.theme-light) .main .hot-search-label,
-        html body:not(.theme-light) .main .searching-label {
-          font-size: max(13px, 1.45vw) !important;
-          line-height: 1.55 !important;
-        }
-      }
-      /* One static scene for every device. No video, canvas, or animated WebP. */
-      html body.has-static-wallpaper::before { display: none !important; }
-      html body.has-static-wallpaper .site-static-background {
-        position: fixed;
-        z-index: 0;
-        inset: 0;
-        pointer-events: none;
-        background: #173d2d url("assets/study-squirrel-forest-v2.webp?v=20261008") center / cover no-repeat;
-      }
-      html body.has-static-wallpaper .app-shell { position: relative; z-index: 1; }
-      html body.has-static-wallpaper .main .hero { background: transparent !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
-      /* Some tablets request the desktop-width layout. This class does not
-         depend on viewport width, so the reading treatment still applies. */
-      html body.has-static-wallpaper {
-        -webkit-font-smoothing: auto;
-        font-family: system-ui, -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
-      }
-      html body.theme-light.has-static-wallpaper :is(.sidebar, .topbar),
-      html body.theme-light.has-static-wallpaper .main :is(.hero-copy, .hero-live-panel, .search-panel, .hero-stats, .quick-panel, .featured-panel, .section-block, .notice, .resource-card) {
-        -webkit-backdrop-filter: none !important;
-        backdrop-filter: none !important;
-        background: #f4f9f7 !important;
-        text-shadow: none !important;
-      }
-      html body.theme-light.has-static-wallpaper .main :is(.hero-copy, .hero-live-panel, .search-panel, .quick-panel, .featured-panel, .section-block, .notice, .resource-card) :is(p, span, strong, b, small, input) {
-        color: #183c34 !important;
-        opacity: 1 !important;
-        text-shadow: none !important;
-      }
-      html body:not(.theme-light).has-static-wallpaper :is(.sidebar, .topbar),
-      html body:not(.theme-light).has-static-wallpaper .main :is(.hero-copy, .hero-live-panel, .search-panel, .hero-stats, .quick-panel, .featured-panel, .section-block, .notice, .resource-card) {
-        -webkit-backdrop-filter: none !important;
-        backdrop-filter: none !important;
-        background: #102e2d !important;
-        text-shadow: none !important;
-      }
-      html body:not(.theme-light).has-static-wallpaper .main .hero-copy h1,
-      html body:not(.theme-light).has-static-wallpaper .main :is(.hero-copy, .hero-live-panel, .search-panel, .quick-panel, .featured-panel, .section-block, .notice, .resource-card) :is(p, span, strong, b, small) {
-        color: #f2fbf6 !important;
-        opacity: 1 !important;
-        text-shadow: none !important;
-      }
-      html body.has-static-wallpaper .main .hero-copy > p:not(.hero-blessing) {
-        font-size: clamp(16px, 1.25vw, 20px) !important;
-        font-weight: 700 !important;
-        line-height: 1.72 !important;
-      }
-      html body.has-static-wallpaper .main .hero-live-panel :is(p, strong, small),
-      html body.has-static-wallpaper .main .hero-live-services :is(b, small),
-      html body.has-static-wallpaper .main .hot-search-label,
-      html body.has-static-wallpaper .main .searching-label {
-        font-size: clamp(13px, 1vw, 16px) !important;
-        font-weight: 700 !important;
-        line-height: 1.55 !important;
-      }
-      html body.has-static-wallpaper .main #hotSearches button {
-        -webkit-backdrop-filter: none !important;
-        backdrop-filter: none !important;
-        font-size: clamp(14px, 1vw, 16px) !important;
-        font-weight: 750 !important;
-      }
-      /* Category directory: a cooler, translucent macOS material instead of a white sheet. */
-      html body.theme-light.has-static-wallpaper .main .overview-block {
-        background: linear-gradient(145deg, rgba(229, 243, 233, .38), rgba(154, 189, 167, .25)) !important;
-        border-color: rgba(255, 255, 255, .64) !important;
-        box-shadow: 0 22px 58px rgba(8, 48, 29, .20), inset 0 1px 0 rgba(255, 255, 255, .70) !important;
-        -webkit-backdrop-filter: blur(32px) saturate(145%) brightness(.98) !important;
-        backdrop-filter: blur(32px) saturate(145%) brightness(.98) !important;
-      }
-      html body.theme-light.has-static-wallpaper .main .overview-block .overview-card {
-        background: linear-gradient(145deg, rgba(248, 253, 249, .40), rgba(209, 230, 216, .27)) !important;
-        border-color: rgba(255, 255, 255, .66) !important;
-        box-shadow: 0 12px 26px rgba(8, 47, 30, .13), inset 0 1px 0 rgba(255, 255, 255, .68) !important;
-        -webkit-backdrop-filter: blur(24px) saturate(138%) !important;
-        backdrop-filter: blur(24px) saturate(138%) !important;
-      }
-      html body.theme-light.has-static-wallpaper .main .overview-block .overview-samples {
-        background: rgba(239, 249, 242, .15) !important;
-        border-color: rgba(255, 255, 255, .28) !important;
-      }
-      html body.theme-light.has-static-wallpaper .main .overview-block .overview-samples span { color: #234b3c !important; border-bottom-color: rgba(30, 80, 58, .16) !important; }
-      html body.theme-light.has-static-wallpaper .main .overview-block .overview-comic-art { opacity: .22 !important; }
-      html body:not(.theme-light).has-static-wallpaper .main .overview-block {
-        background: linear-gradient(145deg, rgba(12, 50, 39, .76), rgba(6, 30, 25, .64)) !important;
-        -webkit-backdrop-filter: blur(32px) saturate(132%) !important;
-        backdrop-filter: blur(32px) saturate(132%) !important;
-      }
-      html body:not(.theme-light).has-static-wallpaper .main .overview-block .overview-card { background: rgba(24, 68, 52, .58) !important; }
-      @media (prefers-reduced-motion: reduce) { html body .main .resource-squirrel-sprite, html body .main .resource-squirrel-laugh, html body .main .resource-squirrel-nest, html body .main .resource-squirrel-toggle[data-squirrel-motion] .resource-squirrel-sprite { animation: none !important; } html body .resource-squirrel-nest-dock, html body .main .squirrel-gallery-stop::before, html body .main .squirrel-gallery-mascot { transition: none !important; } }
-    </style>
-  <style id="searchFirstStyles">
-/* 2026-10-08: search is the homepage's primary entry. */
-html body .main .hero { grid-template-columns: minmax(0, 1.65fr) minmax(280px, 1fr) !important; align-items: start !important; }
-html body .main .hero-copy { display: flex !important; flex-direction: column; }
-html body .main .hero-copy .hero-search { order: 2; margin-top: 18px !important; width: 100%; }
-html body .main .hero-copy .hero-blessing { order: 3; margin-top: 22px !important; }
-html body .main .hero-copy .hero-actions { order: 4; }
-html body .main .hero-copy .hero-stats { order: 5; }
-html body .main .search-panel { padding: 22px !important; border: 1px solid var(--line-strong) !important; background: var(--surface-strong) !important; border-radius: 22px !important; box-shadow: 0 12px 36px rgba(0,113,227,.10) !important; }
-html body .main .search-box { min-height: 64px !important; background: var(--surface-soft) !important; border: 1px solid var(--line-strong) !important; }
-html body .main .search-box input { font-size: 17px !important; min-width: 0; }
-.search-discovery { margin-top: 16px; color: var(--text); }
-.search-discovery-summary { display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px; padding-bottom:12px; border-bottom:1px solid var(--line); font-size:13px; }
-.search-discovery-summary small { color:var(--muted); font-size:12px; }
-.search-discovery-columns { display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:14px; }
-.search-discovery-columns section { min-width:0; }
-.search-discovery-columns section:last-child { grid-column:1 / -1; }
-.search-discovery-columns h3 { margin:0 0 8px; color:var(--muted); font-size:12px; font-weight:600; }
-.search-discovery-columns p { color:var(--muted); font-size:12px; margin:8px 0; }
-.search-discovery-columns .search-suggest-item { width:100%; padding:9px 8px; gap:8px; background:transparent; color:var(--text); }
-.search-discovery-columns .search-suggest-item strong { font-size:13px; font-weight:500; }
-.search-discovery-columns .search-suggest-item span { flex-shrink:0; font-size:11px; color:var(--muted); }
-.search-category-matches { display:flex; flex-wrap:wrap; gap:7px; }
-.search-category-matches button { display:flex; align-items:center; gap:7px; border:1px solid var(--line); background:var(--surface-soft); color:var(--text); border-radius:9px; padding:7px 9px; font-size:12px; cursor:pointer; }
-.search-category-matches b { color:var(--accent); font-size:11px; }
-.search-discovery button:hover, .search-discovery button:focus-visible { background:var(--accent-soft); }
-.search-verified { color:var(--mint); background:var(--mint-soft); border-radius:6px; padding:4px 7px; font-size:11px; }
-.pan-result-item .search-result-meta { font-size:12px; color:var(--muted); margin:6px 0; }
-.search-load-more { display:block; margin:20px auto 0; padding:11px 24px; border:1px solid var(--line-strong); border-radius:12px; background:var(--accent-soft); color:var(--accent); cursor:pointer; }
-#searchSuggestBox { max-height:min(540px, 60vh); overflow-y:auto; background:var(--surface-strong) !important; }
-#searchSuggestBox .search-discovery-columns { grid-template-columns:1fr; }
-@media(max-width:1100px) { html body .main .hero { grid-template-columns:1fr !important; } }
-@media(max-width:600px) {
-  html body .main .search-panel { padding:14px !important; }
-  html body .main .search-box { min-height:56px !important; }
-  html body .main .search-box input { font-size:16px !important; }
-  .search-discovery-columns { gap:12px; }
-  .search-discovery-summary { flex-direction:column; }
-  .search-panel-head { flex-wrap:wrap; gap:6px; }
-}
-
-.search-discovery-columns button:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
-
-/* Restore the study room content hidden by legacy cover-image rules. */
-html body .main .hero-visual { height:auto !important; align-self:start !important; }
-html body .main .hero-art.study-room-teaser { flex:none !important; height:auto !important; min-height:300px !important; }
-html body .main .hero-art.study-room-teaser > .study-room-teaser-head,
-html body .main .hero-art.study-room-teaser > .study-room-teaser-bottom { display:flex !important; }
-html body .main .hero-art.study-room-teaser > .study-room-teaser-lead { display:block !important; }
-html body .main .hero-art.study-room-teaser > .study-room-preview-seats { display:grid !important; }
-html body .main .search-panel { margin-top:0 !important; }
-@media(max-width:600px) { html body .main .hero-copy h1 { font-size:34px !important; line-height:1.18 !important; } }
-
-</style>
-  <style id="searchRefinedStyles">
-/* 2026-10-08: refined search composition. */
-#top .hero .hero-copy { padding:clamp(28px,3.5vw,48px) !important; border-radius:24px !important; min-height:0 !important; }
-#top .hero .hero-copy h1 { font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Microsoft YaHei',sans-serif !important; font-size:clamp(32px,3.4vw,48px) !important; font-weight:650 !important; letter-spacing:-.055em !important; line-height:1.22 !important; margin:20px 0 0 !important; padding:0 !important; width:auto !important; }
-#top .hero .hero-copy h1::before, #top .hero .hero-copy h1::after { display:none !important; }
-#top .hero .hero-copy h1 span { color:inherit !important; opacity:.64; font:inherit !important; }
-#top .hero .hero-copy .eyebrow { font-family:-apple-system,BlinkMacSystemFont,'Microsoft YaHei',sans-serif !important; font-size:12px !important; letter-spacing:.04em !important; opacity:.65; }
-#top .hero .hero-copy > p:not(.eyebrow):not(.hero-blessing) { font-family:-apple-system,BlinkMacSystemFont,'Microsoft YaHei',sans-serif !important; font-size:14px !important; margin:14px 0 0 !important; opacity:.75; line-height:1.8 !important; }
-#top .hero .hero-copy .hero-search { margin-top:28px !important; }
-#top .hero .search-panel { padding:0 !important; border:0 !important; background:transparent !important; box-shadow:none !important; border-radius:0 !important; }
-#top .hero .search-box { min-height:66px !important; padding:8px 9px 8px 19px !important; border-radius:16px !important; border:1px solid rgba(110,130,130,.3) !important; background:rgba(255,255,255,.94) !important; box-shadow:0 6px 24px rgba(0,0,0,.07) !important; gap:10px !important; }
-#top .hero .search-box:focus-within { border-color:#438d79 !important; box-shadow:0 0 0 3px rgba(67,141,121,.12) !important; }
-#top .hero .search-box input { font-family:-apple-system,BlinkMacSystemFont,'Microsoft YaHei',sans-serif !important; font-size:15px !important; color:#263d37 !important; }
-#top .hero .search-box .search-icon { color:#6d817c !important; }
-#top .hero .search-box input::placeholder { color:#8b9693 !important; }
-#top .hero .search-box button { font-family:-apple-system,BlinkMacSystemFont,'Microsoft YaHei',sans-serif !important; min-height:46px !important; font-size:14px !important; border-radius:11px !important; padding:0 21px !important; background:#28715e !important; color:#fff !important; font-weight:600 !important; }
-#top .hero .search-shortcut { opacity:.5; font-size:11px !important; border:0 !important; background:transparent !important; }
-#top #hotSearches { display:none !important; }
-#top .search-discovery { margin-top:15px; }
-#top .search-discovery *, #searchSuggestBox * { font-family:-apple-system,BlinkMacSystemFont,'Microsoft YaHei',sans-serif !important; }
-#top .search-idle { display:flex; flex-wrap:wrap; gap:18px; justify-content:space-between; align-items:center; }
-#top .search-idle-terms { display:flex; flex-wrap:wrap; align-items:center; gap:5px 14px; font-size:12px; }
-#top .search-idle-terms > span { opacity:.45; }
-#top .search-idle-terms button { padding:4px 0; border:0; background:transparent; color:inherit; font-size:12px; opacity:.72; cursor:pointer; }
-#top .search-idle-terms button:hover { opacity:1; text-decoration:underline; text-underline-offset:4px; }
-#top .search-idle-meta { display:flex; gap:14px; font-size:11px; opacity:.65; }
-#top .search-idle-meta span:last-child { display:inline-flex; align-items:center; gap:5px; }
-#top .search-idle-meta i { width:5px; height:5px; border-radius:50%; background:#6aaa91; }
-#top .search-discovery.is-searching { padding:16px; border:1px solid rgba(130,150,143,.18); border-radius:14px; background:rgba(255,255,255,.72); }
-#top .search-discovery-summary { padding:0 0 12px; border-bottom:1px solid rgba(130,150,143,.14); align-items:center; font-size:12px; }
-#top .search-discovery-summary strong { font-weight:500 !important; color:#657973 !important; }
-#top .search-view-all { border:0; background:transparent; color:#28715e !important; font-size:12px; padding:2px 0; cursor:pointer; }
-#top .search-discovery-columns { grid-template-columns:minmax(0,1.6fr) minmax(0,1fr); gap:12px 24px; margin-top:14px; }
-#top .search-discovery-columns h3 { font-size:10px; font-weight:500; letter-spacing:.03em; color:#85938d !important; margin-bottom:7px; }
-#top .search-discovery-columns section:last-child { grid-column:auto; }
-#top .search-discovery-columns .discovery-recent { grid-column:1 / -1; border-top:1px solid rgba(130,150,143,.12); padding-top:12px; }
-#top .search-suggest-item { grid-template-columns:14px minmax(0,1fr) auto; min-height:36px; padding:7px 5px; border-radius:6px; gap:8px; }
-#top .search-suggest-item strong { font-size:12px !important; font-weight:450 !important; color:#314a41 !important; }
-#top .search-suggest-item span { padding:0; min-width:0; border-radius:0; background:transparent; color:#90a19a !important; font-size:10px; }
-#top .search-category-matches { display:grid; gap:4px; }
-#top .search-category-matches button { width:100%; justify-content:space-between; padding:7px 3px; border:0; background:transparent; border-radius:5px; font-size:12px; }
-#top .search-category-matches button span { color:#62796d !important; }
-#top .search-category-matches b { color:#9caaa3 !important; font-size:10px; font-weight:400; }
-#top .search-discovery button:hover { background:rgba(59,111,90,.06); }
-html body:not(.theme-light) #top .hero .search-box { background:rgba(25,39,34,.92) !important; border-color:rgba(183,204,193,.23) !important; }
-html body:not(.theme-light) #top .hero .search-box input { color:#e3ebe6 !important; }
-html body:not(.theme-light) #top .hero .search-box button { background:#b6d0c0 !important; color:#203b2e !important; }
-html body:not(.theme-light) #top .search-discovery.is-searching { background:rgba(18,33,27,.68) !important; border-color:rgba(183,204,193,.13) !important; }
-html body:not(.theme-light) #top .search-suggest-item strong, html body:not(.theme-light) #top .search-category-matches button span { color:#d9e4dd !important; }
-html body:not(.theme-light) #top .search-discovery-summary strong, html body:not(.theme-light) #top .search-view-all { color:#b4c9bc !important; }
-@media(max-width:600px) {
-  #top .hero .hero-copy { padding:24px 20px !important; border-radius:20px !important; }
-  #top .hero .hero-copy h1 { font-size:32px !important; letter-spacing:-.045em !important; }
-  #top .hero .hero-copy h1 span { display:block; }
-  #top .hero .hero-copy .hero-search { margin-top:22px !important; }
-  #top .hero .search-box { min-height:58px !important; padding:6px 7px 6px 12px !important; gap:7px !important; grid-template-columns:22px minmax(0,1fr) auto !important; }
-  #top .hero .search-box input { font-size:14px !important; }
-  #top .hero .search-box button { min-height:42px !important; padding:0 13px !important; }
-  #top .search-idle { gap:12px; }
-  #top .search-discovery-columns { grid-template-columns:minmax(0,1fr); gap:14px; }
-  #top .search-category-matches { display:flex; flex-wrap:wrap; gap:8px 16px; }
-  #top .search-category-matches button { width:auto; gap:7px; }
-}
-</style>
-<style id="searchRefinedPolish">
-#top .hero .hero-copy { height:auto !important; align-self:start !important; }
-#top .hero .hero-copy h1 { font-size:clamp(32px,3vw,44px) !important; font-weight:600 !important; }
-#top .hero .hero-copy h1 span { opacity:.6 !important; }
-#top .hero .hero-copy > p:not(.eyebrow):not(.hero-blessing) { color:#607b70 !important; font-weight:400 !important; }
-html body:not(.theme-light) #top .hero .hero-copy > p:not(.eyebrow):not(.hero-blessing) { color:#b8c9c0 !important; }
-#top .hero .hero-copy .hero-stats, #top .hero .hero-copy .hero-blessing { display:none !important; }
-#top .hero .hero-copy .hero-actions { margin-top:24px !important; display:flex !important; gap:22px !important; }
-#top .hero .hero-actions a { font-family:-apple-system,BlinkMacSystemFont,'Microsoft YaHei',sans-serif !important; padding:0 !important; min-height:0 !important; width:auto !important; border:0 !important; border-radius:0 !important; background:transparent !important; box-shadow:none !important; color:#607b70 !important; font-size:12px !important; font-weight:400 !important; }
-#top .hero .hero-actions a::before, #top .hero .hero-actions a svg { display:none !important; }
-html body:not(.theme-light) #top .hero .hero-actions a { color:#b8c9c0 !important; }
-#top .search-discovery-columns > section.discovery-recent:last-child { grid-column:1 / -1 !important; }
-#top .search-discovery-summary { flex-direction:row !important; text-align:left !important; }
-#top .search-discovery-columns h3 { text-align:left !important; }
-#top .hero .hero-copy .eyebrow { font-weight:400 !important; }
-@media(max-width:600px){ #top .hero .hero-copy h1 { font-size:32px !important; } #top .hero .hero-copy .hero-actions { margin-top:20px !important; } }
-</style>
-<style>
-#top .hero .hero-copy > p:not(.eyebrow):not(.hero-blessing)::first-line { color:inherit !important; }
-#top #peerSearchPulse { display:none !important; }
-#top .hero .hero-actions { background:transparent !important; padding:0 !important; }
-#top .hero .hero-actions a::after { display:none !important; }
-#top .hero .hero-actions a:hover { text-decoration:underline; text-underline-offset:4px; }
-</style>
-<style id="searchSpacingFix">
-/* Compact hero: the mascot is a floating companion, never a reserved row. */
-#top .hero { height:auto !important; min-height:0 !important; grid-template-rows:auto !important; align-items:start !important; margin-bottom:0 !important; }
-#top .hero .hero-visual.hero-visual-notice-only { display:block !important; height:auto !important; min-height:0 !important; grid-template-rows:none !important; align-self:start !important; }
-#top .resource-squirrel-stage { position:fixed !important; inset:auto 18px 18px auto !important; display:flex !important; width:148px !important; height:175px !important; min-height:0 !important; max-height:175px !important; z-index:25; pointer-events:none; }
-#top .resource-squirrel-stage::before { display:none !important; }
-#top .resource-squirrel-toggle { width:140px !important; margin:0 !important; transform:translateX(var(--squirrel-drag-x,0px)) !important; pointer-events:auto; }
-#top .resource-squirrel-trails { display:none !important; }
-#top .resource-squirrel-menu { pointer-events:auto; }
-#top #studyCompanion { margin-top:20px !important; }
-@media(max-width:600px) {
- #top .resource-squirrel-stage { width:104px !important; height:126px !important; max-height:126px !important; right:8px !important; bottom:12px !important; }
- #top .resource-squirrel-toggle { width:100px !important; }
- #top #studyCompanion { margin-top:16px !important; }
-}
-</style>
-<style>
-#top .resource-squirrel-panel { pointer-events:auto; }
-#top .hero, #top .hero .hero-visual { transform:none !important; filter:none !important; backdrop-filter:none !important; -webkit-backdrop-filter:none !important; contain:none !important; }
-</style>
-<style id="squirrelHomepageRestored">
-/* Restore the homepage mascot; fill the adjacent row with useful study cards. */
-#top .hero { display:grid !important; grid-template-rows:auto auto !important; gap:20px !important; }
-#top .hero .hero-copy { grid-column:1; grid-row:1; }
-#top .hero .hero-visual.hero-visual-notice-only { display:contents !important; }
-#top .hero .hero-live-panel { grid-column:2; grid-row:1; align-self:start !important; }
-#top .resource-squirrel-stage { position:relative !important; inset:auto !important; grid-column:2; grid-row:2; display:flex !important; align-self:stretch; align-items:center !important; justify-content:center !important; width:auto !important; height:auto !important; min-height:0 !important; max-height:none !important; z-index:2; pointer-events:auto; overflow:visible !important; }
-#top .resource-squirrel-toggle { width:clamp(220px,22vw,330px) !important; margin:0 !important; transform:translateX(var(--squirrel-drag-x,0px)) !important; }
-#top .resource-squirrel-stage::before { display:block !important; }
-#top .resource-squirrel-trails { display:block !important; }
-#top .hero #studyCompanion { grid-column:1; grid-row:2; display:grid !important; grid-template-columns:1fr 1fr !important; gap:16px !important; margin:0 !important; align-self:start; }
-#top .hero #studyCompanion .countdown-wall { grid-column:1 / -1; }
-#top .hero #studyCompanion .drift-bottle-board { grid-column:auto; }
-#top .hero #studyCompanion > section { padding:20px !important; min-width:0; }
-@media(max-width:1100px) {
- #top .hero { grid-template-columns:1fr !important; }
- #top .hero .hero-copy { grid-column:1; grid-row:1; }
- #top .hero .hero-live-panel { grid-column:1; grid-row:2; }
- #top .resource-squirrel-stage { grid-column:1; grid-row:3; min-height:0 !important; }
- #top .resource-squirrel-toggle { width:220px !important; }
- #top .hero #studyCompanion { grid-column:1; grid-row:4; }
-}
-@media(max-width:600px) {
- #top .resource-squirrel-toggle { width:180px !important; }
- #top .hero #studyCompanion { grid-template-columns:1fr !important; }
- #top .hero #studyCompanion .countdown-wall { grid-column:auto; }
-}
-</style>
-<style>
-@media(max-width:1100px) { #top .hero #studyCompanion {grid-row:2 !important;} #top .hero .hero-live-panel {grid-row:3 !important;} #top .resource-squirrel-stage {grid-row:4 !important;} }
-</style>
-<style id="timeBackgroundStyles">
-html body.has-static-wallpaper .site-static-background-transition {
-  position: fixed; z-index: 0; inset: 0; pointer-events: none;
-  background: center / cover no-repeat; opacity: 0;
-}
-@media (prefers-reduced-motion: reduce) {
-  html body.has-static-wallpaper .site-static-background-transition { transition: none !important; }
-}
-</style>
-<link rel="stylesheet" href="focus-companion.css?v=20261101-speed" /><link rel="stylesheet" href="study-checkins.css?v=20261009-editable" />
-    <link rel="stylesheet" href="homepage-clarity.css?v=20261112-notice-reader" />
-  <link rel="stylesheet" href="exam-letter.css?v=20261206-provincial-exam" /><script defer src="exam-letter.js?v=20261206-provincial-exam-9s"></script>
-<link rel="stylesheet" href="search-polish.css?v=20261129-forest-paper" />
-<link rel="stylesheet" href="site-operations.css?v=20261129-footer" /><script defer src="resource-title.js?v=20261129"></script><script defer src="site-operations.js?v=20261129"></script>
-<link rel="stylesheet" href="typography.css?v=20261129-wenkai" />
-<link rel="stylesheet" href="hero-refinement.css?v=20261129" />
-<link rel="stylesheet" href="squirrel-menu.css?v=20261129" />
-<link rel="stylesheet" href="search-literary.css?v=20261129" />
-<link rel="stylesheet" href="literary-site.css?v=20261129-compact150" />
-<link rel="stylesheet" href="ink-master.css?v=20261202-reading-fix" /><link rel="stylesheet" href="baidu-survey.css?v=20261130-frame2" /><script defer src="baidu-survey.js?v=20261130"></script></head>
-  <body class="theme-light has-static-wallpaper home-clarity">
-    <div class="site-static-background" aria-hidden="true"></div>
-    <div id="appShell" class="app-shell">
-      <aside class="sidebar" aria-label="资料板块">
-        <a class="brand" href="#top" aria-label="学习资源库首页">
-          <span class="brand-mark">学</span>
-          <span>
-            <strong>学习资源库</strong>
-            <small>备考资料导航</small>
-          </span>
-        </a>
-        <nav id="sectionNav" class="section-nav"></nav>
-        <div class="sidebar-utilities">
-          <button id="themeToggle" class="theme-toggle" type="button" aria-label="切换深色和浅色模式" aria-pressed="false">
-            <span class="theme-toggle-knob"></span>
-            <span class="theme-toggle-text">深色</span>
-          </button>
-        </div>
-        <div class="sidebar-note">
-          <strong>提示</strong>
-          <p>网盘和飞书链接可能会失效，建议打开后及时转存。</p>
-        </div>
-      </aside>
-
-      <main id="top" class="main">
-        <section class="hero">
-          <div class="hero-main-column">
-          <div class="hero-copy">
-            <p class="eyebrow" aria-label="覆盖领域"><span>公务员</span><i aria-hidden="true">·</i><span>事业单位</span><i aria-hidden="true">·</i><span>教招</span><i aria-hidden="true">·</i><span>法考</span><i aria-hidden="true">·</i><span>考研</span></p>
-            <h1>备考资料，<span>一搜即达。</span></h1>
-            <p>
-              少一点翻找，多一点专注。搜索老师、课程或备考关键词。
-            </p>
-            <div class="hero-motto-companion"><img class="hero-motto-portrait" src="assets/young-mao-comic-v1-optimized.webp" width="104" height="156" decoding="async" alt="青年毛泽东抱书的漫画形象" /><div class="hero-motto-copy"><p id="heroMotto" class="hero-motto" aria-label="世上无难事，只要肯登攀"><span>世上无难事，</span><span>只要肯登攀</span></p><small class="hero-motto-author">—— 毛主席</small></div></div><p class="hero-blessing"><span class="blessing-boat" aria-hidden="true"></span><span class="blessing-line">愿君此去，蟾宫折桂，雁塔题名；</span><span class="blessing-line">春风得意，一朝上岸！</span></p>
-            <div class="hero-search" aria-label="资源搜索">
+    <link rel="stylesheet" href="study-checkins.css?v=20261009-editable" />
+    <link rel="stylesheet" href="exam-letter.css?v=20261206-provincial-exam" />
+    <link rel="stylesheet" href="baidu-survey.css?v=20261130-frame2" />
+    <link rel="stylesheet" href="scroll-home.css?v=20261212-shanshui" />
+    <link rel="stylesheet" href="scroll-results.css?v=20261212-shanshui" />
+    <link rel="stylesheet" href="scroll-dialogs.css?v=20261212-shanshui" />
+    <script defer src="exam-letter.js?v=20261206-provincial-exam-9s"></script>
+    <script defer src="resource-title.js?v=20261129"></script>
+    <script defer src="site-operations.js?v=20261129"></script>
+    <script defer src="baidu-survey.js?v=20261130"></script>
+  </head>
+  <body class="theme-light home-page">
+    <header class="masthead"><a href="index.html">学习资源库</a></header>
+    <main id="top" class="main page-width">
+      <section class="frontispiece hero-copy">
+        <h1><img src="assets/ink-brush-heading.webp" alt="备考资料，一搜即达。" width="960" height="480" fetchpriority="high" /></h1>
+        <p>少一点翻找，多一点专注。</p>
+        <div class="hero-search" aria-label="资源搜索">
               <div class="search-panel">
-                <div class="search-panel-head">
-                  <span>全站搜索</span>
-                  <strong>联想词 · 分类 · 近期更新，一次找到</strong>
-                </div>
-                <label class="search-box">
+
+                <div class="search-box">
                   <span class="search-icon" aria-hidden="true">
                     <svg viewBox="0 0 24 24" focusable="false">
                       <circle cx="11" cy="11" r="6.5"></circle>
                       <path d="m16 16 4 4"></path>
                     </svg>
                   </span>
-                  <input id="searchInput" type="search" aria-label="搜索备考资料" autocomplete="off" aria-controls="searchDiscovery" placeholder="输入课程、老师或关键词…" />
-                  <kbd class="search-shortcut" aria-hidden="true">⌘ K</kbd>
+                  <input id="searchInput" type="search" aria-label="搜索备考资料" autocomplete="off" aria-controls="searchDiscovery" placeholder="搜索老师、课程或资料名称" />
+                  <kbd class="search-shortcut" aria-hidden="true">Ctrl K</kbd>
                   <button id="heroSearchButton" type="button">搜索</button>
-                </label>
+                </div>
                 <div id="searchDiscovery" class="search-discovery" aria-label="搜索发现"></div>
                 <div id="hotSearches" class="hot-searches" aria-label="热门搜索"></div>
               </div>
               <div id="categoryFilters" class="filters" role="group" aria-label="分类筛选"></div>
             </div>
-            <div class="hero-actions">
-              <a class="primary-action" href="#resourceSections">全部资料 <span aria-hidden="true">↗</span></a>
-              <a class="secondary-action" href="https://di0occkvoyb.feishu.cn/wiki/MNt9w7LfeiXi5Xkvj0gcOo8Cnfs" target="_blank" rel="noopener noreferrer">飞书目录 <span aria-hidden="true">↗</span></a>
-              <button class="personal-favorites-entry" type="button" data-open-favorites>★ 我的收藏 <span class="personal-favorites-count">0</span></button>
-            </div>
-            <div class="hero-support-toolbar"><div class="hero-support-request"><span>找不到资料？</span><button type="button" data-resource-request>登记需求</button><i aria-hidden="true">·</i><button type="button" data-request-progress>查询进度</button></div><div class="hero-support-updates"><span>更新记录</span><button type="button" data-update-history="baidu">百度 ↗</button><button type="button" data-update-history="quark">夸克 ↗</button></div></div>
-            <div class="hero-stats" aria-label="资源库概览">
-              <span class="hero-stat"><strong>9</strong><small>大板块</small></span>
-              <span class="hero-stat"><strong>30+</strong><small>资料入口</small></span>
-              <span class="hero-stat"><strong>持续</strong><small>更新</small></span>
-            </div>
-          </div>
-        <section id="studyCompanion" class="study-companion" aria-label="备考同行">          <section class="countdown-wall" aria-labelledby="countdownTitle">
-            <div class="companion-heading">
-              <div><span class="companion-kicker">把日子过成进步</span><h2 id="countdownTitle">上岸倒计时</h2></div>
-              <p>今天也算在路上</p>
-            </div>
-            <div class="countdown-list">
-              <article data-countdown="national"><span>2027 国考公共科目笔试</span><strong>--</strong><small>天</small></article>
-              <article data-countdown="province"><span>2027 省考联考（预计）</span><strong>--</strong><small>天</small></article>
-              <article data-countdown="teacher"><span>2027 春季教招（预计）</span><strong>--</strong><small>天</small></article>
-            </div>
-          </section>
-          
-          
-        </section>
-          </div>
-          <div class="hero-side-column">
-            <section class="hero-live-panel" aria-label="网站公告与在线人数">
+      </section>
+      <div class="notice-strip glass">
+        <section class="hero-live-panel" aria-label="网站公告与在线人数">
               <div class="hero-live-header">
                 <span class="hero-live-status"><i aria-hidden="true"></i><span id="siteGlobalOnline" class="site-global-online" aria-live="polite">人数正在连接…</span></span>
               </div>
-              <p><span>RESOURCE HUB</span>资源正在持续整理与更新</p>
-              <div class="hero-live-services" aria-label="当前可用服务">
-                <span><i aria-hidden="true"></i><b>资源搜索</b><small>海量资料随心搜</small></span>
-                <span><i aria-hidden="true"></i><b>目录导航</b><small>分类清晰直达</small></span>
-                <span><i aria-hidden="true"></i><b>内容浏览</b><small>在线 / 下载 / 收藏</small></span>
-              </div>
-            </section>
-<a id="focusCompanion" class="study-room-entry" href="study-room.html" aria-labelledby="focusCompanionTitle"><div class="focus-header"><h2 id="focusCompanionTitle">小松鼠陪学 · 上岸自习室</h2></div><p class="study-room-invitation">选个座，坐下来专注一轮</p><span class="study-room-action">进入自习室 <span aria-hidden="true">→</span></span></a>
-            
-          </div>
-        </section>
-
-        <section class="reading-corner" aria-label="书房一角"><section class="daily-learning-sign" aria-labelledby="learningSignTitle">
+              <p><span>网站公告</span>资源正在持续整理与更新</p></section>
+        <div class="tool-links"><button type="button" data-resource-request>登记需求</button><button type="button" data-request-progress>查询进度</button><details class="updates"><summary>更新记录</summary><div class="popup-menu"><button type="button" data-update-history="baidu">百度网盘</button><button type="button" data-update-history="quark">夸克网盘</button></div></details></div>
+      </div>
+      <section id="panSearchResults" class="pan-search-results" aria-live="polite" hidden></section>
+      <div class="library-layout">
+        <section id="resourceSections" class="resource-sections"></section>
+        <a id="focusCompanion" class="study-room-entry" href="study-room.html" aria-labelledby="focusCompanionTitle"><div class="focus-header"><h2 id="focusCompanionTitle">上岸自习室</h2></div><p class="study-room-invitation">选个座，和小松鼠专注一轮</p><span class="study-room-action">进入自习室 <span aria-hidden="true">→</span></span><span class="ink-art-squirrel" aria-hidden="true"></span></a>
+      </div>
+      <section class="reading-corner" aria-label="书房一角"><section class="daily-learning-sign" aria-labelledby="learningSignTitle">
             <span class="companion-kicker">一日一签</span>
             <h2 id="learningSignTitle">今日学习签</h2>
             <p id="dailyLearningSign">先做一题，再谈远方。</p>
@@ -880,7 +91,35 @@ html body.has-static-wallpaper .site-static-background-transition {
             </div>
             <div id="driftBottleTrack" class="drift-bottle-track" aria-live="off"></div>
             <p class="drift-bottle-hint">写下今天的小进步，也给后来人一点光。</p>
-          </section><section class="resource-squirrel-stage squirrel-study-nook" aria-label="资料松鼠助手"><header class="nook-heading"><span class="companion-kicker">留一盏灯，陪你读书</span><h2>松鼠的小书桌</h2></header>
+          </section>
+        <figure class="ink-mountain-motto"><img src="assets/ink-mountain-motto.webp" alt="世上无难事，只要肯登攀。" width="840" height="310" loading="lazy" /><figcaption>—— 毛主席《水调歌头·重上井冈山》</figcaption></figure>
+      </section>
+      <details class="ink-more-services"><summary>备考手札 <span>考试日程 · 常用入口 · 学习打卡</span></summary>
+        <section id="studyCompanion" class="study-companion" aria-label="备考同行">          <section class="countdown-wall" aria-labelledby="countdownTitle">
+            <div class="companion-heading">
+              <div><span class="companion-kicker">把日子过成进步</span><h2 id="countdownTitle">上岸倒计时</h2></div>
+              <p>今天也算在路上</p>
+            </div>
+            <div class="countdown-list">
+              <article data-countdown="national"><span>2027 国考公共科目笔试</span><strong>--</strong><small>天</small></article>
+              <article data-countdown="province"><span>2027 省考联考（预计）</span><strong>--</strong><small>天</small></article>
+              <article data-countdown="teacher"><span>2027 春季教招（预计）</span><strong>--</strong><small>天</small></article>
+            </div>
+          </section>
+
+        </section>
+
+        <section id="featuredResources" class="featured-panel" aria-label="常用入口"></section>
+
+        <section class="quick-panel" aria-label="新手提示">
+          <div>
+            <span class="panel-label">第一次使用？</span>
+            <h2>先查看使用指南，了解资料查找、转存和保存方式。</h2>
+          </div>
+          <div id="quickLinks" class="quick-links"></div>
+        </section>
+        <section id="studyCheckinBar" aria-labelledby="studyCheckinTitle"><div class="checkin-bar-heading"><span class="checkin-bar-icon" aria-hidden="true">✓</span><div><h2 id="studyCheckinTitle">群友共学打卡</h2><p id="studyCheckinCount">正在读取今日打卡…</p></div></div><div class="checkin-bar-message"><p id="studyCheckinLatest">一起学一点，离上岸近一点。</p><small id="studyCheckinMeta">完成专注后，留一句今天学了什么。</small></div><div class="checkin-bar-actions"><button id="studyCheckinView" type="button">看看大家</button><button id="studyCheckinOpen" type="button">我要打卡</button></div></section>
+        <section class="resource-squirrel-stage squirrel-study-nook" aria-label="资料松鼠助手"><header class="nook-heading"><span class="companion-kicker">留一盏灯，陪你读书</span><h2>松鼠的小书桌</h2></header>
               <button id="resourceSquirrelToggle" class="resource-squirrel-toggle" type="button" aria-expanded="false" aria-controls="resourceSquirrelPanel" aria-label="打开松鼠书桌助手">
                 <span class="resource-squirrel-callout"><strong id="resourceSquirrelGreeting" aria-live="polite">你好，我是资料松鼠</strong><small id="resourceSquirrelGreetingNote">我帮你翻资料柜</small></span>
                 <img class="squirrel-nook-image" src="assets/squirrel-study-nook-v1.webp" width="960" height="640" loading="lazy" decoding="async" alt="小松鼠坐在温暖的书桌前，在台灯下读书做笔记" /><span class="resource-squirrel-sprite" role="img" aria-label="抱着资料夹的资料松鼠"></span>
@@ -908,24 +147,9 @@ html body.has-static-wallpaper .site-static-background-transition {
                   <small>树洞书签</small>
                   <strong>松鼠回来前，书签替你看着</strong>
                 </span>
-              </aside><p class="nook-caption">点点书桌，找资料或专注一会儿 <span aria-hidden="true">↗</span></p></section></section>
-        <section id="studyCheckinBar" aria-labelledby="studyCheckinTitle"><div class="checkin-bar-heading"><span class="checkin-bar-icon" aria-hidden="true">✓</span><div><h2 id="studyCheckinTitle">群友共学打卡</h2><p id="studyCheckinCount">正在读取今日打卡…</p></div></div><div class="checkin-bar-message"><p id="studyCheckinLatest">一起学一点，离上岸近一点。</p><small id="studyCheckinMeta">完成专注后，留一句今天学了什么。</small></div><div class="checkin-bar-actions"><button id="studyCheckinView" type="button">看看大家</button><button id="studyCheckinOpen" type="button">我要打卡</button></div></section>
-
-        <section id="panSearchResults" class="pan-search-results" aria-live="polite" hidden></section>
-
-        <section id="featuredResources" class="featured-panel" aria-label="常用入口"></section>
-
-        <section class="quick-panel" aria-label="新手提示">
-          <div>
-            <span class="panel-label">第一次使用？</span>
-            <h2>先查看使用指南，了解资料查找、转存和保存方式。</h2>
-          </div>
-          <div id="quickLinks" class="quick-links"></div>
-        </section>
-
-        <section id="resourceSections" class="resource-sections"></section>
-
-        <section class="notice" id="disclaimer">
+              </aside><p class="nook-caption">点点书桌，找资料或专注一会儿 <span aria-hidden="true">↗</span></p></section>
+      </details>
+      <section class="notice" id="disclaimer">
           <h2>免责声明</h2>
           <p>
             本资源来自互联网收集，仅供学习和交流，请勿用于商业用途。本站不提供文件存储及违规下载，资源链接指向百度云、夸克网盘、飞书等第三方地址。
@@ -934,11 +158,8 @@ html body.has-static-wallpaper .site-static-background-transition {
             如有侵权或不妥之处，请联系资源维护者并提供版权证明以便删除。下载后请于24小时内删除。请支持正版，尊重版权，任何商业使用后果自负。
 
           </p>
-        </section>
-      </main>
-      <script src="ink-master.js?v=20261202-home"></script>
-    </div>
-
+        <footer class="page-foot"><span>学习资源库</span><a href="https://di0occkvoyb.feishu.cn/wiki/MNt9w7LfeiXi5Xkvj0gcOo8Cnfs" target="_blank" rel="noopener noreferrer">飞书总目录 ↗</a><a href="#top">回到页首 ↑</a></footer></section>
+    </main>
     <span id="resourceSquirrelNestDock" class="resource-squirrel-nest-dock" role="button" tabindex="-1" aria-label="在树洞书窝休息的资料松鼠，点击回到页面顶部"></span>
 
     <div id="searchWelcomeModal" class="search-welcome-modal is-hidden" role="dialog" aria-modal="true" aria-labelledby="searchWelcomeTitle">
@@ -1008,22 +229,14 @@ html body.has-static-wallpaper .site-static-background-transition {
           .then(function (data) { if (data) render(data.notice); })
           .catch(function () {});
       })();
-    </script>    <script defer src="pan-search-data.js?v=20261202-full-quark"></script>
-    <script defer src="resource-actions.js?v=20261009-2"></script><script defer src="presence-client.js?v=20261202-home"></script><script defer src="resource-catalog.js?v=20261130-category1"></script><script defer src="app.js?v=20261206-provincial-exam"></script><script defer src="resource-requests.js?v=20261009-progress-2"></script><script defer src="focus-study-card.js?v=20261101-speed"></script><script defer src="study-checkins.js?v=20261129-total"></script>
+    </script>
+    <script defer src="pan-search-data.js?v=20261202-full-quark"></script>
+    <script defer src="resource-actions.js?v=20261009-2"></script>
+    <script defer src="presence-client.js?v=20261202-home"></script>
+    <script defer src="app.js?v=20261212-shanshui"></script>
+    <script defer src="resource-requests.js?v=20261009-progress-2"></script>
+    <script defer src="focus-study-card.js?v=20261101-speed"></script>
+    <script defer src="study-checkins.js?v=20261129-total"></script>
     <script defer src="update-history.js?v=20261027-1"></script>
   </body>
 </html>
-
-
-
-
-
-
-
-
-
-
-
-
-
-

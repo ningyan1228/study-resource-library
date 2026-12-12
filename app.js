@@ -51,7 +51,7 @@ const panSearchData = window.PAN_SEARCH_DATA || {
 };
 
 const serverApiBase = String(window.STUDY_RESOURCE_API_BASE || "").replace(/\/$/, "");
-let serverPanLinksLoaded = false;
+let panLinkState = serverApiBase ? "loading" : "ready";
 let serverPanLinks = [];
 let hiddenPanUrls = new Set();
 let linkHealthLoaded = false;
@@ -250,69 +250,6 @@ function trackResourceClick(event) {
     className: link.className || "",
     query: state.query.trim()
   });
-}
-
-function navigationIcon(id) {
-  const paths = {
-    home: '<path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1Z"/>',
-    study: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
-    start: '<path d="M4 5h6l2 2h8v13H4Z"/><path d="M8 11h8M8 15h5"/>',
-    civil: '<path d="m3 9 9-6 9 6H3ZM5 10v8m7-8v8m7-8v8M3 21h18"/>',
-    teacher: '<path d="m2 9 10-5 10 5-10 5ZM6 11v6q6 5 12 0v-6M22 9v7"/>',
-    more: '<rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/>'
-  };
-  return `<svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${paths[id] || '<path d="M4 4h6l2 2 2-2h6v16h-6l-2 2-2-2H4ZM12 6v16"/>'}</svg>`;
-}
-
-function renderNav() {
-  const nav = document.querySelector("#sectionNav");
-  const primaryIds = ["start", "civil", "teacher"];
-  const primary = resources.filter((section) => primaryIds.includes(section.id));
-  const more = resources;
-  const titleMap = {
-    start: "资料目录",
-    civil: "公考资料",
-    teacher: "教招教资"
-  };
-
-  nav.innerHTML = `
-    <a class="nav-link active" href="#top">
-      <span class="nav-icon">${navigationIcon("home")}</span>
-      <span>首页</span>
-    </a>
-    <a class="nav-link" href="study-room.html">
-      <span class="nav-icon">${navigationIcon("study")}</span>
-      <span>上岸自习室</span>
-    </a>
-    ${primary
-      .map(
-        (section) => `
-          <a class="nav-link" href="#${section.id}">
-            <span class="nav-icon">${navigationIcon(section.id)}</span>
-            <span>${titleMap[section.id] || section.title}</span>
-          </a>
-        `
-      )
-      .join("")}
-    <details class="more-nav">
-      <summary class="nav-link">
-        <span class="nav-icon">${navigationIcon("more")}</span>
-        <span>更多分类</span>
-      </summary>
-      <div class="more-nav-menu">
-        ${more
-          .map(
-            (section) => `
-              <a class="more-nav-item" href="#${section.id}" data-menu-section="${section.id}">
-                <span class="nav-icon">${navigationIcon(section.id)}</span>
-                <strong>${section.title}</strong>
-              </a>
-            `
-          )
-          .join("")}
-      </div>
-    </details>
-  `;
 }
 
 function renderFilters() {
@@ -561,50 +498,23 @@ function renderResources() {
 }
 
 function renderResourceOverview() {
-  if (window.renderInkOverview) return window.renderInkOverview(resources);
-  const totalItems = resources.reduce((sum, section) => sum + section.items.length, 0);
-
-  return `
-    <section class="section-block overview-block" id="overview" data-section="overview">
-      <header class="section-header overview-header">
-        <div class="section-title">
-          <span class="section-icon">目</span>
-          <div>
-            <h2>全部分类</h2>
-            <p>按考试类型和资源类型浏览。飞书目录含历史考季资料，请以文档正文年份为准；新课可用站内搜索。</p>
-          </div>
-        </div>
-        <div class="section-actions">
-          <span class="resource-count">${resources.length} 个分类 · ${totalItems} 个入口</span>
-          ${renderTodayOverviewCard()}
-        </div>
-      </header>
-      <div class="overview-grid">
-        ${resources
-          .map((section, index) => {
-            const sampleItems = section.items.slice(0, 4).map((item) => `<span>${item.title}</span>`).join("");
-            const illustration = (index % 9) + 1;
-            return `
-              <article class="overview-card overview-comic-card overview-comic-${illustration}">
-                <span class="overview-comic-art" aria-hidden="true"></span>
-                <div class="overview-card-head">
-                  <span class="section-icon">${section.icon}</span>
-                  <div>
-                    <h3>${section.title}</h3>
-                    <p>${section.items.length} 个入口</p>
-                  </div>
-                </div>
-                <div class="overview-samples">${sampleItems}</div>
-                <button class="section-open-button" type="button" data-overview-filter="${section.id}">
-                  查看全部 ›
-                </button>
-              </article>
-            `;
-          })
-          .join("")}
-      </div>
-    </section>
-  `;
+  const subtitles = {
+    start: "浏览全部分类与指南", civil: "国考 · 省考 · 事业单位", teacher: "教师招聘 · 教师资格",
+    law: "法考课程与题库", ebooks: "书籍与拓展阅读", postgraduate: "课程 · 规划 · 经验",
+    accounting: "初中高级 · 注会", others: "各类专项考试", media: "纪录片 · 公开课"
+  };
+  return `<section class="directory paper-panel" id="overview" data-section="overview">
+    <header class="chapter"><h2>资料目录</h2><span aria-hidden="true">藏</span><i></i>
+      <a href="https://di0occkvoyb.feishu.cn/wiki/MNt9w7LfeiXi5Xkvj0gcOo8Cnfs" target="_blank" rel="noopener noreferrer">飞书原版目录 ↗</a>
+    </header>
+    <div class="overview-grid">${resources.map((section, i) =>
+      `<a class="directory-link" href="category.html?id=${encodeURIComponent(section.id)}">
+        <span class="category-art art-${i}" aria-hidden="true"></span>
+        <span><strong>${panSearchEscapeHtml(section.id === 'start' ? '全部资料' : section.title)}</strong><small>${panSearchEscapeHtml(subtitles[section.id] || section.description)}</small></span>
+        <i aria-hidden="true">›</i>
+      </a>`).join("")}
+    </div>
+  </section>`;
 }
 
 function openSectionModal(sectionId) {
@@ -862,24 +772,26 @@ async function loadLinkHealth() {
     refreshPanSearchTotals();
     renderSearchSuggestions();
     refreshSearchDiscovery();
-    if (!state.query.trim() && state.category === "all") renderResources();
+    if (!state.query.trim() && state.category === "all" && !document.querySelector("#overview")) renderResources();
     if (state.query.trim()) renderPanSearchResults();
   } catch (_) {
     // Keep search usable when the health service is temporarily unavailable.
   }
 }
 async function loadServerPanLinks() {
-  if (!serverApiBase || serverPanLinksLoaded) return;
-  serverPanLinksLoaded = true;
+  if (!serverApiBase) return;
+  const controller = new AbortController();
+  const timeout = setTimeout(() => controller.abort(), 15000);
 
   try {
     const response = await fetch(`${serverApiBase}/api/pan-links`, {
-      headers: { Accept: "application/json" }
+      headers: { Accept: "application/json" }, signal: controller.signal
     });
-    if (!response.ok) return;
+    if (!response.ok) throw Error("pan-links");
 
     const data = await response.json();
-    const items = (Array.isArray(data.items) ? data.items : []).filter(item => item?.url).map((item) => {
+    if (!Array.isArray(data.items)) throw Error("pan-links");
+    const items = data.items.filter(item => item?.url).map((item) => {
       const platform = item.platform === "baidu" ? "baidu" : "quark";
       const title = item.title || "未命名资料";
       const section = item.section || "后台新增";
@@ -894,13 +806,15 @@ async function loadServerPanLinks() {
     panSearchData.items = mergePanSearchItems([...panSearchData.items, ...items]);
     const currentByUrl = new Map(panSearchData.items.map(item => [canonicalResourceUrl(item.url), item]));
     serverPanLinks = mergePanSearchItems(items).map(item => currentByUrl.get(canonicalResourceUrl(item.url)) || item);
-    if (!state.query.trim() && state.category === "all") renderResources();
+    if (!state.query.trim() && state.category === "all" && !document.querySelector("#overview")) renderResources();
     refreshPanSearchTotals();
+    panLinkState = "ready";
+  } catch {
+    panLinkState = "offline";
+  } finally {
+    clearTimeout(timeout);
     renderSearchSuggestions();
-    refreshSearchDiscovery();
     if (state.query.trim()) renderPanSearchResults();
-  } catch (_) {
-    // The static site should still work when the small API is temporarily unavailable.
   }
 }
 function renderPanSearchResults() {
@@ -1078,7 +992,8 @@ function applySearchTerm(term) {
   hideSearchSuggestBox();
   scheduleSearchTracking(term);
   trackBaiduEvent("site_search", "hot_keyword", term);
-  document.querySelector("#panSearchResults")?.scrollIntoView({ behavior: "smooth", block: "start" });
+  document.body.classList.toggle("submitted-search", Boolean(panSearchTokens(term).length));
+  document.querySelector("#top")?.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth", block: "start" });
 }
 
 const SEARCH_WELCOME_SEEN_KEY = "study-resource-search-welcome-seen-v1";
@@ -1153,28 +1068,6 @@ function bindSearchWelcomeModal() {
     if (event.key === "Escape") closeSearchWelcomeModal();
   });
 
-}
-
-function applyTheme(theme) {
-  const isLight = theme === "light";
-  document.body.classList.toggle("theme-light", isLight);
-
-  const toggle = document.querySelector("#themeToggle");
-  const text = document.querySelector(".theme-toggle-text");
-  if (toggle) toggle.setAttribute("aria-pressed", String(isLight));
-  if (text) text.textContent = isLight ? "☾ 深色" : "☀ 浅色";
-}
-
-function bindThemeToggle() {
-  let savedTheme = "light";
-  try { savedTheme = localStorage.getItem("studyResourceTheme") || "light"; } catch (_) {}
-  applyTheme(savedTheme);
-
-  document.querySelector("#themeToggle")?.addEventListener("click", () => {
-    const nextTheme = document.body.classList.contains("theme-light") ? "dark" : "light";
-    try { localStorage.setItem("studyResourceTheme", nextTheme); } catch (_) {}
-    applyTheme(nextTheme);
-  });
 }
 
 function renderSearchSuggestions() {
@@ -1283,7 +1176,7 @@ function buildSearchDiscovery(query) {
   const suggestions=getSearchSuggestionItems(query).slice(0,4);
   const recent=matched.filter(item=>getSearchUpdateTime(item)>0&&getSearchAvailability(item)>=0).sort((a,b)=>getSearchUpdateTime(b)-getSearchUpdateTime(a)).slice(0,2);
   const button=(text,meta)=>'<button type="button" class="search-suggest-item" data-suggest="'+escape(text)+'"><span aria-hidden="true">↗</span><strong>'+escape(text)+'</strong><span>'+escape(meta)+'</span></button>';
-  return '<div class="search-discovery-summary" role="status"><strong>匹配 '+matched.length+' 条资源</strong><button type="button" class="search-view-all" data-suggest="'+escape(query)+'">查看结果 →</button></div><div class="search-discovery-columns"><section><h3>相关搜索</h3>'+(suggestions.length?suggestions.map(item=>button(item.text,item.type==='热门'?'关键词':item.type)).join(''):'<p>试试更简短的关键词</p>')+'</section>'+(categories.size?'<section><h3>按分类找</h3><div class="search-category-matches">'+[...categories].sort((a,b)=>b[1]-a[1]).slice(0,4).map(([name,count])=>'<button type="button" data-discovery-course="'+escape(name)+'" data-discovery-query="'+escape(query)+'"><span>'+escape(name)+'</span><b>'+count+'</b></button>').join('')+'</div></section>':'')+(recent.length?'<section class="discovery-recent"><h3>近期更新</h3>'+recent.map(item=>button(item.title,new Intl.DateTimeFormat('zh-CN',{month:'numeric',day:'numeric'}).format(getSearchUpdateTime(item))+' 更新')).join('')+'</section>':'')+'</div>';
+  return '<div class="search-discovery-summary" role="status"><strong>'+(!matched.length && panLinkState === 'loading' ? '正在加载最近更新的资料…' : '匹配 '+matched.length+' 条资源')+'</strong><button type="button" class="search-view-all" data-suggest="'+escape(query)+'">查看结果 →</button></div><div class="search-discovery-columns"><section><h3>相关搜索</h3>'+(suggestions.length?suggestions.map(item=>button(item.text,item.type==='热门'?'关键词':item.type)).join(''):'<p>试试更简短的关键词</p>')+'</section>'+(categories.size?'<section><h3>按分类找</h3><div class="search-category-matches">'+[...categories].sort((a,b)=>b[1]-a[1]).slice(0,4).map(([name,count])=>'<button type="button" data-discovery-course="'+escape(name)+'" data-discovery-query="'+escape(query)+'"><span>'+escape(name)+'</span><b>'+count+'</b></button>').join('')+'</div></section>':'')+(recent.length?'<section class="discovery-recent"><h3>近期更新</h3>'+recent.map(item=>button(item.title,new Intl.DateTimeFormat('zh-CN',{month:'numeric',day:'numeric'}).format(getSearchUpdateTime(item))+' 更新')).join('')+'</section>':'')+'</div>';
 }
 
 function refreshSearchDiscovery() {
@@ -1393,6 +1286,7 @@ function bindEvents() {
 
     document.querySelectorAll("#sectionNav .nav-link").forEach((item) => item.classList.remove("active"));
     link.classList.add("active");
+    hideSearchSuggestBox();
     window.history.replaceState(null, "", isHome ? "#top" : `#${sectionId}`);
     window.requestAnimationFrame(() => {
       document.querySelector(isHome ? "#top" : `#${sectionId}`)?.scrollIntoView({ behavior: "smooth", block: "start" });
@@ -1474,7 +1368,6 @@ function bindEvents() {
   document.addEventListener("click", trackResourceClick);
 }
 
-renderNav();
 renderFilters();
 renderHotSearches();
 renderQuickLinks();
@@ -1627,11 +1520,10 @@ renderFeaturedResources();
 renderResources();
 renderPanSearchResults();
 bindEvents();
-bindThemeToggle();
 bindSearchWelcomeModal();
 bindSearchSuggestBox();
 scheduleNonCriticalTask(loadLinkHealth, 350);
-scheduleNonCriticalTask(loadServerPanLinks, 550);
+loadServerPanLinks();
 // 2026-08-13: live hero clock.
 (() => {
   const clocks = [...document.querySelectorAll("#siteLiveClock, #macTitleClock")];
@@ -1770,7 +1662,7 @@ function renderSmartSearchEmpty(queryTokens) {
   const suggestions = getSmartSearchSuggestions(queryTokens);
   return `
     <section class="search-smart-empty">
-      <span class="panel-label">智能兜底</span>
+      
       <h3>暂时没有找到完全匹配的资料</h3>
       <p>可以试试老师简称、课程模块或下面这些相关入口。</p>
       <div class="smart-suggestion-list">
@@ -1811,7 +1703,7 @@ function renderLinkCareSummary() {
 function renderSearchControls(items) {
   const courses = getSearchCourseOptions(items);
   if (resourceSearchExperience.course !== "all" && !courses.includes(resourceSearchExperience.course)) resourceSearchExperience.course = "all";
-  const chip = (value, label, active) => `<button type="button" class="search-filter-chip${active ? " is-active" : ""}" data-search-platform="${value}">${label}</button>`;
+  const chip = (value, label, active) => `<button type="button" aria-pressed="${active}" class="search-filter-chip${active ? " is-active" : ""}" data-search-platform="${value}">${label}</button>`;
   return `
     <div class="search-control-bar" aria-label="搜索结果筛选">
       <div class="search-filter-group"><span>来源</span>${chip("all", "全部", resourceSearchExperience.platform === "all")}${chip("baidu", "百度", resourceSearchExperience.platform === "baidu")}${chip("quark", "夸克", resourceSearchExperience.platform === "quark")}</div>
@@ -1860,7 +1752,7 @@ function renderPanSearchResults() {
   const container = document.querySelector("#panSearchResults");
   if (!container) return;
   let queryTokens = panSearchTokens(state.query);
-  if (!queryTokens.length) { container.hidden = true; container.innerHTML = ""; document.body.classList.remove("editorial-search-active"); return; }
+  if (!queryTokens.length) { container.hidden = true; container.innerHTML = ""; document.body.classList.remove("editorial-search-active","submitted-search"); return; }
 
   let allMatched = panSearchData.items.filter(item => panSearchItemMatches(item, queryTokens));
   let splitHint = '';
@@ -1878,12 +1770,15 @@ function renderPanSearchResults() {
   }
   const courseMatched=[...titleGroups.values()];
   const visible = sortSearchItems(courseMatched, queryTokens).slice(0, resourceSearchExperience.limit);
-  const totals = panSearchData.totals?.unique || {};
+  const waiting = !courseMatched.length && panLinkState === "loading";
+  const status = panLinkState === "offline" ? "最近更新的资料暂时无法加载，当前仅搜索已载入的资料。" :
+    panLinkState === "loading" ? "正在加载最近更新的资料…" :
+    resourceSearchExperience.sort === "available" ? "已验证的排在前面" : "按当前排序展示";
 
   container.hidden = false;
   container.innerHTML = `
     <header class="pan-search-header">
-      <div><span class="panel-label">网盘搜索</span><h2>“${panSearchEscapeHtml(state.query)}” 的资料结果</h2><p>共 ${courseMatched.length} 条 · ${resourceSearchExperience.sort === "available" ? "已验证的排在前面" : "按当前排序展示"}</p></div>
+      <div><span class="panel-label">网盘搜索</span><h2>“${panSearchEscapeHtml(state.query)}” 的资料结果</h2><p>${waiting ? "" : "共 " + courseMatched.length + " 条 · "}${status}</p></div>
       <button class="pan-clear-button" type="button">清空搜索</button>
     </header>
     ${splitHint ? `<p class="search-fallback-note">${panSearchEscapeHtml(splitHint)}</p>` : ""}
@@ -1891,7 +1786,7 @@ function renderPanSearchResults() {
 
 
     <div class="pan-result-grid is-unified">
-      <section class="pan-result-column is-wide"><div class="pan-column-heading"><h3>${resourceSearchExperience.sort === "available" ? "最新可用 / 已验证优先" : "筛选结果"}</h3><span>${courseMatched.length}</span></div><div class="pan-result-list">${visible.length ? visible.map((item, index) => renderPanSearchItem(item, queryTokens, index) + (item.alternatives?.length ? '<details class="same-title-links"><summary>同名另有 '+item.alternatives.length+' 个网盘入口 ↓</summary>'+item.alternatives.map(alt=>renderPanSearchItem(alt,queryTokens,index)).join('')+'</details>' : '')).join("") : renderSmartSearchEmpty(queryTokens)}</div></section>
+      <section class="pan-result-column is-wide"><div class="pan-column-heading"><h3>${resourceSearchExperience.sort === "available" ? "最新可用 / 已验证优先" : "筛选结果"}</h3><span>${courseMatched.length}</span></div><div class="pan-result-list">${visible.length ? visible.map((item, index) => renderSearchGroup(item, queryTokens, index)).join("") : waiting ? "" : renderSmartSearchEmpty(queryTokens)}</div></section>
     </div>
   `;
 
@@ -1925,6 +1820,15 @@ function renderPanSearchResults() {
       showSiteToast('反馈已保存，将核查并补充链接');renderPanSearchResults();
     }catch(error){showSiteToast(error.message||'提交失败，请稍后重试');}finally{button.disabled=false;}
   }));
+}
+
+function renderSearchGroup(item, queryTokens, index) {
+  const first = renderPanSearchItem(item, queryTokens, index);
+  const rest = item.alternatives;
+  if (!rest?.length) return first;
+  const platforms = [...new Set(rest.map(alt => alt.platform === "baidu" ? "百度" : "夸克"))].join("、");
+  return first + '<details class="same-title-links"><summary>另有 ' + platforms + '网盘入口（' + rest.length + '） ↓</summary>' +
+    rest.map(alt => renderPanSearchItem(alt, queryTokens, index)).join("") + '</details>';
 }
 
 function displayTitle(value) { return window.ResourceTitle.cleanTitle(value); }
@@ -1997,7 +1901,7 @@ function renderSiteNotice(notice) {
   const active = Boolean(notice?.active && (notice?.title || notice?.message));
   if (!active) {
     panel.classList.remove("has-site-notice", "notice-maintenance", "notice-recovered");
-    copy.innerHTML = '<span>RESOURCE HUB</span>资源正在持续整理与更新';
+    copy.innerHTML = '<span>网站公告</span>资源正在持续整理与更新';
     return;
   }
   const tone = ["notice", "maintenance", "recovered"].includes(notice.tone) ? notice.tone : "notice";
@@ -2562,6 +2466,7 @@ bindDriftBottleBoard();
 bindPeerSearchPulse();
 bindShoreLetter();
 bindResourceSquirrel();
+document.querySelector("#resourceSquirrelFocus")?.addEventListener("click", () => { location.href = "study-room.html"; });
 scheduleNonCriticalTask(loadShoreLetter, 700);
 
 

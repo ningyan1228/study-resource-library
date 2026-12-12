@@ -1,0 +1,56 @@
+/* Dialogs retain their own form layout, with shared paper and actions. */
+body dialog,body #examLetter,body #baiduSurvey,.shore-letter-card,.section-modal-card,.search-welcome-card{
+  border:1px solid var(--line-strong);background:var(--paper-raised);color:var(--ink);
+  border-radius:22px;box-shadow:0 26px 90px #06160e4d,inset 0 1px 1px var(--rim);
+  max-width:calc(100vw - 26px);max-height:calc(100dvh - 28px);overscroll-behavior:contain
+}
+body dialog{padding:26px}
+body dialog::backdrop,body #examLetter::backdrop,body #baiduSurvey::backdrop,.shore-letter-modal,.section-modal,.search-welcome-modal{background:#10251f66;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+body dialog h2{font-size:22px;letter-spacing:.04em}
+body dialog input,body dialog textarea,body dialog select,body #baiduSurvey textarea{color:var(--ink);background:var(--surface-soft);border-color:var(--line-strong);border-radius:12px;max-width:100%}
+body dialog :is(input,textarea)::placeholder{color:var(--muted)}
+body dialog :is(.personal-favorite-card,.update-history-list article,.checkin-entry,.checkin-summary,.resource-progress-result){background:var(--surface-soft);border-color:var(--line);color:var(--ink)!important}
+body dialog button{border-radius:22px;border-color:var(--line-strong)}
+body dialog :is(.personal-favorite-open,.update-history-tabs button[aria-pressed=true],.settlement-actions button:first-child,button[type=submit],.study-card-save),body #examLetter .exam-letter-accept{
+  color:#fffdf1;background:var(--jade);border-color:transparent;border-radius:24px
+}
+body #examLetter :is(.exam-letter-kicker,.exam-answer-note,.exam-letter-poem,.exam-letter-sign,.exam-letter-close),body dialog :is(.settlement-actions button:not(:first-child),.personal-favorites-hint,.update-history-hint,.resource-request-hint){color:var(--ink-2)}
+body #examLetter .exam-answer-card{background:var(--surface-soft);color:var(--pine);border-color:var(--line-strong)}
+body #examLetter .exam-answer-platforms a{min-height:34px;font-size:14px}
+body #examLetter .exam-letter-wish{color:var(--pine)}
+body #examLetter .exam-letter-kicker{color:var(--seal)}
+body #examLetter .exam-answer-note{font-size:12px}
+#siteNoticeDialog{width:min(680px,95vw);padding:0}
+#siteNoticeDialog header{display:flex;align-items:center;gap:14px;justify-content:space-between;position:sticky;top:0;background:var(--paper-raised);padding:22px 24px 15px;border-bottom:1px solid var(--line);z-index:1}
+#siteNoticeDialog h2{border-left:3px solid var(--seal);padding-left:12px;font-size:20px}
+#siteNoticeDialog button,.shore-letter-close,.search-welcome-close{white-space:nowrap;color:var(--pine);padding:7px 10px;background:var(--surface-soft)}
+.notice-reader-body{padding:22px 26px 25px;white-space:pre-wrap;line-height:1.95;font-size:16px}
+.notice-reader-body::after{content:"";display:block;height:94px;background:url('assets/ink-notice-pavilion.webp') right bottom/contain no-repeat;opacity:.8}
+.shore-letter-modal,.section-modal,.search-welcome-modal{position:fixed;inset:0;display:grid;place-items:center;z-index:80}
+.shore-letter-card,.section-modal-card,.search-welcome-card{width:480px;overflow:auto;padding:28px}
+.shore-letter-close,.search-welcome-close{float:right;width:38px;height:38px;border-radius:50%;font-size:24px;line-height:1}
+.shore-letter-seal,.shore-letter-ornament{font-size:14px;color:var(--seal);margin-right:12px}
+.shore-letter-card h2,.search-welcome-card h2{margin:18px 0}
+.shore-letter-card p{font-size:17px;line-height:2;white-space:pre-line}
+.shore-letter-card footer,.search-welcome-actions,.settlement-actions{display:flex;align-items:center;justify-content:space-between;margin-top:22px;gap:10px;flex-wrap:wrap}
+.shore-letter-card footer button,.search-welcome-primary,.category-share-dialog button{background:var(--jade);color:white;border-radius:25px;padding:9px 18px}
+.search-welcome-input{display:flex;align-items:center;gap:8px;margin-top:15px}
+.search-welcome-input input{flex:1;background:var(--surface-soft);border:1px solid var(--line);padding:10px}
+.site-question{width:min(450px,95vw)}
+.site-question p,.category-share-dialog label,.study-settlement p{display:block;margin:14px 0}
+.site-question textarea,.category-share-dialog textarea,#durationMinutes{width:100%;display:block;margin-bottom:14px}
+.site-question button{border:1px solid var(--line-strong);padding:9px 20px;margin-right:10px}
+.site-question textarea{resize:vertical}
+@media(max-width:600px){
+  body dialog,.shore-letter-card,.search-welcome-card{padding:20px 17px}
+  #siteNoticeDialog header{padding:17px 14px}
+  #siteNoticeDialog h2{font-size:18px}
+  .notice-reader-body{font-size:15px;padding:14px 18px}
+  body dialog input,body dialog select,body dialog textarea{font-size:16px}
+}
+@media(max-height:700px){
+  body #examLetter{padding:20px 17px 12px}
+  body #examLetter h2{font-size:22px;line-height:1.34;margin:10px 0}
+  body #examLetter p{margin-bottom:9px}
+  body #examLetter .exam-answer-card{padding:9px 11px}
+}
