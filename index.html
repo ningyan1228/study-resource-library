@@ -13,10 +13,13 @@
         let scene = "day";
         try {
           const saved = localStorage.getItem("studyWindowDay");
-          if (["day", "spring", "autumn", "snow", "sunset"].includes(saved)) scene = saved;
-          if (localStorage.getItem("studyResourceTheme") === "dark") scene = "night";
+          if (saved === "sunset") scene = "sunrise";
+          if (["day", "sunrise", "spring", "coast", "bamboo", "autumn", "osmanthus", "snow"].includes(saved)) scene = saved;
+          if (localStorage.getItem("studyResourceTheme") === "dark") {
+            scene = localStorage.getItem("studyWindowNight") === "firefly" ? "firefly" : "night";
+          }
         } catch {}
-        root.dataset.theme = scene === "night" ? "dark" : "light";
+        root.dataset.theme = scene === "night" || scene === "firefly" ? "dark" : "light";
         root.dataset.view = scene;
         const hero = document.createElement("link");
         hero.rel = "preload"; hero.as = "image"; hero.fetchPriority = "high";
@@ -26,7 +29,7 @@
     </script>
     <link rel="stylesheet" href="shanshui.css?v=20261212-shanshui" />
     <script defer src="resource-catalog.js?v=20261130-category1"></script>
-    <script defer src="shanshui.js?v=20261212-all2"></script>
+    <script defer src="shanshui.js?v=dawn10-1212"></script>
     <script>
       if ("serviceWorker" in navigator) {
         window.addEventListener("load", function () {
@@ -44,10 +47,10 @@
     <link rel="stylesheet" href="study-checkins.css?v=20261212-desk3" />
     <link rel="stylesheet" href="exam-letter.css?v=20261206-provincial-exam" />
     <link rel="stylesheet" href="baidu-survey.css?v=20261130-frame2" />
-    <link rel="stylesheet" href="scroll-home.css?v=20261212-tea1" />
+    <link rel="stylesheet" href="scroll-home.css?v=dawn10-1212" />
     <link rel="stylesheet" href="scroll-results.css?v=20261212-shanshui" />
     <link rel="stylesheet" href="scroll-dialogs.css?v=20261212-shanshui" />
-    <link rel="stylesheet" href="window-desk.css?v=warm6-1212" />
+    <link rel="stylesheet" href="window-desk.css?v=dawn10-1212" />
     <script defer src="exam-letter.js?v=20261212-manual-only"></script>
     <script defer src="resource-title.js?v=20261129"></script>
     <script defer src="site-operations.js?v=20261129"></script>
@@ -63,12 +66,12 @@
           <figcaption>—— 毛主席《水调歌头·重上井冈山》</figcaption>
         </figure>
         <div class="view-picker" role="group" aria-label="窗边风景">
-          <button type="button" data-view="day" aria-pressed="true">晴窗</button>
-          <button type="button" data-view="spring" aria-pressed="false">春樱</button>
-          <button type="button" data-view="autumn" aria-pressed="false">秋日</button>
-          <button type="button" data-view="snow" aria-pressed="false">初雪</button>
-          <button type="button" data-view="sunset" aria-pressed="false">晚霞</button>
-          <button type="button" data-view="night" aria-pressed="false">雨夜</button>
+          <button type="button" data-shift="-1" aria-label="上一个风景"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
+          <button type="button" class="scene-open" aria-haspopup="dialog">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><circle cx="16" cy="9" r="1.5"/><path d="m3 17 6-7 5 6 3-3 5 5"/></svg>
+            <span id="sceneLabel" aria-live="polite">晴窗</span><span>换风景</span>
+          </button>
+          <button type="button" data-shift="1" aria-label="下一个风景"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
         </div>
         <div class="hero-search" aria-label="资源搜索">
               <div class="search-panel">
@@ -149,7 +152,12 @@
           </div>
         </section>
       </section>
-      <details class="ink-more-services"><summary>备考手札 <span>考试日程 · 常用入口 · 学习打卡</span></summary>
+      <details class="ink-more-services" id="studyJournal" open>
+        <summary>
+          <span class="journal-icon" aria-hidden="true"></span>
+          <span class="journal-title"><strong>备考手札</strong><span>考试日程 · 常用入口 · 学习打卡</span></span>
+          <span class="journal-action"><span>展开手札</span><span>收起</span></span>
+        </summary>
         <section id="studyCompanion" class="study-companion" aria-label="备考同行">
           <section class="countdown-wall" aria-labelledby="countdownTitle">
             <h2 id="countdownTitle">上岸倒计时</h2>
@@ -291,7 +299,7 @@
     <script defer src="resource-actions.js?v=20261212-warm1"></script>
     <script defer src="presence-client.js?v=20261202-home"></script>
     <script defer src="app.js?v=20261212-tea1" data-study-index="pan-search-data.js?v=20261212-library"></script>
-    <script defer src="window-desk.js?v=warm6-1212"></script>
+    <script defer src="window-desk.js?v=dawn10-1212"></script>
     <script defer src="resource-requests.js?v=20261009-progress-2"></script>
     <script defer src="focus-study-card.js?v=20261101-speed"></script>
     <script defer src="study-checkins.js?v=20261129-total"></script>

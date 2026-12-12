@@ -14,16 +14,18 @@
   const menu = icon("M4 6h16M4 12h16M4 18h16");
   const destinations = {
     home: [home ? "#top" : "index.html", "首页"],
-    room: ["study-room.html", "上岸自习室"]
+    room: ["study-room.html", "上岸自习室"],
+    journal: [home ? "#studyJournal" : "index.html#studyJournal", "备考手札"]
   };
   for (const s of sections) destinations[s.id] = ["category.html?id=" + encodeURIComponent(s.id), s.id === "civil" ? "公考资料" : s.title];
-  const primary = ["home", "start", "civil", "teacher", "room"];
+  const primary = ["home", "start", "civil", "teacher", "room", "journal"];
   const link = (id, more) => {
     const a = document.createElement("a");
     const [url, label] = destinations[id];
     a.href = url;
     a.textContent = label;
     a.className = more ? "nav-choice" : "nav-link";
+    if (id === "journal") a.classList.add("journal-link");
     if (id === current) a.setAttribute("aria-current", "page");
     if (more && primary.includes(id)) a.classList.add("small-screen-link");
     return a;
@@ -42,6 +44,16 @@
   const more = bar.querySelector(".more-nav");
   primary.filter(id => destinations[id]).forEach(id => more.before(link(id, false)));
   Object.keys(destinations).forEach(id => more.querySelector("div").append(link(id, true)));
+  if (home) {
+    const shortcut = link("journal", false);
+    shortcut.className = "mobile-journal";
+    shortcut.setAttribute("aria-label", "备考手札");
+    shortcut.innerHTML = "<span>备考</span>手札";
+    bar.querySelector(".nav-tools").prepend(shortcut);
+    bar.addEventListener("click", e => {
+      if (e.target.closest('a[href="#studyJournal"]')) document.getElementById("studyJournal").open = true;
+    });
+  }
   const toggle = document.getElementById("themeToggle");
   function theme(dark) {
     root.dataset.theme = dark ? "dark" : "light";

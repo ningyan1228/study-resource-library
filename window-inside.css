@@ -3,8 +3,12 @@
 [data-view=autumn] .bamboo-room{--scene:url(assets/window-desk/room-autumn.avif)}
 [data-view=snow] .bamboo-room{--scene:url(assets/window-desk/room-snow.avif)}
 [data-view=spring] .bamboo-room{--scene:url(assets/window-desk/room-spring.avif)}
-[data-view=sunset] .bamboo-room{--scene:url(assets/window-desk/room-sunset.avif)}
+[data-view=sunrise] .bamboo-room{--scene:url(assets/window-desk/room-sunrise.avif)}
 [data-theme=dark] .bamboo-room{--scene:url(assets/window-desk/room-night.avif)}
+[data-view=coast] .bamboo-room{--scene:url(assets/window-desk/room-coast.avif)}
+[data-view=bamboo] .bamboo-room{--scene:url(assets/window-desk/room-bamboo.avif)}
+[data-view=osmanthus] .bamboo-room{--scene:url(assets/window-desk/room-osmanthus.avif)}
+[data-view=firefly] .bamboo-room{--scene:url(assets/window-desk/room-firefly.avif)}
 .room-scene,.category-hero{
   position:relative;isolation:isolate;max-width:none;
   min-height:clamp(222px,18.6vw,269px);padding:23px 3.85%;
@@ -18,7 +22,8 @@
 }
 .room-scene::before{background-position:right 68%;background-size:max(76%,720px) auto}
 [data-view=spring] .category-hero::before{background-position:right 31%}
-[data-view=sunset] .category-hero::before{background-position:right 41%}
+[data-view=sunrise] .category-hero::before{background-position:right 18%}
+@media(min-width:701px){[data-view=sunrise] .room-scene::before{background-position:right 44%}}
 .scene-copy,.online-badge,.category-hero>div:not(.view-picker){max-width:54%}
 .scene-copy h1,#categoryTitle{
   font:700 clamp(36px,3.2vw,46px)/1.24 var(--display);letter-spacing:.035em;margin:4px 0 7px;
@@ -157,8 +162,12 @@
   [data-view=autumn] .bamboo-room{--scene:url(assets/window-desk/room-autumn-small.avif)}
   [data-view=snow] .bamboo-room{--scene:url(assets/window-desk/room-snow-small.avif)}
   [data-view=spring] .bamboo-room{--scene:url(assets/window-desk/room-spring-small.avif)}
-  [data-view=sunset] .bamboo-room{--scene:url(assets/window-desk/room-sunset-small.avif)}
+  [data-view=sunrise] .bamboo-room{--scene:url(assets/window-desk/room-sunrise-small.avif)}
   [data-theme=dark] .bamboo-room{--scene:url(assets/window-desk/room-night-small.avif)}
+  [data-view=coast] .bamboo-room{--scene:url(assets/window-desk/room-coast-small.avif)}
+  [data-view=bamboo] .bamboo-room{--scene:url(assets/window-desk/room-bamboo-small.avif)}
+  [data-view=osmanthus] .bamboo-room{--scene:url(assets/window-desk/room-osmanthus-small.avif)}
+  [data-view=firefly] .bamboo-room{--scene:url(assets/window-desk/room-firefly-small.avif)}
   .room-scene,.category-hero{
     min-height:0;padding:16px;border-radius:17px;display:block;
     --photo:clamp(142px,35vw,185px)
@@ -169,7 +178,7 @@
   }
   .category-hero::before{background-position:80% 57%}
   [data-view=spring] .category-hero::before{background-position:80% 20%}
-  [data-view=sunset] .category-hero::before{background-position:80% 32%}
+  [data-view=sunrise] .category-hero::before{background-position:80% 32%}
   .room-scene::after,.category-hero::after{
     content:"";pointer-events:none;position:absolute;inset:0;z-index:-1;border-radius:inherit;
     background:linear-gradient(90deg,var(--wash),color-mix(in srgb,var(--wash) 89%,transparent) 29%,transparent 62%);
