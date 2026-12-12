@@ -13,7 +13,8 @@
         const root = document.documentElement;
         let scene = "day";
         try {
-          if (localStorage.getItem("studyWindowDay") === "autumn") scene = "autumn";
+          const saved = localStorage.getItem("studyWindowDay");
+          if (["day", "spring", "autumn", "snow", "sunset"].includes(saved)) scene = saved;
           if (localStorage.getItem("studyResourceTheme") === "dark") scene = "night";
         } catch {}
         root.dataset.theme = scene === "night" ? "dark" : "light";
@@ -30,9 +31,9 @@
     <link rel="stylesheet" href="scroll-catalog.css?v=20261212-shanshui" />
     <link rel="stylesheet" href="scroll-results.css?v=20261212-shanshui" />
     <link rel="stylesheet" href="scroll-dialogs.css?v=20261212-shanshui" />
-    <link rel="stylesheet" href="window-desk.css?v=20261212-all2" />
-    <link rel="stylesheet" href="window-inside.css?v=20261212-all2" />
-    <script defer src="window-desk.js?v=20261212-all2"></script>
+    <link rel="stylesheet" href="window-desk.css?v=warm6-1212" />
+    <link rel="stylesheet" href="window-inside.css?v=warm6-1212" />
+    <script defer src="window-desk.js?v=warm6-1212"></script>
   <script defer src="category.js?v=20261203-search-filters"></script>
 </head>
 <body class="catalog-page">
@@ -44,7 +45,10 @@
         <div class="original-entry"><a id="originalDirectory" class="ink-button" href="https://di0occkvoyb.feishu.cn/wiki/MNt9w7LfeiXi5Xkvj0gcOo8Cnfs" target="_blank" rel="noopener noreferrer">飞书原版目录 ↗</a><small id="originalNote"></small></div>
         <div class="view-picker" role="group" aria-label="窗边风景">
           <button type="button" data-view="day" aria-pressed="true">晴窗</button>
+          <button type="button" data-view="spring" aria-pressed="false">春樱</button>
           <button type="button" data-view="autumn" aria-pressed="false">秋日</button>
+          <button type="button" data-view="snow" aria-pressed="false">初雪</button>
+          <button type="button" data-view="sunset" aria-pressed="false">晚霞</button>
           <button type="button" data-view="night" aria-pressed="false">雨夜</button>
         </div>
       </header>

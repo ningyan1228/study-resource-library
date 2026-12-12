@@ -7,16 +7,28 @@
   const roomGreeting = document.querySelector('.room-hello');
   const roomMessages = {
     day: '窗边有个空位，坐下来一起学吧。',
+    spring: '窗外樱花开了，来读几页书吧。',
     autumn: '窗外的柿子熟了，今天也一起学一会儿。',
+    snow: '窗外落雪了，热茶和书都在桌上。',
+    sunset: '趁着晚霞，再陪你做一道题。',
     night: '灯还亮着，安心做完手里这道题吧。'
   };
   const messages = {
-    day: '靠窗的位置给你留着，备考资料也整理好了。',
+    day: '靠窗的位置给你留着，来坐一会儿吧。',
+    spring: '花开了，一起读几页书吧。',
     autumn: '窗外的柿子熟了，坐下来慢慢学吧。',
+    snow: '窗外下雪了，进来暖暖手吧。',
+    sunset: '晚霞落在书页上，陪你再学一会儿。',
     night: '外面下雨了，给你留了盏灯。'
   };
-  let daylight = 'day';
-  try { if (localStorage.getItem('studyWindowDay') === 'autumn') daylight = 'autumn'; } catch {}
+  function readDaylight() {
+    try {
+      const saved = localStorage.getItem('studyWindowDay');
+      if (saved && saved !== 'night' && Object.hasOwn(messages, saved)) return saved;
+    } catch {}
+    return 'day';
+  }
+  let daylight = readDaylight();
   function sync() {
     const dark = root.dataset.theme === 'dark';
     const scene = dark ? 'night' : daylight;
@@ -25,7 +37,7 @@
     if (roomGreeting) roomGreeting.textContent = roomMessages[scene];
     for (const b of picker.children) b.setAttribute('aria-pressed', String(scene === b.dataset.view));
     theme.setAttribute('aria-label', dark ? '切换浅色' : '切换深色');
-    document.querySelector('meta[name="theme-color"]').content = dark ? '#20262b' : daylight === 'autumn' ? '#fff8ed' : '#fcf9f2';
+    document.querySelector('meta[name="theme-color"]').content = getComputedStyle(root).getPropertyValue('--paper').trim();
   }
   theme.addEventListener('click', sync);
   picker.addEventListener('click', e => {
@@ -41,7 +53,7 @@
   sync();
   function restore() {
     try {
-      daylight = localStorage.getItem('studyWindowDay') === 'autumn' ? 'autumn' : 'day';
+      daylight = readDaylight();
       const dark = localStorage.getItem('studyResourceTheme') === 'dark';
       if (dark !== (root.dataset.theme === 'dark')) theme.click();
     } catch {}

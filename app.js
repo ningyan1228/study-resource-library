@@ -1,34 +1,10 @@
 const resources = window.RESOURCE_CATALOG;
-const quickNames = ["学习资料使用指南", "资料保存教程演示"];
 const hotSearchTerms = ["国考面试", "省考", "面试", "申论", "行测", "花生十三", "事业单位", "教资", "袁东"];
-const featuredNames = ["飞书总目录", "公考类资料大合集", "2027名师 行测、职测、申论模块分类", "2026名师 行测、职测、申论模块分类", "事业单位", "公考面试", "教师招聘、教师资格 特岗 教师面试", "资料保存教程演示"];
-const quickEntryTitles = ["飞书总目录", "公考类资料大合集", "教师招聘、教师资格 特岗 教师面试", "资料保存教程演示"];
-const quickEntryCopy = {
-  "飞书总目录": {
-    label: "打开目录",
-    summary: "浏览全部资源目录",
-    tone: "blue",
-    icon: "folder"
-  },
-  "公考类资料大合集": {
-    label: "查看资料",
-    summary: "行测、申论、面试及事业单位资料",
-    tone: "green",
-    icon: "layers"
-  },
-  "教师招聘、教师资格 特岗 教师面试": {
-    label: "查看资料",
-    summary: "教师招聘、教师资格和教师面试",
-    tone: "orange",
-    icon: "book"
-  },
-  "资料保存教程演示": {
-    label: "查看教程",
-    summary: "查看资料转存和保存方法",
-    tone: "blue",
-    icon: "bookmark"
-  }
-};
+const quickEntries = [
+  { source: "飞书总目录", name: "飞书总目录", summary: "浏览全部分类与资源", icon: "folder" },
+  { source: "公考类资料大合集", name: "公考资料合集", summary: "行测、申论、面试与事业单位", icon: "layers" },
+  { source: "教师招聘、教师资格 特岗 教师面试", name: "教招教资", summary: "教师招聘、资格证、特岗与面试", icon: "book" }
+];
 const guideLink = resource(
   "学习资料使用指南",
   "PDF 中提示的必看说明和重要声明。",
@@ -255,7 +231,7 @@ function getTrackedResourceLabel(link) {
   }
 
   if (link.classList.contains("quick-link")) {
-    return `快捷入口｜${link.textContent.trim()}`;
+    return `快捷入口｜${link.title || link.textContent.trim()}`;
   }
 
   return "";
@@ -268,6 +244,7 @@ function rememberSquirrelTrail(label, href = "") {
   if (!title) return;
   try {
     window.localStorage.setItem(SQUIRREL_NEST_STORAGE_KEY, JSON.stringify({ title, href, savedAt: Date.now() }));
+    document.dispatchEvent(new Event("study:trail"));
   } catch (_) {
     // The pet still works normally when local storage is unavailable.
   }
@@ -314,15 +291,13 @@ function renderFilters() {
 }
 
 function renderQuickLinks() {
-  const links = [guideLink, ...resources[0].items.filter((item) => quickNames.includes(item.title))];
+  const tutorial = findResourceByTitle("资料保存教程演示")?.item;
+  const links = tutorial?.url === guideLink.url
+    ? [[guideLink, "使用与保存指南"]]
+    : [[guideLink, "使用指南"], [tutorial, "保存教程"]];
   document.querySelector("#quickLinks").innerHTML = links
-    .map(
-      (item) => `
-        <a class="quick-link" href="${item.url}" target="_blank" rel="noopener noreferrer">
-          ${item.title}
-        </a>
-      `
-    )
+    .filter(([item]) => item)
+    .map(([item, label]) => `<a class="quick-link" href="${item.url}" target="_blank" rel="noopener noreferrer" title="${item.title}">${label}<span aria-hidden="true"> ↗</span></a>`)
     .join("");
 }
 
@@ -364,31 +339,16 @@ function renderHotSearches() {
 function renderFeaturedResources() {
   const container = document.querySelector("#featuredResources");
   if (!container) return;
-
-  const items = quickEntryTitles.map(findResourceByTitle).filter(Boolean);
-  container.innerHTML = `
-    <div class="featured-copy">
-      <h2>常用入口</h2>
-      <p>常用资料和教程，从这里开始。更多资源可在下方分类中查看。</p>
-    </div>
-    <div class="featured-list">
-      ${items
-        .map(
-          ({ item }) => {
-            const meta = quickEntryCopy[item.title] || {};
-            return `
-            <a class="featured-item tone-${meta.tone || "blue"}" href="${item.url}" target="_blank" rel="noopener noreferrer">
-              <span class="quick-entry-icon">${renderLineIcon(meta.icon)}</span>
-              <strong>${item.title}</strong>
-              <span>${meta.summary || item.description}</span>
-              <em>${meta.label || getActionLabel(item)} ›</em>
-            </a>
-          `;
-          }
-        )
-        .join("")}
-    </div>
-  `;
+  container.innerHTML = quickEntries.map(({ source, name, summary, icon }) => {
+    const item = findResourceByTitle(source)?.item;
+    if (!item) return "";
+    return `
+      <a class="featured-item" href="${item.url}" target="_blank" rel="noopener noreferrer" title="${source}">
+        <span class="quick-entry-icon">${renderLineIcon(icon)}</span>
+        <span><strong>${name}</strong><small>${summary}</small></span>
+        <span class="entry-arrow" aria-hidden="true">↗</span>
+      </a>`;
+  }).join("");
 }
 
 function isSameLocalDate(value, date = new Date()) {
@@ -1941,7 +1901,7 @@ function getTrackedResourceLabel(link) {
     const title = section.querySelector(".section-header h2")?.textContent?.trim();
     return title ? `板块入口｜${title}` : "";
   }
-  if (link.classList.contains("quick-link")) return `快捷入口｜${link.textContent.trim()}`;
+  if (link.classList.contains("quick-link")) return `快捷入口｜${link.title || link.textContent.trim()}`;
   return "";
 }
 // 2026-08-13: administrator-managed homepage announcement.
@@ -2067,7 +2027,11 @@ function renderStudyCompanion() {
   if(grid) grid.innerHTML=Object.entries(COUNTDOWN_TARGETS).map(([key,info])=>{
     const days=info.date ? Math.ceil((Date.parse(info.date+'T00:00:00+08:00')-Date.parse(today+'T00:00:00+08:00'))/86400000):null;
     const value=days===null?'待公布':days<0?'已结束':days===0?'今日开考':days;
-    return '<article data-countdown="'+key+'"><span>'+info.label+'</span><strong style="font-size:24px">'+value+'</strong><small>'+(typeof value==='number'?'天':info.note||'')+'</small>'+(info.source?'<a target="_blank" rel="noopener noreferrer" href="'+info.source+'">官方公告 ↗</a>':'')+'</article>';
+    const status = typeof value === 'number' ? value + ' 天' : value;
+    const note = info.source
+      ? `<a target="_blank" rel="noopener noreferrer" href="${info.source}">官方公告 ↗</a>`
+      : `<small>${info.note || ''}</small>`;
+    return `<article data-countdown="${key}"><span>${info.label}</span><strong>${status}</strong>${note}</article>`;
   }).join('');
 }
 
@@ -2249,9 +2213,9 @@ function bindResourceSquirrel() {
   const nestDock = document.querySelector("#resourceSquirrelNestDock");
   const trailResume = document.querySelector("#resourceSquirrelTrailResume");
   const trailTitle = document.querySelector("#resourceSquirrelTrailTitle");
-  const trailToday = document.querySelector("#resourceSquirrelTrailToday");
+
   if (!stage || !toggle || !panel) return;
-  document.body.append(panel);
+
 
   let motionTimer = 0;
   let squirrelOffsetX = 0;
@@ -2261,11 +2225,10 @@ function bindResourceSquirrel() {
   let suppressSquirrelClickUntil = 0;
   const refreshTrailBoard = () => {
     const trail = getSquirrelTrail();
-    const todayCount = getTodayServerLinks().length;
-    if (trailTitle) trailTitle.textContent = trail?.title || "下次浏览的资料会留在这里";
-    if (trailToday) trailToday.textContent = todayCount ? `今日新增 ${todayCount} 份资料` : "今日资料持续整理";
+    if (trailTitle) trailTitle.textContent = trail?.title || "最近看过的资料会留在这里";
     if (trailResume) {
       trailResume.disabled = !trail;
+      trailResume.title = trail?.title || "";
       trailResume.setAttribute("aria-label", trail ? `继续查看：${trail.title}` : "暂时没有可继续查看的资料");
     }
   };
@@ -2331,8 +2294,7 @@ function bindResourceSquirrel() {
     if (greeting) greeting.textContent = "书窝里还留着书签";
     if (greetingNote) greetingNote.textContent = "我记得你上次看过的资料";
     window.setTimeout(() => {
-      const trailName = lastTrail.title.endsWith("资料") ? lastTrail.title : `${lastTrail.title}资料`;
-      say(`上次你看到${trailName}啦`, "我从书窝出来陪你", "greeting", 1700);
+      say("上次的资料，帮你留好了。", "从资料足迹继续查看", "greeting", 1700);
       scheduleSquirrelRest();
     }, 820);
   } else {
@@ -2340,13 +2302,15 @@ function bindResourceSquirrel() {
     scheduleSquirrelRest();
   }
 
-  const setOpen = (open) => {
+  const setOpen = (open, restoreFocus = false) => {
+    if (panel.hidden === !open) return;
     panel.hidden = !open;
     toggle.setAttribute("aria-expanded", String(open));
     if (open) {
       window.clearTimeout(squirrelRestTimer);
-      window.requestAnimationFrame(placeSquirrelPanel);
+      search?.focus({ preventScroll: true });
     } else {
+      if (restoreFocus) toggle.focus({ preventScroll: true });
       scheduleSquirrelRest();
     }
   };
@@ -2373,48 +2337,15 @@ function bindResourceSquirrel() {
     }
     applySearchTerm(trail.title);
   });
-  window.setTimeout(refreshTrailBoard, 1400);
-  window.setTimeout(refreshTrailBoard, 4200);
-
-  const placeSquirrelPanel = () => {
-    if (panel.hidden) return;
-    const squirrel = toggle.getBoundingClientRect();
-    const bubble = panel.getBoundingClientRect();
-    const gap = 16, edge = 16;
-    const roomOnRight = window.innerWidth - squirrel.right - gap - edge;
-    const roomOnLeft = squirrel.left - gap - edge;
-    let side, proposedLeft, proposedTop;
-    if(roomOnRight >= bubble.width){side='right';proposedLeft=squirrel.right+gap;proposedTop=squirrel.top+24;}
-    else if(roomOnLeft >= bubble.width){side='left';proposedLeft=squirrel.left-bubble.width-gap;proposedTop=squirrel.top+24;}
-    else {side='above';proposedLeft=squirrel.left+(squirrel.width-bubble.width)/2;proposedTop=squirrel.top-bubble.height-gap;}
-    const left=Math.max(edge,Math.min(proposedLeft,window.innerWidth-bubble.width-edge));
-    const top=Math.max(edge,Math.min(proposedTop,window.innerHeight-bubble.height-edge));
-    panel.dataset.squirrelPanelSide=side;
-    panel.style.left = `${Math.round(left)}px`;
-    panel.style.top = `${Math.round(top)}px`;
-  };
+  refreshTrailBoard();
+  window.addEventListener("pageshow", refreshTrailBoard);
+  window.addEventListener("storage", event => { if (event.key === SQUIRREL_NEST_STORAGE_KEY) refreshTrailBoard(); });
+  document.addEventListener("study:trail", refreshTrailBoard);
 
   toggle.addEventListener("click", () => {
     if (performance.now() < suppressSquirrelClickUntil) return;
-    window.clearTimeout(squirrelWalkStopTimer);
     wakeSquirrel();
-    const open = panel.hidden;
-    setOpen(open);
-    if (open) {
-      say("哈哈，资料都在这儿！", "我先乐一下，再带你挑网盘", "laugh", 1050);
-      window.setTimeout(() => {
-        if (!panel.hidden) say("资料松鼠在这儿", "想找什么资料？", "open", 1300);
-      }, 900);
-    }
-  });
-  toggle.addEventListener("mouseenter", () => {
-    if (panel.hidden) {
-      wakeSquirrel();
-      say("我在这里呀", "靠近我，可以帮你找资料", "hover", 0);
-    }
-  });
-  toggle.addEventListener("mouseleave", () => {
-    if (panel.hidden && !toggle.dataset.squirrelWalk && toggle.dataset.squirrelMotion !== "nest") setMotion("idle");
+    setOpen(true);
   });
   const finishSquirrelDrag = (event) => {
     if (!squirrelDrag || (event?.pointerId !== undefined && event.pointerId !== squirrelDrag.pointerId)) return;
@@ -2455,10 +2386,8 @@ function bindResourceSquirrel() {
   toggle.addEventListener("pointerup", finishSquirrelDrag);
   toggle.addEventListener("pointercancel", finishSquirrelDrag);
   toggle.addEventListener("lostpointercapture", finishSquirrelDrag);
-  window.addEventListener("resize", placeSquirrelPanel);
-  window.addEventListener("scroll", placeSquirrelPanel, { passive: true });
   document.addEventListener("visibilitychange", () => { if (!document.hidden) scheduleSquirrelRest(6000); });
-  close?.addEventListener("click", () => setOpen(false));
+  close?.addEventListener("click", () => setOpen(false, true));
   search?.addEventListener("click", () => {
     setOpen(false);
     const input = document.querySelector("#searchInput");
@@ -2513,7 +2442,7 @@ function bindResourceSquirrel() {
     }, 640);
   });
   document.addEventListener("keydown", (event) => {
-    if (event.key === "Escape") setOpen(false);
+    if (event.key === "Escape" && !panel.hidden) setOpen(false, panel.contains(document.activeElement));
   });
   document.addEventListener("click", (event) => {
     if (!stage.contains(event.target)) setOpen(false);

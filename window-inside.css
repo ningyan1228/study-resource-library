@@ -1,6 +1,9 @@
 /* The same desk light runs through the catalogue and study halls. */
 .bamboo-room{--scene:url(assets/window-desk/room-day.avif)}
 [data-view=autumn] .bamboo-room{--scene:url(assets/window-desk/room-autumn.avif)}
+[data-view=snow] .bamboo-room{--scene:url(assets/window-desk/room-snow.avif)}
+[data-view=spring] .bamboo-room{--scene:url(assets/window-desk/room-spring.avif)}
+[data-view=sunset] .bamboo-room{--scene:url(assets/window-desk/room-sunset.avif)}
 [data-theme=dark] .bamboo-room{--scene:url(assets/window-desk/room-night.avif)}
 .room-scene,.category-hero{
   position:relative;isolation:isolate;max-width:none;
@@ -14,6 +17,8 @@
   mask-image:linear-gradient(90deg,transparent 25%,#0004 36%,black 62%);
 }
 .room-scene::before{background-position:right 68%;background-size:max(76%,720px) auto}
+[data-view=spring] .category-hero::before{background-position:right 31%}
+[data-view=sunset] .category-hero::before{background-position:right 41%}
 .scene-copy,.online-badge,.category-hero>div:not(.view-picker){max-width:54%}
 .scene-copy h1,#categoryTitle{
   font:700 clamp(36px,3.2vw,46px)/1.24 var(--display);letter-spacing:.035em;margin:4px 0 7px;
@@ -150,6 +155,9 @@
 @media(max-width:700px){
   .bamboo-room{--scene:url(assets/window-desk/room-day-small.avif)}
   [data-view=autumn] .bamboo-room{--scene:url(assets/window-desk/room-autumn-small.avif)}
+  [data-view=snow] .bamboo-room{--scene:url(assets/window-desk/room-snow-small.avif)}
+  [data-view=spring] .bamboo-room{--scene:url(assets/window-desk/room-spring-small.avif)}
+  [data-view=sunset] .bamboo-room{--scene:url(assets/window-desk/room-sunset-small.avif)}
   [data-theme=dark] .bamboo-room{--scene:url(assets/window-desk/room-night-small.avif)}
   .room-scene,.category-hero{
     min-height:0;padding:16px;border-radius:17px;display:block;
@@ -160,6 +168,8 @@
     mask-image:linear-gradient(black 0%,black 69%,transparent 100%)
   }
   .category-hero::before{background-position:80% 57%}
+  [data-view=spring] .category-hero::before{background-position:80% 20%}
+  [data-view=sunset] .category-hero::before{background-position:80% 32%}
   .room-scene::after,.category-hero::after{
     content:"";pointer-events:none;position:absolute;inset:0;z-index:-1;border-radius:inherit;
     background:linear-gradient(90deg,var(--wash),color-mix(in srgb,var(--wash) 89%,transparent) 29%,transparent 62%);
@@ -199,6 +209,7 @@
   .room-card{padding:16px}.timer-presets button{font-size:13px}
 }
 @media(max-width:375px){
+  .view-picker{top:6px}
   .room-scene,.category-hero{padding:13px}
   .scene-copy h1,#categoryTitle{font-size:22px}
   .category-nav a{font-size:13px}
