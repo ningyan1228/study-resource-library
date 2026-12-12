@@ -19,7 +19,10 @@
   const list = dialog.querySelector('.update-history-list');
   const copy = dialog.querySelector('[data-history-copy]');
   const fallback = dialog.querySelector('.update-history-fallback');
-  const local = (window.PAN_SEARCH_DATA?.updateBatches || []);
+  async function savedBatches() {
+    await window.ensureStudyIndex?.();
+    return window.PAN_SEARCH_DATA?.updateBatches || [];
+  }
   const details = new Map();
   let platform = 'baidu', batches = [], current = null, generation = 0, previousFocus;
   let offlineNote = '';
@@ -60,7 +63,7 @@
       if (!batch) {
         try { batch = (await request(new URLSearchParams({ platform, id }))).batch; }
         catch (error) {
-          batch = local.find(row => row.id === id && row.platform === platform);
+          batch = (await savedBatches()).find(row => row.id === id && row.platform === platform);
           if (!batch) throw error;
           if (token === generation) offlineNote = '当前显示页面内保存的记录，最新记录暂时无法获取。';
         }
@@ -87,7 +90,7 @@
       let rows;
       try { rows = (await request(new URLSearchParams({ platform }))).batches; }
       catch (error) {
-        rows = local.filter(row => row.platform === platform);
+        rows = (await savedBatches()).filter(row => row.platform === platform);
         if (!rows.length) throw error;
         if (token === generation) offlineNote = '当前显示页面内保存的记录，最新记录暂时无法获取。';
       }

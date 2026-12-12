@@ -49,6 +49,53 @@ const panSearchData = window.PAN_SEARCH_DATA || {
   sources: [],
   totals: { unique: { total: 0, quark: 0, baidu: 0 } }
 };
+const deferredIndex = document.querySelector('script[data-study-index]')?.dataset.studyIndex;
+let staticIndexPromise;
+let staticIndexFailed = false;
+let serverSearchStarted = false;
+let serverSearchFinished = false;
+
+// Use the site's existing, independently updated index. Do not publish a second
+// copy that can diverge when the administrator updates links and batch history.
+async function ensureStudyIndex() {
+  if (!deferredIndex || window.PAN_SEARCH_DATA?.items) return;
+  if (staticIndexPromise) return staticIndexPromise;
+  staticIndexFailed = false;
+  panLinkState = 'loading';
+  staticIndexPromise = new Promise(resolve => {
+    const script = document.createElement('script');
+    script.src = deferredIndex;
+    script.onload = script.onerror = () => {
+      const data = window.PAN_SEARCH_DATA;
+      staticIndexFailed = !Array.isArray(data?.items);
+      if (!staticIndexFailed) {
+        panSearchData.items = mergePanSearchItems([...data.items, ...panSearchData.items]);
+        refreshPanSearchTotals();
+        window.dispatchEvent(new Event('study:index-ready'));
+      } else {
+        staticIndexPromise = undefined;
+      }
+      panLinkState = staticIndexFailed || serverSearchFailed ? 'offline' :
+        !serverApiBase || serverSearchFinished ? 'ready' : 'loading';
+      resolve();
+      renderSearchSuggestions();
+      if (state.query.trim()) {
+        renderResources();
+        renderPanSearchResults();
+      }
+    };
+    document.head.append(script);
+  });
+  return staticIndexPromise;
+}
+let serverSearchFailed = false;
+function startStudySearch() {
+  if (!deferredIndex) return;
+  ensureStudyIndex();
+  if (serverSearchStarted) return;
+  serverSearchStarted = true;
+  loadServerPanLinks();
+}
 
 const serverApiBase = String(window.STUDY_RESOURCE_API_BASE || "").replace(/\/$/, "");
 let panLinkState = serverApiBase ? "loading" : "ready";
@@ -808,10 +855,12 @@ async function loadServerPanLinks() {
     serverPanLinks = mergePanSearchItems(items).map(item => currentByUrl.get(canonicalResourceUrl(item.url)) || item);
     if (!state.query.trim() && state.category === "all" && !document.querySelector("#overview")) renderResources();
     refreshPanSearchTotals();
-    panLinkState = "ready";
+    panLinkState = staticIndexFailed ? "offline" : deferredIndex && !window.PAN_SEARCH_DATA ? "loading" : "ready";
   } catch {
+    serverSearchFailed = true;
     panLinkState = "offline";
   } finally {
+    serverSearchFinished = true;
     clearTimeout(timeout);
     renderSearchSuggestions();
     if (state.query.trim()) renderPanSearchResults();
@@ -982,6 +1031,10 @@ function getActionLabel(item) {
 }
 
 function applySearchTerm(term) {
+  if (term.trim()) {
+    startStudySearch();
+    document.dispatchEvent(new CustomEvent('study:submitted', {detail:term.trim()}));
+  }
   const input = document.querySelector("#searchInput");
   resourceSearchExperience.limit = 40;
   state.query = term;
@@ -1523,7 +1576,13 @@ bindEvents();
 bindSearchWelcomeModal();
 bindSearchSuggestBox();
 scheduleNonCriticalTask(loadLinkHealth, 350);
-loadServerPanLinks();
+if (deferredIndex) {
+  const searchInput = document.querySelector('#searchInput');
+  for (const event of ['focus', 'input']) searchInput?.addEventListener(event, startStudySearch, true);
+  document.addEventListener('click', e => {
+    if (e.target.closest('[data-open-favorites],#welcomeSearchSubmit,#heroSearchButton')) startStudySearch();
+  }, true);
+} else loadServerPanLinks();
 // 2026-08-13: live hero clock.
 (() => {
   const clocks = [...document.querySelectorAll("#siteLiveClock, #macTitleClock")];

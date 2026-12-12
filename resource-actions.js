@@ -27,7 +27,11 @@
     } catch (_) { return []; }
   }
   let favorites = readFavorites();
-  (window.PAN_SEARCH_DATA?.items || []).forEach(raw => { const item = normalize(raw); if (item) registry.set(keyFor(item), item); });
+  function registerIndex() {
+    (window.PAN_SEARCH_DATA?.items || []).forEach(raw => { const item = normalize(raw); if (item) registry.set(keyFor(item), item); });
+    if (dialog.open) renderFavorites();
+  }
+  window.addEventListener("study:index-ready", registerIndex);
   function isFavorite(key) { return favorites.some(item => keyFor(item) === key); }
   function favoriteLabel(key, collection) { return collection ? '取消收藏' : isFavorite(key) ? '★ 已收藏' : '☆ 收藏'; }
   window.renderPersonalResourceActions = (raw, collection = false) => {
@@ -40,6 +44,7 @@
     return `<div class="personal-resource-actions"><button type="button" data-resource-favorite="${escapeHtml(key)}"${collection ? ' data-favorite-remove' : ''} aria-pressed="${isFavorite(key)}">${favoriteLabel(key, collection)}</button><button type="button" data-resource-share="${escapeHtml(key)}" title="复制资料名称、链接和已有提取码">复制分享文案</button></div>`;
   };
   const dialog = document.createElement('dialog');
+  if (window.PAN_SEARCH_DATA?.items) registerIndex();
   dialog.className = 'personal-favorites-dialog';
   dialog.setAttribute('aria-labelledby', 'personalFavoritesTitle');
   dialog.innerHTML = `<div class="personal-favorites-heading"><h2 id="personalFavoritesTitle">我的收藏 <span></span></h2><button type="button" data-favorites-close aria-label="关闭我的收藏">×</button></div><p class="personal-favorites-hint">收藏保存在当前浏览器，下次访问可以直接打开。</p><label class="personal-favorites-filter">查找已收藏的资料<input type="search" autocomplete="off" placeholder="搜索资料名称或来源" /></label><p class="personal-favorites-message" role="status" aria-live="polite"></p><div class="personal-favorites-list"></div>`;

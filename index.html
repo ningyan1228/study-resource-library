@@ -7,11 +7,23 @@
     <title>学习资源库</title>
     <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png?v=20261203-seal" />
     <link rel="icon" type="image/svg+xml" sizes="any" href="assets/favicon.svg?v=20261203-seal" />
-    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
     <link rel="preconnect" href="https://study-resource-api.gjsx.uno" crossorigin />
-    <script>try { document.documentElement.dataset.theme = localStorage.getItem("studyResourceTheme") === "dark" ? "dark" : "light"; } catch {}</script>
-    <link rel="preload" as="image" href="assets/shanshui-scroll.webp" />
-    <link rel="stylesheet" href="typography.css?v=20261129-wenkai" />
+    <script>
+      (() => {
+        const root = document.documentElement;
+        let scene = "day";
+        try {
+          if (localStorage.getItem("studyWindowDay") === "autumn") scene = "autumn";
+          if (localStorage.getItem("studyResourceTheme") === "dark") scene = "night";
+        } catch {}
+        root.dataset.theme = scene === "night" ? "dark" : "light";
+        root.dataset.view = scene;
+        const hero = document.createElement("link");
+        hero.rel = "preload"; hero.as = "image"; hero.fetchPriority = "high";
+        hero.href = "assets/window-desk/" + scene + (matchMedia("(max-width:700px)").matches ? "-small" : "") + ".avif";
+        document.head.append(hero);
+      })();
+    </script>
     <link rel="stylesheet" href="shanshui.css?v=20261212-shanshui" />
     <script defer src="resource-catalog.js?v=20261130-category1"></script>
     <script defer src="shanshui.js?v=20261212-shanshui"></script>
@@ -35,17 +47,23 @@
     <link rel="stylesheet" href="scroll-home.css?v=20261212-shanshui" />
     <link rel="stylesheet" href="scroll-results.css?v=20261212-shanshui" />
     <link rel="stylesheet" href="scroll-dialogs.css?v=20261212-shanshui" />
+    <link rel="stylesheet" href="window-desk.css?v=20261212-warm1" />
     <script defer src="exam-letter.js?v=20261212-manual-only"></script>
     <script defer src="resource-title.js?v=20261129"></script>
     <script defer src="site-operations.js?v=20261129"></script>
     <script defer src="baidu-survey.js?v=20261130"></script>
   </head>
-  <body class="theme-light home-page">
+  <body class="theme-light home-page window-home">
     <header class="masthead"><a href="index.html">学习资源库</a></header>
     <main id="top" class="main page-width">
       <section class="frontispiece hero-copy">
-        <h1><img src="assets/ink-brush-heading.webp" alt="备考资料，一搜即达。" width="960" height="480" fetchpriority="high" /></h1>
-        <p>少一点翻找，多一点专注。</p>
+        <h1>今天想学点什么<span>？</span></h1>
+        <p class="hello">靠窗的位置给你留着，备考资料也整理好了。</p>
+        <div class="view-picker" role="group" aria-label="窗边风景">
+          <button type="button" data-view="day" aria-pressed="true">晴窗</button>
+          <button type="button" data-view="autumn" aria-pressed="false">秋日</button>
+          <button type="button" data-view="night" aria-pressed="false">雨夜</button>
+        </div>
         <div class="hero-search" aria-label="资源搜索">
               <div class="search-panel">
 
@@ -56,7 +74,7 @@
                       <path d="m16 16 4 4"></path>
                     </svg>
                   </span>
-                  <input id="searchInput" type="search" aria-label="搜索备考资料" autocomplete="off" aria-controls="searchDiscovery" placeholder="搜索老师、课程或资料名称" />
+                  <input id="searchInput" type="search" aria-label="搜索备考资料" autocomplete="off" aria-controls="searchDiscovery" placeholder="搜老师、课程或备考资料" />
                   <kbd class="search-shortcut" aria-hidden="true">Ctrl K</kbd>
                   <button id="heroSearchButton" type="button">搜索</button>
                 </div>
@@ -77,7 +95,7 @@
       <section id="panSearchResults" class="pan-search-results" aria-live="polite" hidden></section>
       <div class="library-layout">
         <section id="resourceSections" class="resource-sections"></section>
-        <a id="focusCompanion" class="study-room-entry" href="study-room.html" aria-labelledby="focusCompanionTitle"><div class="focus-header"><h2 id="focusCompanionTitle">上岸自习室</h2></div><p class="study-room-invitation">选个座，和小松鼠专注一轮</p><span class="study-room-action">进入自习室 <span aria-hidden="true">→</span></span><span class="ink-art-squirrel" aria-hidden="true"></span></a>
+        <a id="focusCompanion" class="study-room-entry" href="study-room.html" aria-labelledby="focusCompanionTitle"><div class="focus-header"><h2 id="focusCompanionTitle">上岸自习室</h2></div><p class="study-room-invitation">和小松鼠一起，安静学一会儿。</p><span class="study-room-action">进入自习室 <span aria-hidden="true">→</span></span></a>
       </div>
       <section class="reading-corner" aria-label="书房一角"><section class="daily-learning-sign" aria-labelledby="learningSignTitle">
             <span class="companion-kicker">一日一签</span>
@@ -92,9 +110,15 @@
             <div id="driftBottleTrack" class="drift-bottle-track" aria-live="off"></div>
             <p class="drift-bottle-hint">写下今天的小进步，也给后来人一点光。</p>
           </section>
-        <figure class="ink-mountain-motto"><img src="assets/ink-mountain-motto.webp" alt="世上无难事，只要肯登攀。" width="840" height="310" loading="lazy" /><figcaption>—— 毛主席《水调歌头·重上井冈山》</figcaption></figure>
+        <section class="return-shelf"><h2>接着上次找</h2><div id="lastTerms"></div>
+          <div class="quick-topics" aria-label="公考资料快捷搜索">
+            <button data-suggest="资料分析">资料分析</button><button data-suggest="言语理解">言语理解</button>
+            <button data-suggest="面试">面试备考</button><button data-suggest="事业单位">事业单位</button>
+          </div>
+        </section>
       </section>
       <details class="ink-more-services"><summary>备考手札 <span>考试日程 · 常用入口 · 学习打卡</span></summary>
+        <figure class="ink-mountain-motto"><img src="assets/ink-mountain-motto.webp" alt="世上无难事，只要肯登攀。" width="840" height="310" loading="lazy" /><figcaption>—— 毛主席《水调歌头·重上井冈山》</figcaption></figure>
         <section id="studyCompanion" class="study-companion" aria-label="备考同行">          <section class="countdown-wall" aria-labelledby="countdownTitle">
             <div class="companion-heading">
               <div><span class="companion-kicker">把日子过成进步</span><h2 id="countdownTitle">上岸倒计时</h2></div>
@@ -230,13 +254,13 @@
           .catch(function () {});
       })();
     </script>
-    <script defer src="pan-search-data.js?v=20261202-full-quark"></script>
-    <script defer src="resource-actions.js?v=20261009-2"></script>
+    <script defer src="resource-actions.js?v=20261212-warm1"></script>
     <script defer src="presence-client.js?v=20261202-home"></script>
-    <script defer src="app.js?v=20261212-shanshui"></script>
+    <script defer src="app.js?v=20261212-warm1" data-study-index="pan-search-data.js?v=20261212-library"></script>
+    <script defer src="window-desk.js?v=20261212-warm1"></script>
     <script defer src="resource-requests.js?v=20261009-progress-2"></script>
     <script defer src="focus-study-card.js?v=20261101-speed"></script>
     <script defer src="study-checkins.js?v=20261129-total"></script>
-    <script defer src="update-history.js?v=20261027-1"></script>
+    <script defer src="update-history.js?v=20261212-warm1"></script>
   </body>
 </html>
