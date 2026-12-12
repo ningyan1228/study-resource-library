@@ -159,13 +159,37 @@ figcaption{color:var(--ink-2);font-size:13px}
 .ink-more-services>.study-companion{margin:17px 0 16px}
 .countdown-wall{border:1px solid var(--line);border-radius:var(--radius);background:var(--panel);padding:19px 23px 4px}
 .countdown-wall h2{font:700 21px/1.4 var(--display);letter-spacing:.025em}
-.countdown-list{gap:0 34px;margin-top:3px}
-.countdown-list article{display:flex;flex-wrap:wrap;align-items:baseline;align-content:flex-end;gap:3px 12px;min-width:0;padding:14px 0}
+.exam-heading,.exam-dates header{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.exam-heading small{font-size:12px;color:var(--muted)}
+.countdown-list{gap:0 30px;margin-top:4px}
+.countdown-list article{display:flex;flex-direction:column;align-items:flex-start;gap:4px;min-width:0;padding:15px 0}
 .countdown-list article:nth-child(n+4){border-top:1px solid var(--line)}
-.countdown-list article>span{width:100%;font-size:15px}
-.countdown-list strong{font-weight:600;font-size:17px;color:var(--pine)}
-.countdown-list small,.countdown-list a{font-size:13px;color:var(--muted)}
-.countdown-list a:hover{text-decoration:underline;color:var(--pine)}
+.countdown-list article>span{font-size:15px}
+.countdown-list strong{font-size:18px;color:var(--pine);font-weight:600}
+.countdown-list article>div{display:flex;align-items:center;gap:3px 15px;flex-wrap:wrap;margin-top:auto}
+.countdown-list small,.countdown-list a,.countdown-list button{font-size:13px;line-height:1.7}
+.countdown-list small{color:var(--muted)}
+.countdown-list a,.countdown-list button,.exam-dates a{color:var(--pine)}
+.countdown-list button{font-weight:600}
+.countdown-list :is(button,a):hover,.exam-dates a:hover{text-decoration:underline;text-underline-offset:3px}
+body .exam-dates{width:555px;margin:auto;font-size:14px;line-height:1.8}
+.exam-dates header button{flex:0 0 36px;height:36px;background:var(--surface-soft);font:22px/1 sans-serif;border-radius:50%}
+.exam-dates section{margin-top:17px}
+.exam-dates section+section{border-top:1px solid var(--line);padding-top:17px}
+.exam-dates h3{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:5px 12px;font-size:16px}
+.exam-dates strong{font-size:14px;color:var(--pine)}
+.exam-dates p{margin-top:7px;color:var(--ink-2)}
+.exam-dates nav{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:12px}
+.exam-dates nav a{text-align:center;border-radius:10px;padding:6px 0;background:var(--surface-soft)}
+@media(max-width:900px){
+  .countdown-list article>div{flex-direction:column;align-items:flex-start}
+  .countdown-list :is(a,button){display:inline-block;padding-block:4px}
+}
+@media(max-width:500px){
+  body .exam-dates h2{font-size:19px}
+  .exam-dates nav{gap:5px;font-size:13px}
+  .exam-dates h3{font-size:15px}
+}
 /* One collection of links, followed by the two study tools. */
 .ink-more-services>.featured-panel,.study-pair>section{
   min-width:0;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius)
@@ -334,11 +358,11 @@ figcaption{color:var(--ink-2);font-size:13px}
   .countdown-wall{padding:16px 17px 3px}
   .countdown-wall h2{font-size:19px}
   .countdown-list{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:14px}
-  .countdown-list article{padding:11px 0;align-content:start;flex-direction:column}
+  .countdown-list article{padding:12px 0 8px}
   .countdown-list article:nth-child(n+3){border-top:1px solid var(--line)}
   .countdown-list article>span{font-size:13px}
   .countdown-list strong{font-size:15px}
-  .countdown-list small,.countdown-list a{font-size:12px}
+  .countdown-list small,.countdown-list a,.countdown-list button{font-size:12px}
 }
 @media(max-width:900px){#disclaimer .page-foot{padding-bottom:calc(70px + env(safe-area-inset-bottom,0px))}}
 @media(max-width:385px){.directory-link strong{font-size:14px}.search-idle-terms{gap:0 8px}.search-idle-terms>span{display:none}.hero-live-panel p>span:first-child::before{display:none}}

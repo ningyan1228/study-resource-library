@@ -1875,8 +1875,20 @@ function addMobileSearchDock() {
   button.innerHTML = '<span aria-hidden="true">⌕</span> 搜索资料';
   button.addEventListener("click", () => { document.querySelector(".hero-search")?.scrollIntoView({ behavior: "smooth", block: "center" }); window.setTimeout(() => document.querySelector("#searchInput")?.focus(), 260); });
   document.body.append(button);
-  const update = () => button.classList.toggle("is-visible", window.scrollY > Math.max(420, window.innerHeight * 0.65));
+  const calendar = document.querySelector(".countdown-wall");
+  const update = () => {
+    const height = window.innerHeight;
+    let show = window.innerWidth <= 900 && window.scrollY > Math.max(420, height * 0.65);
+    if (show && calendar) {
+      // Keep the floating search button clear of date links on short screens.
+      const { top, bottom } = calendar.getBoundingClientRect();
+      if (top < height && bottom > height - 90) show = false;
+    }
+    button.classList.toggle("is-visible", show);
+  };
   window.addEventListener("scroll", update, { passive: true });
+  window.addEventListener("resize", update);
+  document.getElementById("studyJournal")?.addEventListener("toggle", update);
   update();
 }
 
@@ -2001,14 +2013,41 @@ const DRIFT_BOTTLE_MESSAGES = [
   "刚背完常识，来这里找一点安心。",
   "愿所有坚持，都有回信。",
 ];
-const COUNTDOWN_TARGETS = {
- national: {date:'2026-11-29',label:'2027 国考公共科目笔试',source:'https://legalinfo.moj.gov.cn/zhfxfzzx/fzzxyw/202610/t20261013_540645.html'},
- graduate: {date:'2026-12-19',label:'2027 考研初试（12月19—20日）',source:'https://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202609/t20260924_1451846.html'},
- province: {label:'2027 省考',note:'各省公告为准'},
- teacher: {label:'2027 教师招聘',note:'各地公告为准'},
- qualification: {label:'2027 教师资格考试',note:'日期待核实'},
- law: {label:'2027 法考',note:'日期待核实'}
-};
+// Only confirmed dates get a countdown. An exam can cover more than one Beijing calendar day.
+function bindExamCalendar() {
+  const calendar = document.querySelector(".countdown-wall");
+  if (!calendar) return;
+
+  for (const trigger of calendar.querySelectorAll("button[aria-controls]")) {
+    const dialog = document.getElementById(trigger.getAttribute("aria-controls"));
+    trigger.addEventListener("click", () => dialog.showModal());
+    dialog.querySelector("header button").addEventListener("click", () => dialog.close());
+    dialog.addEventListener("click", event => {
+      if (event.target !== dialog) return;
+      const box = dialog.getBoundingClientRect();
+      if (event.clientX < box.left || event.clientX > box.right ||
+          event.clientY < box.top || event.clientY > box.bottom) dialog.close();
+    });
+  }
+
+  const dayMs = 86400000;
+  let midnight;
+  function refreshDates() {
+    clearTimeout(midnight);
+    const beijing = Date.now() + 8 * 3600000;
+    const today = Math.floor(beijing / dayMs);
+    for (const target of document.querySelectorAll("[data-exam-start]")) {
+      const { examStart, examEnd = examStart } = target.dataset;
+      const days = Date.parse(examStart) / dayMs - today;
+      const ended = today > Date.parse(examEnd) / dayMs;
+      target.textContent = days > 0 ? `还有 ${days} 天` : days === 0 ? "今日开考" : ended ? "已结束" : "考试中";
+    }
+    midnight = setTimeout(refreshDates, dayMs - beijing % dayMs + 100);
+  }
+  refreshDates();
+  window.addEventListener("pageshow", refreshDates);
+  document.addEventListener("visibilitychange", () => { if (!document.hidden) refreshDates(); });
+}
 
 function startOfLocalDay(date = new Date()) {
   return new Date(date.getFullYear(), date.getMonth(), date.getDate());
@@ -2022,17 +2061,7 @@ function renderStudyCompanion() {
   if (sign) sign.textContent = quote;
   if (signMeta) signMeta.textContent = meta;
 
-  const grid=document.querySelector('[data-countdown]')?.parentElement;
-  const today=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Shanghai',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
-  if(grid) grid.innerHTML=Object.entries(COUNTDOWN_TARGETS).map(([key,info])=>{
-    const days=info.date ? Math.ceil((Date.parse(info.date+'T00:00:00+08:00')-Date.parse(today+'T00:00:00+08:00'))/86400000):null;
-    const value=days===null?'待公布':days<0?'已结束':days===0?'今日开考':days;
-    const status = typeof value === 'number' ? value + ' 天' : value;
-    const note = info.source
-      ? `<a target="_blank" rel="noopener noreferrer" href="${info.source}">官方公告 ↗</a>`
-      : `<small>${info.note || ''}</small>`;
-    return `<article data-countdown="${key}"><span>${info.label}</span><strong>${status}</strong>${note}</article>`;
-  }).join('');
+  bindExamCalendar();
 }
 
 function setDriftBottleMessages(track, messages) {

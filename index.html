@@ -47,7 +47,7 @@
     <link rel="stylesheet" href="study-checkins.css?v=20261212-desk3" />
     <link rel="stylesheet" href="exam-letter.css?v=20261206-provincial-exam" />
     <link rel="stylesheet" href="baidu-survey.css?v=20261130-frame2" />
-    <link rel="stylesheet" href="scroll-home.css?v=dawn10-1212" />
+    <link rel="stylesheet" href="scroll-home.css?v=exam27-1212" />
     <link rel="stylesheet" href="scroll-results.css?v=20261212-shanshui" />
     <link rel="stylesheet" href="scroll-dialogs.css?v=20261212-shanshui" />
     <link rel="stylesheet" href="window-desk.css?v=dawn10-1212" />
@@ -160,11 +160,41 @@
         </summary>
         <section id="studyCompanion" class="study-companion" aria-label="备考同行">
           <section class="countdown-wall" aria-labelledby="countdownTitle">
-            <h2 id="countdownTitle">上岸倒计时</h2>
+            <header class="exam-heading">
+              <h2 id="countdownTitle">上岸倒计时</h2>
+              <small>更新于 <time datetime="2026-12-12">2026.12.12</time></small>
+            </header>
             <div class="countdown-list">
-              <article data-countdown="national"><span>2027 国考公共科目笔试</span><strong>--</strong><small>天</small></article>
-              <article data-countdown="province"><span>2027 省考联考（预计）</span><strong>--</strong><small>天</small></article>
-              <article data-countdown="teacher"><span>2027 春季教招（预计）</span><strong>--</strong><small>天</small></article>
+              <article data-countdown="province">
+                <span>2027 省考春季联考</span>
+                <strong>预计 3 月中旬</strong>
+                <div><small>具体日期待公告</small><button type="button" aria-haspopup="dialog" aria-controls="provinceDates">各地笔试时间 ›</button></div>
+              </article>
+              <article data-countdown="graduate">
+                <span>2027 考研初试</span>
+                <strong data-exam-start="2026-12-19" data-exam-end="2026-12-20">12 月 19–20 日</strong>
+                <div><small>2026.12.19–20</small><a href="https://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202609/t20260924_1451846.html" target="_blank" rel="noopener noreferrer" aria-label="2027 考研初试教育部公告">教育部公告 ↗</a></div>
+              </article>
+              <article data-countdown="national">
+                <span>2027 国考公共科目</span>
+                <strong>2027 年 1 月查分</strong>
+                <div><small>2026.11.29 已考</small><a href="https://www.kashi.gov.cn/ksdqxzgs/c117934/202610/b430bca9d04d489ca39829e2280c497f.shtml" target="_blank" rel="noopener noreferrer" aria-label="2027 国考招录公告">招录公告 ↗</a></div>
+              </article>
+              <article data-countdown="teacher">
+                <span>教师招聘笔试 · 南京</span>
+                <strong data-exam-start="2026-12-26">12 月 26 日</strong>
+                <div><small>2026.12.26</small><button type="button" aria-haspopup="dialog" aria-controls="teacherDates">各地招聘安排 ›</button></div>
+              </article>
+              <article data-countdown="qualification">
+                <span>2027 教资笔试</span>
+                <strong>上半年预计 3 月</strong>
+                <div><small>具体日期待公告</small><a href="https://ntce.neea.edu.cn/xhtml1/folder/1507/1076-1.htm" target="_blank" rel="noopener noreferrer" aria-label="中小学教师资格考试日历">考试院日历 ↗</a></div>
+              </article>
+              <article data-countdown="law">
+                <span>2027 法考</span>
+                <strong>客观题预计 9 月</strong>
+                <div><small>主观题预计 10 月</small><a href="https://www.moj.gov.cn/pub/sfbgw/zwgkztzl/2026nianzhuanti/2026qgtysfky0611/ksdt20260611/202606/t20260611_536351.html" target="_blank" rel="noopener noreferrer" aria-label="司法部 2026 年法考安排，仅供参考">上届安排 ↗</a></div>
+              </article>
             </div>
           </section>
 
@@ -227,6 +257,47 @@
         <footer class="page-foot"><span>学习资源库</span><a href="https://di0occkvoyb.feishu.cn/wiki/MNt9w7LfeiXi5Xkvj0gcOo8Cnfs" target="_blank" rel="noopener noreferrer">飞书总目录 ↗</a><a href="#top">回到页首 ↑</a></footer></section>
     </main>
     <span id="resourceSquirrelNestDock" class="resource-squirrel-nest-dock" role="button" tabindex="-1" aria-label="在树洞书窝休息的资料松鼠，点击回到页面顶部"></span>
+
+    <dialog class="exam-dates" id="provinceDates" aria-labelledby="provinceTitle">
+      <header><h2 id="provinceTitle">2027 省考笔试时间</h2><button type="button" aria-label="关闭">×</button></header>
+      <section>
+        <h3>春季多省联考 <strong>预计 2027 年 3 月中旬</strong></h3>
+        <p>具体日期待各省公告。以下为往年公共科目笔试时间，仅供备考参考。</p>
+        <p>2026 年 3 月 14 日　<a href="https://www.jh.gov.cn/jh/tzgg/202601/62b7bb05d9434f0b935c30544b51ebff.shtml" target="_blank" rel="noopener noreferrer">湖南 ↗</a>　<a href="https://www.tongren.gov.cn/2026/0117/343673.shtml" target="_blank" rel="noopener noreferrer">贵州 ↗</a><br>
+          2025 年 3 月 15 日　<a href="https://www.hxw.gov.cn/content/2025/01/25/14689129.html" target="_blank" rel="noopener noreferrer">湖南 ↗</a></p>
+      </section>
+      <section>
+        <h3>西藏 · 高校毕业生招录 <strong data-exam-start="2026-12-26" data-exam-end="2026-12-27">2026 年 12 月</strong></h3>
+        <p>公共科目为 2026 年 12 月 26 日，公安专业科目为 12 月 27 日。<a href="https://hrss.xizang.gov.cn/xwzx/tzgg/202612/t20261203_571894.html" target="_blank" rel="noopener noreferrer">西藏公告 ↗</a></p>
+      </section>
+      <section>
+        <h3>公共科目已考地区 <strong>2026 年 12 月 6 日</strong></h3>
+        <p>点击地区查看官方信息。专业科目和特殊职位以当地公告为准。</p>
+        <nav aria-label="已考地区官方信息">
+          <a href="https://tyjrswj.beijing.gov.cn/fwzl/yjaz/202611/t20261111_4942088.html" target="_blank" rel="noopener noreferrer">北京 ↗</a>
+          <a href="https://www.tj.gov.cn/zwgk/zfxxgkzl/fdzdgknr/zkly/zk/202611/t20261103_7649185.html" target="_blank" rel="noopener noreferrer">天津 ↗</a>
+          <a href="https://www.shanghai.gov.cn/nw17239/20261204/2f844bd377814fb5a9a050c847a041a2.html" target="_blank" rel="noopener noreferrer">上海 ↗</a>
+          <a href="https://jshrss.jiangsu.gov.cn/art/2026/10/30/art_93730_11852195.html" target="_blank" rel="noopener noreferrer">江苏 ↗</a>
+          <a href="https://www.wzdj.gov.cn/system/2026/11/05/015612839.shtml" target="_blank" rel="noopener noreferrer">浙江 ↗</a>
+          <a href="https://www.jinan.gov.cn/zt/2025nzt/yhyshj/rcbf/qzzp/art/2026/art_5c618e242d7d4e1cf71aee15b9ab0737.html" target="_blank" rel="noopener noreferrer">山东 ↗</a>
+          <a href="https://hrss.zs.gov.cn/tzgg/gggs/content/mpost_2660909.html" target="_blank" rel="noopener noreferrer">广东 ↗</a>
+          <a href="https://www.cqdx.gov.cn/web/article/1565419888768905216/web/content_1565419888768905216.html" target="_blank" rel="noopener noreferrer">四川 ↗</a>
+        </nav>
+      </section>
+    </dialog>
+    <dialog class="exam-dates" id="teacherDates" aria-labelledby="teacherTitle">
+      <header><h2 id="teacherTitle">教师招聘 · 部分地区安排</h2><button type="button" aria-label="关闭">×</button></header>
+      <section>
+        <h3>南京 · 部分事业单位 <strong data-exam-start="2026-12-26">2026 年 12 月</strong></h3>
+        <p>市教育系统本批次教师招聘笔试定于 2026 年 12 月 26 日上午举行。<a href="https://edu.nanjing.gov.cn/bsfw/zpzk/202612/t20261203_6054501.html" target="_blank" rel="noopener noreferrer">南京市教育局 ↗</a></p>
+      </section>
+      <section>
+        <h3>深圳福田 · 2027 届应届生</h3>
+        <p>公办学校分两份公告招聘，以下均为暂定日期。请按报考岗位核对准考证和面试通知书。</p>
+        <p><a href="https://www.szft.gov.cn/xxgk/zwgk/rsxx/gwyzp/content/post_13106159.html" target="_blank" rel="noopener noreferrer">公告一 ↗</a>　笔试 2026 年 12 月 25 日，面试 2027 年 1 月 9 日。</p>
+        <p><a href="https://www.szft.gov.cn/xxgk/zwgk/rsxx/gwyzp/content/post_13106160.html" target="_blank" rel="noopener noreferrer">公告二 ↗</a>　笔试 2026 年 12 月 26 日，面试 2027 年 1 月 19 日。</p>
+      </section>
+    </dialog>
 
     <div id="searchWelcomeModal" class="search-welcome-modal is-hidden" role="dialog" aria-modal="true" aria-labelledby="searchWelcomeTitle">
       <div class="search-welcome-card">
@@ -298,7 +369,7 @@
     </script>
     <script defer src="resource-actions.js?v=20261212-warm1"></script>
     <script defer src="presence-client.js?v=20261202-home"></script>
-    <script defer src="app.js?v=20261212-tea1" data-study-index="pan-search-data.js?v=20261212-library"></script>
+    <script defer src="app.js?v=exam27-1212" data-study-index="pan-search-data.js?v=20261212-library"></script>
     <script defer src="window-desk.js?v=dawn10-1212"></script>
     <script defer src="resource-requests.js?v=20261009-progress-2"></script>
     <script defer src="focus-study-card.js?v=20261101-speed"></script>
