@@ -1,5 +1,5 @@
 window.PAN_SEARCH_DATA = {
-  "generatedAt": "2026-12-15T14:06:41.218Z",
+  "generatedAt": "2026-12-15T14:06:57.728Z",
   "sourceDir": "F:/DeskTop/网盘链接.txt; C:/Users/zhiwu/.codex/attachments/5fe01c05-d295-45d7-93b9-e083ff9e2f7e/pasted-text.txt; F:/DeskTop/国省考电子资料/百度网盘链接.txt",
   "missingSources": [],
   "totals": {
@@ -507,7 +507,7 @@ window.PAN_SEARCH_DATA = {
       "id": "r155",
       "title": "行测申论 2027超格行测+申论全家桶课程（精讲桶）",
       "platform": "quark",
-      "url": "https://pan.quark.cn/s/91a708b31f24",
+      "url": "https://pan.quark.cn/s/dcbc39d00fe7",
       "code": "",
       "section": "公考类",
       "context": "夸克网盘批量导入：行测申论】2027超格行测+申论全家桶课程（精讲桶）",
@@ -518,7 +518,7 @@ window.PAN_SEARCH_DATA = {
           "section": "公考类"
         }
       ],
-      "searchText": "行测申论 2027超格行测+申论全家桶课程（精讲桶） 公考类 夸克网盘批量导入：行测申论】2027超格行测+申论全家桶课程（精讲桶） quark https://pan.quark.cn/s/91a708b31f24",
+      "searchText": "行测申论】2027超格行测+申论全家桶课程（精讲桶） 公考类 夸克网盘批量导入：行测申论】2027超格行测+申论全家桶课程（精讲桶） quark https://pan.quark.cn/s/dcbc39d00fe7 行测申论 2027超格行测+申论全家桶课程（精讲桶）",
       "sourceTitle": "行测申论】2027超格行测+申论全家桶课程（精讲桶）"
     },
     {
@@ -11435,7 +11435,7 @@ window.PAN_SEARCH_DATA = {
       "id": "r1376",
       "title": "刘义恒",
       "platform": "quark",
-      "url": "https://pan.quark.cn/s/3f9d0dbbf4e8",
+      "url": "https://pan.quark.cn/s/91a708b31f24",
       "code": "",
       "section": "夸克批量新增",
       "context": "夸克网盘批量导入：刘义恒",
@@ -11446,7 +11446,7 @@ window.PAN_SEARCH_DATA = {
           "section": "夸克批量新增"
         }
       ],
-      "searchText": "刘义恒 夸克批量新增 夸克网盘批量导入：刘义恒 quark https://pan.quark.cn/s/3f9d0dbbf4e8"
+      "searchText": "刘义恒 夸克批量新增 夸克网盘批量导入：刘义恒 quark https://pan.quark.cn/s/91a708b31f24"
     },
     {
       "id": "r1377",
