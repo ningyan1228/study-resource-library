@@ -1,5 +1,5 @@
 window.PAN_SEARCH_DATA = {
-  "generatedAt": "2026-12-15T14:06:57.728Z",
+  "generatedAt": "2026-12-16T04:17:35.870Z",
   "sourceDir": "F:/DeskTop/网盘链接.txt; C:/Users/zhiwu/.codex/attachments/5fe01c05-d295-45d7-93b9-e083ff9e2f7e/pasted-text.txt; F:/DeskTop/国省考电子资料/百度网盘链接.txt",
   "missingSources": [],
   "totals": {
@@ -9,9 +9,9 @@ window.PAN_SEARCH_DATA = {
       "total": 1240
     },
     "unique": {
-      "quark": 1983,
+      "quark": 1989,
       "baidu": 628,
-      "total": 2611
+      "total": 2617
     },
     "duplicate": {
       "quark": 0,
@@ -89,21 +89,22 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r62",
+      "sourceTitle": "行测申论】花生十三合集(含飞扬申论)",
       "title": "行测申论 花生十三合集(含飞扬申论)",
+      "url": "https://pan.quark.cn/s/57b8463cebc3",
       "platform": "quark",
-      "url": "https://pan.quark.cn/s/17541d2a7802",
       "code": "",
-      "section": "公考类",
-      "context": "行测申论】花生十三合集(含飞扬申论) 链接：https://pan.quark.cn/s/17541d2a7802",
+      "section": "综合资料",
+      "context": "行测申论】花生十三合集(含飞扬申论)",
+      "createdAt": "2026-12-16T04:17:35.870Z",
+      "updatedAt": "2026-12-16T04:17:35.870Z",
       "sources": [
         {
-          "file": "网盘链接.txt",
-          "line": 184,
-          "section": "公考类"
+          "file": "quark-refresh-20261216",
+          "line": 7
         }
       ],
-      "searchText": "行测申论】花生十三合集(含飞扬申论) 公考类 行测申论】花生十三合集(含飞扬申论) 链接：https://pan.quark.cn/s/17541d2a7802 quark https://pan.quark.cn/s/17541d2a7802 行测申论 花生十三合集(含飞扬申论)",
-      "sourceTitle": "行测申论】花生十三合集(含飞扬申论)"
+      "searchText": "行测申论 花生十三合集(含飞扬申论) 行测申论】花生十三合集(含飞扬申论) 综合资料 https://pan.quark.cn/s/57b8463cebc3 夸克"
     },
     {
       "id": "r66",
@@ -697,21 +698,22 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r368",
+      "sourceTitle": "00、人民日报（成语积累逻辑填空）",
       "title": "人民日报（成语积累逻辑填空）",
+      "url": "https://pan.quark.cn/s/b0b3ccc17ac5",
       "platform": "quark",
-      "url": "https://pan.quark.cn/s/e098823cd332",
       "code": "",
-      "section": "其他类别考试",
-      "context": "00、人民日报（成语积累逻辑填空） 链接：https://pan.quark.cn/s/e098823cd332",
+      "section": "行测·职测",
+      "context": "00、人民日报（成语积累逻辑填空）",
+      "createdAt": "2026-12-16T04:17:35.870Z",
+      "updatedAt": "2026-12-16T04:17:35.870Z",
       "sources": [
         {
-          "file": "网盘链接.txt",
-          "line": 1102,
-          "section": "其他类别考试"
+          "file": "quark-refresh-20261216",
+          "line": 47
         }
       ],
-      "searchText": "00、人民日报（成语积累逻辑填空） 其他类别考试 00、人民日报（成语积累逻辑填空） 链接：https://pan.quark.cn/s/e098823cd332 夸克 网盘 网盘链接.txt 人民日报（成语积累逻辑填空）",
-      "sourceTitle": "00、人民日报（成语积累逻辑填空）"
+      "searchText": "人民日报（成语积累逻辑填空） 00、人民日报（成语积累逻辑填空） 行测·职测 https://pan.quark.cn/s/b0b3ccc17ac5 夸克"
     },
     {
       "id": "r369",
@@ -15478,21 +15480,22 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r1618",
+      "sourceTitle": "行测申论】超格合集(笔试+面试)",
       "title": "行测申论 超格合集(笔试+面试)",
+      "url": "https://pan.quark.cn/s/dbc52f1fd46c",
       "platform": "quark",
-      "url": "https://pan.quark.cn/s/afa0f6d6aa25",
       "code": "",
-      "section": "夸克批量新增",
-      "context": "夸克网盘批量导入：行测申论】超格合集(笔试+面试)",
+      "section": "综合资料",
+      "context": "行测申论】超格合集(笔试+面试)",
+      "createdAt": "2026-12-16T04:17:35.870Z",
+      "updatedAt": "2026-12-16T04:17:35.870Z",
       "sources": [
         {
-          "file": "admin-bulk-quark",
-          "line": 17,
-          "section": "夸克批量新增"
+          "file": "quark-refresh-20261216",
+          "line": 6
         }
       ],
-      "searchText": "行测申论】超格合集(笔试+面试) 夸克批量新增 夸克网盘批量导入：行测申论】超格合集(笔试+面试) quark https://pan.quark.cn/s/afa0f6d6aa25 行测申论 超格合集(笔试+面试)",
-      "sourceTitle": "行测申论】超格合集(笔试+面试)"
+      "searchText": "行测申论 超格合集(笔试+面试) 行测申论】超格合集(笔试+面试) 综合资料 https://pan.quark.cn/s/dbc52f1fd46c 夸克"
     },
     {
       "id": "r1635",
@@ -17154,20 +17157,20 @@ window.PAN_SEARCH_DATA = {
       "id": "r1797",
       "sourceTitle": "2027【省考】专区",
       "title": "2027 省考 专区",
-      "url": "https://pan.quark.cn/s/354c87aa5c5a",
+      "url": "https://pan.quark.cn/s/371f6443488f",
       "platform": "quark",
       "code": "",
       "section": "综合资料",
       "context": "2027【省考】专区",
       "createdAt": "2026-12-02T05:55:44.023Z",
-      "updatedAt": "2026-12-02T13:17:15.630Z",
+      "updatedAt": "2026-12-16T04:17:35.870Z",
       "sources": [
         {
-          "file": "quark-full-20261202",
-          "line": 34
+          "file": "quark-refresh-20261216",
+          "line": 27
         }
       ],
-      "searchText": "2027 省考 专区 2027【省考】专区 综合资料 https://pan.quark.cn/s/354c87aa5c5a 夸克"
+      "searchText": "2027 省考 专区 2027【省考】专区 综合资料 https://pan.quark.cn/s/371f6443488f 夸克"
     },
     {
       "id": "r1798",
@@ -17211,20 +17214,20 @@ window.PAN_SEARCH_DATA = {
       "id": "r1800",
       "sourceTitle": "2027国考真题及答案",
       "title": "2027国考真题及答案",
-      "url": "https://pan.quark.cn/s/44c3d9d39844",
+      "url": "https://pan.quark.cn/s/d17297550610",
       "platform": "quark",
       "code": "",
       "section": "真题·模考复盘",
       "context": "2027国考真题及答案",
       "createdAt": "2026-11-29T09:47:08.801Z",
-      "updatedAt": "2026-12-02T13:17:15.630Z",
+      "updatedAt": "2026-12-16T04:17:35.870Z",
       "sources": [
         {
-          "file": "quark-full-20261202",
-          "line": 43
+          "file": "quark-refresh-20261216",
+          "line": 33
         }
       ],
-      "searchText": "2027国考真题及答案 2027国考真题及答案 真题·模考复盘 https://pan.quark.cn/s/44c3d9d39844 夸克"
+      "searchText": "2027国考真题及答案 真题·模考复盘 https://pan.quark.cn/s/d17297550610 夸克"
     },
     {
       "id": "r1801",
@@ -17420,20 +17423,20 @@ window.PAN_SEARCH_DATA = {
       "id": "r1811",
       "sourceTitle": "申论+面试】天晓",
       "title": "申论+面试 天晓",
-      "url": "https://pan.quark.cn/s/131b488a7df2",
+      "url": "https://pan.quark.cn/s/8a8100f4bfee",
       "platform": "quark",
       "code": "",
       "section": "综合资料",
       "context": "申论+面试】天晓",
       "createdAt": "2026-12-02T13:17:15.630Z",
-      "updatedAt": "2026-12-02T13:17:15.630Z",
+      "updatedAt": "2026-12-16T04:17:35.870Z",
       "sources": [
         {
-          "file": "quark-full-20261202",
-          "line": 76
+          "file": "quark-refresh-20261216",
+          "line": 39
         }
       ],
-      "searchText": "申论+面试 天晓 申论+面试】天晓 综合资料 https://pan.quark.cn/s/131b488a7df2 夸克"
+      "searchText": "申论+面试 天晓 申论+面试】天晓 综合资料 https://pan.quark.cn/s/8a8100f4bfee 夸克"
     },
     {
       "id": "r1812",
@@ -20688,58 +20691,58 @@ window.PAN_SEARCH_DATA = {
       "id": "r2005",
       "sourceTitle": "行测】小Y在日记",
       "title": "行测 小Y在日记",
-      "url": "https://pan.quark.cn/s/1a66b8ea527a",
+      "url": "https://pan.quark.cn/s/9b3708b70611",
       "platform": "quark",
       "code": "",
       "section": "行测·职测",
       "context": "行测】小Y在日记",
       "createdAt": "2026-12-02T13:17:15.630Z",
-      "updatedAt": "2026-12-02T13:17:15.630Z",
+      "updatedAt": "2026-12-16T04:17:35.870Z",
       "sources": [
         {
-          "file": "quark-full-20261202",
-          "line": 592
+          "file": "quark-refresh-20261216",
+          "line": 32
         }
       ],
-      "searchText": "行测 小Y在日记 行测】小Y在日记 行测·职测 https://pan.quark.cn/s/1a66b8ea527a 夸克"
+      "searchText": "行测 小Y在日记 行测】小Y在日记 行测·职测 https://pan.quark.cn/s/9b3708b70611 夸克"
     },
     {
       "id": "r2006",
       "sourceTitle": "行测申论】刘文超&威猛公考（阿里木江）",
       "title": "行测申论 刘文超&威猛公考（阿里木江）",
-      "url": "https://pan.quark.cn/s/906ee9407acf",
+      "url": "https://pan.quark.cn/s/2a1be7bf4c7d",
       "platform": "quark",
       "code": "",
       "section": "综合资料",
       "context": "行测申论】刘文超&威猛公考（阿里木江）",
       "createdAt": "2026-12-02T13:17:15.630Z",
-      "updatedAt": "2026-12-02T13:17:15.630Z",
+      "updatedAt": "2026-12-16T04:17:35.870Z",
       "sources": [
         {
-          "file": "quark-full-20261202",
-          "line": 595
+          "file": "quark-refresh-20261216",
+          "line": 37
         }
       ],
-      "searchText": "行测申论 刘文超&威猛公考（阿里木江） 行测申论】刘文超&威猛公考（阿里木江） 综合资料 https://pan.quark.cn/s/906ee9407acf 夸克"
+      "searchText": "行测申论 刘文超&威猛公考（阿里木江） 行测申论】刘文超&威猛公考（阿里木江） 综合资料 https://pan.quark.cn/s/2a1be7bf4c7d 夸克"
     },
     {
       "id": "r2007",
       "sourceTitle": "模考复盘】陈怀安",
       "title": "模考复盘 陈怀安",
-      "url": "https://pan.quark.cn/s/5d7d1f0e1d14",
+      "url": "https://pan.quark.cn/s/7ed6a0dda930",
       "platform": "quark",
       "code": "",
       "section": "真题·模考复盘",
       "context": "模考复盘】陈怀安",
       "createdAt": "2026-12-02T13:17:15.630Z",
-      "updatedAt": "2026-12-02T13:17:15.630Z",
+      "updatedAt": "2026-12-16T04:17:35.870Z",
       "sources": [
         {
-          "file": "quark-full-20261202",
-          "line": 598
+          "file": "quark-refresh-20261216",
+          "line": 11
         }
       ],
-      "searchText": "模考复盘 陈怀安 模考复盘】陈怀安 真题·模考复盘 https://pan.quark.cn/s/5d7d1f0e1d14 夸克"
+      "searchText": "模考复盘 陈怀安 模考复盘】陈怀安 真题·模考复盘 https://pan.quark.cn/s/7ed6a0dda930 夸克"
     },
     {
       "id": "r2008",
@@ -20840,20 +20843,20 @@ window.PAN_SEARCH_DATA = {
       "id": "r2014",
       "sourceTitle": "行测申论】上岸村合集（笔试+面试）",
       "title": "行测申论 上岸村合集（笔试+面试）",
-      "url": "https://pan.quark.cn/s/6bb7e9119fee",
+      "url": "https://pan.quark.cn/s/ffc1f26822a6",
       "platform": "quark",
       "code": "",
       "section": "综合资料",
       "context": "行测申论】上岸村合集（笔试+面试）",
       "createdAt": "2026-12-02T13:17:15.630Z",
-      "updatedAt": "2026-12-02T13:17:15.630Z",
+      "updatedAt": "2026-12-16T04:17:35.870Z",
       "sources": [
         {
-          "file": "quark-full-20261202",
-          "line": 616
+          "file": "quark-refresh-20261216",
+          "line": 36
         }
       ],
-      "searchText": "行测申论 上岸村合集（笔试+面试） 行测申论】上岸村合集（笔试+面试） 综合资料 https://pan.quark.cn/s/6bb7e9119fee 夸克"
+      "searchText": "行测申论 上岸村合集（笔试+面试） 行测申论】上岸村合集（笔试+面试） 综合资料 https://pan.quark.cn/s/ffc1f26822a6 夸克"
     },
     {
       "id": "r2015",
@@ -21847,96 +21850,96 @@ window.PAN_SEARCH_DATA = {
       "id": "r2097",
       "sourceTitle": "政治+常识+公基+时政】小黑合集",
       "title": "政治+常识+公基+时政 小黑合集",
-      "url": "https://pan.quark.cn/s/2df0c0638edc",
+      "url": "https://pan.quark.cn/s/0912103911d6",
       "platform": "quark",
       "code": "",
       "section": "公基·时政·常识",
       "context": "政治+常识+公基+时政】小黑合集",
       "createdAt": "2026-12-02T13:17:15.630Z",
-      "updatedAt": "2026-12-02T13:17:15.630Z",
+      "updatedAt": "2026-12-16T04:17:35.870Z",
       "sources": [
         {
-          "file": "quark-full-20261202",
-          "line": 775
+          "file": "quark-refresh-20261216",
+          "line": 8
         }
       ],
-      "searchText": "政治+常识+公基+时政 小黑合集 政治+常识+公基+时政】小黑合集 公基·时政·常识 https://pan.quark.cn/s/2df0c0638edc 夸克"
+      "searchText": "政治+常识+公基+时政 小黑合集 政治+常识+公基+时政】小黑合集 公基·时政·常识 https://pan.quark.cn/s/0912103911d6 夸克"
     },
     {
       "id": "r2098",
       "sourceTitle": "政治+常识+公基+时政】李铁合集",
       "title": "政治+常识+公基+时政 李铁合集",
-      "url": "https://pan.quark.cn/s/742d75c38628",
+      "url": "https://pan.quark.cn/s/6eb1e65565c8",
       "platform": "quark",
       "code": "",
       "section": "公基·时政·常识",
       "context": "政治+常识+公基+时政】李铁合集",
       "createdAt": "2026-12-02T13:17:15.630Z",
-      "updatedAt": "2026-12-02T13:17:15.630Z",
+      "updatedAt": "2026-12-16T04:17:35.870Z",
       "sources": [
         {
-          "file": "quark-full-20261202",
-          "line": 778
+          "file": "quark-refresh-20261216",
+          "line": 23
         }
       ],
-      "searchText": "政治+常识+公基+时政 李铁合集 政治+常识+公基+时政】李铁合集 公基·时政·常识 https://pan.quark.cn/s/742d75c38628 夸克"
+      "searchText": "政治+常识+公基+时政 李铁合集 政治+常识+公基+时政】李铁合集 公基·时政·常识 https://pan.quark.cn/s/6eb1e65565c8 夸克"
     },
     {
       "id": "r2099",
       "sourceTitle": "公基+时政】马克合集",
       "title": "公基+时政 马克合集",
-      "url": "https://pan.quark.cn/s/46a2b460427d",
+      "url": "https://pan.quark.cn/s/9fb107e3a0a6",
       "platform": "quark",
       "code": "",
       "section": "公基·时政·常识",
       "context": "公基+时政】马克合集",
       "createdAt": "2026-12-02T13:17:15.630Z",
-      "updatedAt": "2026-12-02T13:17:15.630Z",
+      "updatedAt": "2026-12-16T04:17:35.870Z",
       "sources": [
         {
-          "file": "quark-full-20261202",
-          "line": 781
+          "file": "quark-refresh-20261216",
+          "line": 41
         }
       ],
-      "searchText": "公基+时政 马克合集 公基+时政】马克合集 公基·时政·常识 https://pan.quark.cn/s/46a2b460427d 夸克"
+      "searchText": "公基+时政 马克合集 公基+时政】马克合集 公基·时政·常识 https://pan.quark.cn/s/9fb107e3a0a6 夸克"
     },
     {
       "id": "r2100",
       "sourceTitle": "公基+时政】秦明合集",
       "title": "公基+时政 秦明合集",
-      "url": "https://pan.quark.cn/s/d3f4957f7b4b",
+      "url": "https://pan.quark.cn/s/98b721624a1c",
       "platform": "quark",
       "code": "",
       "section": "公基·时政·常识",
       "context": "公基+时政】秦明合集",
       "createdAt": "2026-12-02T13:17:15.630Z",
-      "updatedAt": "2026-12-02T13:17:15.630Z",
+      "updatedAt": "2026-12-16T04:17:35.870Z",
       "sources": [
         {
-          "file": "quark-full-20261202",
-          "line": 784
+          "file": "quark-refresh-20261216",
+          "line": 5
         }
       ],
-      "searchText": "公基+时政 秦明合集 公基+时政】秦明合集 公基·时政·常识 https://pan.quark.cn/s/d3f4957f7b4b 夸克"
+      "searchText": "公基+时政 秦明合集 公基+时政】秦明合集 公基·时政·常识 https://pan.quark.cn/s/98b721624a1c 夸克"
     },
     {
       "id": "r2101",
       "sourceTitle": "2027杨攀政治理论素养课-精读《求是》",
       "title": "2027杨攀政治理论素养课-精读《求是》",
-      "url": "https://pan.quark.cn/s/b4ac5dbd438e",
+      "url": "https://pan.quark.cn/s/7892be1aa0c3",
       "platform": "quark",
       "code": "",
       "section": "公基·时政·常识",
       "context": "2027杨攀政治理论素养课-精读《求是》",
       "createdAt": "2026-12-02T13:17:15.630Z",
-      "updatedAt": "2026-12-02T13:17:15.630Z",
+      "updatedAt": "2026-12-16T04:17:35.870Z",
       "sources": [
         {
-          "file": "quark-full-20261202",
-          "line": 787
+          "file": "quark-refresh-20261216",
+          "line": 45
         }
       ],
-      "searchText": "2027杨攀政治理论素养课-精读《求是》 2027杨攀政治理论素养课-精读《求是》 公基·时政·常识 https://pan.quark.cn/s/b4ac5dbd438e 夸克"
+      "searchText": "2027杨攀政治理论素养课-精读《求是》 公基·时政·常识 https://pan.quark.cn/s/7892be1aa0c3 夸克"
     },
     {
       "id": "r2102",
@@ -24754,20 +24757,20 @@ window.PAN_SEARCH_DATA = {
       "id": "r2371",
       "sourceTitle": "申论+面试】半月谈合集",
       "title": "申论+面试 半月谈合集",
-      "url": "https://pan.quark.cn/s/c06604b8f298",
+      "url": "https://pan.quark.cn/s/5fcf2fb0f943",
       "platform": "quark",
       "code": "",
       "section": "综合资料",
       "context": "申论+面试】半月谈合集",
       "createdAt": "2026-12-02T13:17:15.630Z",
-      "updatedAt": "2026-12-02T13:17:15.630Z",
+      "updatedAt": "2026-12-16T04:17:35.870Z",
       "sources": [
         {
-          "file": "quark-full-20261202",
-          "line": 1234
+          "file": "quark-refresh-20261216",
+          "line": 28
         }
       ],
-      "searchText": "申论+面试 半月谈合集 申论+面试】半月谈合集 综合资料 https://pan.quark.cn/s/c06604b8f298 夸克"
+      "searchText": "申论+面试 半月谈合集 申论+面试】半月谈合集 综合资料 https://pan.quark.cn/s/5fcf2fb0f943 夸克"
     },
     {
       "id": "r2372",
@@ -24792,134 +24795,134 @@ window.PAN_SEARCH_DATA = {
       "id": "r2373",
       "sourceTitle": "申论】隔壁班王老师合集",
       "title": "申论 隔壁班王老师合集",
-      "url": "https://pan.quark.cn/s/97bd6239c913",
+      "url": "https://pan.quark.cn/s/5ee6b09aa236",
       "platform": "quark",
       "code": "",
       "section": "申论",
       "context": "申论】隔壁班王老师合集",
       "createdAt": "2026-12-02T13:17:15.630Z",
-      "updatedAt": "2026-12-02T13:17:15.630Z",
+      "updatedAt": "2026-12-16T04:17:35.870Z",
       "sources": [
         {
-          "file": "quark-full-20261202",
-          "line": 1240
+          "file": "quark-refresh-20261216",
+          "line": 29
         }
       ],
-      "searchText": "申论 隔壁班王老师合集 申论】隔壁班王老师合集 申论 https://pan.quark.cn/s/97bd6239c913 夸克"
+      "searchText": "申论 隔壁班王老师合集 申论】隔壁班王老师合集 申论 https://pan.quark.cn/s/5ee6b09aa236 夸克"
     },
     {
       "id": "r2374",
       "sourceTitle": "申论+面试】相丽君合集",
       "title": "申论+面试 相丽君合集",
-      "url": "https://pan.quark.cn/s/be46191687c9",
+      "url": "https://pan.quark.cn/s/a5afdf106e66",
       "platform": "quark",
       "code": "",
       "section": "综合资料",
       "context": "申论+面试】相丽君合集",
       "createdAt": "2026-12-02T13:17:15.630Z",
-      "updatedAt": "2026-12-02T13:17:15.630Z",
+      "updatedAt": "2026-12-16T04:17:35.870Z",
       "sources": [
         {
-          "file": "quark-full-20261202",
-          "line": 1243
+          "file": "quark-refresh-20261216",
+          "line": 21
         }
       ],
-      "searchText": "申论+面试 相丽君合集 申论+面试】相丽君合集 综合资料 https://pan.quark.cn/s/be46191687c9 夸克"
+      "searchText": "申论+面试 相丽君合集 申论+面试】相丽君合集 综合资料 https://pan.quark.cn/s/a5afdf106e66 夸克"
     },
     {
       "id": "r2375",
       "sourceTitle": "申论】白鹭合集",
       "title": "申论 白鹭合集",
-      "url": "https://pan.quark.cn/s/8604ee489b78",
+      "url": "https://pan.quark.cn/s/a6e5d618c486",
       "platform": "quark",
       "code": "",
       "section": "申论",
       "context": "申论】白鹭合集",
       "createdAt": "2026-12-02T13:17:15.630Z",
-      "updatedAt": "2026-12-02T13:17:15.630Z",
+      "updatedAt": "2026-12-16T04:17:35.870Z",
       "sources": [
         {
-          "file": "quark-full-20261202",
-          "line": 1246
+          "file": "quark-refresh-20261216",
+          "line": 38
         }
       ],
-      "searchText": "申论 白鹭合集 申论】白鹭合集 申论 https://pan.quark.cn/s/8604ee489b78 夸克"
+      "searchText": "申论 白鹭合集 申论】白鹭合集 申论 https://pan.quark.cn/s/a6e5d618c486 夸克"
     },
     {
       "id": "r2376",
       "sourceTitle": "申论+面试】小马哥合集",
       "title": "申论+面试 小马哥合集",
-      "url": "https://pan.quark.cn/s/1a281605b5df",
+      "url": "https://pan.quark.cn/s/b5bf2b2aaa72",
       "platform": "quark",
       "code": "",
       "section": "综合资料",
       "context": "申论+面试】小马哥合集",
       "createdAt": "2026-12-02T13:17:15.630Z",
-      "updatedAt": "2026-12-02T13:17:15.630Z",
+      "updatedAt": "2026-12-16T04:17:35.870Z",
       "sources": [
         {
-          "file": "quark-full-20261202",
-          "line": 1249
+          "file": "quark-refresh-20261216",
+          "line": 40
         }
       ],
-      "searchText": "申论+面试 小马哥合集 申论+面试】小马哥合集 综合资料 https://pan.quark.cn/s/1a281605b5df 夸克"
+      "searchText": "申论+面试 小马哥合集 申论+面试】小马哥合集 综合资料 https://pan.quark.cn/s/b5bf2b2aaa72 夸克"
     },
     {
       "id": "r2378",
       "sourceTitle": "申论+面试】袁东合集",
       "title": "申论+面试 袁东合集",
-      "url": "https://pan.quark.cn/s/4a15cf1ddf66",
+      "url": "https://pan.quark.cn/s/860f2869a84c",
       "platform": "quark",
       "code": "",
       "section": "综合资料",
       "context": "申论+面试】袁东合集",
       "createdAt": "2026-12-02T13:17:15.630Z",
-      "updatedAt": "2026-12-02T13:17:15.630Z",
+      "updatedAt": "2026-12-16T04:17:35.870Z",
       "sources": [
         {
-          "file": "quark-full-20261202",
-          "line": 1252
+          "file": "quark-refresh-20261216",
+          "line": 22
         }
       ],
-      "searchText": "申论+面试 袁东合集 申论+面试】袁东合集 综合资料 https://pan.quark.cn/s/4a15cf1ddf66 夸克"
+      "searchText": "申论+面试 袁东合集 申论+面试】袁东合集 综合资料 https://pan.quark.cn/s/860f2869a84c 夸克"
     },
     {
       "id": "r2379",
       "sourceTitle": "申论】杨天明张琦：天琦",
       "title": "申论 杨天明张琦：天琦",
-      "url": "https://pan.quark.cn/s/634b8b5c8dc2",
+      "url": "https://pan.quark.cn/s/a4e81d59bdbb",
       "platform": "quark",
       "code": "",
       "section": "申论",
       "context": "申论】杨天明张琦：天琦",
       "createdAt": "2026-12-02T13:17:15.630Z",
-      "updatedAt": "2026-12-02T13:17:15.630Z",
+      "updatedAt": "2026-12-16T04:17:35.870Z",
       "sources": [
         {
-          "file": "quark-full-20261202",
-          "line": 1255
+          "file": "quark-refresh-20261216",
+          "line": 12
         }
       ],
-      "searchText": "申论 杨天明张琦：天琦 申论】杨天明张琦：天琦 申论 https://pan.quark.cn/s/634b8b5c8dc2 夸克"
+      "searchText": "申论 杨天明张琦：天琦 申论】杨天明张琦：天琦 申论 https://pan.quark.cn/s/a4e81d59bdbb 夸克"
     },
     {
       "id": "r2380",
       "sourceTitle": "2027kiwi申论全程班",
       "title": "2027kiwi申论全程班",
-      "url": "https://pan.quark.cn/s/0b4fc04f64e9",
+      "url": "https://pan.quark.cn/s/e9f4be121716",
       "platform": "quark",
       "code": "",
       "section": "申论",
       "context": "2027kiwi申论全程班",
       "createdAt": "2026-12-02T13:17:15.630Z",
-      "updatedAt": "2026-12-02T13:17:15.630Z",
+      "updatedAt": "2026-12-16T04:17:35.870Z",
       "sources": [
         {
-          "file": "quark-full-20261202",
-          "line": 1258
+          "file": "quark-refresh-20261216",
+          "line": 46
         }
       ],
-      "searchText": "2027kiwi申论全程班 2027kiwi申论全程班 申论 https://pan.quark.cn/s/0b4fc04f64e9 夸克"
+      "searchText": "2027kiwi申论全程班 申论 https://pan.quark.cn/s/e9f4be121716 夸克"
     },
     {
       "id": "r2381",
@@ -28915,39 +28918,39 @@ window.PAN_SEARCH_DATA = {
       "id": "r2745",
       "sourceTitle": "资料分析速算技巧",
       "title": "资料分析速算技巧",
-      "url": "https://pan.quark.cn/s/6bfa3bd3b728",
+      "url": "https://pan.quark.cn/s/7477423a137c",
       "platform": "quark",
       "code": "",
       "section": "行测·职测",
       "context": "资料分析速算技巧",
       "createdAt": "2026-12-02T13:17:15.630Z",
-      "updatedAt": "2026-12-02T13:17:15.630Z",
+      "updatedAt": "2026-12-16T04:17:35.870Z",
       "sources": [
         {
-          "file": "quark-full-20261202",
-          "line": 1891
+          "file": "quark-refresh-20261216",
+          "line": 30
         }
       ],
-      "searchText": "资料分析速算技巧 资料分析速算技巧 行测·职测 https://pan.quark.cn/s/6bfa3bd3b728 夸克"
+      "searchText": "资料分析速算技巧 行测·职测 https://pan.quark.cn/s/7477423a137c 夸克"
     },
     {
       "id": "r2746",
       "sourceTitle": "数资】高照合集",
       "title": "数资 高照合集",
-      "url": "https://pan.quark.cn/s/c5014a40034d",
+      "url": "https://pan.quark.cn/s/e70f7337d164",
       "platform": "quark",
       "code": "",
       "section": "行测·职测",
       "context": "数资】高照合集",
       "createdAt": "2026-12-02T13:17:15.630Z",
-      "updatedAt": "2026-12-02T13:17:15.630Z",
+      "updatedAt": "2026-12-16T04:17:35.870Z",
       "sources": [
         {
-          "file": "quark-full-20261202",
-          "line": 1894
+          "file": "quark-refresh-20261216",
+          "line": 34
         }
       ],
-      "searchText": "数资 高照合集 数资】高照合集 行测·职测 https://pan.quark.cn/s/c5014a40034d 夸克"
+      "searchText": "数资 高照合集 数资】高照合集 行测·职测 https://pan.quark.cn/s/e70f7337d164 夸克"
     },
     {
       "id": "r2747",
@@ -29086,20 +29089,20 @@ window.PAN_SEARCH_DATA = {
       "id": "r2754",
       "sourceTitle": "速算】高照抖音速算直播课",
       "title": "速算 高照抖音速算直播课",
-      "url": "https://pan.quark.cn/s/2c01b130abae",
+      "url": "https://pan.quark.cn/s/43f13634f710",
       "platform": "quark",
       "code": "",
       "section": "行测·职测",
       "context": "速算】高照抖音速算直播课",
       "createdAt": "2026-12-02T13:17:15.630Z",
-      "updatedAt": "2026-12-02T13:17:15.630Z",
+      "updatedAt": "2026-12-16T04:17:35.870Z",
       "sources": [
         {
-          "file": "quark-full-20261202",
-          "line": 1918
+          "file": "quark-refresh-20261216",
+          "line": 31
         }
       ],
-      "searchText": "速算 高照抖音速算直播课 速算】高照抖音速算直播课 行测·职测 https://pan.quark.cn/s/2c01b130abae 夸克"
+      "searchText": "速算 高照抖音速算直播课 速算】高照抖音速算直播课 行测·职测 https://pan.quark.cn/s/43f13634f710 夸克"
     },
     {
       "id": "r2755",
@@ -29542,20 +29545,20 @@ window.PAN_SEARCH_DATA = {
       "id": "r2796",
       "sourceTitle": "判断】龙飞合集",
       "title": "判断 龙飞合集",
-      "url": "https://pan.quark.cn/s/d8f484d02e2a",
+      "url": "https://pan.quark.cn/s/54cb38d66c2a",
       "platform": "quark",
       "code": "",
-      "section": "综合资料",
+      "section": "行测·职测",
       "context": "判断】龙飞合集",
       "createdAt": "2026-12-02T13:17:15.630Z",
-      "updatedAt": "2026-12-02T13:17:15.630Z",
+      "updatedAt": "2026-12-16T04:17:35.870Z",
       "sources": [
         {
-          "file": "quark-full-20261202",
-          "line": 1990
+          "file": "quark-refresh-20261216",
+          "line": 20
         }
       ],
-      "searchText": "判断 龙飞合集 判断】龙飞合集 综合资料 https://pan.quark.cn/s/d8f484d02e2a 夸克"
+      "searchText": "判断 龙飞合集 判断】龙飞合集 行测·职测 https://pan.quark.cn/s/54cb38d66c2a 夸克"
     },
     {
       "id": "r2797",
@@ -30112,39 +30115,39 @@ window.PAN_SEARCH_DATA = {
       "id": "r2843",
       "sourceTitle": "言语】大懒猫言语合集",
       "title": "言语 大懒猫言语合集",
-      "url": "https://pan.quark.cn/s/77033392a118",
+      "url": "https://pan.quark.cn/s/4286912b4e9d",
       "platform": "quark",
       "code": "",
       "section": "行测·职测",
       "context": "言语】大懒猫言语合集",
       "createdAt": "2026-12-02T13:17:15.630Z",
-      "updatedAt": "2026-12-02T13:17:15.630Z",
+      "updatedAt": "2026-12-16T04:17:35.870Z",
       "sources": [
         {
-          "file": "quark-full-20261202",
-          "line": 2080
+          "file": "quark-refresh-20261216",
+          "line": 9
         }
       ],
-      "searchText": "言语 大懒猫言语合集 言语】大懒猫言语合集 行测·职测 https://pan.quark.cn/s/77033392a118 夸克"
+      "searchText": "言语 大懒猫言语合集 言语】大懒猫言语合集 行测·职测 https://pan.quark.cn/s/4286912b4e9d 夸克"
     },
     {
       "id": "r2844",
       "sourceTitle": "言语】雨菲（上岸村）",
       "title": "言语 雨菲（上岸村）",
-      "url": "https://pan.quark.cn/s/26ad6fffe03f",
+      "url": "https://pan.quark.cn/s/384ed0387845",
       "platform": "quark",
       "code": "",
       "section": "行测·职测",
       "context": "言语】雨菲（上岸村）",
       "createdAt": "2026-12-02T13:17:15.630Z",
-      "updatedAt": "2026-12-02T13:17:15.630Z",
+      "updatedAt": "2026-12-16T04:17:35.870Z",
       "sources": [
         {
-          "file": "quark-full-20261202",
-          "line": 2083
+          "file": "quark-refresh-20261216",
+          "line": 43
         }
       ],
-      "searchText": "言语 雨菲（上岸村） 言语】雨菲（上岸村） 行测·职测 https://pan.quark.cn/s/26ad6fffe03f 夸克"
+      "searchText": "言语 雨菲（上岸村） 言语】雨菲（上岸村） 行测·职测 https://pan.quark.cn/s/384ed0387845 夸克"
     },
     {
       "id": "r2845",
@@ -33456,20 +33459,20 @@ window.PAN_SEARCH_DATA = {
       "id": "r3100",
       "sourceTitle": "申论】2026国省考忠政申论小巨人班",
       "title": "申论 2026国省考忠政申论小巨人班",
-      "url": "https://pan.quark.cn/s/6c7971feaae5",
+      "url": "https://pan.quark.cn/s/2795e4d010a4",
       "platform": "quark",
       "code": "",
       "section": "申论",
       "context": "申论】2026国省考忠政申论小巨人班",
       "createdAt": "2026-12-02T13:17:15.630Z",
-      "updatedAt": "2026-12-02T13:17:15.630Z",
+      "updatedAt": "2026-12-16T04:17:35.870Z",
       "sources": [
         {
-          "file": "quark-full-20261202",
-          "line": 2608
+          "file": "quark-refresh-20261216",
+          "line": 24
         }
       ],
-      "searchText": "申论 2026国省考忠政申论小巨人班 申论】2026国省考忠政申论小巨人班 申论 https://pan.quark.cn/s/6c7971feaae5 夸克"
+      "searchText": "申论 2026国省考忠政申论小巨人班 申论】2026国省考忠政申论小巨人班 申论 https://pan.quark.cn/s/2795e4d010a4 夸克"
     },
     {
       "id": "r3101",
@@ -33494,20 +33497,20 @@ window.PAN_SEARCH_DATA = {
       "id": "r3102",
       "sourceTitle": "时政】2026四海冯泽全年时政课",
       "title": "时政 2026四海冯泽全年时政课",
-      "url": "https://pan.quark.cn/s/944ee6ee1676",
+      "url": "https://pan.quark.cn/s/96ab89c0e5d7",
       "platform": "quark",
       "code": "",
       "section": "公基·时政·常识",
       "context": "时政】2026四海冯泽全年时政课",
       "createdAt": "2026-12-02T13:17:15.630Z",
-      "updatedAt": "2026-12-02T13:17:15.630Z",
+      "updatedAt": "2026-12-16T04:17:35.870Z",
       "sources": [
         {
-          "file": "quark-full-20261202",
-          "line": 2614
+          "file": "quark-refresh-20261216",
+          "line": 44
         }
       ],
-      "searchText": "时政 2026四海冯泽全年时政课 时政】2026四海冯泽全年时政课 公基·时政·常识 https://pan.quark.cn/s/944ee6ee1676 夸克"
+      "searchText": "时政 2026四海冯泽全年时政课 时政】2026四海冯泽全年时政课 公基·时政·常识 https://pan.quark.cn/s/96ab89c0e5d7 夸克"
     },
     {
       "id": "r3103",
@@ -35261,39 +35264,39 @@ window.PAN_SEARCH_DATA = {
       "id": "r3204",
       "sourceTitle": "公专】2027母志文公专",
       "title": "公专 2027母志文公专",
-      "url": "https://pan.quark.cn/s/407c01143121",
+      "url": "https://pan.quark.cn/s/0b418ea9bd6b",
       "platform": "quark",
       "code": "",
       "section": "专项考试",
       "context": "公专】2027母志文公专",
       "createdAt": "2026-12-02T13:17:15.630Z",
-      "updatedAt": "2026-12-02T13:17:15.630Z",
+      "updatedAt": "2026-12-16T04:17:35.870Z",
       "sources": [
         {
-          "file": "quark-full-20261202",
-          "line": 2893
+          "file": "quark-refresh-20261216",
+          "line": 14
         }
       ],
-      "searchText": "公专 2027母志文公专 公专】2027母志文公专 专项考试 https://pan.quark.cn/s/407c01143121 夸克"
+      "searchText": "公专 2027母志文公专 公专】2027母志文公专 专项考试 https://pan.quark.cn/s/0b418ea9bd6b 夸克"
     },
     {
       "id": "r3205",
       "sourceTitle": "08】2027年超格启霖公安专业知识笔试系统班",
       "title": "08 2027年超格启霖公安专业知识笔试系统班",
-      "url": "https://pan.quark.cn/s/7b5b8ae92248",
+      "url": "https://pan.quark.cn/s/1526f197a0ed",
       "platform": "quark",
       "code": "",
       "section": "专项考试",
       "context": "08】2027年超格启霖公安专业知识笔试系统班",
       "createdAt": "2026-12-02T13:17:15.630Z",
-      "updatedAt": "2026-12-02T13:17:15.630Z",
+      "updatedAt": "2026-12-16T04:17:35.870Z",
       "sources": [
         {
-          "file": "quark-full-20261202",
-          "line": 2896
+          "file": "quark-refresh-20261216",
+          "line": 42
         }
       ],
-      "searchText": "08 2027年超格启霖公安专业知识笔试系统班 08】2027年超格启霖公安专业知识笔试系统班 专项考试 https://pan.quark.cn/s/7b5b8ae92248 夸克"
+      "searchText": "08 2027年超格启霖公安专业知识笔试系统班 08】2027年超格启霖公安专业知识笔试系统班 专项考试 https://pan.quark.cn/s/1526f197a0ed 夸克"
     },
     {
       "id": "r3206",
@@ -37769,20 +37772,20 @@ window.PAN_SEARCH_DATA = {
       "id": "r3384",
       "sourceTitle": "08】江苏事业单位",
       "title": "08 江苏事业单位",
-      "url": "https://pan.quark.cn/s/879f723e9948",
+      "url": "https://pan.quark.cn/s/e477e3ac0c5d",
       "platform": "quark",
       "code": "",
       "section": "事业单位",
       "context": "08】江苏事业单位",
       "createdAt": "2026-12-02T13:17:15.630Z",
-      "updatedAt": "2026-12-02T13:17:15.630Z",
+      "updatedAt": "2026-12-16T04:17:35.870Z",
       "sources": [
         {
-          "file": "quark-full-20261202",
-          "line": 3289
+          "file": "quark-refresh-20261216",
+          "line": 4
         }
       ],
-      "searchText": "08 江苏事业单位 08】江苏事业单位 事业单位 https://pan.quark.cn/s/879f723e9948 夸克"
+      "searchText": "08 江苏事业单位 08】江苏事业单位 事业单位 https://pan.quark.cn/s/e477e3ac0c5d 夸克"
     },
     {
       "id": "r3386",
@@ -38396,20 +38399,20 @@ window.PAN_SEARCH_DATA = {
       "id": "r3450",
       "sourceTitle": "2026江苏事业单位常识押题&思维技巧课【李卜",
       "title": "2026江苏事业单位常识押题&思维技巧课 李卜",
-      "url": "https://pan.quark.cn/s/702cd46823b9",
+      "url": "https://pan.quark.cn/s/462c481640c3",
       "platform": "quark",
       "code": "",
       "section": "公基·时政·常识",
       "context": "2026江苏事业单位常识押题&思维技巧课【李卜",
       "createdAt": "2026-12-02T13:17:15.630Z",
-      "updatedAt": "2026-12-02T13:17:15.630Z",
+      "updatedAt": "2026-12-16T04:17:35.870Z",
       "sources": [
         {
-          "file": "quark-full-20261202",
-          "line": 3388
+          "file": "quark-refresh-20261216",
+          "line": 2
         }
       ],
-      "searchText": "2026江苏事业单位常识押题&思维技巧课 李卜 2026江苏事业单位常识押题&思维技巧课【李卜 公基·时政·常识 https://pan.quark.cn/s/702cd46823b9 夸克"
+      "searchText": "2026江苏事业单位常识押题&思维技巧课 李卜 2026江苏事业单位常识押题&思维技巧课【李卜 公基·时政·常识 https://pan.quark.cn/s/462c481640c3 夸克"
     },
     {
       "id": "r3452",
@@ -38508,22 +38511,22 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r3462",
-      "sourceTitle": "2026年江苏事业单位北宋申论",
-      "title": "2026年江苏事业单位北宋申论",
-      "url": "https://pan.quark.cn/s/41b6d7f13a4b",
+      "sourceTitle": "2026江苏事业单位北宋申论",
+      "title": "2026江苏事业单位北宋申论",
+      "url": "https://pan.quark.cn/s/61d17f4b6bd4",
       "platform": "quark",
       "code": "",
       "section": "申论",
-      "context": "2026年江苏事业单位北宋申论",
+      "context": "2026江苏事业单位北宋申论",
       "createdAt": "2026-12-02T13:17:15.630Z",
-      "updatedAt": "2026-12-02T13:17:15.630Z",
+      "updatedAt": "2026-12-16T04:17:35.870Z",
       "sources": [
         {
-          "file": "quark-full-20261202",
-          "line": 3406
+          "file": "quark-refresh-20261216",
+          "line": 1
         }
       ],
-      "searchText": "2026年江苏事业单位北宋申论 2026年江苏事业单位北宋申论 申论 https://pan.quark.cn/s/41b6d7f13a4b 夸克"
+      "searchText": "2026江苏事业单位北宋申论 2026年江苏事业单位北宋申论 申论 https://pan.quark.cn/s/61d17f4b6bd4 夸克"
     },
     {
       "id": "r3464",
@@ -39631,39 +39634,39 @@ window.PAN_SEARCH_DATA = {
       "id": "r3568",
       "sourceTitle": "面试】卷心菜",
       "title": "面试 卷心菜",
-      "url": "https://pan.quark.cn/s/ffe895325d65",
+      "url": "https://pan.quark.cn/s/6f79a38399e6",
       "platform": "quark",
       "code": "",
       "section": "面试",
       "context": "面试】卷心菜",
       "createdAt": "2026-12-02T13:17:15.630Z",
-      "updatedAt": "2026-12-02T13:17:15.630Z",
+      "updatedAt": "2026-12-16T04:17:35.870Z",
       "sources": [
         {
-          "file": "quark-full-20261202",
-          "line": 3583
+          "file": "quark-refresh-20261216",
+          "line": 16
         }
       ],
-      "searchText": "面试 卷心菜 面试】卷心菜 面试 https://pan.quark.cn/s/ffe895325d65 夸克"
+      "searchText": "面试 卷心菜 面试】卷心菜 面试 https://pan.quark.cn/s/6f79a38399e6 夸克"
     },
     {
       "id": "r3569",
       "sourceTitle": "面试】老夏合集",
       "title": "面试 老夏合集",
-      "url": "https://pan.quark.cn/s/644a67c72fc3",
+      "url": "https://pan.quark.cn/s/fd4b4fa848ae",
       "platform": "quark",
       "code": "",
       "section": "面试",
       "context": "面试】老夏合集",
       "createdAt": "2026-12-02T13:17:15.630Z",
-      "updatedAt": "2026-12-02T13:17:15.630Z",
+      "updatedAt": "2026-12-16T04:17:35.870Z",
       "sources": [
         {
-          "file": "quark-full-20261202",
-          "line": 3586
+          "file": "quark-refresh-20261216",
+          "line": 13
         }
       ],
-      "searchText": "面试 老夏合集 面试】老夏合集 面试 https://pan.quark.cn/s/644a67c72fc3 夸克"
+      "searchText": "面试 老夏合集 面试】老夏合集 面试 https://pan.quark.cn/s/fd4b4fa848ae 夸克"
     },
     {
       "id": "r3570",
@@ -41417,20 +41420,20 @@ window.PAN_SEARCH_DATA = {
       "id": "r3662",
       "sourceTitle": "面试】卷心菜面试",
       "title": "面试 卷心菜面试",
-      "url": "https://pan.quark.cn/s/e043180b6b12",
+      "url": "https://pan.quark.cn/s/8dc866b7788a",
       "platform": "quark",
       "code": "",
       "section": "面试",
       "context": "面试】卷心菜面试",
       "createdAt": "2026-12-02T13:17:15.630Z",
-      "updatedAt": "2026-12-02T13:17:15.630Z",
+      "updatedAt": "2026-12-16T04:17:35.870Z",
       "sources": [
         {
-          "file": "quark-full-20261202",
-          "line": 3865
+          "file": "quark-refresh-20261216",
+          "line": 15
         }
       ],
-      "searchText": "面试 卷心菜面试 面试】卷心菜面试 面试 https://pan.quark.cn/s/e043180b6b12 夸克"
+      "searchText": "面试 卷心菜面试 面试】卷心菜面试 面试 https://pan.quark.cn/s/8dc866b7788a 夸克"
     },
     {
       "id": "r3663",
@@ -45103,39 +45106,39 @@ window.PAN_SEARCH_DATA = {
       "id": "r3993",
       "sourceTitle": "2026军队文职合集",
       "title": "2026军队文职合集",
-      "url": "https://pan.quark.cn/s/c6677ed59ace",
+      "url": "https://pan.quark.cn/s/6ec487472c07",
       "platform": "quark",
       "code": "",
       "section": "专项考试",
       "context": "2026军队文职合集",
       "createdAt": "2026-12-02T13:17:15.630Z",
-      "updatedAt": "2026-12-02T13:17:15.630Z",
+      "updatedAt": "2026-12-16T04:17:35.870Z",
       "sources": [
         {
-          "file": "quark-full-20261202",
-          "line": 4447
+          "file": "quark-refresh-20261216",
+          "line": 26
         }
       ],
-      "searchText": "2026军队文职合集 2026军队文职合集 专项考试 https://pan.quark.cn/s/c6677ed59ace 夸克"
+      "searchText": "2026军队文职合集 专项考试 https://pan.quark.cn/s/6ec487472c07 夸克"
     },
     {
       "id": "r3995",
       "sourceTitle": "2027军队文职合集",
       "title": "2027军队文职合集",
-      "url": "https://pan.quark.cn/s/034200c37628",
+      "url": "https://pan.quark.cn/s/fd7e2be1e306",
       "platform": "quark",
       "code": "",
       "section": "专项考试",
       "context": "2027军队文职合集",
       "createdAt": "2026-12-02T13:17:15.630Z",
-      "updatedAt": "2026-12-02T13:17:15.630Z",
+      "updatedAt": "2026-12-16T04:17:35.870Z",
       "sources": [
         {
-          "file": "quark-full-20261202",
-          "line": 4450
+          "file": "quark-refresh-20261216",
+          "line": 10
         }
       ],
-      "searchText": "2027军队文职合集 2027军队文职合集 专项考试 https://pan.quark.cn/s/034200c37628 夸克"
+      "searchText": "2027军队文职合集 专项考试 https://pan.quark.cn/s/fd7e2be1e306 夸克"
     },
     {
       "id": "r3997",
@@ -48100,9 +48103,365 @@ window.PAN_SEARCH_DATA = {
         }
       ],
       "searchText": "软考报考流程指南.pdf 软考报考流程指南.pdf 软考 https://pan.quark.cn/s/167e76191bb0 夸克"
+    },
+    {
+      "id": "r4173",
+      "sourceTitle": "2026江苏事业单位系统班（综合知识和能力素质）",
+      "title": "2026江苏事业单位系统班（综合知识和能力素质）",
+      "url": "https://pan.quark.cn/s/0ec4821a5820",
+      "platform": "quark",
+      "code": "",
+      "section": "事业单位",
+      "context": "2026江苏事业单位系统班（综合知识和能力素质）",
+      "createdAt": "2026-12-16T04:17:35.870Z",
+      "updatedAt": "2026-12-16T04:17:35.870Z",
+      "sources": [
+        {
+          "file": "quark-refresh-20261216",
+          "line": 3
+        }
+      ],
+      "searchText": "2026江苏事业单位系统班（综合知识和能力素质） 事业单位 https://pan.quark.cn/s/0ec4821a5820 夸克"
+    },
+    {
+      "id": "r4174",
+      "sourceTitle": "16】高校辅导员",
+      "title": "高校辅导员",
+      "url": "https://pan.quark.cn/s/e198375c6311",
+      "platform": "quark",
+      "code": "",
+      "section": "教招",
+      "context": "16】高校辅导员",
+      "createdAt": "2026-12-07T08:09:43.315Z",
+      "updatedAt": "2026-12-16T04:17:35.870Z",
+      "sources": [
+        {
+          "file": "quark-refresh-20261216",
+          "line": 17
+        }
+      ],
+      "searchText": "高校辅导员 16】高校辅导员 教招 https://pan.quark.cn/s/e198375c6311 夸克"
+    },
+    {
+      "id": "r4175",
+      "sourceTitle": "2027省考真题及答案（126小联考）",
+      "title": "2027省考真题及答案（126小联考）",
+      "url": "https://pan.quark.cn/s/c0a98ef9e317",
+      "platform": "quark",
+      "code": "",
+      "section": "真题·模考复盘",
+      "context": "2027省考真题及答案（126小联考）",
+      "createdAt": "2026-12-06T14:44:19.786Z",
+      "updatedAt": "2026-12-16T04:17:35.870Z",
+      "sources": [
+        {
+          "file": "quark-refresh-20261216",
+          "line": 18
+        }
+      ],
+      "searchText": "2027省考真题及答案（126小联考） 真题·模考复盘 https://pan.quark.cn/s/c0a98ef9e317 夸克"
+    },
+    {
+      "id": "r4176",
+      "sourceTitle": "韩剧】好搭档 第二季(3)",
+      "title": "韩剧 好搭档 第二季(3)",
+      "url": "https://pan.quark.cn/s/7ba1a7a26ea6",
+      "platform": "quark",
+      "code": "",
+      "section": "影视与音乐",
+      "context": "韩剧】好搭档 第二季(3)",
+      "createdAt": "2026-12-16T04:17:35.870Z",
+      "updatedAt": "2026-12-16T04:17:35.870Z",
+      "sources": [
+        {
+          "file": "quark-refresh-20261216",
+          "line": 19
+        }
+      ],
+      "searchText": "韩剧 好搭档 第二季(3) 韩剧】好搭档 第二季(3) 影视与音乐 https://pan.quark.cn/s/7ba1a7a26ea6 夸克"
+    },
+    {
+      "id": "r4177",
+      "sourceTitle": "行测申论】上岸村名师合集",
+      "title": "行测申论 上岸村名师合集",
+      "url": "https://pan.quark.cn/s/85ccd5e2b93b",
+      "platform": "quark",
+      "code": "",
+      "section": "综合资料",
+      "context": "行测申论】上岸村名师合集",
+      "createdAt": "2026-12-16T04:17:35.870Z",
+      "updatedAt": "2026-12-16T04:17:35.870Z",
+      "sources": [
+        {
+          "file": "quark-refresh-20261216",
+          "line": 25
+        }
+      ],
+      "searchText": "行测申论 上岸村名师合集 行测申论】上岸村名师合集 综合资料 https://pan.quark.cn/s/85ccd5e2b93b 夸克"
+    },
+    {
+      "id": "r4178",
+      "sourceTitle": "最新电子资料包",
+      "title": "最新电子资料包",
+      "url": "https://pan.quark.cn/s/a1753d1fd219",
+      "platform": "quark",
+      "code": "",
+      "section": "综合资料",
+      "context": "最新电子资料包",
+      "createdAt": "2026-12-16T04:17:35.870Z",
+      "updatedAt": "2026-12-16T04:17:35.870Z",
+      "sources": [
+        {
+          "file": "quark-refresh-20261216",
+          "line": 35
+        }
+      ],
+      "searchText": "最新电子资料包 综合资料 https://pan.quark.cn/s/a1753d1fd219 夸克"
     }
   ],
   "updateBatches": [
+    {
+      "id": "quark-0e48ebc018030761980e731d",
+      "platform": "quark",
+      "publishedAt": "2026-12-16T04:17:35.870Z",
+      "entries": [
+        {
+          "title": "2026江苏事业单位北宋申论",
+          "url": "https://pan.quark.cn/s/61d17f4b6bd4",
+          "code": ""
+        },
+        {
+          "title": "2026江苏事业单位常识押题&思维技巧课 李卜",
+          "url": "https://pan.quark.cn/s/462c481640c3",
+          "code": ""
+        },
+        {
+          "title": "2026江苏事业单位系统班（综合知识和能力素质）",
+          "url": "https://pan.quark.cn/s/0ec4821a5820",
+          "code": ""
+        },
+        {
+          "title": "江苏事业单位",
+          "url": "https://pan.quark.cn/s/e477e3ac0c5d",
+          "code": ""
+        },
+        {
+          "title": "公基+时政 秦明合集",
+          "url": "https://pan.quark.cn/s/98b721624a1c",
+          "code": ""
+        },
+        {
+          "title": "行测申论 超格合集(笔试+面试)",
+          "url": "https://pan.quark.cn/s/dbc52f1fd46c",
+          "code": ""
+        },
+        {
+          "title": "行测申论 花生十三合集(含飞扬申论)",
+          "url": "https://pan.quark.cn/s/57b8463cebc3",
+          "code": ""
+        },
+        {
+          "title": "政治+常识+公基+时政 小黑合集",
+          "url": "https://pan.quark.cn/s/0912103911d6",
+          "code": ""
+        },
+        {
+          "title": "言语 大懒猫言语合集",
+          "url": "https://pan.quark.cn/s/4286912b4e9d",
+          "code": ""
+        },
+        {
+          "title": "2027军队文职合集",
+          "url": "https://pan.quark.cn/s/fd7e2be1e306",
+          "code": ""
+        },
+        {
+          "title": "模考复盘 陈怀安",
+          "url": "https://pan.quark.cn/s/7ed6a0dda930",
+          "code": ""
+        },
+        {
+          "title": "申论 杨天明张琦：天琦",
+          "url": "https://pan.quark.cn/s/a4e81d59bdbb",
+          "code": ""
+        },
+        {
+          "title": "面试 老夏合集",
+          "url": "https://pan.quark.cn/s/fd4b4fa848ae",
+          "code": ""
+        },
+        {
+          "title": "公专 2027母志文公专",
+          "url": "https://pan.quark.cn/s/0b418ea9bd6b",
+          "code": ""
+        },
+        {
+          "title": "面试 卷心菜面试",
+          "url": "https://pan.quark.cn/s/8dc866b7788a",
+          "code": ""
+        },
+        {
+          "title": "面试 卷心菜",
+          "url": "https://pan.quark.cn/s/6f79a38399e6",
+          "code": ""
+        },
+        {
+          "title": "高校辅导员",
+          "url": "https://pan.quark.cn/s/e198375c6311",
+          "code": ""
+        },
+        {
+          "title": "2027省考真题及答案（126小联考）",
+          "url": "https://pan.quark.cn/s/c0a98ef9e317",
+          "code": ""
+        },
+        {
+          "title": "韩剧 好搭档 第二季(3)",
+          "url": "https://pan.quark.cn/s/7ba1a7a26ea6",
+          "code": ""
+        },
+        {
+          "title": "判断 龙飞合集",
+          "url": "https://pan.quark.cn/s/54cb38d66c2a",
+          "code": ""
+        },
+        {
+          "title": "申论+面试 相丽君合集",
+          "url": "https://pan.quark.cn/s/a5afdf106e66",
+          "code": ""
+        },
+        {
+          "title": "申论+面试 袁东合集",
+          "url": "https://pan.quark.cn/s/860f2869a84c",
+          "code": ""
+        },
+        {
+          "title": "政治+常识+公基+时政 李铁合集",
+          "url": "https://pan.quark.cn/s/6eb1e65565c8",
+          "code": ""
+        },
+        {
+          "title": "申论 2026国省考忠政申论小巨人班",
+          "url": "https://pan.quark.cn/s/2795e4d010a4",
+          "code": ""
+        },
+        {
+          "title": "行测申论 上岸村名师合集",
+          "url": "https://pan.quark.cn/s/85ccd5e2b93b",
+          "code": ""
+        },
+        {
+          "title": "2026军队文职合集",
+          "url": "https://pan.quark.cn/s/6ec487472c07",
+          "code": ""
+        },
+        {
+          "title": "2027 省考 专区",
+          "url": "https://pan.quark.cn/s/371f6443488f",
+          "code": ""
+        },
+        {
+          "title": "申论+面试 半月谈合集",
+          "url": "https://pan.quark.cn/s/5fcf2fb0f943",
+          "code": ""
+        },
+        {
+          "title": "申论 隔壁班王老师合集",
+          "url": "https://pan.quark.cn/s/5ee6b09aa236",
+          "code": ""
+        },
+        {
+          "title": "资料分析速算技巧",
+          "url": "https://pan.quark.cn/s/7477423a137c",
+          "code": ""
+        },
+        {
+          "title": "速算 高照抖音速算直播课",
+          "url": "https://pan.quark.cn/s/43f13634f710",
+          "code": ""
+        },
+        {
+          "title": "行测 小Y在日记",
+          "url": "https://pan.quark.cn/s/9b3708b70611",
+          "code": ""
+        },
+        {
+          "title": "2027国考真题及答案",
+          "url": "https://pan.quark.cn/s/d17297550610",
+          "code": ""
+        },
+        {
+          "title": "数资 高照合集",
+          "url": "https://pan.quark.cn/s/e70f7337d164",
+          "code": ""
+        },
+        {
+          "title": "最新电子资料包",
+          "url": "https://pan.quark.cn/s/a1753d1fd219",
+          "code": ""
+        },
+        {
+          "title": "行测申论 上岸村合集（笔试+面试）",
+          "url": "https://pan.quark.cn/s/ffc1f26822a6",
+          "code": ""
+        },
+        {
+          "title": "行测申论 刘文超&威猛公考（阿里木江）",
+          "url": "https://pan.quark.cn/s/2a1be7bf4c7d",
+          "code": ""
+        },
+        {
+          "title": "申论 白鹭合集",
+          "url": "https://pan.quark.cn/s/a6e5d618c486",
+          "code": ""
+        },
+        {
+          "title": "申论+面试 天晓",
+          "url": "https://pan.quark.cn/s/8a8100f4bfee",
+          "code": ""
+        },
+        {
+          "title": "申论+面试 小马哥合集",
+          "url": "https://pan.quark.cn/s/b5bf2b2aaa72",
+          "code": ""
+        },
+        {
+          "title": "公基+时政 马克合集",
+          "url": "https://pan.quark.cn/s/9fb107e3a0a6",
+          "code": ""
+        },
+        {
+          "title": "2027年超格启霖公安专业知识笔试系统班",
+          "url": "https://pan.quark.cn/s/1526f197a0ed",
+          "code": ""
+        },
+        {
+          "title": "言语 雨菲（上岸村）",
+          "url": "https://pan.quark.cn/s/384ed0387845",
+          "code": ""
+        },
+        {
+          "title": "时政 2026四海冯泽全年时政课",
+          "url": "https://pan.quark.cn/s/96ab89c0e5d7",
+          "code": ""
+        },
+        {
+          "title": "2027杨攀政治理论素养课-精读《求是》",
+          "url": "https://pan.quark.cn/s/7892be1aa0c3",
+          "code": ""
+        },
+        {
+          "title": "2027kiwi申论全程班",
+          "url": "https://pan.quark.cn/s/e9f4be121716",
+          "code": ""
+        },
+        {
+          "title": "人民日报（成语积累逻辑填空）",
+          "url": "https://pan.quark.cn/s/b0b3ccc17ac5",
+          "code": ""
+        }
+      ]
+    },
     {
       "id": "quark-706587483464a59152238acd",
       "platform": "quark",

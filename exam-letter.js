@@ -15,7 +15,7 @@
       <div class="exam-answer-card exam-answer-link">
         <strong>2027 省考真题及答案（126小联考）</strong>
         <div class="exam-answer-platforms">
-          <a href="https://pan.quark.cn/s/d957ee3fa2a2" target="_blank" rel="noopener noreferrer">夸克网盘 ↗</a>
+          <a href="https://pan.quark.cn/s/c0a98ef9e317" target="_blank" rel="noopener noreferrer">夸克网盘 ↗</a>
           <a href="https://pan.baidu.com/s/1OhriYmENF8iX3BjJJLa-tA?pwd=h9xn" target="_blank" rel="noopener noreferrer">百度网盘 ↗</a>
           <span class="exam-answer-code">提取码 h9xn</span>
         </div>

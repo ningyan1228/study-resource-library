@@ -23730,7 +23730,336 @@
       "manual": true,
       "revision": 1,
       "updatedAt": "2026-12-07T08:09:49.096Z"
+    },
+    "6ddb981179cfcee16449bb8a9b54a5359f3e161b8d5c383eaf722356b74bcb15": {
+      "category": "civil",
+      "group": "申论",
+      "manual": false,
+      "revision": 1,
+      "updatedAt": "2026-12-16T04:17:35.870Z"
+    },
+    "23b5678d9288bdf9a84ddc6f88a0249940ea0b7c6195ea7c00e89ef288992415": {
+      "category": "civil",
+      "group": "公基·时政·常识",
+      "manual": false,
+      "revision": 1,
+      "updatedAt": "2026-12-16T04:17:35.870Z"
+    },
+    "1213edb796699101a10327588fe4e37a90dd438f215467e6005f8c0b0ae71a53": {
+      "category": "civil",
+      "group": "事业单位",
+      "manual": false,
+      "revision": 1,
+      "updatedAt": "2026-12-16T04:17:35.870Z"
+    },
+    "56885b98b2062d6cc8e80e1b59aedc5ab03749b3a36a3ec5c38d2d4659601d62": {
+      "category": "civil",
+      "group": "事业单位",
+      "manual": false,
+      "revision": 1,
+      "updatedAt": "2026-12-16T04:17:35.870Z"
+    },
+    "d9253b0ee8a79f684379122333e273842f747a238ab29986b1a8271de3f7bea4": {
+      "category": "civil",
+      "group": "公基·时政·常识",
+      "manual": false,
+      "revision": 1,
+      "updatedAt": "2026-12-16T04:17:35.870Z"
+    },
+    "4ff0ded248b55d305e6f19cc8794222814d69648caf353085284fc7ca9a42aa2": {
+      "category": "civil",
+      "group": "综合资料",
+      "manual": false,
+      "revision": 1,
+      "updatedAt": "2026-12-16T04:17:35.870Z"
+    },
+    "a9f00d069a7d90a439b1a53fff18f4fd324fd6680f1ed744f067a07a241ea382": {
+      "category": "civil",
+      "group": "综合资料",
+      "manual": false,
+      "revision": 1,
+      "updatedAt": "2026-12-16T04:17:35.870Z"
+    },
+    "a15cf0511ebfd0ca7f2eeade36b537ace44cdc352e6ccc689250b7bc0bdf8e77": {
+      "category": "civil",
+      "group": "公基·时政·常识",
+      "manual": false,
+      "revision": 1,
+      "updatedAt": "2026-12-16T04:17:35.870Z"
+    },
+    "99242675d28c485cd8bba85d5b146cfbd7468a106824d254a8c54457d648bbc7": {
+      "category": "civil",
+      "group": "行测·职测",
+      "manual": false,
+      "revision": 1,
+      "updatedAt": "2026-12-16T04:17:35.870Z"
+    },
+    "8e346b0be7137a155a2b9ca9dbedea81f5b13334883cce2c56395a9d376ed37b": {
+      "category": "civil",
+      "group": "专项考试",
+      "manual": false,
+      "revision": 1,
+      "updatedAt": "2026-12-16T04:17:35.870Z"
+    },
+    "bf67c0ffae40b8bf1760e72fb0406a3804e0b9c5fdb15db9392e1bb29e652a91": {
+      "category": "civil",
+      "group": "真题·模考复盘",
+      "manual": false,
+      "revision": 1,
+      "updatedAt": "2026-12-16T04:17:35.870Z"
+    },
+    "1d90ebc889724bf6b68b7c147c72161fc203b58ec0070fdbbe538209caa9e3a5": {
+      "category": "civil",
+      "group": "申论",
+      "manual": false,
+      "revision": 1,
+      "updatedAt": "2026-12-16T04:17:35.870Z"
+    },
+    "1e6def6b94b06f94e3cf299a304d25b4d29bd68bb4525b8418feabf93d78a235": {
+      "category": "civil",
+      "group": "面试",
+      "manual": false,
+      "revision": 1,
+      "updatedAt": "2026-12-16T04:17:35.870Z"
+    },
+    "1e774e8c2b1c5e66686ed811d13820ffc247880bda7e0920560ef24026749de9": {
+      "category": "civil",
+      "group": "专项考试",
+      "manual": false,
+      "revision": 1,
+      "updatedAt": "2026-12-16T04:17:35.870Z"
+    },
+    "c462a6b2f26d27482e13053d46b894a59f2ea872d979d8b361170e61cffbd720": {
+      "category": "civil",
+      "group": "面试",
+      "manual": false,
+      "revision": 1,
+      "updatedAt": "2026-12-16T04:17:35.870Z"
+    },
+    "d5794504c8b53bf307aa94dc5c49c6cbf6ab4dbcfcf106dae6a26e04e9f2e0d7": {
+      "category": "civil",
+      "group": "面试",
+      "manual": false,
+      "revision": 1,
+      "updatedAt": "2026-12-16T04:17:35.870Z"
+    },
+    "145645080da0c90da1c85f0a4f83d603bd65666baf2bee1b7d308958e484e3d2": {
+      "category": "teacher",
+      "group": "教招",
+      "manual": true,
+      "revision": 1,
+      "updatedAt": "2026-12-16T04:17:35.870Z"
+    },
+    "a1e10f4042ef05c4f725d7962d9bfc483bc430039309fe3e136d128ffde56907": {
+      "category": "civil",
+      "group": "真题·模考复盘",
+      "manual": true,
+      "revision": 1,
+      "updatedAt": "2026-12-16T04:17:35.870Z"
+    },
+    "19e3ca9c09a829bc1e44560e6c3866a9668130b88d772aa43a8a00e7f1f56146": {
+      "category": "media",
+      "group": "影视与音乐",
+      "manual": false,
+      "revision": 1,
+      "updatedAt": "2026-12-16T04:17:35.870Z"
+    },
+    "76c51e7cf742f1f6778db9823055cd1ceaa0b126343c85afcf16a9639c8b30b5": {
+      "category": "civil",
+      "group": "行测·职测",
+      "manual": false,
+      "revision": 1,
+      "updatedAt": "2026-12-16T04:17:35.870Z"
+    },
+    "d785d4e30c07726005fcb8d7cc1aa35af809f7e01638d1a50b84026f3947b39c": {
+      "category": "civil",
+      "group": "综合资料",
+      "manual": false,
+      "revision": 1,
+      "updatedAt": "2026-12-16T04:17:35.870Z"
+    },
+    "b3f492a35a2131a40622bf4a2d3d29b98cd01a38f41b63de1aeff87b5185e9bb": {
+      "category": "civil",
+      "group": "综合资料",
+      "manual": false,
+      "revision": 1,
+      "updatedAt": "2026-12-16T04:17:35.870Z"
+    },
+    "466f6f13154245653476a6ba5215564e2274de3e13585db22e4415240406c60b": {
+      "category": "civil",
+      "group": "公基·时政·常识",
+      "manual": false,
+      "revision": 1,
+      "updatedAt": "2026-12-16T04:17:35.870Z"
+    },
+    "cf9edf4e283177952855433f531a5589f83d7fe4998ceaa0d52e8cd68b9960da": {
+      "category": "civil",
+      "group": "申论",
+      "manual": false,
+      "revision": 1,
+      "updatedAt": "2026-12-16T04:17:35.870Z"
+    },
+    "a21fe4fbc988cd18cdbe31f68586bd56aaca235a7f6fba581d032ada2db6a43b": {
+      "category": "civil",
+      "group": "综合资料",
+      "manual": false,
+      "revision": 1,
+      "updatedAt": "2026-12-16T04:17:35.870Z"
+    },
+    "cb76df0dc01572e4720eaf85c807626a57e25a1f222b992ef593940536f318ea": {
+      "category": "civil",
+      "group": "专项考试",
+      "manual": false,
+      "revision": 1,
+      "updatedAt": "2026-12-16T04:17:35.870Z"
+    },
+    "707f0fbca3d8568931c2dec2e92aed55112e3254bafbad0887944eb911379454": {
+      "category": "civil",
+      "group": "综合资料",
+      "manual": false,
+      "revision": 1,
+      "updatedAt": "2026-12-16T04:17:35.870Z"
+    },
+    "d7607422fd14536ba1156829cce0d749ceef4aeeab7a20f2db8a0063a13118f8": {
+      "category": "civil",
+      "group": "综合资料",
+      "manual": false,
+      "revision": 1,
+      "updatedAt": "2026-12-16T04:17:35.870Z"
+    },
+    "2d9e44419eb1aab03e9bbefaef666b7f3b6e7897b0336997d5d0919e24375fb8": {
+      "category": "civil",
+      "group": "申论",
+      "manual": false,
+      "revision": 1,
+      "updatedAt": "2026-12-16T04:17:35.870Z"
+    },
+    "32d4f3666ae813021601e17337caffda910ea280ebbf09b39885ff4d4ccdf163": {
+      "category": "civil",
+      "group": "行测·职测",
+      "manual": false,
+      "revision": 1,
+      "updatedAt": "2026-12-16T04:17:35.870Z"
+    },
+    "3a0dec1c81e809a33e5f53862931b24be087126d17d9e9d51b9eb91442be97e8": {
+      "category": "civil",
+      "group": "行测·职测",
+      "manual": false,
+      "revision": 1,
+      "updatedAt": "2026-12-16T04:17:35.870Z"
+    },
+    "801dc75ffe0c0311a526473a45cbfa76e8c5117cb13bb39281218887e3154dbc": {
+      "category": "civil",
+      "group": "行测·职测",
+      "manual": false,
+      "revision": 1,
+      "updatedAt": "2026-12-16T04:17:35.870Z"
+    },
+    "881d26e075f0ab5159bc2d375e803c00830f8439df158e51b02d14b29ceac8e4": {
+      "category": "civil",
+      "group": "真题·模考复盘",
+      "manual": false,
+      "revision": 1,
+      "updatedAt": "2026-12-16T04:17:35.870Z"
+    },
+    "0f462633840cb827521e74b7d2d1555b7d0508992d4c5381cc0fb9636e24e14e": {
+      "category": "civil",
+      "group": "行测·职测",
+      "manual": false,
+      "revision": 1,
+      "updatedAt": "2026-12-16T04:17:35.870Z"
+    },
+    "4d08cb42565841aa3df30a0fabb8389d12869791240868d2758ef62f10fbc1ea": {
+      "category": "civil",
+      "group": "综合资料",
+      "manual": false,
+      "revision": 1,
+      "updatedAt": "2026-12-16T04:17:35.870Z"
+    },
+    "cad3a913b52490de6bfebf4bf6b828bad325ef275e92eb7ee09de1dc4090338e": {
+      "category": "civil",
+      "group": "综合资料",
+      "manual": false,
+      "revision": 1,
+      "updatedAt": "2026-12-16T04:17:35.870Z"
+    },
+    "5c3443458d22f4b3ed68cbabb41be475ea2a21be3c4be80d6bd4b34dfbffc67f": {
+      "category": "civil",
+      "group": "综合资料",
+      "manual": false,
+      "revision": 1,
+      "updatedAt": "2026-12-16T04:17:35.870Z"
+    },
+    "4f737943c5e41285331cbe6b76c4ed1acd938714234122b890be67877f13d1e7": {
+      "category": "civil",
+      "group": "申论",
+      "manual": false,
+      "revision": 1,
+      "updatedAt": "2026-12-16T04:17:35.870Z"
+    },
+    "a318b8f09c09f6944cc7cf99c21323b219256068bf56cfb2b968c192dd5caf57": {
+      "category": "civil",
+      "group": "综合资料",
+      "manual": false,
+      "revision": 1,
+      "updatedAt": "2026-12-16T04:17:35.870Z"
+    },
+    "542308f187d0820c111807155ec9cf640f5a9c4e4051ba0784121b4e3bdec5ad": {
+      "category": "civil",
+      "group": "综合资料",
+      "manual": false,
+      "revision": 1,
+      "updatedAt": "2026-12-16T04:17:35.870Z"
+    },
+    "fc5af3935e323629ad28350e33bdb943c0f3a66624d1bcd0624e25f3a003c294": {
+      "category": "civil",
+      "group": "公基·时政·常识",
+      "manual": false,
+      "revision": 1,
+      "updatedAt": "2026-12-16T04:17:35.870Z"
+    },
+    "f4353adf103bf1c630bf82ffaffc3a61dd413171e4483f77aceffa826a9b1815": {
+      "category": "civil",
+      "group": "专项考试",
+      "manual": false,
+      "revision": 1,
+      "updatedAt": "2026-12-16T04:17:35.870Z"
+    },
+    "c4edb5caeca78672c72857771672f439fe0ab527107bc9f913b5d70e19eaf96f": {
+      "category": "civil",
+      "group": "行测·职测",
+      "manual": false,
+      "revision": 1,
+      "updatedAt": "2026-12-16T04:17:35.870Z"
+    },
+    "0b1e38245a0696273b78a20c45dcaad6e5db410a7b336225154bb1d2631f9e43": {
+      "category": "civil",
+      "group": "公基·时政·常识",
+      "manual": false,
+      "revision": 1,
+      "updatedAt": "2026-12-16T04:17:35.870Z"
+    },
+    "eca4af72ec150cad7dbb87b55010097430cf0c90f87400bb5362103633d88880": {
+      "category": "civil",
+      "group": "公基·时政·常识",
+      "manual": false,
+      "revision": 1,
+      "updatedAt": "2026-12-16T04:17:35.870Z"
+    },
+    "cae46e7f1c43736e9012f60f73c723f7b78bdd02ae377601f1214d3435928f5d": {
+      "category": "civil",
+      "group": "申论",
+      "manual": false,
+      "revision": 1,
+      "updatedAt": "2026-12-16T04:17:35.870Z"
+    },
+    "df8e5dc5cad0df80604b82c91799dfaefbe22b58479b6915d0e7aaa62e900e88": {
+      "category": "civil",
+      "group": "行测·职测",
+      "manual": false,
+      "revision": 1,
+      "updatedAt": "2026-12-16T04:17:35.870Z"
     }
   },
-  "updatedAt": "2026-12-07T08:09:49.096Z"
+  "updatedAt": "2026-12-16T04:17:35.870Z"
 }
