@@ -22,7 +22,7 @@
 }
 .room-scene::before{background-position:right 68%;background-size:max(76%,720px) auto}
 [data-view=spring] .category-hero::before{background-position:right 31%}
-[data-view=sunrise] .category-hero::before{background-position:right 15%}
+[data-view=sunrise] .category-hero::before{background-position:right 25%}
 :is([data-view=autumn],[data-view=night]) .category-hero::before{background-position:right 37%}
 @media(min-width:701px){[data-view=sunrise] .room-scene::before{background-position:right 44%}}
 .scene-copy,.online-badge,.category-hero>div:not(.view-picker){max-width:54%}
