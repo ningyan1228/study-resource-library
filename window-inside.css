@@ -22,7 +22,8 @@
 }
 .room-scene::before{background-position:right 68%;background-size:max(76%,720px) auto}
 [data-view=spring] .category-hero::before{background-position:right 31%}
-[data-view=sunrise] .category-hero::before{background-position:right 18%}
+[data-view=sunrise] .category-hero::before{background-position:right 15%}
+:is([data-view=autumn],[data-view=night]) .category-hero::before{background-position:right 37%}
 @media(min-width:701px){[data-view=sunrise] .room-scene::before{background-position:right 44%}}
 .scene-copy,.online-badge,.category-hero>div:not(.view-picker){max-width:54%}
 .scene-copy h1,#categoryTitle{
@@ -36,6 +37,9 @@
 .original-entry a{font-weight:500;font-size:14px}
 .original-entry small{font-size:13px}
 .view-picker{top:15px;right:15px;bottom:auto}
+@media(min-width:701px){
+  .category-hero .view-picker{top:auto;bottom:12px}
+}
 #roomConnection{font-size:13px;max-width:none}
 .online-badge{margin-top:4px;font-size:15px;gap:6px}
 .online-badge strong{color:var(--pine);font-variant-numeric:tabular-nums}
@@ -178,7 +182,7 @@
   }
   .category-hero::before{background-position:80% 57%}
   [data-view=spring] .category-hero::before{background-position:80% 20%}
-  [data-view=sunrise] .category-hero::before{background-position:80% 32%}
+  [data-view=sunrise] .category-hero::before{background-position:80% 20%}
   .room-scene::after,.category-hero::after{
     content:"";pointer-events:none;position:absolute;inset:0;z-index:-1;border-radius:inherit;
     background:linear-gradient(90deg,var(--wash),color-mix(in srgb,var(--wash) 89%,transparent) 29%,transparent 62%);

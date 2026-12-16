@@ -23,7 +23,8 @@
         root.dataset.view = scene;
         const hero = document.createElement("link");
         hero.rel = "preload"; hero.as = "image"; hero.fetchPriority = "high";
-        hero.href = "assets/window-desk/" + scene + (matchMedia("(max-width:700px)").matches ? "-small" : "") + ".avif";
+        const art = ["sunrise", "autumn", "night"].includes(scene) ? scene + "-v2" : scene;
+        hero.href = "assets/window-desk/" + art + (matchMedia("(max-width:700px)").matches ? "-small" : "") + ".avif";
         document.head.append(hero);
       })();
     </script>
@@ -50,7 +51,7 @@
     <link rel="stylesheet" href="scroll-home.css?v=exam27-1212" />
     <link rel="stylesheet" href="scroll-results.css?v=20261212-shanshui" />
     <link rel="stylesheet" href="scroll-dialogs.css?v=20261212-shanshui" />
-    <link rel="stylesheet" href="window-desk.css?v=dawn10-1212" />
+    <link rel="stylesheet" href="window-desk.css?v=friends-1216" />
     <script defer src="exam-letter.js?v=20261212-manual-only"></script>
     <script defer src="resource-title.js?v=20261129"></script>
     <script defer src="site-operations.js?v=20261129"></script>
