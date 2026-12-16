@@ -8,7 +8,7 @@
 :root[data-view=autumn]{--scene:url(assets/window-desk/autumn-v2.avif);--paper:#fff8ed;--wash:#fff3e0;--jade:#a73e1b}
 :root[data-view=snow]{--scene:url(assets/window-desk/snow.avif);--paper:#f5f7f8;--wash:#f5f3ed}
 :root[data-view=spring]{--scene:url(assets/window-desk/spring.avif);--paper:#fff9f6;--wash:#fff3ed}
-:root[data-view=sunrise]{--scene:url(assets/window-desk/sunrise-pup.avif);--paper:#fffbf3;--wash:#fff1df}
+:root[data-view=sunrise]{--scene:url(assets/window-desk/sunrise-smile.avif);--paper:#fffbf3;--wash:#fff1df}
 :root[data-theme=dark]{
   --paper:#20262b;--paper-raised:#293139;--ink:#ffefd9;--ink-2:#e6d7c6;--muted:#c8bcab;
   --pine:#ffc990;--jade:#a64a20;--seal:#ffba7c;--panel:#283037;--glass:#21262aee;
@@ -105,7 +105,7 @@ body .scene-gallery{
 }
 .scene-grid button span{
   display:block;margin-bottom:7px;aspect-ratio:26/15;border-radius:10px;
-  background:var(--surface-soft) url(assets/window-desk/windows-pup.avif) 0 0/500% 200% no-repeat
+  background:var(--surface-soft) url(assets/window-desk/windows-smile.avif) 0 0/500% 200% no-repeat
 }
 .bamboo-room .scene-grid button span{background-image:url(assets/window-desk/room-windows.avif)}
 .nav-tools .mobile-journal{display:none}
@@ -187,7 +187,7 @@ body .scene-gallery{
   :root[data-view=autumn]{--scene:url(assets/window-desk/autumn-v2-small.avif)}
   :root[data-view=snow]{--scene:url(assets/window-desk/snow-small.avif)}
   :root[data-view=spring]{--scene:url(assets/window-desk/spring-small.avif)}
-  :root[data-view=sunrise]{--scene:url(assets/window-desk/sunrise-pup-small.avif)}
+  :root[data-view=sunrise]{--scene:url(assets/window-desk/sunrise-smile-small.avif)}
   :root[data-theme=dark]{--scene:url(assets/window-desk/night-v2-small.avif)}
   :root[data-view=coast]{--scene:url(assets/window-desk/coast-small.avif)}
   :root[data-view=bamboo]{--scene:url(assets/window-desk/bamboo-small.avif)}

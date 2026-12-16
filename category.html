@@ -24,7 +24,7 @@
         root.dataset.view = scene;
         const hero = document.createElement("link");
         hero.rel = "preload"; hero.as = "image"; hero.fetchPriority = "high";
-        const art = { sunrise: "sunrise-pup", autumn: "autumn-v2", night: "night-v2" }[scene] || scene;
+        const art = { sunrise: "sunrise-smile", autumn: "autumn-v2", night: "night-v2" }[scene] || scene;
         hero.href = "assets/window-desk/" + art + (matchMedia("(max-width:700px)").matches ? "-small" : "") + ".avif";
         document.head.append(hero);
       })();
@@ -35,7 +35,7 @@
     <link rel="stylesheet" href="scroll-catalog.css?v=20261212-shanshui" />
     <link rel="stylesheet" href="scroll-results.css?v=20261212-shanshui" />
     <link rel="stylesheet" href="scroll-dialogs.css?v=20261212-shanshui" />
-    <link rel="stylesheet" href="window-desk.css?v=pup-1216" />
+    <link rel="stylesheet" href="window-desk.css?v=smile-1216" />
     <link rel="stylesheet" href="window-inside.css?v=guangxi-1216" />
     <script defer src="window-desk.js?v=dawn10-1212"></script>
   <script defer src="category.js?v=20261203-search-filters"></script>
