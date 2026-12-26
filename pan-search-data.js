@@ -1,5 +1,5 @@
 window.PAN_SEARCH_DATA = {
-  "generatedAt": "2026-12-16T04:17:35.870Z",
+  "generatedAt": "2026-12-26T14:03:47.860Z",
   "sourceDir": "F:/DeskTop/网盘链接.txt; C:/Users/zhiwu/.codex/attachments/5fe01c05-d295-45d7-93b9-e083ff9e2f7e/pasted-text.txt; F:/DeskTop/国省考电子资料/百度网盘链接.txt",
   "missingSources": [],
   "totals": {
@@ -9,9 +9,9 @@ window.PAN_SEARCH_DATA = {
       "total": 1240
     },
     "unique": {
-      "quark": 1989,
+      "quark": 1998,
       "baidu": 628,
-      "total": 2617
+      "total": 2626
     },
     "duplicate": {
       "quark": 0,
@@ -17404,20 +17404,20 @@ window.PAN_SEARCH_DATA = {
       "id": "r1810",
       "sourceTitle": "03、🍉上岸村合集🌻",
       "title": "上岸村合集",
-      "url": "https://pan.quark.cn/s/f888498aca3f",
+      "url": "https://pan.quark.cn/s/cdacf2ea89f6",
       "platform": "quark",
       "code": "",
       "section": "综合资料",
       "context": "03、🍉上岸村合集🌻",
       "createdAt": "2026-12-02T13:17:15.630Z",
-      "updatedAt": "2026-12-02T13:17:15.630Z",
+      "updatedAt": "2026-12-26T14:03:47.860Z",
       "sources": [
         {
-          "file": "quark-full-20261202",
-          "line": 73
+          "file": "quark-shangancun",
+          "line": 1
         }
       ],
-      "searchText": "上岸村合集 03、🍉上岸村合集🌻 综合资料 https://pan.quark.cn/s/f888498aca3f 夸克"
+      "searchText": "上岸村合集 03、🍉上岸村合集🌻 综合资料 https://pan.quark.cn/s/cdacf2ea89f6 夸克"
     },
     {
       "id": "r1811",
@@ -20841,212 +20841,212 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r2014",
-      "sourceTitle": "行测申论】上岸村合集（笔试+面试）",
+      "sourceTitle": "【行测申论】上岸村合集（笔试+面试）",
       "title": "行测申论 上岸村合集（笔试+面试）",
-      "url": "https://pan.quark.cn/s/ffc1f26822a6",
+      "url": "https://pan.quark.cn/s/8ae0243ec41f",
       "platform": "quark",
       "code": "",
       "section": "综合资料",
-      "context": "行测申论】上岸村合集（笔试+面试）",
+      "context": "【行测申论】上岸村合集（笔试+面试）",
       "createdAt": "2026-12-02T13:17:15.630Z",
-      "updatedAt": "2026-12-16T04:17:35.870Z",
+      "updatedAt": "2026-12-26T14:03:47.860Z",
       "sources": [
         {
-          "file": "quark-refresh-20261216",
-          "line": 36
+          "file": "quark-shangancun",
+          "line": 10
         }
       ],
-      "searchText": "行测申论 上岸村合集（笔试+面试） 行测申论】上岸村合集（笔试+面试） 综合资料 https://pan.quark.cn/s/ffc1f26822a6 夸克"
+      "searchText": "行测申论 上岸村合集（笔试+面试） 【行测申论】上岸村合集（笔试+面试） 综合资料 https://pan.quark.cn/s/8ae0243ec41f 夸克"
     },
     {
       "id": "r2015",
-      "sourceTitle": "言语】2027雨菲言语图文带背800词",
+      "sourceTitle": "【言语】2027雨菲言语图文带背800词",
       "title": "言语 2027雨菲言语图文带背800词",
-      "url": "https://pan.quark.cn/s/d7487123a22e",
+      "url": "https://pan.quark.cn/s/c5959e357264",
       "platform": "quark",
       "code": "",
       "section": "行测·职测",
-      "context": "言语】2027雨菲言语图文带背800词",
+      "context": "【言语】2027雨菲言语图文带背800词",
       "createdAt": "2026-12-02T13:17:15.630Z",
-      "updatedAt": "2026-12-02T13:17:15.630Z",
+      "updatedAt": "2026-12-26T14:03:47.860Z",
       "sources": [
         {
-          "file": "quark-full-20261202",
-          "line": 619
+          "file": "quark-shangancun",
+          "line": 13
         }
       ],
-      "searchText": "言语 2027雨菲言语图文带背800词 言语】2027雨菲言语图文带背800词 行测·职测 https://pan.quark.cn/s/d7487123a22e 夸克"
+      "searchText": "言语 2027雨菲言语图文带背800词 【言语】2027雨菲言语图文带背800词 行测·职测 https://pan.quark.cn/s/c5959e357264 夸克"
     },
     {
       "id": "r2016",
       "sourceTitle": "2027】上岸村合集",
       "title": "2027 上岸村合集",
-      "url": "https://pan.quark.cn/s/34b45e44de12",
+      "url": "https://pan.quark.cn/s/881f60ab4305",
       "platform": "quark",
       "code": "",
       "section": "综合资料",
       "context": "2027】上岸村合集",
       "createdAt": "2026-12-02T13:17:15.630Z",
-      "updatedAt": "2026-12-02T13:17:15.630Z",
+      "updatedAt": "2026-12-26T14:03:47.860Z",
       "sources": [
         {
-          "file": "quark-full-20261202",
-          "line": 622
+          "file": "quark-shangancun",
+          "line": 16
         }
       ],
-      "searchText": "2027 上岸村合集 2027】上岸村合集 综合资料 https://pan.quark.cn/s/34b45e44de12 夸克"
+      "searchText": "2027 上岸村合集 2027】上岸村合集 综合资料 https://pan.quark.cn/s/881f60ab4305 夸克"
     },
     {
       "id": "r2017",
       "sourceTitle": "2025】上岸村合集",
       "title": "2025 上岸村合集",
-      "url": "https://pan.quark.cn/s/ba6000e64161",
+      "url": "https://pan.quark.cn/s/7692ed49b067",
       "platform": "quark",
       "code": "",
       "section": "综合资料",
       "context": "2025】上岸村合集",
       "createdAt": "2026-12-02T13:17:15.630Z",
-      "updatedAt": "2026-12-02T13:17:15.630Z",
+      "updatedAt": "2026-12-26T14:03:47.860Z",
       "sources": [
         {
-          "file": "quark-full-20261202",
-          "line": 625
+          "file": "quark-shangancun",
+          "line": 14
         }
       ],
-      "searchText": "2025 上岸村合集 2025】上岸村合集 综合资料 https://pan.quark.cn/s/ba6000e64161 夸克"
+      "searchText": "2025 上岸村合集 2025】上岸村合集 综合资料 https://pan.quark.cn/s/7692ed49b067 夸克"
     },
     {
       "id": "r2018",
       "sourceTitle": "2026】上岸村合集",
       "title": "2026 上岸村合集",
-      "url": "https://pan.quark.cn/s/35395531a245",
+      "url": "https://pan.quark.cn/s/c6f0c59299e1",
       "platform": "quark",
       "code": "",
       "section": "综合资料",
       "context": "2026】上岸村合集",
       "createdAt": "2026-12-02T13:17:15.630Z",
-      "updatedAt": "2026-12-02T13:17:15.630Z",
+      "updatedAt": "2026-12-26T14:03:47.860Z",
       "sources": [
         {
-          "file": "quark-full-20261202",
-          "line": 628
+          "file": "quark-shangancun",
+          "line": 15
         }
       ],
-      "searchText": "2026 上岸村合集 2026】上岸村合集 综合资料 https://pan.quark.cn/s/35395531a245 夸克"
+      "searchText": "2026 上岸村合集 2026】上岸村合集 综合资料 https://pan.quark.cn/s/c6f0c59299e1 夸克"
     },
     {
       "id": "r2019",
       "sourceTitle": "公安】上岸村合集",
       "title": "公安 上岸村合集",
-      "url": "https://pan.quark.cn/s/122761855717",
+      "url": "https://pan.quark.cn/s/affb0873c35b",
       "platform": "quark",
       "code": "",
       "section": "专项考试",
       "context": "公安】上岸村合集",
       "createdAt": "2026-12-02T13:17:15.630Z",
-      "updatedAt": "2026-12-02T13:17:15.630Z",
+      "updatedAt": "2026-12-26T14:03:47.860Z",
       "sources": [
         {
-          "file": "quark-full-20261202",
-          "line": 631
+          "file": "quark-shangancun",
+          "line": 17
         }
       ],
-      "searchText": "公安 上岸村合集 公安】上岸村合集 专项考试 https://pan.quark.cn/s/122761855717 夸克"
+      "searchText": "公安 上岸村合集 公安】上岸村合集 专项考试 https://pan.quark.cn/s/affb0873c35b 夸克"
     },
     {
       "id": "r2020",
       "sourceTitle": "面试】上岸村合集",
       "title": "面试 上岸村合集",
-      "url": "https://pan.quark.cn/s/cc61aaf43f20",
+      "url": "https://pan.quark.cn/s/1679a4cc7aa4",
       "platform": "quark",
       "code": "",
       "section": "面试",
       "context": "面试】上岸村合集",
       "createdAt": "2026-12-02T13:17:15.630Z",
-      "updatedAt": "2026-12-02T13:17:15.630Z",
+      "updatedAt": "2026-12-26T14:03:47.860Z",
       "sources": [
         {
-          "file": "quark-full-20261202",
-          "line": 634
+          "file": "quark-shangancun",
+          "line": 18
         }
       ],
-      "searchText": "面试 上岸村合集 面试】上岸村合集 面试 https://pan.quark.cn/s/cc61aaf43f20 夸克"
+      "searchText": "面试 上岸村合集 面试】上岸村合集 面试 https://pan.quark.cn/s/1679a4cc7aa4 夸克"
     },
     {
       "id": "r2021",
       "sourceTitle": "2027国省考上岸村行测&申论全家桶",
       "title": "2027国省考上岸村行测&申论全家桶",
-      "url": "https://pan.quark.cn/s/fa7ffda8150d",
+      "url": "https://pan.quark.cn/s/8dc87e7c2dfc",
       "platform": "quark",
       "code": "",
       "section": "综合资料",
       "context": "2027国省考上岸村行测&申论全家桶",
       "createdAt": "2026-12-02T13:17:15.630Z",
-      "updatedAt": "2026-12-02T13:17:15.630Z",
+      "updatedAt": "2026-12-26T14:03:47.860Z",
       "sources": [
         {
-          "file": "quark-full-20261202",
-          "line": 637
+          "file": "quark-shangancun",
+          "line": 19
         }
       ],
-      "searchText": "2027国省考上岸村行测&申论全家桶 2027国省考上岸村行测&申论全家桶 综合资料 https://pan.quark.cn/s/fa7ffda8150d 夸克"
+      "searchText": "2027国省考上岸村行测&申论全家桶 综合资料 https://pan.quark.cn/s/8dc87e7c2dfc 夸克"
     },
     {
       "id": "r2022",
       "sourceTitle": "2027上岸村黑马言语理解实战500题",
       "title": "2027上岸村黑马言语理解实战500题",
-      "url": "https://pan.quark.cn/s/4f71811e5413",
+      "url": "https://pan.quark.cn/s/1b5179db9615",
       "platform": "quark",
       "code": "",
       "section": "行测·职测",
       "context": "2027上岸村黑马言语理解实战500题",
       "createdAt": "2026-12-02T13:17:15.630Z",
-      "updatedAt": "2026-12-02T13:17:15.630Z",
+      "updatedAt": "2026-12-26T14:03:47.860Z",
       "sources": [
         {
-          "file": "quark-full-20261202",
-          "line": 640
+          "file": "quark-shangancun",
+          "line": 20
         }
       ],
-      "searchText": "2027上岸村黑马言语理解实战500题 2027上岸村黑马言语理解实战500题 行测·职测 https://pan.quark.cn/s/4f71811e5413 夸克"
+      "searchText": "2027上岸村黑马言语理解实战500题 行测·职测 https://pan.quark.cn/s/1b5179db9615 夸克"
     },
     {
       "id": "r2023",
       "sourceTitle": "2027上岸村行测5000题",
       "title": "2027上岸村行测5000题",
-      "url": "https://pan.quark.cn/s/16deb6c812ec",
+      "url": "https://pan.quark.cn/s/28365b84fe15",
       "platform": "quark",
       "code": "",
       "section": "行测·职测",
       "context": "2027上岸村行测5000题",
       "createdAt": "2026-12-02T13:17:15.630Z",
-      "updatedAt": "2026-12-02T13:17:15.630Z",
+      "updatedAt": "2026-12-26T14:03:47.860Z",
       "sources": [
         {
-          "file": "quark-full-20261202",
-          "line": 643
+          "file": "quark-shangancun",
+          "line": 22
         }
       ],
-      "searchText": "2027上岸村行测5000题 2027上岸村行测5000题 行测·职测 https://pan.quark.cn/s/16deb6c812ec 夸克"
+      "searchText": "2027上岸村行测5000题 行测·职测 https://pan.quark.cn/s/28365b84fe15 夸克"
     },
     {
       "id": "r2024",
       "sourceTitle": "2027上岸村兰亭论道综A理论筑基",
       "title": "2027上岸村兰亭论道综A理论筑基",
-      "url": "https://pan.quark.cn/s/782d753cb7a5",
+      "url": "https://pan.quark.cn/s/9ac0597cf70d",
       "platform": "quark",
       "code": "",
       "section": "事业单位",
       "context": "2027上岸村兰亭论道综A理论筑基",
       "createdAt": "2026-12-02T13:17:15.630Z",
-      "updatedAt": "2026-12-02T13:17:15.630Z",
+      "updatedAt": "2026-12-26T14:03:47.860Z",
       "sources": [
         {
-          "file": "quark-full-20261202",
-          "line": 646
+          "file": "quark-shangancun",
+          "line": 21
         }
       ],
-      "searchText": "2027上岸村兰亭论道综A理论筑基 2027上岸村兰亭论道综A理论筑基 事业单位 https://pan.quark.cn/s/782d753cb7a5 夸克"
+      "searchText": "2027上岸村兰亭论道综A理论筑基 事业单位 https://pan.quark.cn/s/9ac0597cf70d 夸克"
     },
     {
       "id": "r2026",
@@ -21147,134 +21147,134 @@ window.PAN_SEARCH_DATA = {
       "id": "r2034",
       "sourceTitle": "2026国考&小省考上岸村行测预测卷【3套",
       "title": "2026国考&小省考上岸村行测预测卷 3套",
-      "url": "https://pan.quark.cn/s/851f434fd01c",
+      "url": "https://pan.quark.cn/s/84ad9c585a22",
       "platform": "quark",
       "code": "",
       "section": "行测·职测",
       "context": "2026国考&小省考上岸村行测预测卷【3套",
       "createdAt": "2026-12-02T13:17:15.630Z",
-      "updatedAt": "2026-12-02T13:17:15.630Z",
+      "updatedAt": "2026-12-26T14:03:47.860Z",
       "sources": [
         {
-          "file": "quark-full-20261202",
-          "line": 664
+          "file": "quark-shangancun",
+          "line": 23
         }
       ],
-      "searchText": "2026国考&小省考上岸村行测预测卷 3套 2026国考&小省考上岸村行测预测卷【3套 行测·职测 https://pan.quark.cn/s/851f434fd01c 夸克"
+      "searchText": "2026国考&小省考上岸村行测预测卷 3套 2026国考&小省考上岸村行测预测卷【3套 行测·职测 https://pan.quark.cn/s/84ad9c585a22 夸克"
     },
     {
       "id": "r2035",
       "sourceTitle": "2026国省考上岸村行测全科全家桶",
       "title": "2026国省考上岸村行测全科全家桶",
-      "url": "https://pan.quark.cn/s/50dbe1d47781",
+      "url": "https://pan.quark.cn/s/858cfb3922c8",
       "platform": "quark",
       "code": "",
       "section": "行测·职测",
       "context": "2026国省考上岸村行测全科全家桶",
       "createdAt": "2026-12-02T13:17:15.630Z",
-      "updatedAt": "2026-12-02T13:17:15.630Z",
+      "updatedAt": "2026-12-26T14:03:47.860Z",
       "sources": [
         {
-          "file": "quark-full-20261202",
-          "line": 667
+          "file": "quark-shangancun",
+          "line": 24
         }
       ],
-      "searchText": "2026国省考上岸村行测全科全家桶 2026国省考上岸村行测全科全家桶 行测·职测 https://pan.quark.cn/s/50dbe1d47781 夸克"
+      "searchText": "2026国省考上岸村行测全科全家桶 行测·职测 https://pan.quark.cn/s/858cfb3922c8 夸克"
     },
     {
       "id": "r2036",
       "sourceTitle": "2026上岸村36技系统冲刺班",
       "title": "2026上岸村36技系统冲刺班",
-      "url": "https://pan.quark.cn/s/b3b58a934922",
+      "url": "https://pan.quark.cn/s/e005dea0f627",
       "platform": "quark",
       "code": "",
       "section": "综合资料",
       "context": "2026上岸村36技系统冲刺班",
       "createdAt": "2026-12-02T13:17:15.630Z",
-      "updatedAt": "2026-12-02T13:17:15.630Z",
+      "updatedAt": "2026-12-26T14:03:47.860Z",
       "sources": [
         {
-          "file": "quark-full-20261202",
-          "line": 670
+          "file": "quark-shangancun",
+          "line": 25
         }
       ],
-      "searchText": "2026上岸村36技系统冲刺班 2026上岸村36技系统冲刺班 综合资料 https://pan.quark.cn/s/b3b58a934922 夸克"
+      "searchText": "2026上岸村36技系统冲刺班 综合资料 https://pan.quark.cn/s/e005dea0f627 夸克"
     },
     {
       "id": "r2037",
       "sourceTitle": "2026上岸村多省联考密押冲刺班",
       "title": "2026上岸村多省联考密押冲刺班",
-      "url": "https://pan.quark.cn/s/fe661696bd46",
+      "url": "https://pan.quark.cn/s/232d811d1217",
       "platform": "quark",
       "code": "",
       "section": "综合资料",
       "context": "2026上岸村多省联考密押冲刺班",
       "createdAt": "2026-12-02T13:17:15.630Z",
-      "updatedAt": "2026-12-02T13:17:15.630Z",
+      "updatedAt": "2026-12-26T14:03:47.860Z",
       "sources": [
         {
-          "file": "quark-full-20261202",
-          "line": 673
+          "file": "quark-shangancun",
+          "line": 26
         }
       ],
-      "searchText": "2026上岸村多省联考密押冲刺班 2026上岸村多省联考密押冲刺班 综合资料 https://pan.quark.cn/s/fe661696bd46 夸克"
+      "searchText": "2026上岸村多省联考密押冲刺班 综合资料 https://pan.quark.cn/s/232d811d1217 夸克"
     },
     {
       "id": "r2038",
       "sourceTitle": "2026上岸村广东本土面试考情详解（19页）",
       "title": "2026上岸村广东本土面试考情详解（19页）",
-      "url": "https://pan.quark.cn/s/08ae1287e488",
+      "url": "https://pan.quark.cn/s/a380416d4065",
       "platform": "quark",
       "code": "",
       "section": "面试",
       "context": "2026上岸村广东本土面试考情详解（19页）",
       "createdAt": "2026-12-02T13:17:15.630Z",
-      "updatedAt": "2026-12-02T13:17:15.630Z",
+      "updatedAt": "2026-12-26T14:03:47.860Z",
       "sources": [
         {
-          "file": "quark-full-20261202",
-          "line": 676
+          "file": "quark-shangancun",
+          "line": 27
         }
       ],
-      "searchText": "2026上岸村广东本土面试考情详解（19页） 2026上岸村广东本土面试考情详解（19页） 面试 https://pan.quark.cn/s/08ae1287e488 夸克"
+      "searchText": "2026上岸村广东本土面试考情详解（19页） 面试 https://pan.quark.cn/s/a380416d4065 夸克"
     },
     {
       "id": "r2039",
       "sourceTitle": "2026上岸村国省考行测申论一卡通",
       "title": "2026上岸村国省考行测申论一卡通",
-      "url": "https://pan.quark.cn/s/d7ca6ecd5581",
+      "url": "https://pan.quark.cn/s/a516e35c376a",
       "platform": "quark",
       "code": "",
       "section": "综合资料",
       "context": "2026上岸村国省考行测申论一卡通",
       "createdAt": "2026-12-02T13:17:15.630Z",
-      "updatedAt": "2026-12-02T13:17:15.630Z",
+      "updatedAt": "2026-12-26T14:03:47.860Z",
       "sources": [
         {
-          "file": "quark-full-20261202",
-          "line": 679
+          "file": "quark-shangancun",
+          "line": 28
         }
       ],
-      "searchText": "2026上岸村国省考行测申论一卡通 2026上岸村国省考行测申论一卡通 综合资料 https://pan.quark.cn/s/d7ca6ecd5581 夸克"
+      "searchText": "2026上岸村国省考行测申论一卡通 综合资料 https://pan.quark.cn/s/a516e35c376a 夸克"
     },
     {
       "id": "r2040",
       "sourceTitle": "2026上岸村套卷强化班",
       "title": "2026上岸村套卷强化班",
-      "url": "https://pan.quark.cn/s/674a7d7a5682",
+      "url": "https://pan.quark.cn/s/182c5a43bef3",
       "platform": "quark",
       "code": "",
       "section": "综合资料",
       "context": "2026上岸村套卷强化班",
       "createdAt": "2026-12-02T13:17:15.630Z",
-      "updatedAt": "2026-12-02T13:17:15.630Z",
+      "updatedAt": "2026-12-26T14:03:47.860Z",
       "sources": [
         {
-          "file": "quark-full-20261202",
-          "line": 682
+          "file": "quark-shangancun",
+          "line": 29
         }
       ],
-      "searchText": "2026上岸村套卷强化班 2026上岸村套卷强化班 综合资料 https://pan.quark.cn/s/674a7d7a5682 夸克"
+      "searchText": "2026上岸村套卷强化班 综合资料 https://pan.quark.cn/s/182c5a43bef3 夸克"
     },
     {
       "id": "r2041",
@@ -30132,22 +30132,22 @@ window.PAN_SEARCH_DATA = {
     },
     {
       "id": "r2844",
-      "sourceTitle": "言语】雨菲（上岸村）",
+      "sourceTitle": "【言语】雨菲（上岸村）",
       "title": "言语 雨菲（上岸村）",
-      "url": "https://pan.quark.cn/s/384ed0387845",
+      "url": "https://pan.quark.cn/s/6c9c752a1efe",
       "platform": "quark",
       "code": "",
       "section": "行测·职测",
-      "context": "言语】雨菲（上岸村）",
+      "context": "【言语】雨菲（上岸村）",
       "createdAt": "2026-12-02T13:17:15.630Z",
-      "updatedAt": "2026-12-16T04:17:35.870Z",
+      "updatedAt": "2026-12-26T14:03:47.860Z",
       "sources": [
         {
-          "file": "quark-refresh-20261216",
-          "line": 43
+          "file": "quark-shangancun",
+          "line": 12
         }
       ],
-      "searchText": "言语 雨菲（上岸村） 言语】雨菲（上岸村） 行测·职测 https://pan.quark.cn/s/384ed0387845 夸克"
+      "searchText": "言语 雨菲（上岸村） 【言语】雨菲（上岸村） 行测·职测 https://pan.quark.cn/s/6c9c752a1efe 夸克"
     },
     {
       "id": "r2845",
@@ -48217,9 +48217,332 @@ window.PAN_SEARCH_DATA = {
         }
       ],
       "searchText": "最新电子资料包 综合资料 https://pan.quark.cn/s/a1753d1fd219 夸克"
+    },
+    {
+      "id": "r4179",
+      "sourceTitle": "【判断+言语】章晓铭（上岸村）",
+      "title": "判断+言语 章晓铭（上岸村）",
+      "url": "https://pan.quark.cn/s/e3c7c4f36b23",
+      "platform": "quark",
+      "code": "",
+      "section": "行测·职测",
+      "context": "【判断+言语】章晓铭（上岸村）",
+      "createdAt": "2026-12-26T14:03:47.860Z",
+      "updatedAt": "2026-12-26T14:03:47.860Z",
+      "sources": [
+        {
+          "file": "quark-shangancun",
+          "line": 2
+        }
+      ],
+      "searchText": "判断+言语 章晓铭（上岸村） 【判断+言语】章晓铭（上岸村） 行测·职测 https://pan.quark.cn/s/e3c7c4f36b23 夸克"
+    },
+    {
+      "id": "r4180",
+      "sourceTitle": "【判断】李陈（上岸村）",
+      "title": "判断 李陈（上岸村）",
+      "url": "https://pan.quark.cn/s/becbdcd56500",
+      "platform": "quark",
+      "code": "",
+      "section": "行测·职测",
+      "context": "【判断】李陈（上岸村）",
+      "createdAt": "2026-12-26T14:03:47.860Z",
+      "updatedAt": "2026-12-26T14:03:47.860Z",
+      "sources": [
+        {
+          "file": "quark-shangancun",
+          "line": 3
+        }
+      ],
+      "searchText": "判断 李陈（上岸村） 【判断】李陈（上岸村） 行测·职测 https://pan.quark.cn/s/becbdcd56500 夸克"
+    },
+    {
+      "id": "r4181",
+      "sourceTitle": "【申论】忠政（上岸村）",
+      "title": "申论 忠政（上岸村）",
+      "url": "https://pan.quark.cn/s/34052a4d3f04",
+      "platform": "quark",
+      "code": "",
+      "section": "申论",
+      "context": "【申论】忠政（上岸村）",
+      "createdAt": "2026-12-26T14:03:47.860Z",
+      "updatedAt": "2026-12-26T14:03:47.860Z",
+      "sources": [
+        {
+          "file": "quark-shangancun",
+          "line": 4
+        }
+      ],
+      "searchText": "申论 忠政（上岸村） 【申论】忠政（上岸村） 申论 https://pan.quark.cn/s/34052a4d3f04 夸克"
+    },
+    {
+      "id": "r4182",
+      "sourceTitle": "【数资】邓健（上岸村）",
+      "title": "数资 邓健（上岸村）",
+      "url": "https://pan.quark.cn/s/200aa4664894",
+      "platform": "quark",
+      "code": "",
+      "section": "行测·职测",
+      "context": "【数资】邓健（上岸村）",
+      "createdAt": "2026-12-26T14:03:47.860Z",
+      "updatedAt": "2026-12-26T14:03:47.860Z",
+      "sources": [
+        {
+          "file": "quark-shangancun",
+          "line": 5
+        }
+      ],
+      "searchText": "数资 邓健（上岸村） 【数资】邓健（上岸村） 行测·职测 https://pan.quark.cn/s/200aa4664894 夸克"
+    },
+    {
+      "id": "r4183",
+      "sourceTitle": "【数资】林凡（上岸村）",
+      "title": "数资 林凡（上岸村）",
+      "url": "https://pan.quark.cn/s/e5f14445d876",
+      "platform": "quark",
+      "code": "",
+      "section": "行测·职测",
+      "context": "【数资】林凡（上岸村）",
+      "createdAt": "2026-12-26T14:03:47.860Z",
+      "updatedAt": "2026-12-26T14:03:47.860Z",
+      "sources": [
+        {
+          "file": "quark-shangancun",
+          "line": 6
+        }
+      ],
+      "searchText": "数资 林凡（上岸村） 【数资】林凡（上岸村） 行测·职测 https://pan.quark.cn/s/e5f14445d876 夸克"
+    },
+    {
+      "id": "r4184",
+      "sourceTitle": "【数资】唐宋（上岸村）",
+      "title": "数资 唐宋（上岸村）",
+      "url": "https://pan.quark.cn/s/d2afd9bb49ab",
+      "platform": "quark",
+      "code": "",
+      "section": "行测·职测",
+      "context": "【数资】唐宋（上岸村）",
+      "createdAt": "2026-12-26T14:03:47.860Z",
+      "updatedAt": "2026-12-26T14:03:47.860Z",
+      "sources": [
+        {
+          "file": "quark-shangancun",
+          "line": 7
+        }
+      ],
+      "searchText": "数资 唐宋（上岸村） 【数资】唐宋（上岸村） 行测·职测 https://pan.quark.cn/s/d2afd9bb49ab 夸克"
+    },
+    {
+      "id": "r4185",
+      "sourceTitle": "【数资】王永恒（上岸村）",
+      "title": "数资 王永恒（上岸村）",
+      "url": "https://pan.quark.cn/s/ad60e44eb46c",
+      "platform": "quark",
+      "code": "",
+      "section": "行测·职测",
+      "context": "【数资】王永恒（上岸村）",
+      "createdAt": "2026-12-26T14:03:47.860Z",
+      "updatedAt": "2026-12-26T14:03:47.860Z",
+      "sources": [
+        {
+          "file": "quark-shangancun",
+          "line": 8
+        }
+      ],
+      "searchText": "数资 王永恒（上岸村） 【数资】王永恒（上岸村） 行测·职测 https://pan.quark.cn/s/ad60e44eb46c 夸克"
+    },
+    {
+      "id": "r4186",
+      "sourceTitle": "【数资】王炎（上岸村）",
+      "title": "数资 王炎（上岸村）",
+      "url": "https://pan.quark.cn/s/2ffddb399fa1",
+      "platform": "quark",
+      "code": "",
+      "section": "行测·职测",
+      "context": "【数资】王炎（上岸村）",
+      "createdAt": "2026-12-26T14:03:47.860Z",
+      "updatedAt": "2026-12-26T14:03:47.860Z",
+      "sources": [
+        {
+          "file": "quark-shangancun",
+          "line": 9
+        }
+      ],
+      "searchText": "数资 王炎（上岸村） 【数资】王炎（上岸村） 行测·职测 https://pan.quark.cn/s/2ffddb399fa1 夸克"
+    },
+    {
+      "id": "r4187",
+      "sourceTitle": "【行测】司马（上岸村）",
+      "title": "行测 司马（上岸村）",
+      "url": "https://pan.quark.cn/s/66189dfc760d",
+      "platform": "quark",
+      "code": "",
+      "section": "行测·职测",
+      "context": "【行测】司马（上岸村）",
+      "createdAt": "2026-12-26T14:03:47.860Z",
+      "updatedAt": "2026-12-26T14:03:47.860Z",
+      "sources": [
+        {
+          "file": "quark-shangancun",
+          "line": 11
+        }
+      ],
+      "searchText": "行测 司马（上岸村） 【行测】司马（上岸村） 行测·职测 https://pan.quark.cn/s/66189dfc760d 夸克"
     }
   ],
   "updateBatches": [
+    {
+      "id": "quark-1e4954b78a9a0f55a449688c",
+      "platform": "quark",
+      "publishedAt": "2026-12-26T14:03:47.860Z",
+      "entries": [
+        {
+          "title": "上岸村合集",
+          "url": "https://pan.quark.cn/s/cdacf2ea89f6",
+          "code": ""
+        },
+        {
+          "title": "判断+言语 章晓铭（上岸村）",
+          "url": "https://pan.quark.cn/s/e3c7c4f36b23",
+          "code": ""
+        },
+        {
+          "title": "判断 李陈（上岸村）",
+          "url": "https://pan.quark.cn/s/becbdcd56500",
+          "code": ""
+        },
+        {
+          "title": "申论 忠政（上岸村）",
+          "url": "https://pan.quark.cn/s/34052a4d3f04",
+          "code": ""
+        },
+        {
+          "title": "数资 邓健（上岸村）",
+          "url": "https://pan.quark.cn/s/200aa4664894",
+          "code": ""
+        },
+        {
+          "title": "数资 林凡（上岸村）",
+          "url": "https://pan.quark.cn/s/e5f14445d876",
+          "code": ""
+        },
+        {
+          "title": "数资 唐宋（上岸村）",
+          "url": "https://pan.quark.cn/s/d2afd9bb49ab",
+          "code": ""
+        },
+        {
+          "title": "数资 王永恒（上岸村）",
+          "url": "https://pan.quark.cn/s/ad60e44eb46c",
+          "code": ""
+        },
+        {
+          "title": "数资 王炎（上岸村）",
+          "url": "https://pan.quark.cn/s/2ffddb399fa1",
+          "code": ""
+        },
+        {
+          "title": "行测申论 上岸村合集（笔试+面试）",
+          "url": "https://pan.quark.cn/s/8ae0243ec41f",
+          "code": ""
+        },
+        {
+          "title": "行测 司马（上岸村）",
+          "url": "https://pan.quark.cn/s/66189dfc760d",
+          "code": ""
+        },
+        {
+          "title": "言语 雨菲（上岸村）",
+          "url": "https://pan.quark.cn/s/6c9c752a1efe",
+          "code": ""
+        },
+        {
+          "title": "言语 2027雨菲言语图文带背800词",
+          "url": "https://pan.quark.cn/s/c5959e357264",
+          "code": ""
+        },
+        {
+          "title": "2025 上岸村合集",
+          "url": "https://pan.quark.cn/s/7692ed49b067",
+          "code": ""
+        },
+        {
+          "title": "2026 上岸村合集",
+          "url": "https://pan.quark.cn/s/c6f0c59299e1",
+          "code": ""
+        },
+        {
+          "title": "2027 上岸村合集",
+          "url": "https://pan.quark.cn/s/881f60ab4305",
+          "code": ""
+        },
+        {
+          "title": "公安 上岸村合集",
+          "url": "https://pan.quark.cn/s/affb0873c35b",
+          "code": ""
+        },
+        {
+          "title": "面试 上岸村合集",
+          "url": "https://pan.quark.cn/s/1679a4cc7aa4",
+          "code": ""
+        },
+        {
+          "title": "2027国省考上岸村行测&申论全家桶",
+          "url": "https://pan.quark.cn/s/8dc87e7c2dfc",
+          "code": ""
+        },
+        {
+          "title": "2027上岸村黑马言语理解实战500题",
+          "url": "https://pan.quark.cn/s/1b5179db9615",
+          "code": ""
+        },
+        {
+          "title": "2027上岸村兰亭论道综A理论筑基",
+          "url": "https://pan.quark.cn/s/9ac0597cf70d",
+          "code": ""
+        },
+        {
+          "title": "2027上岸村行测5000题",
+          "url": "https://pan.quark.cn/s/28365b84fe15",
+          "code": ""
+        },
+        {
+          "title": "2026国考&小省考上岸村行测预测卷 3套",
+          "url": "https://pan.quark.cn/s/84ad9c585a22",
+          "code": ""
+        },
+        {
+          "title": "2026国省考上岸村行测全科全家桶",
+          "url": "https://pan.quark.cn/s/858cfb3922c8",
+          "code": ""
+        },
+        {
+          "title": "2026上岸村36技系统冲刺班",
+          "url": "https://pan.quark.cn/s/e005dea0f627",
+          "code": ""
+        },
+        {
+          "title": "2026上岸村多省联考密押冲刺班",
+          "url": "https://pan.quark.cn/s/232d811d1217",
+          "code": ""
+        },
+        {
+          "title": "2026上岸村广东本土面试考情详解（19页）",
+          "url": "https://pan.quark.cn/s/a380416d4065",
+          "code": ""
+        },
+        {
+          "title": "2026上岸村国省考行测申论一卡通",
+          "url": "https://pan.quark.cn/s/a516e35c376a",
+          "code": ""
+        },
+        {
+          "title": "2026上岸村套卷强化班",
+          "url": "https://pan.quark.cn/s/182c5a43bef3",
+          "code": ""
+        }
+      ]
+    },
     {
       "id": "quark-0e48ebc018030761980e731d",
       "platform": "quark",
