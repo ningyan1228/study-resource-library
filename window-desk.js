@@ -25,6 +25,43 @@
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   const hero = picker.parentElement;
   let gallery;
+  // A handful of compositor animations, confined to the window. No extra art,
+  // image requests, timers or animation loops when the painting is offscreen.
+  const air = document.createElement('span');
+  air.className = 'window-air';
+  air.setAttribute('aria-hidden','true');
+  hero.append(air);
+  let breeze = true, onscreen = true;
+  const effects = {day:'glow',sunrise:'glow',coast:'sparkle',spring:'petal',osmanthus:'petal',
+    snow:'snow',autumn:'leaf',bamboo:'rain',night:'rain',firefly:'firefly'};
+  const amounts = {glow:1,sparkle:4,petal:4,snow:9,leaf:3,rain:10,firefly:6};
+  function animateWindow() {
+    const type = effects[root.dataset.view];
+    const enabled = breeze && !reduced.matches;
+    air.hidden = !enabled;
+    air.classList.toggle('paused', !onscreen || document.hidden || Boolean(gallery?.open));
+    if (enabled && air.dataset.effect !== type) {
+      air.dataset.effect = type;
+      const particles = Array.from({length:amounts[type]},(_,i)=>{
+        const part = document.createElement('i');
+        part.style.cssText = `--x:${7+(i*47+16)%86}%;--y:${9+(i*37+21)%69}%;--phase:-${(i*2.19+1.7).toFixed(2)}s;--pace:${(1+i%4*.22).toFixed(2)};--size:${.7+(i%3)*.19}`;
+        return part;
+      });
+      air.replaceChildren(...particles);
+    }
+    if (gallery) {
+      const control=gallery.querySelector('.air-control input');
+      control.checked=enabled;
+      control.disabled=reduced.matches;
+      gallery.querySelector('.air-control span').textContent=reduced.matches ? '系统已减弱动态' : '窗景微动';
+    }
+  }
+  if ('IntersectionObserver' in window) new IntersectionObserver(([entry])=>{
+    onscreen = entry.isIntersecting;
+    animateWindow();
+  }).observe(hero);
+  reduced.addEventListener('change',animateWindow);
+  document.addEventListener('visibilitychange',animateWindow);
 
   // Keep the old painting in place until the selected responsive asset has decoded.
   // The CSS is still the single source of truth for image names and framing.
@@ -67,6 +104,7 @@
     const scene = dark ? chosen.dark : chosen.light;
     if (root.dataset.view !== scene) holdScene();
     root.dataset.view = scene;
+    animateWindow();
     if (previousArt) dissolve();
     const [name, hello, roomHello] = views[scene];
     label.textContent = name;
@@ -92,6 +130,7 @@
   function restore() {
     try {
       const saved = localStorage.getItem('studyWindowDay');
+      breeze = localStorage.getItem('studyWindowBreeze') !== 'off';
       const light = saved === 'sunset' ? 'sunrise' : saved;
       chosen.light = order.includes(light) && !isNight(light) ? light : 'day';
       chosen.dark = localStorage.getItem('studyWindowNight') === 'firefly' ? 'firefly' : 'night';
@@ -107,6 +146,7 @@
       gallery.className = 'scene-gallery';
       gallery.setAttribute('aria-labelledby', 'galleryTitle');
       gallery.innerHTML = `<header><h2 id="galleryTitle">换个窗景</h2>
+        <label class="air-control"><span>窗景微动</span><input type="checkbox" role="switch"></label>
         <button type="button" aria-label="关闭">×</button></header>
         <div class="scene-grid">${order.map((id, i) => `
           <button type="button" data-view="${id}">
@@ -114,6 +154,12 @@
             ${views[id][0]}
           </button>`).join('')}</div>`;
       document.body.append(gallery);
+      gallery.querySelector('.air-control input').onchange = event => {
+        breeze = event.target.checked;
+        try { localStorage.setItem('studyWindowBreeze',breeze?'on':'off'); } catch {}
+        animateWindow();
+      };
+      gallery.addEventListener('close', animateWindow);
       gallery.addEventListener('click', event => {
         const button = event.target.closest('button');
         if (!button && event.target !== gallery) return;
@@ -123,6 +169,7 @@
       sync();
     }
     gallery.showModal();
+    animateWindow();
     gallery.querySelector('[aria-pressed=true]').focus();
   }
 
@@ -139,7 +186,7 @@
   restore();
   window.addEventListener('pageshow', event => { if (event.persisted) restore(); });
   window.addEventListener('storage', event => {
-    if (['studyWindowDay', 'studyWindowNight', 'studyResourceTheme', null].includes(event.key)) restore();
+    if (['studyWindowDay', 'studyWindowNight', 'studyResourceTheme', 'studyWindowBreeze', null].includes(event.key)) restore();
   });
 
   // Horizontal gestures on the painting never intercept vertical page scrolling.
@@ -275,7 +322,7 @@
   }
   document.addEventListener('study:submitted', e => {
     const term = e.detail;
-    if (typeof term !== 'string' || term.length > 60 || /https?:|提取码|密码|pwd=/i.test(term)) return;
+    if (typeof term !== 'string' || term.length > 60 || /https?:|提取码|密码|口令|pwd=|token|password/i.test(term)) return;
     terms = [term, ...terms.filter(item => item !== term)].slice(0, 4);
     try { localStorage.setItem(key, JSON.stringify(terms)); } catch {}
     display();

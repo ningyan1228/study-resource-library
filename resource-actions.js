@@ -57,13 +57,48 @@
   toast.className = 'personal-resource-toast'; toast.setAttribute('role', 'status'); toast.setAttribute('aria-live', 'polite');
   document.body.append(toast);
   let toastTimer;
+  let undoTimer;
   let previousFocus;
+  function clearUndo() {
+    clearTimeout(undoTimer);
+    for (const host of [toast, message]) {
+      if (!host.querySelector('[data-undo-favorite]')) continue;
+      host.replaceChildren();
+      host.classList.remove('is-visible');
+    }
+  }
   function notify(value) {
+    clearUndo();
     if (dialog.open) { message.textContent = value; return; }
     const activeMessage = document.querySelector('dialog[open] [role="status"]');
     if (activeMessage) { activeMessage.textContent = value; return; }
     toast.textContent = value; toast.classList.add('is-visible');
     clearTimeout(toastTimer); toastTimer = setTimeout(() => toast.classList.remove('is-visible'), 2200);
+  }
+  function offerUndo(item, position, trigger) {
+    notify('已取消收藏');
+    const host = dialog.open ? message : toast;
+    clearTimeout(toastTimer);
+    const undo = document.createElement('button');
+    undo.type = 'button';
+    undo.dataset.undoFavorite = '';
+    undo.textContent = '撤销';
+    host.append(undo);
+    undo.onclick = () => {
+      const next = readFavorites();
+      if (!next.some(entry => keyFor(entry) === keyFor(item))) next.splice(position, 0, item);
+      try { localStorage.setItem(storageKey, JSON.stringify(next)); }
+      catch { notify('恢复失败，请检查浏览器存储。'); return; }
+      favorites = next;
+      if (dialog.open) renderFavorites();
+      refreshButtons();
+      notify('已恢复收藏');
+      (dialog.open ? filter : trigger)?.focus({preventScroll:true});
+    };
+    const expire = () => { undoTimer = setTimeout(clearUndo, 5500); };
+    undo.onfocus = undo.onpointerenter = () => clearTimeout(undoTimer);
+    undo.onblur = undo.onpointerleave = expire;
+    expire();
   }
   function refreshButtons() {
     document.querySelectorAll('[data-resource-favorite]').forEach(button => {
@@ -86,7 +121,7 @@
     list.innerHTML = selected.length ? selected.map(item => `<article class="personal-favorite-card"><div class="personal-favorite-copy"><span class="personal-favorite-source">${escapeHtml(item.source || '资料入口')}</span><h3>${escapeHtml(item.title)}</h3>${item.description ? `<p>${escapeHtml(item.description)}</p>` : ''}${item.code ? `<p class="personal-favorite-code">提取码：${escapeHtml(item.code)}</p>` : ''}</div><a class="personal-favorite-open" href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">${item.pan ? '打开网盘' : '打开资料'}</a>${window.renderPersonalResourceActions(item, true)}</article>`).join('') : `<p class="personal-favorites-empty">${favorites.length ? '没有匹配的收藏，换个关键词试试。' : '还没有收藏。找到需要的资料时，点击旁边的“收藏”。'}</p>`;
   }
   filter.addEventListener('input', renderFavorites);
-  dialog.addEventListener('close', () => { if (previousFocus?.isConnected) previousFocus.focus(); });
+  dialog.addEventListener('close', () => { clearUndo(); if (previousFocus?.isConnected) previousFocus.focus({preventScroll:true}); });
   dialog.addEventListener('click', event => {
     if (event.target.closest('[data-favorites-close]')) dialog.close();
     if (event.target === dialog) {
@@ -98,7 +133,8 @@
     const key = button.dataset.resourceFavorite;
     const item = registry.get(key);
     if (!item) return;
-    const removed = isFavorite(key);
+    const position = favorites.findIndex(entry => keyFor(entry) === key);
+    const removed = favorites[position];
     const next = removed ? favorites.filter(saved => keyFor(saved) !== key) : [{ ...item, savedAt: Date.now() }, ...favorites];
     try { localStorage.setItem(storageKey, JSON.stringify(next)); }
     catch (_) { notify('收藏未能保存，请检查浏览器是否允许本地存储。'); return; }
@@ -110,9 +146,9 @@
       (buttons[Math.min(Math.max(index, 0), buttons.length - 1)] || filter).focus();
     }
     refreshButtons();
-    if (dialog.open || button.closest('dialog[open]')?.querySelector('[role="status"]')) {
-      notify(removed ? '已取消收藏' : '已收藏');
-    }
+    if (removed) offerUndo(removed, position, button);
+    else if (dialog.open || button.closest('dialog[open]')?.querySelector('[role="status"]')) notify('已收藏');
+    else clearUndo();
     if (!dialog.open && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
       button.querySelector('svg')?.animate?.(
         {transform:['scale(1)','scale(.78)','scale(1.16)','scale(1)']}, 280);
@@ -147,6 +183,7 @@
   document.addEventListener('click', async event => {
     const open = event.target.closest('[data-open-favorites]');
     if (open) {
+      clearUndo();
       previousFocus = open; favorites = readFavorites(); filter.value = ''; message.textContent = '';
       renderFavorites(); refreshButtons(); dialog.showModal(); return;
     }

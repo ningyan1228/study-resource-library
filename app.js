@@ -826,106 +826,6 @@ async function loadServerPanLinks() {
     if (state.query.trim()) renderPanSearchResults();
   }
 }
-function renderPanSearchResults() {
-  const container = document.querySelector("#panSearchResults");
-  if (!container) return;
-
-  let queryTokens = panSearchTokens(state.query);
-  if (!queryTokens.length) {
-    container.hidden = true;
-    container.innerHTML = "";
-    return;
-  }
-
-  const matched = panSearchData.items.filter((item) => panSearchItemMatches(item, queryTokens)).slice(0, 80);
-  const quark = matched.filter((item) => item.platform === "quark");
-  const baidu = matched.filter((item) => item.platform === "baidu");
-  const totals = panSearchData.totals?.unique || {};
-
-  container.hidden = false;
-  container.innerHTML = `
-    <header class="pan-search-header">
-      <div>
-        <span class="panel-label">网盘检索</span>
-        <h2>“${panSearchEscapeHtml(state.query)}” 的网盘资源</h2>
-        <p>共匹配 ${matched.length} 条，夸克 ${quark.length} 条，百度 ${baidu.length} 条。索引库约 ${totals.total || panSearchData.items.length} 条链接。</p>
-      </div>
-      <button class="pan-clear-button" type="button">清空搜索</button>
-    </header>
-    <div class="pan-result-grid">
-      ${renderPanSearchColumn("夸克网盘", quark, queryTokens)}
-      ${renderPanSearchColumn("百度网盘", baidu, queryTokens)}
-    </div>
-  `;
-
-  container.querySelector(".pan-clear-button").addEventListener("click", () => {
-    const input = document.querySelector("#searchInput");
-    state.query = "";
-    input.value = "";
-    renderResources();
-    renderPanSearchResults();
-  });
-
-  container.querySelectorAll("[data-copy-url]").forEach((button) => {
-    button.addEventListener("click", async () => {
-      const copied = await copyPanSearchText(button.dataset.copyText || button.dataset.copyUrl);
-      sendServerEvent("copy_link", { url: button.dataset.copyUrl, query: state.query.trim() });
-      button.textContent = copied ? "已复制" : "手动复制";
-      window.setTimeout(() => {
-        button.textContent = "复制";
-      }, 1300);
-    });
-  });
-
-  container.querySelectorAll("[data-report-broken]").forEach((button) => {
-    button.addEventListener("click", () => {
-      const payload = {
-        title: button.dataset.reportTitle || "",
-        url: button.dataset.reportBroken || "",
-        platform: button.dataset.reportPlatform || "",
-        query: state.query.trim()
-      };
-      sendServerEvent("broken_link", payload);
-      trackBaiduEvent("resource_feedback", "broken_link", payload.title || payload.url);
-      showSiteToast("已收到反馈，感谢提醒");
-    });
-  });
-}
-
-function renderPanSearchColumn(title, items, queryTokens) {
-  return `
-    <section class="pan-result-column">
-      <div class="pan-column-heading">
-        <h3>${title}</h3>
-        <span>${items.length}</span>
-      </div>
-      <div class="pan-result-list">
-        ${items.length ? items.map((item) => renderPanSearchItem(item, queryTokens)).join("") : '<div class="pan-empty">没有匹配结果，可以换老师简称或课程模块再搜。</div>'}
-      </div>
-    </section>
-  `;
-}
-
-function renderPanSearchItem(item, queryTokens) {
-  const platformName = item.platform === "quark" ? "夸克" : "百度";
-  return `
-    <article class="pan-result-item">
-      <div class="pan-result-topline">
-        <span class="pan-badge ${item.platform}">${platformName}</span>
-        <span>${panSearchEscapeHtml(panSearchSourceName(item))}</span>
-      </div>
-      <h4>${panSearchHighlight(item.title, queryTokens)}</h4>
-      <p>${panSearchHighlight(item.context, queryTokens)}</p>
-      ${item.code ? `<p class="pan-code">提取码：${panSearchEscapeHtml(item.code)}</p>` : ""}
-      <div class="pan-result-actions">
-        <a href="${panSearchEscapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">打开网盘</a>
-        <button type="button" data-copy-url="${panSearchEscapeHtml(item.url)}">复制</button>
-        <button class="pan-report-button" type="button" data-report-broken="${panSearchEscapeHtml(item.url)}" data-report-title="${panSearchEscapeHtml(item.title)}" data-report-platform="${panSearchEscapeHtml(item.platform)}" title="如果打不开，可点这里反馈给维护者">反馈失效</button>
-      </div>
-    </article>
-  `;
-}
-
 async function copyPanSearchText(text) {
   try {
     if (navigator.clipboard && window.isSecureContext) {
@@ -997,7 +897,7 @@ function setSearchLayout(compact) {
   if (body.classList.contains('submitted-search') === compact) return;
   const hero = document.querySelector('.frontispiece');
   const search = hero?.querySelector('.hero-search');
-  const move = search?.animate && !matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const move = !reading.resume && search?.animate && !matchMedia('(prefers-reduced-motion: reduce)').matches;
   const measure = () => {
     const h = hero.getBoundingClientRect(), s = search.getBoundingClientRect();
     return { height: h.height + 'px', box: { position: 'absolute', margin: '0px',
@@ -1036,6 +936,8 @@ function returnFromSearch() {
 }
 
 function applySearchTerm(term) {
+  reading.key = "";
+  reading.resume = null;
   if (term.trim()) {
     startStudySearch();
     document.dispatchEvent(new CustomEvent('study:submitted', {detail:term.trim()}));
@@ -1328,7 +1230,7 @@ function bindEvents() {
     if (event.key !== 'Escape' || !document.body.classList.contains('submitted-search') ||
         event.isComposing || event.defaultPrevented || event.target.closest('select,textarea,[contenteditable]') ||
         document.querySelector('dialog[open],[aria-modal=true]:not(.is-hidden):not([hidden]):not(dialog),.more-nav[open],.search-more-actions[open],.updates[open]')) return;
-    if (event.target.closest('#searchDiscovery')) return;
+    if (event.target.closest('#searchDiscovery,.reading-strip')) return;
     event.preventDefault();
     returnFromSearch();
   }, true);
@@ -1586,7 +1488,6 @@ panSearchData.items = mergePanSearchItems(panSearchData.items);
 refreshPanSearchTotals();
 renderFeaturedResources();
 renderResources();
-renderPanSearchResults();
 bindEvents();
 bindSearchWelcomeModal();
 bindSearchSuggestBox();
@@ -1631,7 +1532,9 @@ if (deferredIndex) {
 document.addEventListener("keydown", (event) => {
   if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === "k") {
     event.preventDefault();
-    document.querySelector("#searchInput")?.focus();
+    if (document.querySelector('dialog[open]')) return;
+    const target = document.querySelector('.compact-nav .reading-strip input') || document.querySelector('#searchInput');
+    target?.focus();target?.select();
   }
 });
 
@@ -1803,30 +1706,168 @@ function sortSearchItems(items, queryTokens) {
   }).map(entry => entry.item);
 }
 
-function bindSearchExperienceControls(container) {
-  container.querySelectorAll("[data-search-platform]").forEach((button) => button.addEventListener("click", () => {
-    resourceSearchExperience.limit = 40;
-    resourceSearchExperience.platform = button.dataset.searchPlatform || "all";
-    renderPanSearchResults();
-  }));
-  container.querySelectorAll("[data-search-sort]").forEach((button) => button.addEventListener("click", () => {
-    resourceSearchExperience.limit = 40;
-    resourceSearchExperience.sort = button.dataset.searchSort || "available";
-    renderPanSearchResults();
-  }));
-  container.querySelector("[data-search-course]")?.addEventListener("change", (event) => {
-    resourceSearchExperience.limit = 40;
-    resourceSearchExperience.course = event.target.value || "all";
-    renderPanSearchResults();
+// Keep a reader's place within one history entry. A fresh visit still starts
+// on the illustrated home page. No queries are added to the URL or localStorage.
+const reading = {
+  key:'', order:[], grace:0, resume:null
+};
+function searchStamp() {
+  const {platform,course,sort} = resourceSearchExperience;
+  return JSON.stringify([state.query,platform,course,sort]);
+}
+function readingPoint(container) {
+  const top = document.querySelector('.masthead').getBoundingClientRect().bottom;
+  for (const row of container.querySelectorAll('.pan-result-list > article')) {
+    const rect = row.getBoundingClientRect();
+    if (rect.top > innerHeight) break;
+    if (rect.bottom > top) return {id:row.dataset.readingId, top:rect.top};
+  }
+  return null;
+}
+function openAlternates(container) {
+  return Array.from(container.querySelectorAll('.same-title-links[open]'),d=>d.previousElementSibling.dataset.readingId);
+}
+function moveToPoint(container, point, fallback) {
+  const row = point && Array.from(container.querySelectorAll('.pan-result-list > article')).find(r=>r.dataset.readingId===point.id);
+  const top = row ? scrollY + row.getBoundingClientRect().top - point.top : fallback;
+  if (Number.isFinite(top) && Math.abs(top-scrollY)>1) scrollTo({top,behavior:'instant'});
+}
+function ensureReadingEntry() {
+  if (history.state?.deskSearch) return;
+  const id = crypto.randomUUID?.() || String(Date.now())+'-'+Math.random();
+  try { history.replaceState({...history.state,deskSearch:id},''); } catch {}
+}
+function rememberSearch() {
+  if (reading.resume) return;
+  const query = state.query.trim();
+  const container = document.querySelector('#panSearchResults');
+  try {
+    const id = history.state?.deskSearch;
+    if (!id) return;
+    if (!query || container.hidden || query.length>200 || /https?:|密码|口令|提取码|token|pwd=|password/i.test(query)) {
+      if (id) sessionStorage.removeItem('search:'+id);
+      return;
+    }
+    const {platform,course,sort,limit} = resourceSearchExperience;
+    sessionStorage.setItem('search:'+id,JSON.stringify({
+      query,platform,course,sort,limit,point:readingPoint(container),y:scrollY,
+      compact:document.body.classList.contains('submitted-search'),
+      order:reading.order.map(window.studyDesk.idFor),expanded:openAlternates(container)
+    }));
+  } catch { /* Private browsing without session storage. */ }
+}
+function resumeSearch() {
+  const id=history.state?.deskSearch;
+  let saved;
+  try { if(id) saved=JSON.parse(sessionStorage.getItem('search:'+id)); } catch {}
+  if (!saved?.query || typeof saved.query!=='string' || !Array.isArray(saved.order)) return false;
+  if ('scrollRestoration' in history) history.scrollRestoration='manual';
+  const {platform,course,sort,limit}=saved;
+  Object.assign(resourceSearchExperience,{platform,course,sort,limit});
+  reading.resume=saved;
+  state.category='all';
+  state.query=document.querySelector('#searchInput').value=saved.query;
+  startStudySearch();
+  renderResources();
+  if (saved.compact) setSearchLayout(true);
+  renderPanSearchResults();
+  return true;
+}
+window.addEventListener('pagehide',rememberSearch);
+document.addEventListener('visibilitychange',()=>{ if(document.hidden) rememberSearch(); });
+
+function holdingForIndex(container) {
+  const missingIndex = deferredIndex && !window.PAN_SEARCH_DATA?.items && !staticIndexFailed;
+  const missingDelta = serverApiBase && !serverSearchFinished;
+  if (!missingIndex && !missingDelta) return false;
+  if (!reading.grace) {
+    reading.grace = performance.now() + (reading.resume ? 1150 : 340);
+    setTimeout(()=>{ if (state.query.trim() && container.hasAttribute('aria-busy')) renderPanSearchResults(); },
+      Math.ceil(reading.grace-performance.now())+15);
+  }
+  if (performance.now()>=reading.grace && panSearchData.items.length) return false;
+  container.hidden=false;
+  container.setAttribute('aria-busy','true');
+  document.body.classList.add('editorial-search-active');
+  if (!container.querySelector('.desk-skeleton')) {
+    container.innerHTML='<header class="pan-search-header"><div><h2>正在查找资料</h2><p role="status">正在加载资料目录…</p></div><button type="button" class="pan-clear-button">清空搜索</button></header>'+window.studyDesk.skeleton;
+    container.querySelector('button').onclick=returnFromSearch;
+  }
+  return true;
+}
+// Keep both the URL and the order of already displayed rows when background
+// data arrives. Newly matched links follow them. Explicit searches sort afresh.
+function visibleGroups(groups, same) {
+  const saved = reading.resume;
+  if (same || saved) {
+    const key = item => saved ? window.studyDesk.idFor(item.url) : item.url;
+    const rank = new Map((saved?.order || reading.order).map((id,i)=>[id,i]));
+    for (const [i,item] of groups.entries()) {
+      if (rank.has(key(item)) || !item.alternatives.length) continue;
+      const preferred = item.alternatives.find(alt=>rank.has(key(alt)));
+      if (preferred) {
+        const {alternatives,...prior} = item;
+        groups[i] = {...preferred,alternatives:[prior,...alternatives.filter(row=>row!==preferred)]};
+      }
+    }
+    groups.sort((a,b)=>(rank.get(key(a))??Infinity)-(rank.get(key(b))??Infinity));
+  }
+  return groups.slice(0,resourceSearchExperience.limit);
+}
+function changeFilters(changes, focusSelector) {
+  const bar=document.querySelector('#panSearchResults .search-control-bar');
+  const previous=Array.from(bar.querySelectorAll('.is-active'),chip=>chip.getBoundingClientRect());
+  Object.assign(resourceSearchExperience,changes,{limit:40});
+  reading.key='';
+  renderPanSearchResults();
+  const next=document.querySelector('#panSearchResults .search-control-bar');
+  if (focusSelector) next?.querySelector(focusSelector)?.focus({preventScroll:true});
+  if (!next || matchMedia('(prefers-reduced-motion:reduce)').matches) return;
+  next.querySelectorAll('.is-active').forEach((chip,i)=>{
+    const from=previous[i], to=chip.getBoundingClientRect();
+    if (!from || Math.abs(from.top-to.top)>4 || from.left===to.left) return;
+    chip.animate?.([{transform:'translateX('+(from.left-to.left)+'px) scaleX('+from.width/to.width+')'},{transform:'none'}],
+      {duration:200,easing:'cubic-bezier(.2,.7,.25,1)',pseudoElement:'::before'});
   });
+}
+function bindSearchExperienceControls(container) {
+  for (const type of ['platform','sort']) {
+    const attr='data-search-'+type;
+    container.querySelectorAll('['+attr+']').forEach(button=>button.onclick=()=>{
+      const value=button.getAttribute(attr);
+      changeFilters({[type]:value},'['+attr+'="'+value+'"]');
+    });
+  }
+  container.querySelector('[data-search-course]')?.addEventListener('change',event=>changeFilters({course:event.target.value},'[data-search-course]'));
   container.querySelectorAll("[data-smart-search]").forEach((button) => button.addEventListener("click", () => applySearchTerm(button.dataset.smartSearch || "")));
 }
 
+function titleGroupKey(item) {
+  return displayTitle(item.title).replace(/[\s\p{P}\p{S}]/gu,'').toLowerCase();
+}
 function renderPanSearchResults() {
   const container = document.querySelector("#panSearchResults");
   if (!container) return;
   let queryTokens = panSearchTokens(state.query);
-  if (!queryTokens.length) { container.hidden = true; container.innerHTML = ""; document.body.classList.remove("editorial-search-active"); setSearchLayout(false); return; }
+  if (!queryTokens.length) {
+    if ('scrollRestoration' in history) history.scrollRestoration='auto';
+    reading.key='';reading.order=[];reading.resume=null;reading.matches=[];
+    container.hidden=true;container.innerHTML='';container.removeAttribute('aria-busy');
+    document.body.classList.remove('editorial-search-active');
+    setSearchLayout(false);
+    const url=new URL(location.href);
+    if (url.searchParams.has('q')) {
+      url.searchParams.delete('q');
+      history.replaceState(history.state,'',url.href);
+    }
+    rememberSearch();
+    document.dispatchEvent(new Event('desk:results'));
+    return;
+  }
+  ensureReadingEntry();
+  if ('scrollRestoration' in history && history.scrollRestoration!=='manual') history.scrollRestoration='manual';
+  if (holdingForIndex(container)) return;
+  container.removeAttribute('aria-busy');
 
   let allMatched = panSearchData.items.filter(item => panSearchItemMatches(item, queryTokens));
   let splitHint = '';
@@ -1834,16 +1875,29 @@ function renderPanSearchResults() {
     const split = state.query.replace(/(20\d{2}|国考|省考|行测|申论|面试|教资|考研|事业单位)/g,' $1 ').trim().split(/\s+/).filter(Boolean);
     if(split.length>queryTokens.length){queryTokens=split;allMatched=panSearchData.items.filter(item=>panSearchItemMatches(item,split));if(allMatched.length)splitHint='已为你拆分关键词：'+split.join(' · ');else { allMatched=panSearchData.items.filter(item=>split.filter(token=>panSearchItemSearchText(item).includes(token)).length>=Math.min(2,split.length)); if(allMatched.length)splitHint='未找到全部关键词同时匹配的资料，以下为至少匹配两个词的相关结果：'+split.join(' · '); }}
   }
+  reading.matches=allMatched;
   const controls = renderSearchControls(allMatched);
   const sourceMatched = allMatched.filter((item) => resourceSearchExperience.platform === "all" || item.platform === resourceSearchExperience.platform);
   const rawCourseMatched = sourceMatched.filter((item) => resourceSearchExperience.course === "all" || String(item.section || "未分类") === resourceSearchExperience.course);
   const titleGroups = new Map();
   for(const item of sortSearchItems(rawCourseMatched,queryTokens)) {
-    const key=displayTitle(item.title).replace(/[\s\p{P}\p{S}]/gu,'').toLowerCase();
+    const key=titleGroupKey(item);
     const group=titleGroups.get(key);if(group)group.alternatives.push(item);else titleGroups.set(key,{...item,alternatives:[]});
   }
   const courseMatched=[...titleGroups.values()];
-  const visible = sortSearchItems(courseMatched, queryTokens).slice(0, resourceSearchExperience.limit);
+  const same = reading.key===searchStamp();
+  const saved = reading.resume;
+  const point = saved?.point || (same && scrollY>0 && readingPoint(container));
+  const expanded = new Set(saved?.expanded || (same ? openAlternates(container) : []));
+  const focused = document.activeElement;
+  const current = focused.closest('.pan-result-item');
+  const menu = container.querySelector('.search-more-actions[open]')?.closest('article').dataset.readingId;
+  const focusedIndex = current && Array.from(current.querySelectorAll('a,button,summary')).indexOf(focused);
+  const barFocus = same && focused.closest('.search-control-bar') && Array.from(container.querySelectorAll('.search-control-bar :is(button,select)')).indexOf(focused);
+  const visible = visibleGroups(courseMatched,same);
+  reading.key=searchStamp();
+  reading.order=visible.map(row=>row.url);
+  reading.total=courseMatched.length;
   const waiting = !courseMatched.length && panLinkState === "loading";
   const status = panLinkState === "offline" ? "最近更新的资料暂时无法加载，当前仅搜索已载入的资料。" :
     panLinkState === "loading" ? "正在加载最近更新的资料…" :
@@ -1866,21 +1920,58 @@ function renderPanSearchResults() {
 
   if (courseMatched.length > visible.length) {
     container.insertAdjacentHTML('beforeend', '<button type="button" class="search-load-more">加载更多（还有 ' + (courseMatched.length - visible.length) + ' 条）</button>');
-    container.querySelector('.search-load-more').addEventListener('click', () => { resourceSearchExperience.limit += 40; renderPanSearchResults(); });
+    const shown=new Set(reading.order);
+    const load=container.querySelector('.search-load-more');
+    load.addEventListener('click', () => {
+      const start=reading.order.length;
+      resourceSearchExperience.limit+=40;
+      const next=courseMatched.filter(item=>!shown.has(item.url)).slice(0,40);
+      const fragment=document.createElement('template');
+      fragment.innerHTML=next.map((item,i)=>renderSearchGroup(item,queryTokens,start+i)).join('');
+      bindResultRows(fragment.content,new Set(),null);
+      const list=container.querySelector('.pan-result-list');
+      list.append(fragment.content);
+      for (const item of next) { shown.add(item.url); reading.order.push(item.url); }
+      const left=courseMatched.length-reading.order.length;
+      if (!left) load.remove();
+      else load.textContent='加载更多（还有 '+left+' 条）';
+      window.studyDesk.reveal(list,start);
+    });
   }
   container.querySelector(".pan-clear-button")?.addEventListener("click", returnFromSearch);
-  container.querySelectorAll('.pan-result-item').forEach(card => {
-    const share = card.querySelector('[data-resource-share]');
-    const more = card.querySelector('.search-more-actions');
-    if (share && more) more.append(share);
-    const favorite = card.querySelector('[data-resource-favorite]');
-    if (favorite && more) more.before(favorite);
-  });
+  bindResultRows(container,expanded,same && menu);
   container.insertAdjacentHTML('beforeend', '<button type="button" class="editorial-browse">按分类找资料 →</button><button type="button" class="editorial-request" data-resource-request>没找到？登记想找的资料 →</button>');
   container.querySelector('.editorial-browse').addEventListener('click',()=>{container.querySelector('.pan-clear-button').click();location.hash='overview';});
   document.body.classList.add('editorial-search-active');
   bindSearchExperienceControls(container);
-  container.querySelectorAll("[data-copy-url]").forEach((button) => button.addEventListener("click", async () => { const copied = await copyPanSearchText(button.dataset.copyText || button.dataset.copyUrl); sendServerEvent("copy_link", { url: button.dataset.copyUrl, query: state.query.trim() }); button.textContent = copied ? "已复制" : "手动复制"; window.setTimeout(() => { button.textContent = "复制链接"; }, 1300); }));
+  if (same && current && focusedIndex>=0) {
+    container.querySelector('article[data-reading-id="'+current.dataset.readingId+'"]')?.querySelectorAll('a,button,summary')[focusedIndex]?.focus({preventScroll:true});
+  } else if (Number.isInteger(barFocus)) {
+    container.querySelectorAll('.search-control-bar :is(button,select)')[barFocus]?.focus({preventScroll:true});
+  }
+  if (saved && (panLinkState!=='loading' || visible.length)) {
+    reading.resume=null;
+    moveToPoint(container,point,saved.y);
+  } else if (!saved && point) moveToPoint(container,point);
+  document.dispatchEvent(new Event('desk:results'));
+
+}
+
+function bindResultRows(container,expanded,menu) {
+  container.querySelectorAll('.pan-result-item').forEach(card => {
+    const share = card.querySelector('[data-resource-share]');
+    const more = card.querySelector('.search-more-actions');
+    const options=more?.querySelector('.category-entry-options');
+    if (share && options) options.append(share);
+    const href=card.querySelector('.pan-result-actions>a').href;
+    const id=card.dataset.readingId=window.studyDesk.idFor(href);
+    window.studyDesk.markRead(card,href);
+    if (id===menu && more) more.open=true;
+    if (expanded.has(id) && card.nextElementSibling?.matches('.same-title-links')) card.nextElementSibling.open=true;
+    const favorite = card.querySelector('[data-resource-favorite]');
+    if (favorite && more) more.before(favorite);
+  });
+  container.querySelectorAll("[data-copy-url]").forEach((button) => button.addEventListener("click", async () => { const copied = await copyPanSearchText(button.dataset.copyText || button.dataset.copyUrl); sendServerEvent("copy_link", { url: button.dataset.copyUrl, query: state.query.trim() }); window.studyDesk.copied(button,copied); }));
   container.querySelectorAll('[data-report-broken]').forEach(button => button.addEventListener('click', async () => {
     button.closest('details')?.removeAttribute('open');
     if (!await askSiteQuestion({title:'反馈链接失效',message:'请先打开网盘核实。确认网盘提示链接失效后，我们会将这条资料加入待核查队列。'})) return;
@@ -1916,38 +2007,168 @@ function renderPanSearchItem(item, queryTokens, index = 0) {
     <span class="result-no">${String(index+1).padStart(2,'0')}</span>
     <div class="result-main"><h4>${panSearchHighlight(displayTitle(item.title),queryTokens)}</h4>
     <div class="result-meta"><span class="src src-${item.platform}">${platformName}</span>${category && !/后台|未分类/.test(category) ? ' · '+panSearchEscapeHtml(category) : ''}${update ? ' · '+formatSiteNoticeTime(update)+' 更新' : ''} ${renderSearchAvailability(item)}${renderLinkCareStatus(item)}${item.code ? ' · 提取码 '+panSearchEscapeHtml(item.code) : ''}${clicks ? ' · 热度 '+clicks : ''}</div></div>
-    <div class="pan-result-actions"><a href="${panSearchEscapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">打开资料 ↗</a><button type="button" data-copy-url="${panSearchEscapeHtml(item.url)}" data-copy-text="${panSearchEscapeHtml(copyText)}">复制链接</button><details class="search-more-actions"><summary aria-label="更多资料操作">···</summary><button type="button" data-report-broken="${panSearchEscapeHtml(item.url)}" data-report-title="${panSearchEscapeHtml(item.title)}" data-report-platform="${panSearchEscapeHtml(item.platform)}">反馈失效</button></details></div>
+    <div class="pan-result-actions"><a href="${panSearchEscapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">打开资料 ↗</a><button type="button" data-copy-url="${panSearchEscapeHtml(item.url)}" data-copy-text="${panSearchEscapeHtml(copyText)}">复制链接</button><details class="search-more-actions"><summary aria-label="更多资料操作">···</summary><div class="category-entry-options"><button type="button" data-report-broken="${panSearchEscapeHtml(item.url)}" data-report-title="${panSearchEscapeHtml(item.title)}" data-report-platform="${panSearchEscapeHtml(item.platform)}">反馈失效</button></div></details></div>
     ${window.renderPersonalResourceActions?.(item) || ''}</article>`;
 }
 
-function addMobileSearchDock() {
-  if (document.querySelector("#mobileSearchDock")) return;
-  const button = document.createElement("button");
-  button.id = "mobileSearchDock";
-  button.className = "mobile-search-dock";
-  button.type = "button";
-  button.setAttribute("aria-label", "打开资料搜索");
-  button.innerHTML = '<span aria-hidden="true">⌕</span> 搜索资料';
-  button.addEventListener("click", () => { document.querySelector(".hero-search")?.scrollIntoView({ behavior: "smooth", block: "center" }); window.setTimeout(() => document.querySelector("#searchInput")?.focus(), 260); });
-  document.body.append(button);
-  const calendar = document.querySelector(".countdown-wall");
-  const update = () => {
-    const height = window.innerHeight;
-    let show = window.innerWidth <= 900 && window.scrollY > Math.max(420, height * 0.65);
-    if (show && calendar) {
-      // Keep the floating search button clear of date links on short screens.
-      const { top, bottom } = calendar.getBoundingClientRect();
-      if (top < height && bottom > height - 90) show = false;
+// The compact bar occupies the normal masthead slot, never a result row.
+(() => {
+  const header=document.querySelector('.masthead');
+  const nav=header.querySelector('.bar-inner');
+  const results=document.getElementById('panSearchResults');
+  const icon=path=>'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+path+'"/></svg>';
+  const glass=icon('M17 10.5a6.5 6.5 0 1 1-13 0 6.5 6.5 0 1 1 13 0ZM16 16l5 5');
+  const strip=document.createElement('div');
+  strip.className='reading-strip page-width';
+  strip.innerHTML=`<button type="button" class="reading-back" aria-label="返回首页">${icon('M20 12H4m7-7-7 7 7 7')}<span>返回首页</span></button>
+    <form role="search"><input type="search" aria-label="修改搜索关键词" autocomplete="off" enterkeyhint="search" placeholder="搜老师、课程或资料" maxlength="200" required>
+      <small></small><button type="submit" aria-label="搜索资料">${glass}</button></form>
+    <button type="button" class="reading-filter" aria-haspopup="dialog">${icon('M4 7h3m4 0h9M4 17h9m4 0h3M11 7a2 2 0 1 1-4 0 2 2 0 1 1 4 0ZM17 17a2 2 0 1 1-4 0 2 2 0 1 1 4 0Z')}<span>筛选</span></button>
+    `;
+  const bookmark=nav.querySelector(".collection");
+  header.append(strip);
+  const field=strip.querySelector('input'), form=strip.querySelector('form');
+  const filter=strip.querySelector('.reading-filter');
+  const reduce=matchMedia('(prefers-reduced-motion:reduce)');
+  let tick,compact=false,turn=scrollY;
+  function show(value) {
+    if(compact===value) return;
+    compact=value;
+    header.classList.toggle('compact-nav',value);
+    if (bookmark) {
+      bookmark.classList.toggle('reading-saved',value);
+      if (value) strip.append(bookmark);
+      else nav.querySelector('#themeToggle').before(bookmark);
     }
-    button.classList.toggle("is-visible", show);
-  };
-  window.addEventListener("scroll", update, { passive: true });
-  window.addEventListener("resize", update);
-  document.getElementById("studyJournal")?.addEventListener("toggle", update);
-  update();
-}
+    nav.inert=value;
+    strip.inert=!value;
+    if (value) {
+      field.value=state.query;
+      nav.querySelector('.more-nav').open=false;
+    }
+    const incoming=value?strip:nav;
+    if(!reduce.matches) incoming.animate?.([{opacity:0,translate:value?'0 6px':'0 -5px'},{opacity:1,translate:'0 0'}],{duration:180,easing:'ease-out'});
+  }
+  function update() {
+    tick=0;
+    const top=scrollY;
+    const bar=results.querySelector('.search-control-bar');
+    const deep=bar && !results.hidden && bar.getBoundingClientRect().bottom<header.offsetHeight;
+    if(!deep) { show(false);turn=top; }
+    else if (!document.querySelector('dialog[open]') && !nav.matches(':focus-within') && field!==document.activeElement) {
+      turn=compact?Math.max(top,turn):Math.min(top,turn);
+      if (!compact && top-turn>12) {show(true);turn=top;}
+      else if(compact && turn-top>55) {show(false);turn=top;}
+    }
 
-addMobileSearchDock();
+  }
+  function schedule(){if(!tick)tick=requestAnimationFrame(update);}
+  strip.inert=true;
+  filter.setAttribute('aria-label','筛选资料');
+  window.addEventListener('scroll',schedule,{passive:true});
+  window.addEventListener('resize',schedule);
+  document.addEventListener('desk:results',()=>{
+    const {platform,sort,course}=resourceSearchExperience;
+    form.querySelector('small').textContent=reading.total+' 条';
+    filter.classList.toggle('filtered',platform!=='all'||sort!=='available'||course!=='all');
+    filter.querySelector('span').textContent=platform==='all'?'筛选':platform==='baidu'?'百度':'夸克';
+    if (field!==document.activeElement) field.value=state.query;
+    if (results.hidden) show(false);
+    schedule();
+  });
+  strip.querySelector('.reading-back').onclick=returnFromSearch;
+  form.onsubmit=event=>{
+    event.preventDefault();
+    if(!field.value.trim()){field.focus();return;}
+    const query=field.value.trim();
+    field.blur(); show(false);
+    applySearchTerm(query);
+    scrollTo({top:0,behavior:'instant'});
+  };
+  field.onkeydown=event=>{
+    if(event.key==='Escape'&&!event.isComposing){
+      event.preventDefault();field.value=state.query;field.blur();
+    }
+  };
+  filter.onclick=()=>{
+    const controls=results.querySelector('.search-control-bar');
+    if(!controls) return;
+    const sheet=document.createElement('dialog');
+    sheet.className='reading-filters';
+    sheet.setAttribute('aria-labelledby','readingFilterTitle');
+    sheet.innerHTML=`<header><h2 id="readingFilterTitle">筛选资料</h2><button type="button" aria-label="关闭筛选">×</button></header>
+      <footer><button type="button">重置</button><button type="button" class="primary">查看结果</button></footer>`;
+    const bar=controls.cloneNode(true);
+    sheet.querySelector('footer').before(bar);
+    const course=bar.querySelector('select');
+    course.value=resourceSearchExperience.course;
+    function previewCount(){
+      const platform=bar.querySelector('.is-active[data-search-platform]').dataset.searchPlatform;
+      const titles=new Set();
+      for(const item of reading.matches){
+        if (platform!=='all' && item.platform!==platform) continue;
+        if (course.value!=='all' && String(item.section || '未分类')!==course.value) continue;
+        titles.add(titleGroupKey(item));
+      }
+      const apply=sheet.querySelector('.primary');
+      apply.textContent=titles.size?'查看 '+titles.size+' 条资料':'暂无匹配';
+      apply.disabled=!titles.size;
+    }
+    previewCount();
+    course.onchange=previewCount;
+    function choose(button){
+      button.parentNode.querySelectorAll('button').forEach(other=>{
+        other.classList.toggle('is-active',other===button);
+        other.setAttribute('aria-pressed',String(other===button));
+      });
+    }
+    bar.onclick=event=>{const b=event.target.closest('button');if(b){choose(b);previewCount();}};
+    sheet.querySelector('header button').onclick=()=>sheet.close();
+    sheet.querySelector('footer button').onclick=()=>{
+      choose(bar.querySelector('[data-search-platform=all]'));
+      choose(bar.querySelector('[data-search-sort=available]'));
+      course.value='all';
+      previewCount();
+    };
+    sheet.querySelector('.primary').onclick=()=>{
+      const changes={platform:bar.querySelector('.is-active[data-search-platform]').dataset.searchPlatform,
+        course:course.value,sort:bar.querySelector('.is-active[data-search-sort]').dataset.searchSort};
+      const changed=Object.keys(changes).some(key=>changes[key]!==resourceSearchExperience[key]);
+      sheet.close();
+      if(!changed) return;
+      changeFilters(changes);
+      show(false);
+      results.scrollIntoView({block:'start',behavior:'instant'});
+      results.querySelector('.is-active')?.focus({preventScroll:true});
+    };
+    sheet.addEventListener('close',()=>setTimeout(()=>sheet.remove(),290),{once:true});
+    sheet.onclick=e=>{const r=sheet.getBoundingClientRect();if(e.target===sheet && (e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom))sheet.close();};
+    document.body.append(sheet);
+    sheet.showModal();
+  };
+  // The existing home shortcut is only useful outside the search results.
+  const dock=document.createElement('button');
+  dock.type='button';dock.id='mobileSearchDock';dock.className='mobile-search-dock';
+  dock.setAttribute('aria-label','打开资料搜索');
+  dock.innerHTML=glass+' 搜索资料';
+  dock.onclick=()=>{
+    document.querySelector('.hero-search')?.scrollIntoView({block:'center',behavior:reduce.matches?'instant':'smooth'});
+    document.querySelector('#searchInput')?.focus({preventScroll:true});
+  };
+  document.body.append(dock);
+  const calendar=document.querySelector('.countdown-wall');
+  function homeShortcut(){
+    const visible=results.hidden && innerWidth<=900 && scrollY>Math.max(420,innerHeight*.65);
+    const rect=visible && calendar?.getBoundingClientRect();
+    dock.classList.toggle('is-visible',visible && !(rect && rect.top<innerHeight && rect.bottom>innerHeight-90));
+  }
+  window.addEventListener('scroll',homeShortcut,{passive:true});
+  window.addEventListener('resize',homeShortcut);
+  document.addEventListener('desk:results',homeShortcut);
+  document.getElementById('studyJournal')?.addEventListener('toggle',homeShortcut);
+  homeShortcut();
+})();
+
 scheduleNonCriticalTask(loadPublicResourceInsights, 750);
 function getTrackedResourceLabel(link) {
   const rankItem = link.closest(".popularity-board li");
@@ -2595,4 +2816,4 @@ refreshSearchDiscovery();
 
 
 // Shared deep link from category pages to the complete site search.
-(() => { const query = new URLSearchParams(location.search).get("q"); if (query?.trim()) { state.category = "all"; applySearchTerm(query.trim().slice(0, 200)); } })();
+(() => { if (resumeSearch()) return; const query = new URLSearchParams(location.search).get("q"); if (query?.trim()) { state.category = "all"; applySearchTerm(query.trim().slice(0, 200)); } })();

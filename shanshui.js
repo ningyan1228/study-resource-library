@@ -42,6 +42,10 @@
       <button class="glass" id="themeToggle" aria-label="深色模式"></button>
     </div></div>`;
   const more = bar.querySelector(".more-nav");
+  if (!home && !room) {
+    bar.querySelector('.nav-tools').insertAdjacentHTML('afterbegin',
+      `<button class="glass collection" data-open-favorites aria-label="我的收藏" title="我的收藏">${bookmark}<small class="personal-favorites-count" hidden></small></button>`);
+  }
   primary.filter(id => destinations[id]).forEach(id => more.before(link(id, false)));
   Object.keys(destinations).forEach(id => more.querySelector("div").append(link(id, true)));
   if (home) {
@@ -97,4 +101,88 @@
   const syncBar = () => bar.classList.toggle("is-raised", scrollY > 24);
   addEventListener("scroll", syncBar, { passive: true });
   syncBar();
+})();
+
+
+// Shared reading feedback. A short-lived trail belongs to this tab. Only opaque
+// resource identifiers are retained, never URLs with extraction codes.
+(() => {
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  const copiedTimers = new WeakMap();
+  function copied(button, success=true) {
+    clearTimeout(copiedTimers.get(button));
+    const original = button.dataset.copyLabel ||= button.textContent;
+    button.style.inlineSize = button.offsetWidth + 'px';
+    button.classList.toggle('did-copy', success);
+    button.setAttribute('aria-live','polite');
+    button.textContent = success ? '已复制' : '手动复制';
+    copiedTimers.set(button, setTimeout(() => {
+      button.textContent = original;
+      button.classList.remove('did-copy');
+      button.style.removeProperty('inline-size');
+      button.removeAttribute('aria-live');
+    }, 1450));
+  }
+  function reveal(list, previous) {
+    const rows = list?.querySelectorAll(':scope > .result-row,:scope > .resource-entry');
+    if (!rows?.[previous]) return;
+    if (!reduced.matches) Array.from(rows).slice(previous,previous+6).forEach((row,i) => {
+      row.animate?.([{opacity:0,translate:'0 5px'},{opacity:1,translate:'0 0'}],
+        {duration:210,delay:i*24,fill:'backwards',easing:'ease-out'});
+    });
+    rows[previous].querySelector('a')?.focus({preventScroll:true});
+  }
+  function idFor(url) {
+    const value = String(url).split(/[?#]/)[0];
+    let h = 0;
+    for (const c of value) h = (Math.imul(h,31)+c.charCodeAt(0))|0;
+    return (h>>>0).toString(36);
+  }
+  const storage = 'desk:opened:v1';
+  let opened = new Set();
+  try { opened = new Set(JSON.parse(sessionStorage.getItem(storage)||'[]')); } catch {}
+  function markRead(row,url) {
+    const seen = opened.has(idFor(url));
+    row.classList.toggle('has-read',seen);
+    const target = row.querySelector('.entry-open,.pan-result-actions>a');
+    if (seen && target) {target.title='本次浏览已打开过，点击再次打开';target.textContent='已打开 ↗';}
+  }
+  function record(event) {
+    const link = event.target.closest('.entry-open,.resource-entry h3 a,.pan-result-actions>a,.personal-favorite-open');
+    if (!link || event.button > 1) return;
+    const id = idFor(link.href);
+    opened.delete(id);
+    opened.add(id);
+    if (opened.size>150) opened.delete(opened.values().next().value);
+    try { sessionStorage.setItem(storage,JSON.stringify([...opened])); } catch {}
+    const row = link.closest('.resource-entry,.result-row');
+    if (row) markRead(row,link.href);
+  }
+  document.addEventListener('click', record, true);
+  document.addEventListener('auxclick', record, true);
+  // Anchor both kinds of action menus to the free space beside their trigger.
+  document.addEventListener('toggle',event=>{
+    const menu=event.target;
+    if (!menu.open || !menu.matches('.search-more-actions,.category-entry-menu')) return;
+    const box=menu.querySelector('summary').getBoundingClientRect();
+    const space=(window.visualViewport?.height || innerHeight)-box.bottom;
+    menu.classList.toggle('rise', space < 122 && box.top > space);
+  },true);
+  const skeleton='<div class="desk-skeleton" aria-hidden="true">'+'<div><i></i><i></i><b></b></div>'.repeat(4)+'</div>';
+  window.studyDesk = {copied, reveal, idFor, markRead, skeleton};
+
+  const directory=document.querySelector('#resourceSections');
+  if (directory && matchMedia('(hover:hover) and (pointer:fine)').matches) {
+    let tick;
+    directory.addEventListener('pointermove',event=>{
+      const link=event.target.closest('.directory-link');
+      if (!link || reduced.matches || tick) return;
+      tick=requestAnimationFrame(()=>{
+        tick=0;
+        const box=link.getBoundingClientRect();
+        link.style.setProperty('--light-x',event.clientX-box.left+'px');
+        link.style.setProperty('--light-y',event.clientY-box.top+'px');
+      });
+    },{passive:true});
+  }
 })();

@@ -26,18 +26,46 @@
     if (item.id === section.id) node.setAttribute('aria-current', 'page');
     $('categoryNav').append(node);
   }
+  {
+    const entriesRoot = $('categoryEntries');
+    const rail = $('groupNav');
+    let frame, lastSwipe = -Infinity;
+    function trackGroup() {
+      frame = 0;
+      if (rail.hidden || !rail.children.length) return;
+      const line = rail.getBoundingClientRect().bottom + 24;
+      const groups = Array.from(entriesRoot.children);
+      const active = groups.filter(group => group.getBoundingClientRect().top <= line).pop()
+        || groups.find(group => !group.querySelector('.group-body')?.hidden) || groups[0];
+      const target = rail.querySelector('a[href="#' + active.id + '"]');
+      if (!target || target.hasAttribute('aria-current')) return;
+      rail.querySelector('[aria-current]')?.removeAttribute('aria-current');
+      target.setAttribute('aria-current','true');
+      if (performance.now() - lastSwipe < 900 || rail.matches(':focus-within')) return;
+      const chip = target.getBoundingClientRect(), box = rail.getBoundingClientRect();
+      if (chip.left < box.left || chip.right > box.right) {
+        rail.scrollBy({left:chip.left - box.left + (chip.width - box.width)/2,
+          behavior:matchMedia('(prefers-reduced-motion:reduce)').matches ? 'instant' : 'smooth'});
+      }
+    }
+    function requestTracking() { if (!frame) frame=requestAnimationFrame(trackGroup); }
+    for (const type of ['touchmove','wheel']) rail.addEventListener(type,()=>{lastSwipe=performance.now();},{passive:true});
+    window.addEventListener('scroll',requestTracking,{passive:true});
+    window.addEventListener('resize',requestTracking);
+    new MutationObserver(requestTracking).observe(rail,{childList:true});
+  }
   if (section.id !== 'start') {
+    $('categoryEntries').innerHTML=window.studyDesk.skeleton;
     $('resultCount').textContent = '正在加载网盘资源…';
-    const script = document.createElement('script'); script.src = 'category-resources.js?v=20261203-search-filters';
-    script.onerror = () => { $('resultCount').textContent = '资源加载失败，请刷新重试，或打开上方飞书原版目录。'; };
+    const script = document.createElement('script'); script.src = 'category-resources.js?v=reading-1';
+    script.onerror = () => { $('categoryEntries').replaceChildren(); $('resultCount').textContent = '资源加载失败，请刷新重试，或打开上方飞书原版目录。'; };
     document.head.append(script); return;
   }
-  let toastTimer;
+
   async function copy(url, button) {
     try {
       await navigator.clipboard.writeText(url);
-      $('copyStatus').textContent = '链接已复制'; $('copyStatus').hidden = false;
-      clearTimeout(toastTimer); toastTimer = setTimeout(() => { $('copyStatus').hidden = true; }, 2500);
+      window.studyDesk.copied(button);
     } catch {
       $('copyStatus').textContent = '浏览器未允许复制，请长按或右键“打开资料”复制链接。'; $('copyStatus').hidden = false;
     }
@@ -67,7 +95,13 @@
         const source = document.createElement('span'); source.className = 'entry-source'; source.textContent = item.source;
         const open = link('打开资料 ↗', safeUrl(item.url), true); open.className = 'entry-open';
         const button = document.createElement('button'); button.type = 'button'; button.className = 'entry-copy'; button.textContent = '复制链接'; button.setAttribute('aria-label', '复制' + item.title + '的链接'); button.onclick = () => copy(safeUrl(item.url), button);
-        actions.append(source, open, button); row.append(heading, actions); ul.append(row);
+        actions.append(source, open, button);
+        const template = document.createElement('template');
+        template.innerHTML = window.renderPersonalResourceActions?.(item) || '';
+        const bookmark = template.content.querySelector('[data-resource-favorite]');
+        if (bookmark) actions.append(bookmark);
+        row.append(heading, actions); ul.append(row);
+        window.studyDesk.markRead(row, item.url);
       }
       group.append(ul); $('categoryEntries').append(group); $('groupNav').append(link(name, '#' + group.id));
     }

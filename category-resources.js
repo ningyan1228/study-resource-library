@@ -27,8 +27,12 @@
     clearTimeout(toast);
     toast = setTimeout(() => $('copyStatus').hidden = true, 4500);
   }
-  async function copy(value,label) {
-    try { await navigator.clipboard.writeText(value); notify(label+'已复制'); }
+  async function copy(value,label,button) {
+    try {
+      await navigator.clipboard.writeText(value);
+      if (button) window.studyDesk.copied(button);
+      else notify(label+'已复制');
+    }
     catch { notify('复制未获允许，请手动复制：'+value); }
   }
   async function share(item) {
@@ -76,10 +80,21 @@
     const heading = node('div', null, 'entry-heading');
     heading.append(h);
     if (evidence) heading.append(evidence);
-    const actions=node('div',null,'entry-actions');actions.append(node('span',item.source,'entry-source'));
+    const actions=node('div',null,'entry-actions'), source=node('span',null,'entry-origin');
+    source.dataset.source=item.platform || '';
+    source.append(node('span',item.source,'entry-source'));actions.append(source);
     const open=link('打开资料 ↗',item.url);open.className='entry-open';actions.append(open);
-    const b=node('button','复制链接','entry-copy');b.type='button';b.onclick=()=>copy(item.url,'链接');actions.append(b);
-    if(item.platform==='baidu') {const code=node('button',item.code?'复制提取码':'未提供提取码','entry-copy');code.type='button';code.disabled=!item.code;code.title=item.code?'提取码：'+item.code:'原数据未提供提取码';code.onclick=()=>copy(item.code,'提取码');actions.append(code);}
+    const b=node('button','复制链接','entry-copy');b.type='button';b.onclick=()=>copy(item.url,'链接',b);actions.append(b);
+    if(item.platform==='baidu') {
+      const code=node('button',item.code?'复制提取码':'未提供提取码','entry-copy entry-pass');
+      code.type='button';code.disabled=!item.code;code.title=item.code?'提取码：'+item.code:'原数据未提供提取码';
+      code.onclick=()=>copy(item.code,'提取码',code);source.append(code);
+    }
+    const personal = node('template');
+    personal.innerHTML = window.renderPersonalResourceActions?.(item) || '';
+    const bookmark = personal.content.querySelector('[data-resource-favorite]');
+    if (bookmark) actions.append(bookmark);
+    window.studyDesk.markRead(li, item.url);
     if (item.platform === 'baidu' || item.platform === 'quark') {
       const menu = node('details', null, 'category-entry-menu');
       menu.name = 'category-entry-actions';
@@ -424,8 +439,11 @@
         const open=!large||searching||expanded===name;
         const heading=node('h2'),toggle=node('button',null,'group-toggle');toggle.type='button';toggle.append(node('span',name),node('small',entries.length+' 条资源'),node('span',open?'⌃':'⌄','group-arrow'));toggle.setAttribute('aria-expanded',String(open));toggle.setAttribute('aria-controls',group.id+'-body');heading.append(toggle);group.append(heading);
         const body=node('div',null,'group-body');body.id=group.id+'-body';body.hidden=!open;group.append(body);
-        const nav=link(name+' '+entries.length,'#'+group.id);if(open)nav.setAttribute('aria-current','true');
-        function jump(){if(!searching&&large)expanded=name;render();requestAnimationFrame(()=>$(group.id).scrollIntoView({block:'start'}));}
+        const nav=link(name+' '+entries.length,'#'+group.id);
+        function jump(){
+          if(!searching && large && expanded!==name){expanded=name;render();}
+          requestAnimationFrame(()=>$(group.id).scrollIntoView({block:'start'}));
+        }
         nav.onclick=e=>{e.preventDefault();jump();};toggle.onclick=()=>{if(searching||!large)return;expanded=open?null:name;render();requestAnimationFrame(()=>{if(!open)$(group.id).scrollIntoView({block:'start'});$(group.id).querySelector('button').focus({preventScroll:true});});};
         if(!large||searching)toggle.setAttribute('aria-disabled','true');
         const state = filters.get(name) || allFacets();
@@ -458,7 +476,9 @@
             more.hidden = shown >= selected.length;
           }
           more.onclick = () => {
+            const previous = shown;
             appendRows(50);
+            window.studyDesk.reveal(list, previous);
             visibleCounts.set(name, shown);
           };
           appendRows(large ? Math.max(50, Number(visibleCounts.get(name)) || 0) : selected.length);
@@ -467,6 +487,7 @@
         if(open){if(!searching)body.append(controls,results);body.append(list,more);update();}
         $('categoryEntries').append(group);$('groupNav').append(nav);
       });
+
     }
     input.addEventListener('input',e=>{if(!e.isComposing)render();});input.addEventListener('compositionend',render);
     $('categorySearch').addEventListener('submit', e => {
@@ -483,5 +504,5 @@
     if (restore) requestAnimationFrame(restoreScroll);
     document.body.dataset.civilReady = 'true';
     document.body.dataset.resourcesReady = 'true';
-  } catch { $('resultCount').textContent='网盘资源加载失败，请刷新重试；仍可使用全站搜索或飞书原版目录。';submit.disabled=false; }
+  } catch { $('categoryEntries').querySelector('.desk-skeleton')?.remove(); $('resultCount').textContent='网盘资源加载失败，请刷新重试；仍可使用全站搜索或飞书原版目录。';submit.disabled=false; }
 })();
