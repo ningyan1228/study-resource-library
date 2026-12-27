@@ -45,7 +45,9 @@ const server = http.createServer((req, res) => {
   page.on('pageerror', error => errors.push(error.message));
   async function home(target = page) {
     await target.goto(origin);
-    await target.waitForFunction(() => serverPanLinksLoaded);
+    // The homepage defers both resource indexes until the first search or collection action.
+    await target.locator('#searchInput').focus();
+    await target.waitForFunction(() => panLinkState === 'ready');
     await target.addStyleTag({ content: '#shoreLetterModal {display:none !important;}' });
   }
   async function search(term) {
@@ -60,13 +62,18 @@ const server = http.createServer((req, res) => {
   await page.keyboard.press('Escape');
   assert.equal(await entry.evaluate(node => node === document.activeElement), true);
   await search('收藏测试Alpha');
+  assert(await page.locator('.search-return').isVisible());
+  assert(!await page.locator('.view-picker').isVisible());
   const card = page.locator('.pan-result-item').filter({ has: page.locator('h4', { hasText: '收藏测试Alpha' }) }).first();
   assert.equal(await card.locator('[data-resource-favorite]').getAttribute('aria-pressed'), 'false');
+  await card.locator('.search-more-actions summary').click();
   await card.locator('[data-resource-share]').click();
   const expected = `资料名称：${title}\n网盘链接：${alpha.url}\n提取码：a1b2`;
   assert.equal(await page.evaluate(() => window.__copied.at(-1)), expected);
   await card.locator('[data-resource-favorite]').click();
   assert.equal(await page.locator('.personal-favorites-count').innerText(), '1');
+  assert(await page.locator('.personal-favorites-count').isVisible());
+  assert(await card.locator('[data-resource-favorite] svg').isVisible());
   assert.equal(await card.locator('[data-resource-favorite]').getAttribute('aria-pressed'), 'true');
   const stored = await page.evaluate(() => JSON.parse(localStorage.getItem('study-resource-favorites-v1')));
   assert.equal(stored.length, 1); assert.equal(stored[0].title, title); assert.equal(stored[0].code, 'a1b2');
@@ -83,7 +90,14 @@ const server = http.createServer((req, res) => {
   await favoritesDialog.locator('input').fill('Alpha');
   assert.equal(await favoritesDialog.locator('.personal-favorite-card').count(), 1);
   await page.screenshot({ path: path.join(root, '.tmp-resource-favorites-desktop.png') });
+  // A nonempty native search field consumes Escape to clear its own filter.
+  await favoritesDialog.locator('input').fill('');
   await page.keyboard.press('Escape');
+  await favoritesDialog.waitFor({state:'hidden'});
+  assert(await page.locator('.search-return').isVisible(), 'Closing a dialog must retain the search');
+  await page.keyboard.press('Escape');
+  assert.equal(await page.locator('#searchInput').inputValue(), '');
+  assert(await page.locator('.view-picker').isVisible());
   await home();
   assert.equal(await page.locator('.personal-favorites-count').innerText(), '1');
   await entry.click();
@@ -118,6 +132,7 @@ const server = http.createServer((req, res) => {
   await page.evaluate(() => { window.__failClipboard = false; closeSectionModal(); });
   await search('收藏测试Beta');
   const betaCard = page.locator('.pan-result-item').filter({ has: page.locator('h4', { hasText: '收藏测试Beta' }) }).first();
+  await betaCard.locator('.search-more-actions summary').click();
   await betaCard.locator('[data-resource-share]').click();
   assert.equal(await page.evaluate(() => window.__copied.at(-1)), `资料名称：${beta.title}\n网盘链接：${beta.url}`);
   const before = await page.locator('.personal-favorites-count').innerText();
@@ -137,7 +152,8 @@ const server = http.createServer((req, res) => {
   await page.evaluate(() => document.body.classList.remove('theme-light'));
   await page.screenshot({ path: path.join(root, '.tmp-resource-favorites-dark-mobile.png') });
   await page.keyboard.press('Escape');
-  await page.locator('[data-request-progress]').click();
+  await page.locator('.search-return').click();
+  await page.locator('[data-request-progress]').first().click();
   const progressDialog = page.locator('.resource-progress-dialog');
   await progressDialog.locator('[name="code"]').fill('a'.repeat(32));
   await progressDialog.locator('[type="submit"]').click();

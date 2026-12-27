@@ -22,12 +22,52 @@
   const isNight = id => id === 'night' || id === 'firefly';
   const chosen = { light: 'day', dark: 'night' };
   const label = document.getElementById('sceneLabel');
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  const hero = picker.parentElement;
   let gallery;
+
+  // Keep the old painting in place until the selected responsive asset has decoded.
+  // The CSS is still the single source of truth for image names and framing.
+  let previousArt, paintId = 0;
+  function holdScene() {
+    if (previousArt || reduced.matches || !hero.animate) return;
+    const art = getComputedStyle(hero, '::before');
+    if (art.backgroundImage === 'none') return;
+    previousArt = document.createElement('span');
+    previousArt.setAttribute('aria-hidden', 'true');
+    previousArt.className = 'previous-scene';
+    for (const prop of ['backgroundImage', 'backgroundPosition', 'backgroundSize', 'backgroundRepeat',
+      'borderRadius', 'maskImage', 'width', 'height', 'left', 'top']) {
+      previousArt.style[prop] = art[prop];
+    }
+    hero.prepend(previousArt);
+  }
+
+  async function dissolve() {
+    const layer = previousArt;
+    if (!layer) return;
+    const id = ++paintId;
+    const url = getComputedStyle(hero, '::before').backgroundImage.match(/^url\("(.+)"\)$/)?.[1];
+    if (url && !reduced.matches) {
+      const image = new Image();
+      image.src = url;
+      try { await image.decode(); } catch { /* The CSS background still has a paper fallback. */ }
+    }
+    if (id !== paintId) return;
+    previousArt = null;
+    if (!reduced.matches) {
+      const fade = layer.animate({ opacity: [1, 0] }, {duration: 460, easing: 'ease-in-out'});
+      await fade.finished.catch(() => {});
+    }
+    layer.remove();
+  }
 
   function sync() {
     const dark = root.dataset.theme === 'dark';
     const scene = dark ? chosen.dark : chosen.light;
+    if (root.dataset.view !== scene) holdScene();
     root.dataset.view = scene;
+    if (previousArt) dissolve();
     const [name, hello, roomHello] = views[scene];
     label.textContent = name;
     if (greeting) greeting.textContent = hello;
@@ -86,6 +126,8 @@
     gallery.querySelector('[aria-pressed=true]').focus();
   }
 
+  // Capture the old palette before the shared theme handler switches the room artwork.
+  theme.addEventListener('click', holdScene, true);
   theme.addEventListener('click', sync);
   picker.addEventListener('click', event => {
     const button = event.target.closest('button');
@@ -99,6 +141,97 @@
   window.addEventListener('storage', event => {
     if (['studyWindowDay', 'studyWindowNight', 'studyResourceTheme', null].includes(event.key)) restore();
   });
+
+  // Horizontal gestures on the painting never intercept vertical page scrolling.
+  let start;
+  hero.addEventListener('touchstart', event => {
+    start = event.touches.length === 1 && !event.target.closest('button,a,input,form,.hero-search,.view-picker') &&
+      !document.body.classList.contains('submitted-search') ? event.touches[0] : null;
+  }, {passive:true});
+  hero.addEventListener('touchend', event => {
+    if (!start) return;
+    const dx = event.changedTouches[0].clientX - start.clientX;
+    const dy = event.changedTouches[0].clientY - start.clientY;
+    start = null;
+    if (Math.abs(dx) > 58 && Math.abs(dx) > 2 * Math.abs(dy)) {
+      picker.querySelector(dx < 0 ? '[data-shift="1"]' : '[data-shift="-1"]').click();
+    }
+  }, {passive:true});
+  hero.addEventListener('touchcancel', () => { start = null; }, {passive:true});
+
+  function bindNavigation() {
+    const nav = document.getElementById('sectionNav');
+    if (!nav || !window.ResizeObserver) return;
+    const line = document.createElement('i');
+    line.className = 'nav-stroke';
+    line.setAttribute('aria-hidden','true');
+    nav.append(line);
+    const current = () => nav.querySelector('.nav-link[aria-current]') || nav.querySelector('summary');
+    function pointTo(link) {
+      const x = link.getBoundingClientRect().left + link.offsetWidth / 2 - nav.getBoundingClientRect().left;
+      line.style.transform = 'translateX(' + (x - 13) + 'px) rotate(-4deg)';
+    }
+    const preview = event => {
+      const link = event.target.closest('.nav-link,summary');
+      if (link) pointTo(link);
+    };
+    nav.addEventListener('pointerover', preview);
+    nav.addEventListener('focusin', preview);
+    nav.addEventListener('pointerleave', () => pointTo(current()));
+    nav.addEventListener('focusout', () => pointTo(current()));
+    new ResizeObserver(() => pointTo(current())).observe(nav);
+    pointTo(current());
+  }
+  bindNavigation();
+
+  // Restrict pull-to-dismiss to the top edge. Respect cancel handlers (busy forms,
+  // survey dismissal and native modal focus restoration) just as Escape does.
+  const narrow = matchMedia('(max-width:700px)');
+  const sheetSelector = 'dialog[open],.section-modal-card,.search-welcome-card,.shore-letter-card';
+  let drag;
+  function finishPull(cancelled) {
+    if (!drag) return;
+    const { dialog, distance } = drag;
+    drag = null;
+    dialog.removeEventListener('touchmove', movePull);
+    dialog.classList.remove('pulling');
+    dialog.style.removeProperty('--pull-distance');
+    if (cancelled || distance < 70) return;
+    if (!dialog.matches('dialog')) {
+      dialog.querySelector('.section-modal-close,.search-welcome-close,.shore-letter-close')?.click();
+      return;
+    }
+    if (!dialog.open) return;
+    if (dialog.requestClose) dialog.requestClose();
+    else if (dialog.dispatchEvent(new Event('cancel',{cancelable:true}))) dialog.close();
+  }
+  document.addEventListener('touchstart', event => {
+    if (drag) finishPull(true);
+    if (!narrow.matches || event.touches.length !== 1) return;
+    const dialog = event.target.closest(sheetSelector);
+    if (!dialog || dialog.scrollTop > 0 || event.target.closest('button,input,select,textarea,a,label,summary')) return;
+    const {clientX:x,clientY:y} = event.touches[0];
+    const dy = y - dialog.getBoundingClientRect().top;
+    if (dy >= 0 && dy < 62) {
+      drag = {dialog,x,y,distance:0};
+      dialog.addEventListener('touchmove', movePull, {passive:false});
+    }
+  }, {passive:true});
+  function movePull(event) {
+    if (!drag) return;
+    const {dialog,x,y} = drag;
+    const dy = event.touches[0].clientY - y;
+    if (!dialog.matches(sheetSelector) || dy < 0 || Math.abs(event.touches[0].clientX - x) > dy || !event.cancelable)
+      return finishPull(true);
+    event.preventDefault();
+    drag.distance = dy;
+    if (!reduced.matches) {
+      dialog.classList.add('pulling');
+      dialog.style.setProperty('--pull-distance', Math.min(160, dy * .8) + 'px');
+    }
+  }
+  document.addEventListener('touchend', () => finishPull(false), {passive:true});
+  document.addEventListener('touchcancel', () => finishPull(true), {passive:true});
 
   // The journal is open by default. Load its desk illustration only near the viewport.
   const nook = document.querySelector('.nook-body');

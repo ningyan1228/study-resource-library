@@ -33,7 +33,8 @@
   }
   window.addEventListener("study:index-ready", registerIndex);
   function isFavorite(key) { return favorites.some(item => keyFor(item) === key); }
-  function favoriteLabel(key, collection) { return collection ? '取消收藏' : isFavorite(key) ? '★ 已收藏' : '☆ 收藏'; }
+  const bookmark = '<svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17"><path d="M6 4.5A1.5 1.5 0 0 1 7.5 3h9A1.5 1.5 0 0 1 18 4.5V21l-6-4-6 4Z"/></svg>';
+  function favoriteLabel(key, collection) { return collection ? '取消收藏' : isFavorite(key) ? '已收藏' : '收藏'; }
   window.renderPersonalResourceActions = (raw, collection = false) => {
     const item = normalize(raw);
     if (!item) return '';
@@ -41,7 +42,7 @@
     const known = registry.get(key);
     if (!item.code && known?.code) item.code = known.code;
     registry.set(key, item);
-    return `<div class="personal-resource-actions"><button type="button" data-resource-favorite="${escapeHtml(key)}"${collection ? ' data-favorite-remove' : ''} aria-pressed="${isFavorite(key)}">${favoriteLabel(key, collection)}</button><button type="button" data-resource-share="${escapeHtml(key)}" title="复制资料名称、链接和已有提取码">复制分享文案</button></div>`;
+    return `<div class="personal-resource-actions"><button type="button" data-resource-favorite="${escapeHtml(key)}"${collection ? ' data-favorite-remove' : ''} aria-pressed="${isFavorite(key)}">${collection ? '' : bookmark}<span>${favoriteLabel(key, collection)}</span></button><button type="button" data-resource-share="${escapeHtml(key)}" title="复制资料名称、链接和已有提取码">复制分享文案</button></div>`;
   };
   const dialog = document.createElement('dialog');
   if (window.PAN_SEARCH_DATA?.items) registerIndex();
@@ -67,10 +68,16 @@
   function refreshButtons() {
     document.querySelectorAll('[data-resource-favorite]').forEach(button => {
       const key = button.dataset.resourceFavorite;
-      button.setAttribute('aria-pressed', String(isFavorite(key)));
-      button.textContent = favoriteLabel(key, button.hasAttribute('data-favorite-remove'));
+      const pressed = String(isFavorite(key));
+      if (button.getAttribute('aria-pressed') === pressed) return;
+      button.setAttribute('aria-pressed', pressed);
+      button.querySelector('span').textContent = favoriteLabel(key, button.hasAttribute('data-favorite-remove'));
     });
-    document.querySelectorAll('.personal-favorites-count').forEach(count => { count.textContent = favorites.length; });
+    document.querySelectorAll('.personal-favorites-count').forEach(count => {
+      count.hidden = !favorites.length;
+      count.textContent = favorites.length > 99 ? '99+' : favorites.length;
+      count.closest('button')?.setAttribute('aria-label', '我的收藏，共 ' + favorites.length + ' 项');
+    });
   }
   function renderFavorites() {
     const query = filter.value.trim().toLocaleLowerCase('zh-CN');
@@ -103,7 +110,15 @@
       (buttons[Math.min(Math.max(index, 0), buttons.length - 1)] || filter).focus();
     }
     refreshButtons();
-    notify(removed ? '已取消收藏' : '已收藏，可从首页“我的收藏”打开');
+    if (dialog.open || button.closest('dialog[open]')?.querySelector('[role="status"]')) {
+      notify(removed ? '已取消收藏' : '已收藏');
+    }
+    if (!dialog.open && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      button.querySelector('svg')?.animate?.(
+        {transform:['scale(1)','scale(.78)','scale(1.16)','scale(1)']}, 280);
+      document.querySelector('.personal-favorites-count')?.animate?.(
+        {transform:['translateY(3px)','translateY(-2px)','translateY(0)']}, 260);
+    }
   }
   function shareText(item) {
     return [`资料名称：${item.title}`, `${item.pan ? '网盘链接' : '资料链接'}：${item.url}`, item.code ? `提取码：${item.code}` : ''].filter(Boolean).join('\n');

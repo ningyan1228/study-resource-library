@@ -990,6 +990,51 @@ function getActionLabel(item) {
   return "打开";
 }
 
+// Keep the actual input (including its selection and IME) in the same place in the DOM.
+let searchMotion = [];
+function setSearchLayout(compact) {
+  const body = document.body;
+  if (body.classList.contains('submitted-search') === compact) return;
+  const hero = document.querySelector('.frontispiece');
+  const search = hero?.querySelector('.hero-search');
+  const move = search?.animate && !matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const measure = () => {
+    const h = hero.getBoundingClientRect(), s = search.getBoundingClientRect();
+    return { height: h.height + 'px', box: { position: 'absolute', margin: '0px',
+      top: (s.top - h.top) + 'px', left: (s.left - h.left) + 'px', width: s.width + 'px' } };
+  };
+  const from = move && measure();
+  searchMotion.forEach(animation => animation.cancel());
+  searchMotion = [];
+  body.classList.toggle('submitted-search', compact);
+  if (!move) return;
+  const to = measure();
+  const timing = { duration: 350, easing: 'cubic-bezier(.22,.73,.24,1)' };
+  const frame = height => ({ height, minHeight: '0px' });
+  searchMotion.push(
+    hero.animate([frame(from.height), frame(to.height)], timing),
+    search.animate([from.box, to.box], timing)
+  );
+  const reveal = compact ? '#panSearchResults,.search-return' :
+    '.frontispiece h1,.window-quote,.focus-note,.view-picker,#searchDiscovery';
+  document.querySelectorAll(reveal).forEach(node => {
+    searchMotion.push(node.animate([{opacity:0},{opacity:1}],
+      {duration:200, delay:compact ? 70 : 150, fill:'backwards'}));
+  });
+}
+
+function returnFromSearch() {
+  const input = document.querySelector('#searchInput');
+  state.query = input.value = '';
+  resourceSearchExperience.course = resourceSearchExperience.platform = 'all';
+  hideSearchSuggestBox();
+  renderResources();
+  renderPanSearchResults();
+  refreshSearchDiscovery();
+  input.focus({preventScroll:true});
+  document.querySelector('#top')?.scrollIntoView({block:'start', behavior:'instant'});
+}
+
 function applySearchTerm(term) {
   if (term.trim()) {
     startStudySearch();
@@ -1005,7 +1050,7 @@ function applySearchTerm(term) {
   hideSearchSuggestBox();
   scheduleSearchTracking(term);
   trackBaiduEvent("site_search", "hot_keyword", term);
-  document.body.classList.toggle("submitted-search", Boolean(panSearchTokens(term).length));
+  setSearchLayout(Boolean(panSearchTokens(term).length));
   document.querySelector("#top")?.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth", block: "start" });
 }
 
@@ -1277,6 +1322,16 @@ function bindSearchSuggestBox() {
   window.addEventListener("scroll", hideSearchSuggestBox, true);
 }
 function bindEvents() {
+  document.querySelector('.search-return')?.addEventListener('click', returnFromSearch);
+  // A dialog, a menu or the IME always gets first refusal on Escape.
+  document.addEventListener('keydown', event => {
+    if (event.key !== 'Escape' || !document.body.classList.contains('submitted-search') ||
+        event.isComposing || event.defaultPrevented || event.target.closest('select,textarea,[contenteditable]') ||
+        document.querySelector('dialog[open],[aria-modal=true]:not(.is-hidden):not([hidden]):not(dialog),.more-nav[open],.search-more-actions[open],.updates[open]')) return;
+    if (event.target.closest('#searchDiscovery')) return;
+    event.preventDefault();
+    returnFromSearch();
+  }, true);
   document.querySelector("#sectionNav")?.addEventListener("click", (event) => {
     const link = event.target.closest('a[href^="#"]');
     if (!link) return;
@@ -1771,7 +1826,7 @@ function renderPanSearchResults() {
   const container = document.querySelector("#panSearchResults");
   if (!container) return;
   let queryTokens = panSearchTokens(state.query);
-  if (!queryTokens.length) { container.hidden = true; container.innerHTML = ""; document.body.classList.remove("editorial-search-active","submitted-search"); return; }
+  if (!queryTokens.length) { container.hidden = true; container.innerHTML = ""; document.body.classList.remove("editorial-search-active"); setSearchLayout(false); return; }
 
   let allMatched = panSearchData.items.filter(item => panSearchItemMatches(item, queryTokens));
   let splitHint = '';
@@ -1813,7 +1868,7 @@ function renderPanSearchResults() {
     container.insertAdjacentHTML('beforeend', '<button type="button" class="search-load-more">加载更多（还有 ' + (courseMatched.length - visible.length) + ' 条）</button>');
     container.querySelector('.search-load-more').addEventListener('click', () => { resourceSearchExperience.limit += 40; renderPanSearchResults(); });
   }
-  container.querySelector(".pan-clear-button")?.addEventListener("click", () => { const input = document.querySelector("#searchInput"); state.query = ""; input.value = ""; resourceSearchExperience.course = "all"; resourceSearchExperience.platform = "all"; resourceSearchExperience.limit = 40; renderResources(); renderPanSearchResults(); refreshSearchDiscovery(); input.focus(); });
+  container.querySelector(".pan-clear-button")?.addEventListener("click", returnFromSearch);
   container.querySelectorAll('.pan-result-item').forEach(card => {
     const share = card.querySelector('[data-resource-share]');
     const more = card.querySelector('.search-more-actions');
