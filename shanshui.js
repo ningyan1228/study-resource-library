@@ -109,15 +109,17 @@
 (() => {
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   const copiedTimers = new WeakMap();
+  const copyEmblem='<svg class="copy-emblem" viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2"/></svg>';
   function copied(button, success=true) {
     clearTimeout(copiedTimers.get(button));
-    const original = button.dataset.copyLabel ||= button.textContent;
+    const label = button.querySelector('.copy-emblem') ? button.lastChild : button;
+    const original = button.dataset.copyLabel ||= label.textContent;
     button.style.inlineSize = button.offsetWidth + 'px';
     button.classList.toggle('did-copy', success);
     button.setAttribute('aria-live','polite');
-    button.textContent = success ? '已复制' : '手动复制';
+    label.textContent = success ? '已复制' : '手动复制';
     copiedTimers.set(button, setTimeout(() => {
-      button.textContent = original;
+      label.textContent = original;
       button.classList.remove('did-copy');
       button.style.removeProperty('inline-size');
       button.removeAttribute('aria-live');
@@ -145,7 +147,7 @@
     const seen = opened.has(idFor(url));
     row.classList.toggle('has-read',seen);
     const target = row.querySelector('.entry-open,.pan-result-actions>a');
-    if (seen && target) {target.title='本次浏览已打开过，点击再次打开';target.textContent='已打开 ↗';}
+    if (seen && target) {target.title='本次浏览已打开过，点击再次打开';target.textContent=target.dataset.panName ? target.dataset.panName+' ✓' : '已打开 ↗';}
   }
   function record(event) {
     const link = event.target.closest('.entry-open,.resource-entry h3 a,.pan-result-actions>a,.personal-favorite-open');
@@ -155,9 +157,18 @@
     opened.add(id);
     if (opened.size>150) opened.delete(opened.values().next().value);
     try { sessionStorage.setItem(storage,JSON.stringify([...opened])); } catch {}
-    const row = link.closest('.resource-entry,.result-row');
-    if (row) markRead(row,link.href);
+    const row = link.closest('.edition,.resource-entry,.result-row');
+    if (row) markRead(row.querySelector('.edition') || row,link.href);
   }
+  document.addEventListener('study:forget-opened',()=>{
+    opened.clear();
+    try {sessionStorage.removeItem(storage);} catch {}
+    for(const row of document.querySelectorAll('.has-read')) {
+      row.classList.remove('has-read');
+      const anchor=row.querySelector('.entry-open,.pan-result-actions>a');
+      if(anchor) {anchor.title='';anchor.textContent=(anchor.dataset.panName || '打开资料')+' ↗';}
+    }
+  });
   document.addEventListener('click', record, true);
   document.addEventListener('auxclick', record, true);
   // Anchor both kinds of action menus to the free space beside their trigger.
@@ -169,7 +180,7 @@
     menu.classList.toggle('rise', space < 122 && box.top > space);
   },true);
   const skeleton='<div class="desk-skeleton" aria-hidden="true">'+'<div><i></i><i></i><b></b></div>'.repeat(4)+'</div>';
-  window.studyDesk = {copied, reveal, idFor, markRead, skeleton};
+  window.studyDesk = {copied, reveal, idFor, markRead, skeleton, copyEmblem};
 
   const directory=document.querySelector('#resourceSections');
   if (directory && matchMedia('(hover:hover) and (pointer:fine)').matches) {

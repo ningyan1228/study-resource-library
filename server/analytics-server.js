@@ -1922,6 +1922,37 @@ function send(res, req, status, data, headers = {}) {
   res.end(JSON.stringify(data));
 }
 
+// Public read-only catalog data can be reused after revalidation. Private and
+// administrative routes continue using their own no-store responses.
+function sendPublicIndex(res, req, payload) {
+  setCors(req,res);
+  const body = Buffer.from(JSON.stringify(payload));
+  const tag = 'W/"'+crypto.createHash('sha256').update(body).digest('base64')+'"';
+  const headers = {
+    'Content-Type':'application/json; charset=utf-8', 'Cache-Control':'private, no-cache',
+    Vary:'Origin, Accept-Encoding', ETag:tag
+  };
+  const validators=String(req.headers['if-none-match'] || '').split(',').map(value=>value.trim());
+  if (validators.includes(tag) || validators.includes('*')) {
+    res.writeHead(304,headers);
+    return res.end();
+  }
+  const gzip=String(req.headers['accept-encoding'] || '').split(',').some(value=>{
+    const match=value.trim().match(/^gzip(?:\s*;\s*q=([0-9.]+))?$/i);
+    return match && (match[1]===undefined || Number(match[1])>0);
+  });
+  if (gzip && body.length>1024) {
+    return require('zlib').gzip(body,(error,compressed)=>{
+      if (res.destroyed) return;
+      if (!error) headers['Content-Encoding']='gzip';
+      res.writeHead(200,headers);
+      res.end(error ? body : compressed);
+    });
+  }
+  res.writeHead(200,headers);
+  return res.end(body);
+}
+
 function sendHtml(res, req, status, html, headers = {}) {
   setCors(req, res);
   res.writeHead(status, { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store", ...headers });
@@ -2626,7 +2657,29 @@ const server = http.createServer(async (req, res) => {
   const categoryAdmin = () => isAdminToken(getRequestToken(req,url));
   const categoryAuthorized = () => categoryAdmin() || categorySessions.verify(String(req.headers.authorization||'').replace(/^Bearer\s+/i,''),req.headers.origin);
   if (url.pathname === '/api/resource-categories' && req.method === 'GET') {
-    try {const snapshot=await categoryOwnership.snapshot();const {items,...publicData}=snapshot;publicData.categories=Object.fromEntries(Object.entries(snapshot.categories).map(([id,rows])=>[id,rows.map(({id,title,url,platform,source,code,category,group,assignment})=>({id,title,url,platform,source,code,category,group,assignment}))]));const payload={ok:true,...publicData};if(/\bgzip\b/.test(req.headers['accept-encoding']||'')){setCors(req,res);res.writeHead(200,{'Content-Type':'application/json; charset=utf-8','Content-Encoding':'gzip','Cache-Control':'no-store','Vary':'Origin, Accept-Encoding'});return res.end(require('zlib').gzipSync(JSON.stringify(payload)));}return send(res,req,200,payload,{'Cache-Control':'no-store'});}catch(_){return send(res,req,503,{ok:false,error:'归属库暂不可用，请稍后重试'},{'Cache-Control':'no-store'});}
+    try {
+      const snapshot=await categoryOwnership.snapshot();
+      const requested=url.searchParams.get('category');
+      if (requested!==null && !Object.hasOwn(snapshot.categories,requested)) {
+        return send(res,req,400,{ok:false,error:'未知资料分类'},{'Cache-Control':'no-store'});
+      }
+      const ids=requested===null ? Object.keys(snapshot.categories) : [requested];
+      const reader=requested!==null && url.searchParams.get('view')==='reader';
+      const categories=Object.fromEntries(ids.map(key=>[key, snapshot.categories[key].map(row=>{
+        const {id,title,url,platform,source,code,category,group,assignment}=row;
+        // Editor metadata and full revision IDs are unnecessary for browsing.
+        const projected=reader ? {browseId:id.slice(0,16),title,url,platform,source,code,group} :
+          {id,title,url,platform,source,code,category,group,assignment};
+        // Return the resource date, not the date its category was edited.
+        if (requested!==null) projected.updatedAt=row.updatedAt || null;
+        return projected;
+      })]));
+      const {groups,labels,counts,audit}=snapshot;
+      return sendPublicIndex(res,req,{ok:true,categories,groups,labels,counts,audit,
+        ...(requested===null?{}:{includesResourceDates:true})});
+    } catch {
+      return send(res,req,503,{ok:false,error:'归属库暂不可用，请稍后重试'},{'Cache-Control':'no-store'});
+    }
   }
   if (url.pathname === '/api/category-session' && req.method === 'GET') return send(res,req,categoryAuthorized()?200:403,{ok:categoryAuthorized()},{'Cache-Control':'no-store'});
   if (url.pathname === '/api/admin/categories' && ['GET','POST'].includes(req.method)) {
@@ -2845,11 +2898,11 @@ const server = http.createServer(async (req, res) => {
   }
   if (req.method === "GET" && url.pathname === "/api/shore-letter") return send(res, req, 200, { ok: true, letter: readShoreLetter() });
   if (req.method === "GET" && url.pathname === "/api/public-insights") {
-    return send(res, req, 200, buildPublicResourceInsights(readStats()));
+    return sendPublicIndex(res, req, buildPublicResourceInsights(readStats()));
   }
   if (req.method === "GET" && url.pathname === "/api/link-health") {
     const stats = readStats();
-    return send(res, req, 200, {
+    return sendPublicIndex(res, req, {
       ok: true,
       hiddenUrls: getHiddenLinkUrls(stats),
       items: Object.values(stats.linkHealth || {}).map(item => ({ url: item.url, status: item.status, lastCheckedAt: item.lastCheckedAt || null, lastHealthyAt: item.lastHealthyAt || null })),
@@ -2858,7 +2911,7 @@ const server = http.createServer(async (req, res) => {
   }
 
   if (req.method === "GET" && url.pathname === "/api/pan-links") {
-    return send(res, req, 200, { ok: true, items: readExtraLinks() });
+    return sendPublicIndex(res, req, { ok: true, items: readExtraLinks() });
   }
 
   if (req.method === "POST" && url.pathname === "/api/pan-links") {

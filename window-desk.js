@@ -293,11 +293,95 @@
   const key = 'study-desk-recent-v1';
   const shelf = document.getElementById('lastTerms');
   if (!shelf) return;
-  let terms = [];
-  try {
-    const saved = JSON.parse(localStorage.getItem(key) || '[]');
-    if (Array.isArray(saved)) terms = saved.filter(t => typeof t === 'string' && t.length <= 60).slice(0, 4);
-  } catch {}
+  const allowedTerm = t => typeof t==='string' && t.trim().length && t.length<=60 &&
+    !/https?:|提取码|密码|口令|pwd=|token|password/i.test(t);
+  function readTerms() {
+    try {
+      const saved=JSON.parse(localStorage.getItem(key)||'[]');
+      if(Array.isArray(saved)) return [...new Set(saved.filter(allowedTerm))].slice(0,4);
+    } catch {}
+    return [];
+  }
+  let terms=readTerms(), activeField;
+  const panel=document.createElement('section');
+  panel.id='recentSearchPanel';panel.hidden=true;
+  panel.setAttribute('aria-label','最近搜索');
+  document.body.append(panel);
+  function dismiss() {
+    if (activeField) {
+      activeField.removeAttribute('aria-expanded');
+      if(activeField.id==='searchInput') activeField.setAttribute('aria-controls','searchDiscovery');
+      else activeField.removeAttribute('aria-controls');
+    }
+    panel.hidden=true;activeField=null;
+  }
+  function forget() {
+    terms=[];try{localStorage.removeItem(key);}catch{}
+    dismiss();display();
+  }
+  function placePanel() {
+    if(!activeField) return;
+    const anchor=activeField.closest('.search-box,form')||activeField;
+    const rect=anchor.getBoundingClientRect();
+    if(!rect.width || rect.bottom<0 || rect.top>innerHeight) {dismiss();return;}
+    const narrow=innerWidth<=700;
+    const w=narrow ? innerWidth-28 : Math.min(620,rect.width);
+    panel.style.width=w+'px';
+    panel.style.left=(narrow?14:Math.max(14,Math.min(rect.left,innerWidth-w-14)))+'px';
+    const edge=(window.visualViewport?.height || innerHeight)+(window.visualViewport?.offsetTop || 0);
+    const above=rect.bottom+panel.offsetHeight+10>edge && rect.top>panel.offsetHeight+12;
+    panel.style.top=(above ? rect.top-panel.offsetHeight-7 : rect.bottom+7)+'px';
+  }
+  function showTerms(field) {
+    if (field.dataset.restoringFocus || !terms.length || (field.value.trim() && !document.body.classList.contains('submitted-search'))) return;
+    dismiss();activeField=field;
+    document.querySelector('#searchDiscovery')?.classList.add('is-dismissed');
+    field.setAttribute('aria-controls',panel.id);field.setAttribute('aria-expanded','true');
+    panel.innerHTML='<div><strong>最近搜索</strong><button type="button">清空记录</button></div><div class="recent-terms"></div>';
+    const forgetButton=panel.querySelector('button');
+    forgetButton.onclick=()=>{const target=activeField;forget();target?.focus({preventScroll:true});};
+    for(const term of terms){
+      const button=document.createElement('button');
+      button.type='button';button.textContent=term;button.dataset.suggest=term;
+      panel.lastElementChild.append(button);
+    }
+    panel.hidden=false;placePanel();
+  }
+  for(const field of document.querySelectorAll('#searchInput,.reading-strip input')) {
+    field.addEventListener('focus',()=>showTerms(field));
+    field.addEventListener('click',()=>{if(panel.hidden) showTerms(field);});
+    field.addEventListener('input',dismiss);
+    field.addEventListener('compositionstart',dismiss);
+  }
+  document.addEventListener('keydown',event=>{
+    if(panel.hidden || event.isComposing) return;
+    if(event.key==='Escape') {
+      event.preventDefault();event.stopPropagation();
+      activeField?.focus({preventScroll:true});dismiss();return;
+    }
+    if(!['ArrowDown','ArrowUp'].includes(event.key)) return;
+    event.preventDefault();event.stopPropagation();
+    const options=[activeField,...panel.querySelectorAll('[data-suggest]'),panel.querySelector('button')];
+    const index=options.indexOf(event.target);
+    options[(index+(event.key==='ArrowDown'?1:-1)+options.length)%options.length]?.focus({preventScroll:true});
+  },true);
+  const closeOutside=event=>{
+    if(!panel.hidden && !panel.contains(event.target) && event.target!==activeField) dismiss();
+  };
+  document.addEventListener('pointerdown',closeOutside,true);
+  document.addEventListener('focusin',closeOutside);
+  document.addEventListener('click',event=>{
+    if(event.target.closest('#recentSearchPanel [data-suggest]')) dismiss();
+  });
+  window.addEventListener('scroll',placePanel,{passive:true});
+  for(const type of ['touchmove','wheel']) window.addEventListener(type,e=>{
+    if(!panel.hidden && !panel.contains(e.target)) dismiss();
+  },{passive:true});
+  window.addEventListener('resize',placePanel);
+  window.visualViewport?.addEventListener('resize',placePanel);
+  window.addEventListener('storage',e=>{
+    if(e.key===key || e.key===null) {terms=readTerms();dismiss();display();}
+  });
   function display() {
     shelf.replaceChildren();
     if (!terms.length) {
@@ -313,16 +397,13 @@
     const clear = document.createElement('button');
     clear.textContent = '清空';
     clear.className = 'forget';
-    clear.onclick = () => {
-      terms = [];
-      try { localStorage.removeItem(key); } catch {}
-      display();
-    };
+    clear.onclick = forget;
     shelf.append(clear);
   }
   document.addEventListener('study:submitted', e => {
+    dismiss();
     const term = e.detail;
-    if (typeof term !== 'string' || term.length > 60 || /https?:|提取码|密码|口令|pwd=|token|password/i.test(term)) return;
+    if (!allowedTerm(term)) return;
     terms = [term, ...terms.filter(item => item !== term)].slice(0, 4);
     try { localStorage.setItem(key, JSON.stringify(terms)); } catch {}
     display();

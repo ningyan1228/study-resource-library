@@ -30,14 +30,14 @@
     </script>
     <link rel="stylesheet" href="shanshui.css?v=20261212-shanshui" />
     <script defer src="resource-catalog.js?v=20261130-category1"></script>
-    <script defer src="shanshui.js?v=reading-1"></script>
+    <script defer src="shanshui.js?v=find-20261229"></script>
     <link rel="stylesheet" href="study-settlement.css?v=20261130-1" />
 <link rel="stylesheet" href="study-community.css?v=20261130-community1" />
     <link rel="stylesheet" href="scroll-room.css?v=20261212-shanshui" />
     <link rel="stylesheet" href="scroll-dialogs.css?v=20261212-shanshui" />
-    <link rel="stylesheet" href="window-desk.css?v=reading-1" />
-    <link rel="stylesheet" href="window-inside.css?v=dawn10-1212" />
-    <script defer src="window-desk.js?v=reading-1"></script>
+    <link rel="stylesheet" href="window-desk.css?v=find-20261229" />
+    <link rel="stylesheet" href="window-inside.css?v=find-20261229" />
+    <script defer src="window-desk.js?v=find-20261229"></script>
 </head>
 <body class="bamboo-room">
   <header class="masthead"><a href="index.html">学习资源库</a></header>
@@ -58,6 +58,47 @@
     </section>
 
     <nav class="hall-navigation glass" aria-label="选择自习馆"><div id="studyRoomHalls" class="hall-tabs" role="group" aria-label="自习馆切换"></div><p>每馆 36 席 · 换馆后离座，计时继续</p><a class="jump-desk" href="#myDesk">去专注桌 ↓</a></nav>
+    <section class="quick-focus paper-panel" aria-labelledby="quickFocusTitle">
+      <div class="quick-intro">
+        <svg class="focus-note-art" viewBox="0 0 64 50" fill="none" aria-hidden="true">
+            <ellipse cx="32" cy="45" rx="30" ry="3" fill="#844920" opacity=".14"/>
+            <g stroke-linecap="round" stroke-linejoin="round">
+              <path d="M55 34H13c-6 0-6 11 0 11h42" stroke="#8c5739" stroke-width="2.2" fill="#bb7040"/>
+              <path d="M53 36H14c-4 0-4 7 0 7h39a7 7 0 0 1 0-7" fill="#ffe9ba"/>
+              <path d="M18 39h27m-19 2h23" stroke="#dbb482"/>
+              <path d="M36 36h6v12l-3-2-3 2z" fill="#c25438"/>
+              <g transform="rotate(-4 30 30)">
+                <path d="M6 24h42c7 0 7 10 0 10H6" stroke="#455f49" stroke-width="2" fill="#748663"/>
+                <path d="M8 26h39c4 0 4 6 0 6H8a6 6 0 0 0 0-6" fill="#fff2d4"/>
+                <path d="M13 29h25" stroke="#dcb982"/>
+              </g>
+              <path d="M42 12c12-5 10 8 0 8" stroke="#b66637" stroke-width="3"/>
+              <path d="M21 10q1 15 7 15h9q6 0 7-15" fill="#de894a" stroke="#ab5b2d" stroke-width="1.2"/>
+              <path d="M23 12q2 10 5 11h5l-2-11" fill="#f3b563"/>
+              <ellipse cx="32.5" cy="10" rx="11.5" ry="3.2" fill="#fff0c7" stroke="#c77a43"/>
+              <ellipse cx="32.5" cy="10.8" rx="9.1" ry="1.9" fill="#8c4b2c"/>
+              <path d="M29 19q4 3 7-1" stroke="#fff5d8" stroke-width="1.6"/>
+              <path d="M29 5c2-1-2-3 0-4m6 4c2-1-1-2 1-4" stroke="currentColor" stroke-width="1.5" opacity=".7"/>
+              <path d="M48 33q6-11 14-10-2 10-14 10m3-3q-1-9 5-12 2 8-5 12" fill="#82915c"/>
+            </g>
+          </svg>
+        <div><h2 id="quickFocusTitle">专心学一会儿</h2>
+          <p id="quickContext">选好时长，自动为你找个空座。</p>
+        </div>
+      </div>
+      <div class="quick-controls">
+        <div class="quick-presets" role="group" aria-label="快速选择专注时长">
+          <button type="button" data-quick-minutes="25" aria-pressed="true">25 分钟</button>
+          <button type="button" data-quick-minutes="45" aria-pressed="false">45 分钟</button>
+          <button type="button" data-quick-minutes="60" aria-pressed="false">60 分钟</button>
+        </div>
+        <time id="quickClock" aria-label="本轮剩余时间" hidden>25:00</time>
+        <button id="quickStart" type="button" aria-describedby="quickContext">入座并开始</button>
+      </div>
+      <div id="quickHelp" hidden><span id="quickMessage" role="status"></span>
+        <button id="quickLocal" type="button">只用计时器</button>
+      </div>
+    </section>
     <section id="academyLights" class="study-community paper-panel" aria-label="书院共同点灯"><span class="academy-lantern" aria-hidden="true"></span><div class="community-copy"><p>书院点灯 · 今日全馆 <strong id="communityHours">0.00</strong> / <span id="communityGoal">10</span> 小时</p><small id="communityCaption">全馆一起攒专注，为书院点灯 · 每日零点（北京时间）重启</small><div class="community-meter" aria-hidden="true"><span id="communityFill"></span></div></div><button id="drumToggle" type="button" aria-pressed="false">更鼓：静音</button></section>
     <section class="classroom-layout" aria-label="可选座位的线上教室">
       <aside class="classroom-side">
@@ -92,6 +133,6 @@
   <script>window.STUDY_RESOURCE_API_BASE = "https://study-resource-api.gjsx.uno";</script>
   <script src="focus-study-card.js?v=20261130-settlement1"></script>
 <script src="study-settlement.js?v=20261130-community1"></script>
-<script src="study-room.js?v=20261202-live-sync"></script>
+<script src="study-room.js?v=find-20261229"></script>
 </body>
 </html>

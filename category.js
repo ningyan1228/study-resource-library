@@ -35,8 +35,11 @@
       if (rail.hidden || !rail.children.length) return;
       const line = rail.getBoundingClientRect().bottom + 24;
       const groups = Array.from(entriesRoot.children);
-      const active = groups.filter(group => group.getBoundingClientRect().top <= line).pop()
-        || groups.find(group => !group.querySelector('.group-body')?.hidden) || groups[0];
+      // A collapsed heading can cross the sticky rail while returning from a
+      // search. Keep the open section selected until another open section starts.
+      const visible=groups.filter(group=>!group.querySelector('.group-body')?.hidden);
+      const candidates=visible.length ? visible : groups;
+      const active=candidates.filter(group=>group.getBoundingClientRect().top<=line).pop() || candidates[0];
       const target = rail.querySelector('a[href="#' + active.id + '"]');
       if (!target || target.hasAttribute('aria-current')) return;
       rail.querySelector('[aria-current]')?.removeAttribute('aria-current');
@@ -57,7 +60,18 @@
   if (section.id !== 'start') {
     $('categoryEntries').innerHTML=window.studyDesk.skeleton;
     $('resultCount').textContent = '正在加载网盘资源…';
-    const script = document.createElement('script'); script.src = 'category-resources.js?v=reading-1';
+    // Fetch the current section in parallel with the browser UI. Older servers
+    // ignore the parameter and still return the original full catalog.
+    const api=window.STUDY_RESOURCE_API_BASE || 'https://study-resource-api.gjsx.uno';
+    const controller=new AbortController();
+    const timeout=setTimeout(()=>controller.abort(),30000);
+    let editor=new URLSearchParams(location.hash.slice(1)).has('category-edit');
+    try {editor=editor || Boolean(sessionStorage.getItem('category-editor-session'));} catch {}
+    const endpoint=api+'/api/resource-categories?category='+encodeURIComponent(section.id)+(editor?'':'&view=reader');
+    window.categorySnapshot=fetch(endpoint,{signal:controller.signal})
+      .then(response=>response.ok ? response.json() : null)
+      .catch(()=>null).finally(()=>clearTimeout(timeout));
+    const script = document.createElement('script'); script.src = 'category-resources.js?v=find-20261229';
     script.onerror = () => { $('categoryEntries').replaceChildren(); $('resultCount').textContent = '资源加载失败，请刷新重试，或打开上方飞书原版目录。'; };
     document.head.append(script); return;
   }

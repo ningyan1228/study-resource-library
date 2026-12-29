@@ -12,15 +12,25 @@
   if (/^seat-(?:[1-9]|[12]\d|3[0-6])$/.test(profile.seatId)) { profile.roomId = "gk"; profile.seatId = `gk-${profile.seatId}`; }
   if (!String(profile.seatId).startsWith(`${profile.roomId}-seat-`)) profile.seatId = "";
   let duration = 25 * 60, remaining = duration, running = false, resting = false, timer = 0;
-  let deadline = 0;
+  let deadline = 0, paused = false;
+  let claiming = false, connected = null, quickIssue = '';
   function syncClock() {
     if (!running) return;
     remaining = Math.max(0, Math.ceil((deadline - Date.now()) / 1000));
     if (!remaining) finishFocus();
   }
-  function tick() { syncClock(); renderTimer(); updateSeatProgress(); }
+  function tick() {
+    const previous=remaining;
+    syncClock();
+    if (remaining!==previous) { renderTimer(); updateSeatProgress(); }
+  }
   let rooms = baseRooms, seats = [], currentRequest = null, mutating = false, refreshQueued = false;
   const el = { time: $("#pomodoroTime"), status: $("#pomodoroStatus"), start: $("#pomodoroStart"), reset: $("#pomodoroReset"), task: $("#studyTask"), exam: $("#examType"), stage: $("#studyStage"), region: $("#studyRegion"), connection: $("#roomConnection"), seats: $("#classroomSeats"), seatNote: $("#seatSelectionNote"), seat: $("#studySeat"), halls: $("#studyRoomHalls") };
+  const quick = {
+    root:$('.quick-focus'), title:$('#quickFocusTitle'), context:$('#quickContext'),
+    presets:$('.quick-presets'), start:$('#quickStart'), local:$('#quickLocal'),
+    clock:$('#quickClock'), help:$('#quickHelp'), message:$('#quickMessage')
+  };
   const fields = [[el.task, "task"], [el.exam, "examType"], [el.stage, "stage"], [el.region, "region"]];
   const taskKey = "study-room-tasks-v1";
   const rememberedTasks = storage.get(taskKey, {});
@@ -56,6 +66,8 @@
     $("#editStudyTask").disabled = mutating; $("#saveStudyTask").disabled = mutating;
     el.halls.querySelectorAll("button").forEach(button => { button.disabled = mutating; });
     el.seats.querySelectorAll("button").forEach(button => { button.disabled = mutating; });
+    el.start.disabled = el.reset.disabled = claiming;
+    renderQuick();
   }
   fields.forEach(([node, key]) => node.addEventListener("change", () => changeProfile({ [key]: node.value })));
   el.seat.addEventListener("change", () => changeProfile({ seatId: el.seat.value }));
@@ -70,16 +82,48 @@
   function todayKey() { return new Date().toLocaleDateString("sv-SE", { timeZone: "Asia/Shanghai" }); }
   function focusCount() { return Number(storage.get(focusKey, {})[todayKey()] || 0); }
   function renderFocusCount() { updateText("#todayFocusCount", `今日 ${focusCount()} 次`); }
+  function renderQuick() {
+    const active=running || paused;
+    const room=rooms.find(room=>room.id===profile.roomId);
+    const seat=profile.seatId && connected ? labelForSeat(profile.seatId) : '';
+    const full=connected && !seat && seats.length>=36;
+    const issue=quickIssue || (connected===false || !apiBase ? '暂时无法同步座位，可以稍后重试。' : full ? '本馆已满，可以换个自习馆。' : '');
+    const text=(node,value)=>{if(node.textContent!==value)node.textContent=value;};
+    text(quick.title,running?'正在专注':paused?'已暂停':'专心学一会儿');
+    const task=profile.task || '安静自习';
+    const place=seat ? (room?.name || '')+' '+seat : active ? (profile.seatId?'座位未同步':'独立计时') :
+      full ? '请切换自习馆' : profile.seatId ? (connected===false?'座位未同步':'正在确认座位') : '自动选空座';
+    const custom=!active && ![25,45,60].includes(duration/60);
+    text(quick.context,place+' · '+task+(custom?' · '+duration/60+' 分钟':''));
+    quick.context.title=quick.context.textContent;
+    quick.presets.hidden=active;
+    quick.clock.hidden=!active;
+    if(active) text(quick.clock,el.time.textContent);
+    text(quick.start,claiming?'正在入座…':running?'暂停':paused?'继续专注':
+      seat?'开始专注':full?'本馆已满':issue?'重试入座':'入座并开始');
+    quick.start.disabled=mutating || (!active && full);
+    quick.local.disabled=mutating;
+    quick.root.classList.toggle('in-progress',active);
+    quick.root.setAttribute('aria-busy',String(claiming));
+    quick.help.hidden=active || claiming || !issue;
+    text(quick.message,issue);
+    quick.presets.querySelectorAll('button').forEach(button=>{
+      button.setAttribute('aria-pressed',String(Number(button.dataset.quickMinutes)*60===duration));
+      button.disabled=mutating || active;
+    });
+    document.querySelectorAll('[data-minutes], #customDuration').forEach(button=>{button.disabled=running || claiming;});
+  }
+
   function renderTimer() {
     const minutes = String(Math.floor(remaining / 60)).padStart(2, "0"), seconds = String(remaining % 60).padStart(2, "0");
     el.time.textContent = `${minutes}:${seconds}`;
-    document.querySelectorAll("[data-minutes], #customDuration").forEach(button => { button.disabled = running; });
-    el.status.textContent = running ? "正在专注中" : resting ? "休息中 · 座位保留" : "准备开始";
-    el.start.textContent = running ? "暂停" : remaining === duration ? "开始专注" : "继续专注";
+    el.status.textContent = running ? "正在专注中" : resting ? (profile.seatId && connected ? "休息中 · 座位保留" : "休息中") : "准备开始";
+    el.start.textContent = running ? "暂停" : paused ? "继续专注" : "开始专注";
+    renderQuick();
     document.title = running ? `${minutes}:${seconds}｜上岸自习室` : "上岸自习室｜学习资源库";
   }
   function finishFocus() {
-    running = false; resting = true; clearInterval(timer);
+    running = false; resting = true; paused = false; clearInterval(timer);
     const data = storage.get(focusKey, {}); data[todayKey()] = focusCount() + 1; storage.set(focusKey, data);
     remaining = duration; renderFocusCount(); renderTimer(); renderSeats(); reportPresence();
     window.studySettlement.complete(duration, profile.task);
@@ -88,16 +132,70 @@
     const wasRunning = running;
     syncClock();
     if (wasRunning && !running) return;
-    running = !running; resting = !running;
+    running = !running; resting = !running; paused = !running;
     if (running) { deadline = Date.now() + remaining * 1000; timer = window.setInterval(tick, 250); }
     else clearInterval(timer);
     renderTimer(); renderSeats(); reportPresence();
   }
   el.start.addEventListener("click", toggleTimer);
-  el.reset.addEventListener("click", () => { running = false; resting = false; clearInterval(timer); remaining = duration; renderTimer(); renderSeats(); reportPresence(); });
+  // Serialize seat claims with the same presence request used by manual seating.
+  // A competing click can take the chosen seat. Retry other free seats only when
+  // the user asked us to choose, and never start a second timer.
+  async function quickStart() {
+    if (mutating) return;
+    if (running || paused) { toggleTimer(); return; }
+    if (!apiBase) { connected=false;renderQuick();return; }
+    claiming=mutating=true;quickIssue='';setBusy();
+    try {
+      if (currentRequest) await currentRequest;
+      if (!connected) await send({...profile});
+      const fixed=profile.seatId;
+      const taken=new Set(seats.map(seat=>seat.seatId));
+      const free=Array.from({length:36},(_,i)=>profile.roomId+'-seat-'+(i+1)).filter(id=>!taken.has(id));
+      for (let n=0; n<3 && (fixed || free.length); n++) {
+        const id=fixed || free.splice(Math.floor(Math.random()*free.length),1)[0];
+        try {
+          await send({...profile,seatId:id});
+          if (profile.seatId!==id || !seats.some(seat=>seat.seatId===id)) {
+            throw new Error('座位尚未确认，请重新选择。');
+          }
+          toggleTimer();
+          return;
+        } catch(error) {
+          if(error.code!=='SEAT_TAKEN') throw error;
+          if(fixed) {
+            profile.seatId='';storage.set(roomKey,profile);
+            quickIssue='原座位已有同学，请重新入座。';refreshQueued=true;return;
+          }
+        }
+      }
+      quickIssue='座位刚被选走，请再试一次或换个馆。';
+      refreshQueued=true;
+    } catch(error) {
+      showError(error);
+      if(error.code==='ROOM_CLOSED' || error.code==='SEAT_TAKEN') {
+        profile.seatId='';storage.set(roomKey,profile);refreshQueued=true;
+      }
+    } finally {
+      claiming=mutating=false;setBusy();renderTimer();flushRefresh();
+    }
+  }
+  quick.start.addEventListener('click',quickStart);
+  quick.local.addEventListener('click',()=>{
+    if(running || mutating) return;
+    profile.seatId='';storage.set(roomKey,profile);
+    quickIssue='';toggleTimer();quick.start.focus({preventScroll:true});
+  });
+  quick.presets.addEventListener('click',event=>{
+    const preset=event.target.closest('[data-quick-minutes]');
+    if(preset && !running && !paused && !mutating) {
+      document.querySelector('[data-minutes="'+preset.dataset.quickMinutes+'"]').click();
+    }
+  });
+  el.reset.addEventListener("click", () => { running = false; resting = false; paused = false; clearInterval(timer); remaining = duration; renderTimer(); renderSeats(); reportPresence(); });
   document.querySelectorAll("[data-minutes]").forEach(button => button.addEventListener("click", () => {
     if (running) return;
-    duration = Number(button.dataset.minutes) * 60; remaining = duration;
+    duration = Number(button.dataset.minutes) * 60; remaining = duration; paused = false;
     $("#customDuration").classList.remove("is-active");
     document.querySelectorAll("[data-minutes]").forEach(item => item.classList.toggle("is-active", item === button)); renderTimer(); renderSeats(); reportPresence();
   }));
@@ -114,7 +212,7 @@
     event.preventDefault();
     const minutes = Number(durationInput.value);
     if (running || !Number.isInteger(minutes) || minutes < 1 || minutes > 240) { $("#durationError").textContent = "请输入 1–240 的整数分钟。"; return; }
-    duration = minutes * 60; remaining = duration;
+    duration = minutes * 60; remaining = duration; paused = false;
     storage.set("study-room-custom-minutes-v1", minutes);
     document.querySelectorAll("[data-minutes]").forEach(button => button.classList.remove("is-active"));
     $("#customDuration").textContent = minutes + " 分钟"; $("#customDuration").classList.add("is-active");
@@ -157,6 +255,7 @@
   function renderSeats() {
     const occupied = new Map(seats.map(person => [person.seatId, person]));
     const focused = document.activeElement?.dataset?.seat;
+    updateText('#classroomTitle',profile.seatId && occupied.has(profile.seatId) ? '静心自习 · 已入座 '+labelForSeat(profile.seatId) : '静心自习 · 请选择座位');
     el.seat.innerHTML = '<option value="">暂不入座</option>' + Array.from({ length: 36 }, (_, index) => {
       const id = `${profile.roomId}-seat-${index + 1}`, taken = occupied.has(id) && profile.seatId !== id;
       return `<option value="${id}" ${taken ? "disabled" : ""}>${labelForSeat(id)}${taken ? "（已有人）" : ""}</option>`;
@@ -176,6 +275,8 @@
   }
   function accept(data, next) {
     if (!Array.isArray(data.rooms) || !Array.isArray(data.seats) || !validRoom(data.roomId)) throw new Error("自习室正在更新，请稍后刷新");
+    connected=true;
+    if(next.roomId!==profile.roomId || next.seatId) quickIssue='';
     profile = { ...next, roomId: data.roomId, seatId: data.roomId === next.roomId ? next.seatId : "" };
     taskMemory[taskFamily(profile.roomId)] = { ...taskMemory[taskFamily(profile.roomId)], value: profile.task }; storage.set(taskKey, taskMemory);
     storage.set(roomKey, profile); rooms = data.rooms; seats = data.seats; seatsReceivedAt = performance.now();
@@ -210,6 +311,7 @@
     finally { clearTimeout(timeout); applausePending = false; }
   }
   function showError(error) {
+    connected=false;renderQuick();
     el.connection.textContent = "自习室暂时未同步，番茄钟仍可正常使用";
     el.seatNote.textContent = error.name === "AbortError" ? "连接超时，请稍后重试。" : error.message || "座位连接失败，请稍后重试。";
     el.seatNote.classList.add("is-error");

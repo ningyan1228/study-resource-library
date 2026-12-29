@@ -58,6 +58,7 @@ let browser;
     const page = await context.newPage();
     page.on('pageerror', error => errors.push(error.message));
     await page.goto(origin);
+    await page.locator('#searchInput').focus(); // The index is fetched on first intent.
     await page.waitForFunction(() => panSearchData.items.some(item => item.url.endsWith('/server-new')) && hiddenPanUrls.size === 1 && resourceSearchExperience.linkCareByUrl.size === 1);
     assert(healthDone && linksDone);
     await page.addStyleTag({ content: '#shoreLetterModal { display:none !important }' });
