@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 112" fill="none">
+ <defs>
+  <linearGradient id="paper" x2=".34" y2="1"><stop stop-color="#fff9da"/><stop offset="1" stop-color="#ffc572"/></linearGradient>
+  <linearGradient id="foil" x1=".1" y1=".2" x2=".8" y2=".96"><stop stop-color="#ffdc79"/><stop offset=".3" stop-color="#fff4c4"/><stop offset=".6" stop-color="#f3ad49"/><stop offset=".8" stop-color="#ffde8b"/><stop offset="1" stop-color="#cb6a24"/></linearGradient>
+  <linearGradient id="fold" x2=".88" y2=".82"><stop stop-color="#ff7854"/><stop offset=".57" stop-color="#c72820"/><stop offset="1" stop-color="#89121a"/></linearGradient>
+  <linearGradient id="pocket" x1=".15" y1=".05" x2=".32" y2="1"><stop stop-color="#ff6542"/><stop offset=".52" stop-color="#d63623"/><stop offset="1" stop-color="#a3181c"/></linearGradient>
+  <radialGradient id="wax" cx=".4" cy=".22" r=".8"><stop stop-color="#f9b854"/><stop offset="1" stop-color="#b44a13"/></radialGradient>
+  <path id="spark" d="M0-9Q.8-.8 6 0Q.8.8 0 9Q-.8.8-6 0Q-.8-.8 0-9Z"/>
+  <path id="sprig" d="M0 0q-4-8-12-8m7 3q1-4-5-7q0 5 5 7Zm0 0q-5-2-8 1q5 3 8-1Z"/>
+ </defs>
+ <path d="M12 48Q12 45 16 42L58 11Q64 7 70 11L112 42Q116 44 116 48V99H12Z" fill="#9a2216" stroke="#e28b40" stroke-width="1.3"/>
+ <g transform="rotate(4 64 50)">
+  <rect x="21" y="14" width="86" height="67" rx="4" fill="url(#paper)" stroke="#d58831" stroke-width="1.5"/>
+  <rect x="24.5" y="17.5" width="79" height="58" rx="2" stroke="#df9a43" stroke-width=".9"/>
+  <use href="#spark" x="0" fill="#de8537" transform="translate(31 34) scale(.54)"/>
+  <use href="#spark" fill="#de8537" transform="translate(97 34) scale(.54)"/>
+  <g fill="#af301e" transform="translate(35 24) skewX(-7)">
+   <path id="two" d="M2 7C2 1 15-3 15 4C15 10 7 13 3 17C6 16 11 18 15 15Q14 21 10 21L1 20L0 18C6 11 11 9 11 5C11 1 6 2 5 4Q7 8 4.5 8.5Q2 9 2 7"/>
+   <path fill-rule="evenodd" d="M25 0C33-1 33 20 24 21C14 22 15 1 25 0ZM25 1.5C21 1.5 19 20 24 19.5C28 19.5 30 1.2 25 1.5Z"/>
+   <use href="#two" x="32"/>
+   <path d="M50 0C54 1 61 .5 64 0L64 2Q56 13 56 19Q55 23 51 21Q50 17 61 4C56 6 52 2 48 6Z"/>
+  </g>
+ </g>
+ <path d="M12 45L64 68 116 45V98Q116 104 110 104H18Q12 104 12 98Z" fill="url(#fold)" stroke="#ec853e" stroke-width="1.2"/>
+ <path d="M14 47L64 69 114 47" stroke="url(#foil)" stroke-width="1.3"/>
+ <path d="M12 89L59 59Q64 56 69 59L116 89V99Q116 105 110 105H18Q12 105 12 99Z" fill="url(#pocket)" stroke="#ad231b"/>
+ <path d="M16 91L61 62Q64 60 67 62L112 91V99Q112 101 109 101H19Q16 101 16 99Z" stroke="url(#foil)" stroke-width=".9"/>
+ <g fill="#ffd580" stroke="#ffd580" stroke-width=".75"><use href="#sprig" transform="translate(52 69) rotate(-9) scale(.8)"/><use href="#sprig" transform="translate(76 69) scale(-.8 .8) rotate(-9)"/></g>
+ <g transform="translate(64 62)">
+  <ellipse cy="3" rx="11" ry="10" fill="#761912" opacity=".42"/>
+  <circle r="10.5" fill="url(#foil)"/><circle r="8.5" fill="url(#wax)" stroke="#b35417" stroke-width=".65"/>
+  <circle r="7.4" stroke="#ffda70" stroke-width=".7"/>
+  <use href="#spark" transform="scale(.93 .73)" fill="#fff2aa"/>
+ </g>
+ <g fill="#fff1a5">
+  <use href="#spark" transform="translate(12 22) scale(.9)"/>
+  <use href="#spark" transform="translate(115 28) scale(.6)"/>
+  <use href="#spark" transform="translate(102 8) scale(.52)"/>
+  <circle cx="19" cy="11" r="1.5"/><circle cx="120" cy="37" r="1.2"/>
+ </g>
+</svg>

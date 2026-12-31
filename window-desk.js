@@ -410,3 +410,13 @@
   });
   display();
 })();
+
+// Four days on the Beijing calendar. No card, font or effect download outside the event.
+(() => {
+  const now = Date.now();
+  if (now < Date.parse('2026-12-31T00:00:00+08:00') || now >= Date.parse('2027-01-04T00:00:00+08:00')) return;
+  const script = document.createElement('script');
+  script.src = 'new-year-2027.js?v=1';
+  script.async = true;
+  document.head.append(script);
+})();
